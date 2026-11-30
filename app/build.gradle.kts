@@ -7,7 +7,9 @@ plugins {
 
 android {
     namespace = "com.strongest.app"
-    compileSdk = 37
+    compileSdk {
+        version = release(37) { minorApiLevel = 1 }
+    }
 
     defaultConfig {
         applicationId = "com.strongest.app"

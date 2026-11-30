@@ -84,6 +84,12 @@ data class MuscleLastTrained(
     val lastTrained: Long
 )
 
+/** Start time of the most recent finished workout started from a routine. */
+data class RoutineLastPerformed(
+    val routineId: Long,
+    val lastPerformed: Long
+)
+
 data class WorkoutsPerDay(
     val dayStart: Long,
     val count: Int
@@ -116,6 +122,14 @@ interface WorkoutDao {
 
     @Query("SELECT * FROM workouts ORDER BY startTime DESC")
     suspend fun getAllWorkoutsList(): List<Workout>
+
+    @Query("""
+        SELECT routineId, MAX(startTime) AS lastPerformed
+        FROM workouts
+        WHERE isOngoing = 0 AND routineId IS NOT NULL
+        GROUP BY routineId
+    """)
+    fun getRoutineLastPerformed(): Flow<List<RoutineLastPerformed>>
 
     @Query("SELECT * FROM workouts WHERE isOngoing = 1 ORDER BY startTime DESC LIMIT 1")
     suspend fun getOngoingWorkout(): Workout?

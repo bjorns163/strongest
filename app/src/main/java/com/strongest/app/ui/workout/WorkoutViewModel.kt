@@ -91,6 +91,10 @@ class WorkoutViewModel @Inject constructor(
     val routineGroups: StateFlow<List<RoutineGroup>> = repository.getAllRoutineGroups()
         .stateIn(viewModelScope, SharingStarted.Lazily, emptyList())
 
+    /** routineId -> start time of the latest finished workout from that routine. */
+    val routineLastPerformed: StateFlow<Map<Long, Long>> = repository.getRoutineLastPerformed()
+        .stateIn(viewModelScope, SharingStarted.Lazily, emptyMap())
+
     val exerciseUsageCounts: StateFlow<Map<Long, Int>> = repository.getExerciseUsageCounts()
         .map { list -> list.associate { it.exerciseId to it.workoutCount } }
         .stateIn(viewModelScope, SharingStarted.Lazily, emptyMap())

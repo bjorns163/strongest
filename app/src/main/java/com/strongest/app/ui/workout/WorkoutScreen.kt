@@ -47,6 +47,7 @@ import com.strongest.app.R
 import com.strongest.app.data.model.Equipment
 import com.strongest.app.data.model.MuscleGroup
 import com.strongest.app.ui.components.label
+import com.strongest.app.ui.components.lastPerformedLabel
 import com.strongest.app.ui.exercise.AddCustomExerciseDialog
 import com.strongest.app.ui.exercise.ExerciseRepositoryEntryPoint
 import com.strongest.app.ui.exercise.ExerciseThumbnail
@@ -67,6 +68,7 @@ fun WorkoutScreen(
     val exercises by viewModel.exercises.collectAsState()
     val routines by viewModel.routines.collectAsState()
     val routineGroups by viewModel.routineGroups.collectAsState()
+    val routineLastPerformed by viewModel.routineLastPerformed.collectAsState()
     val usageCounts by viewModel.exerciseUsageCounts.collectAsState()
     val context = LocalContext.current
     var showCreateExerciseDialog by remember { mutableStateOf(value = false) }
@@ -175,7 +177,11 @@ fun WorkoutScreen(
                     }
                     items(list.size, key = { "wg-${g.id}-${list[it].id}" }) { idx ->
                         val routine = list[idx]
-                        RoutineCard(routine = routine, onClick = { onRoutineSelect(routine.id) })
+                        RoutineCard(
+                            routine = routine,
+                            lastPerformed = routineLastPerformed[routine.id],
+                            onClick = { onRoutineSelect(routine.id) }
+                        )
                     }
                 }
                 val ungrouped = grouped[null].orEmpty()
@@ -192,7 +198,11 @@ fun WorkoutScreen(
                     }
                     items(ungrouped.size, key = { "wg-ungrouped-${ungrouped[it].id}" }) { idx ->
                         val routine = ungrouped[idx]
-                        RoutineCard(routine = routine, onClick = { onRoutineSelect(routine.id) })
+                        RoutineCard(
+                            routine = routine,
+                            lastPerformed = routineLastPerformed[routine.id],
+                            onClick = { onRoutineSelect(routine.id) }
+                        )
                     }
                 }
             }
@@ -320,6 +330,7 @@ fun WorkoutScreen(
 @Composable
 fun RoutineCard(
     routine: com.strongest.app.data.model.Routine,
+    lastPerformed: Long?,
     onClick: () -> Unit
 ) {
     Card(
@@ -343,6 +354,11 @@ fun RoutineCard(
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
             }
+            Text(
+                text = lastPerformedLabel(lastPerformed),
+                style = MaterialTheme.typography.labelSmall,
+                color = MaterialTheme.colorScheme.onSurfaceVariant
+            )
         }
     }
 }

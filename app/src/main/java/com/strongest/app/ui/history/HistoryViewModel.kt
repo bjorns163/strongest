@@ -149,7 +149,8 @@ class HistoryViewModel @Inject constructor(
         weightUnit: WeightUnit
     ): android.net.Uri? {
         val header = listOf(
-                R.string.xlsx_date, R.string.xlsx_workout_name, R.string.xlsx_routine, R.string.xlsx_duration_min,
+                R.string.xlsx_date, R.string.xlsx_workout_name, R.string.xlsx_routine, R.string.xlsx_routine_group,
+                R.string.xlsx_duration_min,
                 R.string.xlsx_exercise, R.string.muscle_group, R.string.equipment,
                 R.string.xlsx_set_number
             ).map { context.getString(it) } +
@@ -161,6 +162,7 @@ class HistoryViewModel @Inject constructor(
             val timeFormat = SimpleDateFormat("HH:mm:ss", Locale.getDefault())
 
             val rows = mutableListOf<List<Cell>>()
+            val groupNames = buildRoutineInfo(workouts.value.filter { it.id in ids })
             val sortedIds = workouts.value.filter { it.id in ids && !it.isOngoing }
                 .sortedByDescending { it.startTime }
                 .map { it.id }
@@ -168,6 +170,7 @@ class HistoryViewModel @Inject constructor(
             for (workoutId in sortedIds) {
                 val details = repository.getWorkoutWithDetails(workoutId) ?: continue
                 val workout = details.workout
+                val groupName = groupNames[workoutId]?.groupName ?: ""
                 val durationMin = if (workout.endTime != null) {
                     ((workout.endTime - workout.startTime) / 60000).toDouble()
                 } else 0.0
@@ -177,6 +180,7 @@ class HistoryViewModel @Inject constructor(
                         Cell.Str(dateFormat.format(Date(workout.startTime))),
                         Cell.Str(workout.workoutName ?: workout.routineName ?: ""),
                         Cell.Str(workout.routineName ?: ""),
+                        Cell.Str(groupName),
                         Cell.Num(durationMin),
                         Cell.Str(""), Cell.Str(""), Cell.Str(""),
                         Cell.Str(""), Cell.Str(""), Cell.Str(""),
@@ -196,6 +200,7 @@ class HistoryViewModel @Inject constructor(
                             Cell.Str(dateFormat.format(Date(workout.startTime))),
                             Cell.Str(workout.workoutName ?: workout.routineName ?: ""),
                             Cell.Str(workout.routineName ?: ""),
+                            Cell.Str(groupName),
                             Cell.Num(durationMin),
                             Cell.Str(exName),
                             Cell.Str(muscle),
@@ -212,6 +217,7 @@ class HistoryViewModel @Inject constructor(
                             Cell.Str(dateFormat.format(Date(workout.startTime))),
                             Cell.Str(workout.workoutName ?: workout.routineName ?: ""),
                             Cell.Str(workout.routineName ?: ""),
+                            Cell.Str(groupName),
                             Cell.Num(durationMin),
                             Cell.Str(exName),
                             Cell.Str(muscle),

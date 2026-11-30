@@ -513,6 +513,13 @@
         <item quantity="other">%d days</item>
     </plurals>
     <string name="apply">Apply</string>
+    <string name="routine_never_done">Not done yet</string>
+    <string name="routine_last_done_today">Last done today</string>
+    <string name="routine_last_done_yesterday">Last done yesterday</string>
+    <plurals name="routine_last_done_days_ago">
+        <item quantity="one">Last done %d day ago</item>
+        <item quantity="other">Last done %d days ago</item>
+    </plurals>
     <string name="volume_with_unit">Volume (%1$s)</string>
     <plurals name="set_count_value">
         <item quantity="one">%s set</item>
@@ -621,6 +628,7 @@
     <string name="xlsx_date">Date</string>
     <string name="xlsx_workout_name">Workout Name</string>
     <string name="xlsx_routine">Routine</string>
+    <string name="xlsx_routine_group">Routine Group</string>
     <string name="xlsx_duration_min">Duration (min)</string>
     <string name="xlsx_exercise">Exercise</string>
     <string name="xlsx_set_number">Set #</string>

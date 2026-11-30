@@ -29,6 +29,7 @@ import com.strongest.app.utils.ProgressionSession
 import com.strongest.app.utils.ProgressionSet
 import com.strongest.app.utils.localDayStart
 import kotlinx.coroutines.flow.Flow
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import javax.inject.Inject
@@ -355,6 +356,10 @@ class WorkoutRepository @Inject constructor(
     }
 
     fun getAllWorkouts(): Flow<List<Workout>> = workoutDao.getAllWorkouts()
+
+    /** routineId -> start time of the latest finished workout from that routine. */
+    fun getRoutineLastPerformed(): Flow<Map<Long, Long>> =
+        workoutDao.getRoutineLastPerformed().map { rows -> rows.associate { it.routineId to it.lastPerformed } }
 
     fun getExerciseUsageCounts(): Flow<List<ExerciseUsageCount>> = workoutDao.getExerciseUsageCounts()
 

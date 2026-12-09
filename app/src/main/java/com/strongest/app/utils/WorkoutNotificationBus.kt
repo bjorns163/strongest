@@ -10,6 +10,9 @@ const val ACTION_SKIP_REST = "com.strongest.app.SKIP_REST"
 const val ACTION_FINISH_WORKOUT = "com.strongest.app.FINISH_WORKOUT"
 const val ACTION_TIMER_ADD = "com.strongest.app.TIMER_ADD"
 const val ACTION_TIMER_SUBTRACT = "com.strongest.app.TIMER_SUBTRACT"
+const val ACTION_RATE_SET = "com.strongest.app.RATE_SET"
+const val ACTION_SKIP_RATING = "com.strongest.app.SKIP_RATING"
+const val EXTRA_RPE = "com.strongest.app.extra.RPE"
 
 sealed interface WorkoutNotificationState {
     val workoutName: String
@@ -48,6 +51,21 @@ sealed interface WorkoutNotificationState {
     data class AllDone(
         override val workoutName: String,
         override val workoutStartTime: Long,
+        override val weightUnit: WeightUnit = WeightUnit.KG
+    ) : WorkoutNotificationState
+
+    /**
+     * Asks for the RPE of a set just completed from the notification, ahead of the rest bar.
+     * [then] is what to show once it's answered, or instead when nothing can take the answer.
+     */
+    data class RateSet(
+        override val workoutName: String,
+        override val workoutStartTime: Long,
+        val exerciseName: String,
+        val setNumber: Int,
+        val weightKg: Float,
+        val reps: Int,
+        val then: WorkoutNotificationState,
         override val weightUnit: WeightUnit = WeightUnit.KG
     ) : WorkoutNotificationState
 }

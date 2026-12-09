@@ -12,12 +12,15 @@ import android.content.IntentFilter
 import android.content.pm.ServiceInfo
 import android.os.Build
 import android.os.IBinder
+import android.view.View
+import android.widget.RemoteViews
 import androidx.core.app.NotificationCompat
 import androidx.core.app.ServiceCompat
 import androidx.core.content.ContextCompat
 import com.strongest.app.MainActivity
 import com.strongest.app.R
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
@@ -30,7 +33,11 @@ private const val NOTIFICATION_ID = 2001
 
 class WorkoutForegroundService : Service() {
 
-    private val scope = CoroutineScope(SupervisorJob())
+    // Main, not the default pool: notify() must not run concurrently with onDestroy()'s cancel().
+    // A finishing workout emits a last update (rest cancelled) right before the state clears, and
+    // when that notify() landed after the cancel it re-posted an ongoing notification that nothing
+    // owned anymore, leaving it stuck in the shade.
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
     private var collectorJob: Job? = null
 
     private val notificationManager by lazy {
@@ -111,6 +118,8 @@ class WorkoutForegroundService : Service() {
                     ::Triple
                 ).collectLatest { (state, attached, rest) ->
                     if (state == null) {
+                        ServiceCompat.stopForeground(this@WorkoutForegroundService, ServiceCompat.STOP_FOREGROUND_REMOVE)
+                        notificationManager.cancel(NOTIFICATION_ID)
                         stopSelf()
                     } else {
                         notificationManager.notify(NOTIFICATION_ID, buildNotification(state, attached, rest))
@@ -164,6 +173,11 @@ class WorkoutForegroundService : Service() {
             .setShowWhen(true)
             .setRequestPromotedOngoing(true)
         
+        // Rating needs the workout screen to take the answer; without it, skip straight on.
+        if (state is WorkoutNotificationState.RateSet && !attached) {
+            return buildNotification(state.then, attached, rest)
+        }
+
         if (state != null && state.workoutStartTime > 0L) {
             builder.setWhen(state.workoutStartTime).setUsesChronometer(true)
         } else {
@@ -255,6 +269,29 @@ class WorkoutForegroundService : Service() {
                     )
                 builder.setShortCriticalText(timeText)
             }
+            is WorkoutNotificationState.RateSet -> {
+                val title = getString(R.string.notification_rate_set, state.setNumber)
+                val detail = resources.getQuantityString(
+                    R.plurals.notification_rate_set_detail,
+                    state.reps,
+                    state.exerciseName,
+                    "${formatWeightForDisplay(state.weightKg, state.weightUnit)} ${weightUnitLabel(state.weightUnit)}",
+                    state.reps
+                )
+                // Custom views because the 1–10 scale can't fit in the three action slots. They
+                // drop the promoted (status bar chip) look until it's answered, which is fine
+                // before the rest bar shows.
+                builder.setContentTitle(title)
+                    .setContentText(detail)
+                    .setStyle(NotificationCompat.DecoratedCustomViewStyle())
+                    .setCustomContentView(rpeButtons(title, detail, expanded = false))
+                    .setCustomBigContentView(rpeButtons(title, detail, expanded = true))
+                    .addAction(
+                        0,
+                        getString(R.string.skip),
+                        broadcastPending(REQ_SKIP_RATING, ACTION_SKIP_RATING)
+                    )
+            }
             is WorkoutNotificationState.AllDone -> {
                 builder.setContentTitle(state.workoutName)
                     .setContentText(getString(R.string.notification_all_done))
@@ -271,8 +308,34 @@ class WorkoutForegroundService : Service() {
         return builder.build()
     }
 
-    private fun broadcastPending(requestCode: Int, action: String): PendingIntent {
-        val intent = Intent(action).apply { setPackage(packageName) }
+    private fun rpeButtons(title: String, detail: String, expanded: Boolean): RemoteViews =
+        RemoteViews(packageName, R.layout.notification_rpe).apply {
+            setTextViewText(R.id.rpe_title, title)
+            setTextViewText(R.id.rpe_detail, detail)
+            if (!expanded) {
+                // The collapsed height only fits one row; the header and title say what it's for.
+                setViewVisibility(R.id.rpe_title, View.GONE)
+                setViewVisibility(R.id.rpe_detail, View.GONE)
+                setViewVisibility(R.id.rpe_row_low, View.GONE)
+            }
+            RPE_BUTTON_IDS.forEachIndexed { i, id ->
+                val rpe = i + 1
+                setOnClickPendingIntent(
+                    id,
+                    broadcastPending(REQ_RATE_BASE + rpe, ACTION_RATE_SET) { putExtra(EXTRA_RPE, rpe) }
+                )
+            }
+        }
+
+    private fun broadcastPending(
+        requestCode: Int,
+        action: String,
+        extras: Intent.() -> Unit = {}
+    ): PendingIntent {
+        val intent = Intent(action).apply {
+            setPackage(packageName)
+            extras()
+        }
         return PendingIntent.getBroadcast(
             this,
             requestCode,
@@ -288,6 +351,14 @@ class WorkoutForegroundService : Service() {
         private const val REQ_PLUS = 13
         private const val REQ_MINUS = 14
         private const val REQ_FINISH = 15
+        private const val REQ_SKIP_RATING = 16
+        // One request code per RPE value (101–110) so each button keeps its own extra.
+        private const val REQ_RATE_BASE = 100
+
+        private val RPE_BUTTON_IDS = intArrayOf(
+            R.id.rpe_1, R.id.rpe_2, R.id.rpe_3, R.id.rpe_4, R.id.rpe_5,
+            R.id.rpe_6, R.id.rpe_7, R.id.rpe_8, R.id.rpe_9, R.id.rpe_10
+        )
 
         fun start(context: Context) {
             val intent = Intent(context, WorkoutForegroundService::class.java)

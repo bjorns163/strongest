@@ -33,6 +33,10 @@ class RoutinesViewModel @Inject constructor(
     val routineGroups: StateFlow<List<RoutineGroup>> = repository.getAllRoutineGroups()
         .stateIn(viewModelScope, SharingStarted.Lazily, emptyList())
 
+    /** routineId -> start time of the latest finished workout from that routine. */
+    val routineLastPerformed: StateFlow<Map<Long, Long>> = repository.getRoutineLastPerformed()
+        .stateIn(viewModelScope, SharingStarted.Lazily, emptyMap())
+
     fun createRoutine(name: String, description: String) {
         viewModelScope.launch {
             repository.saveRoutine(name, description, emptyList(), emptyMap())
@@ -128,7 +132,10 @@ class RoutinesViewModel @Inject constructor(
                     defaultSets = sharedExercise.defaultSets,
                     defaultWeight = sharedExercise.defaultWeight,
                     defaultReps = sharedExercise.defaultReps,
-                    restSeconds = sharedExercise.restSeconds
+                    restSeconds = sharedExercise.restSeconds,
+                    repMin = sharedExercise.repMin,
+                    repMax = sharedExercise.repMax,
+                    targetRpe = sharedExercise.targetRpe
                 )
             )
 

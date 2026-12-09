@@ -27,12 +27,23 @@ import com.strongest.app.data.repository.WorkoutSnapshot
 import com.strongest.app.ui.navigation.WarmUpSetSpec
 import com.strongest.app.utils.ACTION_COMPLETE_SET
 import com.strongest.app.utils.ACTION_FINISH_WORKOUT
+import com.strongest.app.utils.ACTION_RATE_SET
+import com.strongest.app.utils.ACTION_SKIP_RATING
+import com.strongest.app.utils.EXTRA_RPE
 import com.strongest.app.utils.RestTimer
 import com.strongest.app.utils.WorkoutForegroundService
 import com.strongest.app.utils.WorkoutNotificationBus
 import com.strongest.app.utils.WorkoutNotificationState
 import com.strongest.app.utils.WorkoutPrInfo
 import com.strongest.app.utils.computeWorkoutPrs
+import com.strongest.app.utils.ProgressionMethod
+import com.strongest.app.utils.ProgressionSuggestion
+import com.strongest.app.utils.defaultWeightStepKg
+import com.strongest.app.utils.lastTopReps
+import com.strongest.app.utils.resolveProgressionTarget
+import com.strongest.app.utils.selectProgressionTrack
+import com.strongest.app.utils.suggestProgression
+import com.strongest.app.utils.takesProgressionSuggestion
 import dagger.hilt.android.lifecycle.HiltViewModel
 import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.CoroutineScope
@@ -47,6 +58,7 @@ import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.collectLatest
 import kotlinx.coroutines.flow.combine
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.first
 import kotlinx.coroutines.flow.firstOrNull
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
@@ -81,6 +93,10 @@ class WorkoutViewModel @Inject constructor(
 
     val routineGroups: StateFlow<List<RoutineGroup>> = repository.getAllRoutineGroups()
         .stateIn(viewModelScope, SharingStarted.Lazily, emptyList())
+
+    /** routineId -> start time of the latest finished workout from that routine. */
+    val routineLastPerformed: StateFlow<Map<Long, Long>> = repository.getRoutineLastPerformed()
+        .stateIn(viewModelScope, SharingStarted.Lazily, emptyMap())
 
     val exerciseUsageCounts: StateFlow<Map<Long, Int>> = repository.getExerciseUsageCounts()
         .map { list -> list.associate { it.exerciseId to it.workoutCount } }
@@ -188,7 +204,13 @@ data class WorkoutExerciseUi(
     val type: ExerciseType = ExerciseType.ISOLATION,
     val sets: List<SetUi>,
     val previousSets: List<PreviousSetInfo> = emptyList(),
-    val noteText: String = ""
+    val noteText: String = "",
+    /** Today's progression suggestion; null when off or there is no history to go on. */
+    val suggestion: ProgressionSuggestion? = null,
+    /** The routine's progression target for this exercise, kept so saving back to it keeps them. */
+    val repMin: Int? = null,
+    val repMax: Int? = null,
+    val targetRpe: Int? = null
 )
 
 private val setUiKeys = AtomicLong()
@@ -239,6 +261,8 @@ class ActiveWorkoutViewModel @Inject constructor(
     // the ongoing-workout notification while a post-workout (e.g. routine-save) dialog is shown.
     private var isFinishing = false
     private var isCancelling = false
+    // The set (by uiKey) completed from the notification that it's asking an RPE for.
+    private var pendingRatingSetKey: Long? = null
     private val persistOrderMutex = Mutex()
 
     private fun ensureWorkoutActionsReceiverRegistered() {
@@ -249,6 +273,11 @@ class ActiveWorkoutViewModel @Inject constructor(
                 when (intent?.action) {
                     ACTION_COMPLETE_SET -> completeCurrentSetFromNotification()
                     ACTION_FINISH_WORKOUT -> doFinishWorkout()
+                    ACTION_RATE_SET -> rateSetFromNotification(intent.getIntExtra(EXTRA_RPE, 0))
+                    ACTION_SKIP_RATING -> {
+                        pendingRatingSetKey = null
+                        publishNotificationState()
+                    }
                 }
             }
         }
@@ -256,6 +285,8 @@ class ActiveWorkoutViewModel @Inject constructor(
         val filter = IntentFilter().apply {
             addAction(ACTION_COMPLETE_SET)
             addAction(ACTION_FINISH_WORKOUT)
+            addAction(ACTION_RATE_SET)
+            addAction(ACTION_SKIP_RATING)
         }
         ContextCompat.registerReceiver(context, receiver, filter, ContextCompat.RECEIVER_NOT_EXPORTED)
         isWorkoutActionsReceiverRegistered = true
@@ -317,15 +348,69 @@ class ActiveWorkoutViewModel @Inject constructor(
         val (ex, set) = next
         val setIndex = ex.sets.indexOf(set)
         if (setIndex >= 0) {
-            logSet(ex.workoutExerciseId, setIndex)
+            // Same rule as the in-app prompt after ticking a set.
+            val askRpe = _state.value.rpeTrackingEnabled && set.rpe == null &&
+                set.setType != SetType.WARM_UP && ex.muscleGroup != MuscleGroup.CARDIO
+            pendingRatingSetKey = if (askRpe) set.uiKey else null
+            logSetInternal(ex.workoutExerciseId, setIndex)
         }
+    }
+
+    private fun rateSetFromNotification(rpe: Int) {
+        val key = pendingRatingSetKey ?: return
+        pendingRatingSetKey = null
+        if (rpe in 1..10) {
+            for (ex in _state.value.workoutExercises) {
+                val index = ex.sets.indexOfFirst { it.uiKey == key }
+                if (index >= 0) {
+                    updateSetRpe(ex.workoutExerciseId, index, rpe.toFloat())
+                    break
+                }
+            }
+        }
+        // Back to the rest bar even when nothing above changed the state.
+        publishNotificationState()
+    }
+
+    /** The set still waiting for its RPE, or null once it's rated, gone, or nothing is waiting. */
+    private fun pendingRatingSet(s: ActiveWorkoutState): Pair<WorkoutExerciseUi, SetUi>? {
+        val key = pendingRatingSetKey ?: return null
+        for (ex in s.workoutExercises) {
+            val set = ex.sets.firstOrNull { it.uiKey == key } ?: continue
+            // Not saved yet (logSet still running): keep waiting, show the usual state meanwhile.
+            if (!set.isCompleted) return null
+            // Rated in the app instead.
+            if (set.rpe != null) break
+            return ex to set
+        }
+        pendingRatingSetKey = null
+        return null
     }
 
     private fun publishNotificationState() {
         val s = _state.value
         if (s.workoutId == null || s.isViewMode || s.isFinished || isFinishing) return
         val name = s.workoutName?.takeIf { it.isNotBlank() } ?: context.getString(R.string.workout_default_name)
+        val base = baseNotificationState(s, name)
+        val rating = pendingRatingSet(s)
+        WorkoutNotificationBus.publish(
+            if (rating == null) base else {
+                val (ex, set) = rating
+                WorkoutNotificationState.RateSet(
+                    workoutName = name,
+                    workoutStartTime = s.startTime,
+                    exerciseName = ex.exerciseName,
+                    setNumber = set.setNumber,
+                    weightKg = set.weight,
+                    reps = set.reps,
+                    then = base,
+                    weightUnit = s.weightUnit
+                )
+            }
+        )
+    }
 
+    private fun baseNotificationState(s: ActiveWorkoutState, name: String): WorkoutNotificationState {
         if (s.isTimerRunning && s.timerRemainingSeconds > 0) {
             val next = findNextUncompletedSet()
             val notif = if (next != null) {
@@ -343,12 +428,11 @@ class ActiveWorkoutViewModel @Inject constructor(
             } else {
                 WorkoutNotificationState.AllDone(name, s.startTime, s.weightUnit)
             }
-            WorkoutNotificationBus.publish(notif)
-            return
+            return notif
         }
 
         val next = findNextUncompletedSet()
-        val notif = when {
+        return when {
             next != null -> {
                 val (ex, set) = next
                 WorkoutNotificationState.SetReady(
@@ -365,7 +449,6 @@ class ActiveWorkoutViewModel @Inject constructor(
             s.workoutExercises.isEmpty() -> WorkoutNotificationState.WaitingForExercises(name, s.startTime, s.weightUnit)
             else -> WorkoutNotificationState.AllDone(name, s.startTime, s.weightUnit)
         }
-        WorkoutNotificationBus.publish(notif)
     }
 
     fun adjustTimer(seconds: Int) {
@@ -594,6 +677,12 @@ class ActiveWorkoutViewModel @Inject constructor(
                         previousSetInfo = previousSets.getOrNull(setIdx)
                     )
                 }
+                val plannedReps = savedSets
+                    .filter { it.setType.takesProgressionSuggestion() }
+                    .maxByOrNull { it.weight }?.reps ?: re.defaultReps
+                val suggestion = progressionSuggestionFor(
+                    exercise, routineId, re.repMin, re.repMax, re.targetRpe, plannedReps
+                )
                 uiExercises.add(
                     WorkoutExerciseUi(
                         exerciseId = re.exerciseId,
@@ -603,8 +692,12 @@ class ActiveWorkoutViewModel @Inject constructor(
                         equipment = exercise?.equipment ?: com.strongest.app.data.model.Equipment.NONE,
                         type = exercise?.type ?: ExerciseType.ISOLATION,
                         noteText = note?.noteText ?: "",
-                        sets = uiSets,
-                        previousSets = previousSets
+                        sets = prefillSuggestion(workoutExerciseId, uiSets, suggestion),
+                        previousSets = previousSets,
+                        suggestion = suggestion,
+                        repMin = re.repMin,
+                        repMax = re.repMax,
+                        targetRpe = re.targetRpe
                     )
                 )
             }
@@ -631,8 +724,23 @@ class ActiveWorkoutViewModel @Inject constructor(
     private suspend fun loadWorkoutExercises(workoutId: Long, isOngoing: Boolean = false) {
         val details = repository.getWorkoutWithDetails(workoutId)
         if (details != null) {
+            // A resumed workout shows the suggestion again (without refilling the sets, which may
+            // already hold the user's own numbers) and keeps the routine's progression targets.
+            val routineId = if (isOngoing) details.workout.routineId else null
+            val routineTargets = routineId
+                ?.let { repository.getRoutineWithExercisesAndSets(it)?.exercises }
+                ?.distinctBy { it.exerciseId }
+                ?.associateBy { it.exerciseId }
+                ?: emptyMap()
             val exercisesUi = details.exercises.map { exerciseWithSets ->
                 val exercise = repository.getExerciseById(exerciseWithSets.workoutExercise.exerciseId)
+                val routineTarget = routineTargets[exerciseWithSets.workoutExercise.exerciseId]
+                val suggestion = if (isOngoing) {
+                    progressionSuggestionFor(
+                        exercise, routineId,
+                        routineTarget?.repMin, routineTarget?.repMax, routineTarget?.targetRpe
+                    )
+                } else null
                 val previousSets = repository.getPreviousSessionSets(
                     exerciseWithSets.workoutExercise.exerciseId
                 ).map { PreviousSetInfo(it.weightKg, it.reps, it.setType) }
@@ -668,7 +776,11 @@ class ActiveWorkoutViewModel @Inject constructor(
                             previousSetInfo = prevInfo
                         )
                     },
-                    previousSets = previousSets
+                    previousSets = previousSets,
+                    suggestion = suggestion,
+                    repMin = routineTarget?.repMin,
+                    repMax = routineTarget?.repMax,
+                    targetRpe = routineTarget?.targetRpe
                 )
             }
             _state.update { it.copy(workoutExercises = exercisesUi) }
@@ -711,6 +823,7 @@ class ActiveWorkoutViewModel @Inject constructor(
                 )
             }
 
+            val suggestion = progressionSuggestionFor(exercise, _state.value.sourceRoutineId)
             val newExercise = WorkoutExerciseUi(
                 exerciseId = exerciseId,
                 workoutExerciseId = workoutExerciseId,
@@ -719,8 +832,9 @@ class ActiveWorkoutViewModel @Inject constructor(
                 equipment = exercise?.equipment ?: com.strongest.app.data.model.Equipment.NONE,
                 type = exercise?.type ?: ExerciseType.ISOLATION,
                 noteText = note?.noteText ?: "",
-                sets = uiSets,
-                previousSets = previousSets
+                sets = prefillSuggestion(workoutExerciseId, uiSets, suggestion),
+                previousSets = previousSets,
+                suggestion = suggestion
             )
             _state.update {
                 it.copy(
@@ -769,6 +883,7 @@ class ActiveWorkoutViewModel @Inject constructor(
                     )
                 }
 
+                val suggestion = progressionSuggestionFor(exercise, _state.value.sourceRoutineId)
                 newExercises.add(
                     WorkoutExerciseUi(
                         exerciseId = exerciseId,
@@ -778,8 +893,9 @@ class ActiveWorkoutViewModel @Inject constructor(
                         equipment = exercise?.equipment ?: com.strongest.app.data.model.Equipment.NONE,
                         type = exercise?.type ?: ExerciseType.ISOLATION,
                         noteText = note?.noteText ?: "",
-                        sets = uiSets,
-                        previousSets = previousSets
+                        sets = prefillSuggestion(workoutExerciseId, uiSets, suggestion),
+                        previousSets = previousSets,
+                        suggestion = suggestion
                     )
                 )
             }
@@ -1035,6 +1151,12 @@ class ActiveWorkoutViewModel @Inject constructor(
     }
 
     fun logSet(workoutExerciseId: Long, setIndex: Int) {
+        // Ticked in the app, which asks for this set's RPE itself: stop asking for an older one.
+        pendingRatingSetKey = null
+        logSetInternal(workoutExerciseId, setIndex)
+    }
+
+    private fun logSetInternal(workoutExerciseId: Long, setIndex: Int) {
         viewModelScope.launch {
             val exercise = _state.value.workoutExercises.find { it.workoutExerciseId == workoutExerciseId } ?: return@launch
             val set = exercise.sets[setIndex]
@@ -1377,7 +1499,10 @@ class ActiveWorkoutViewModel @Inject constructor(
                     defaultSets = ex.sets.size.coerceAtLeast(1),
                     defaultReps = firstSet?.reps ?: 10,
                     defaultWeight = firstSet?.weight ?: 0f,
-                    restSeconds = firstSet?.restSeconds ?: 90
+                    restSeconds = firstSet?.restSeconds ?: 90,
+                    repMin = ex.repMin,
+                    repMax = ex.repMax,
+                    targetRpe = ex.targetRpe
                 )
             )
             setsMap[localId] = ex.sets.mapIndexed { sIdx, s ->
@@ -1462,6 +1587,11 @@ class ActiveWorkoutViewModel @Inject constructor(
                 )
             }
 
+            // The routine's rep range was for the exercise being replaced; keep it as the target.
+            val suggestion = progressionSuggestionFor(
+                newExercise, _state.value.sourceRoutineId,
+                oldExercise.repMin, oldExercise.repMax, oldExercise.targetRpe
+            )
             val updatedExercises = _state.value.workoutExercises.toMutableList()
             updatedExercises[exerciseIndex] = oldExercise.copy(
                 exerciseId = newExerciseId,
@@ -1470,8 +1600,9 @@ class ActiveWorkoutViewModel @Inject constructor(
                 equipment = newExercise.equipment,
                 type = newExercise.type,
                 noteText = newNote?.noteText ?: "",
-                sets = uiSets,
-                previousSets = previousSets
+                sets = prefillSuggestion(workoutExerciseId, uiSets, suggestion),
+                previousSets = previousSets,
+                suggestion = suggestion
             )
             _state.update { it.copy(workoutExercises = updatedExercises) }
             persistExerciseOrderAndIds()
@@ -1623,6 +1754,109 @@ class ActiveWorkoutViewModel @Inject constructor(
             }
             _state.value = ActiveWorkoutState()
             onCancelled()
+        }
+    }
+
+    // --- Progression suggestions ---
+
+    /**
+     * Today's suggestion for [exercise], following its sessions in [routineId] when there are
+     * any. Cardio, stretches and holds are logged as time, so they get none.
+     */
+    private suspend fun progressionSuggestionFor(
+        exercise: Exercise?,
+        routineId: Long?,
+        repMin: Int? = null,
+        repMax: Int? = null,
+        targetRpe: Int? = null,
+        plannedReps: Int? = null
+    ): ProgressionSuggestion? {
+        if (exercise == null) return null
+        if (exercise.muscleGroup == MuscleGroup.CARDIO || exercise.muscleGroup == MuscleGroup.STRETCHING ||
+            exercise.type == ExerciseType.ISOMETRIC
+        ) return null
+        val settings = settingsRepository.settingsFlow.first()
+        // RPE only steers suggestions while it is being logged.
+        val config = settings.progression.copy(
+            useRpe = settings.progression.useRpe && settings.rpeTrackingEnabled
+        )
+        if (!config.enabled) return null
+        val prefs = repository.getExerciseSettings(exercise.id)
+        val method = prefs?.progressionMethod
+            ?.let { name -> ProgressionMethod.entries.firstOrNull { it.name == name } }
+            ?: ProgressionMethod.DOUBLE
+        if (method == ProgressionMethod.OFF) return null
+        val track = selectProgressionTrack(repository.getProgressionSessions(exercise.id), routineId)
+        if (track.isEmpty()) return null
+        val target = resolveProgressionTarget(
+            repMin, repMax, targetRpe, plannedReps ?: lastTopReps(track), config
+        )
+        val lastWeight = track.first().sets
+            .filter { it.setType.takesProgressionSuggestion() }
+            .maxOfOrNull { it.weightKg } ?: 0f
+        val step = prefs?.weightStepKg
+            ?: defaultWeightStepKg(exercise.equipment, settings.weightUnit, lastWeight)
+        return suggestProgression(track, method, target, step, config, System.currentTimeMillis())
+    }
+
+    /** Writes [suggestion] into the sets when Settings → Progression says to fill them in. */
+    private suspend fun prefillSuggestion(
+        workoutExerciseId: Long,
+        sets: List<SetUi>,
+        suggestion: ProgressionSuggestion?
+    ): List<SetUi> {
+        if (suggestion == null || !settingsRepository.settingsFlow.first().progression.autoFill) return sets
+        return applySuggestionTo(workoutExerciseId, sets, suggestion)
+    }
+
+    /**
+     * Puts the suggested weight and reps on the open top-weight working sets. Warm-ups, drop
+     * sets, lighter back-off sets and sets already done keep what they have.
+     */
+    private suspend fun applySuggestionTo(
+        workoutExerciseId: Long,
+        sets: List<SetUi>,
+        suggestion: ProgressionSuggestion
+    ): List<SetUi> {
+        fun open(set: SetUi) = !set.isCompleted && set.setType.takesProgressionSuggestion()
+        val top = sets.filter(::open).maxOfOrNull { it.weight } ?: return sets
+        return sets.map { set ->
+            if (open(set) && kotlin.math.abs(set.weight - top) < 0.01f) {
+                set.copy(weight = suggestion.weightKg, reps = suggestion.reps)
+                    .also { persistSetNow(workoutExerciseId, it) }
+            } else set
+        }
+    }
+
+    /** Tapping the suggestion: fill it in now (e.g. after editing, or with auto-fill off). */
+    fun applySuggestion(workoutExerciseId: Long) {
+        viewModelScope.launch {
+            val exercise = _state.value.workoutExercises
+                .firstOrNull { it.workoutExerciseId == workoutExerciseId } ?: return@launch
+            val suggestion = exercise.suggestion ?: return@launch
+            val updated = applySuggestionTo(workoutExerciseId, exercise.sets, suggestion)
+            _state.update { st ->
+                st.copy(workoutExercises = st.workoutExercises.map {
+                    if (it.workoutExerciseId == workoutExerciseId) it.copy(sets = updated) else it
+                })
+            }
+        }
+    }
+
+    /** Re-works the suggestion after this exercise's progression preferences changed. */
+    fun refreshSuggestion(workoutExerciseId: Long) {
+        viewModelScope.launch {
+            val ex = _state.value.workoutExercises
+                .firstOrNull { it.workoutExerciseId == workoutExerciseId } ?: return@launch
+            val suggestion = progressionSuggestionFor(
+                repository.getExerciseById(ex.exerciseId), _state.value.sourceRoutineId,
+                ex.repMin, ex.repMax, ex.targetRpe
+            )
+            _state.update { st ->
+                st.copy(workoutExercises = st.workoutExercises.map {
+                    if (it.workoutExerciseId == workoutExerciseId) it.copy(suggestion = suggestion) else it
+                })
+            }
         }
     }
 

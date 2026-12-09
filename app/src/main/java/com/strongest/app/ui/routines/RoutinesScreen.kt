@@ -47,6 +47,7 @@ import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.strongest.app.R
 import com.strongest.app.data.model.Routine
 import com.strongest.app.data.model.RoutineGroup
+import com.strongest.app.ui.components.lastPerformedLabel
 import kotlinx.coroutines.launch
 
 @Composable
@@ -57,6 +58,7 @@ fun RoutinesScreen(
 ) {
     val routines by viewModel.routines.collectAsState()
     val groups by viewModel.routineGroups.collectAsState()
+    val lastPerformed by viewModel.routineLastPerformed.collectAsState()
     val context = LocalContext.current
     val scope = rememberCoroutineScope()
     val snackbarHostState = remember { SnackbarHostState() }
@@ -179,6 +181,7 @@ fun RoutinesScreen(
                         val routine = section.routines[idx]
                         RoutineCard(
                             routine = routine,
+                            lastPerformed = lastPerformed[routine.id],
                             onClick = { onRoutineClick(routine.id) },
                             onShare = { viewModel.shareRoutine(routine, context) },
                             onDelete = { viewModel.deleteRoutine(routine) }
@@ -370,6 +373,7 @@ private fun ManageGroupsDialog(
 @Composable
 fun RoutineCard(
     routine: Routine,
+    lastPerformed: Long?,
     onClick: () -> Unit,
     onShare: () -> Unit,
     onDelete: () -> Unit
@@ -424,6 +428,11 @@ fun RoutineCard(
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
                 }
+                Text(
+                    text = lastPerformedLabel(lastPerformed),
+                    style = MaterialTheme.typography.labelSmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
             }
             IconButton(onClick = onShare) {
                 Icon(Icons.Default.Share, stringResource(R.string.share_routine))

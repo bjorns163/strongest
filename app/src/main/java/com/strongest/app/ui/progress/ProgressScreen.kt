@@ -36,6 +36,7 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.RangeSlider
+import androidx.compose.material3.RangeSliderState
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -687,12 +688,29 @@ private fun CustomRangeDialog(
                 }
                 Spacer(modifier = Modifier.height(16.dp))
                 if (lastIndex > 0) {
+                    val rangeState = remember(lastIndex) {
+                        RangeSliderState(
+                            startValue = selection.start,
+                            endValue = selection.endInclusive,
+                            trackRange = 0f..lastIndex.toFloat()
+                        )
+                    }
                     RangeSlider(
-                        value = selection,
+                        state = rangeState,
                         // Snap to whole days by hand: `steps` would draw a tick per day, which
                         // turns into a solid dotted bar once there's a year or more of data.
-                        onValueChange = { selection = it.start.roundToInt().toFloat()..it.endInclusive.roundToInt().toFloat() },
-                        valueRange = 0f..lastIndex.toFloat()
+                        onValueChange = {
+                            val snapped = it.start.roundToInt().toFloat()..it.endInclusive.roundToInt().toFloat()
+                            selection = snapped
+                            // Each setter clamps against the other thumb, so move the far side first.
+                            if (snapped.start > rangeState.endValue) {
+                                rangeState.endValue = snapped.endInclusive
+                                rangeState.startValue = snapped.start
+                            } else {
+                                rangeState.startValue = snapped.start
+                                rangeState.endValue = snapped.endInclusive
+                            }
+                        }
                     )
                     Row(
                         modifier = Modifier.fillMaxWidth(),

@@ -16,7 +16,6 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
-import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
@@ -27,6 +26,7 @@ import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
+import androidx.compose.material.icons.automirrored.filled.TrendingUp
 import androidx.compose.material.icons.filled.Add
 import androidx.compose.material.icons.filled.ArrowDownward
 import androidx.compose.material.icons.filled.ArrowUpward
@@ -79,12 +79,12 @@ import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.text.TextRange
+import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
-import androidx.compose.ui.unit.IntOffset
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.strongest.app.data.model.Equipment
@@ -128,7 +128,6 @@ import com.strongest.app.ui.components.label
 import com.strongest.app.utils.rememberLocalizedDateFormat
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
-import kotlin.math.roundToInt
 import java.util.Locale
 
 @EntryPoint
@@ -588,6 +587,8 @@ fun ActiveWorkoutScreen(
                             viewModel.deleteSet(exercise.workoutExerciseId, setIndex)
                         },
                         onRemoveExercise = { viewModel.removeExercise(exercise.workoutExerciseId) },
+                        onApplySuggestion = { viewModel.applySuggestion(exercise.workoutExerciseId) },
+                        onProgressionChanged = { viewModel.refreshSuggestion(exercise.workoutExerciseId) },
                         onReplaceExercise = { workoutExerciseId ->
                             exercisePickerResultHolder.startReplace(workoutExerciseId)
                             onNavigateToReplacePicker?.invoke()
@@ -716,11 +717,14 @@ fun ExerciseBlock(
     onMoveDown: () -> Unit = {},
     onViewExercise: () -> Unit = {},
     onSaveNote: (String) -> Unit = {},
+    onApplySuggestion: () -> Unit = {},
+    onProgressionChanged: () -> Unit = {},
     isViewMode: Boolean = false
 ) {
     var showMenu by remember { mutableStateOf(false) }
     var showNoteDialog by remember { mutableStateOf(false) }
     var showPlateCalc by remember { mutableStateOf(false) }
+    var showProgressionDialog by remember { mutableStateOf(false) }
     var noteText by remember { mutableStateOf(exercise.noteText) }
     val isCardio = exercise.muscleGroup == MuscleGroup.CARDIO
     // RPE rates how hard a set of reps was; a cardio block is logged as time, so the column and
@@ -736,6 +740,24 @@ fun ExerciseBlock(
             initialTargetWeight = kgToDisplay(initial, weightUnit),
             onDismiss = { showPlateCalc = false },
             exerciseId = exercise.exerciseId
+        )
+    }
+
+    // Cardio, stretches and holds are logged as time; progression doesn't apply to them.
+    val progressionApplies = !isCardio && exercise.muscleGroup != MuscleGroup.STRETCHING &&
+        exercise.type != ExerciseType.ISOMETRIC
+    if (showProgressionDialog) {
+        ProgressionPreferencesDialog(
+            exerciseId = exercise.exerciseId,
+            exerciseName = exercise.exerciseName,
+            equipment = exercise.equipment,
+            weightUnit = weightUnit,
+            lastWeightKg = exercise.sets
+                .filter { it.setType != SetType.WARM_UP }
+                .maxOfOrNull { it.weight } ?: 0f,
+            routineTarget = null,
+            onSaved = onProgressionChanged,
+            onDismiss = { showProgressionDialog = false }
         )
     }
 
@@ -825,6 +847,16 @@ fun ExerciseBlock(
                                 },
                                 leadingIcon = { Icon(Icons.Default.FitnessCenter, null) }
                             )
+                            if (progressionApplies) {
+                                DropdownMenuItem(
+                                    text = { Text(stringResource(R.string.progression_menu)) },
+                                    onClick = {
+                                        showMenu = false
+                                        showProgressionDialog = true
+                                    },
+                                    leadingIcon = { Icon(Icons.AutoMirrored.Filled.TrendingUp, null) }
+                                )
+                            }
                             DropdownMenuItem(
                                 text = { Text(stringResource(R.string.remove_exercise)) },
                                 onClick = {
@@ -888,6 +920,17 @@ fun ExerciseBlock(
                     style = MaterialTheme.typography.bodySmall,
                     color = MaterialTheme.colorScheme.error,
                     modifier = Modifier.padding(start = 8.dp, end = 8.dp, top = 2.dp, bottom = 2.dp)
+                )
+            }
+
+            val suggestion = exercise.suggestion
+            if (!isViewMode && suggestion != null && progressionApplies) {
+                ProgressionSuggestionChip(
+                    suggestion = suggestion,
+                    exerciseName = exercise.exerciseName,
+                    weightUnit = weightUnit,
+                    onApply = onApplySuggestion,
+                    modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
                 )
             }
 
@@ -1085,7 +1128,7 @@ fun SwipeableSetRow(
         Row(
             modifier = Modifier
                 .fillMaxWidth()
-                .offset { IntOffset(offsetX.roundToInt(), 0) }
+                .graphicsLayer { translationX = offsetX }
                 .draggable(
                     state = draggableState,
                     orientation = Orientation.Horizontal,

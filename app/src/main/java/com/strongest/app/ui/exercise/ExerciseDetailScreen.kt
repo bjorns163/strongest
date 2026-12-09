@@ -41,9 +41,11 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SecondaryScrollableTabRow
 import androidx.compose.material3.Slider
+import androidx.compose.material3.SliderState
 import androidx.compose.material3.Tab
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
+import androidx.compose.material3.ExposedDropdownMenu
 import androidx.compose.material3.ExposedDropdownMenuAnchorType
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
@@ -1096,12 +1098,22 @@ fun WarmupTab(
                     style = MaterialTheme.typography.labelMedium,
                     color = MaterialTheme.colorScheme.onSurfaceVariant
                 )
+                // SliderState ignores later constructor args, so rebuild it when the range changes
+                // or a new count is saved.
+                val sliderState = remember(maxSets, warmUpSetCount) {
+                    SliderState(
+                        value = count.toFloat(),
+                        steps = (maxSets - 2).coerceAtLeast(0),
+                        trackRange = 1f..maxSets.toFloat()
+                    )
+                }
                 Slider(
-                    value = count.toFloat(),
-                    onValueChange = { sliderCount = it.roundToInt().coerceIn(1, maxSets) },
+                    state = sliderState,
+                    onValueChange = {
+                        sliderState.value = it
+                        sliderCount = it.roundToInt().coerceIn(1, maxSets)
+                    },
                     onValueChangeFinished = { onWarmUpSetCountChange(sliderCount) },
-                    valueRange = 1f..maxSets.toFloat(),
-                    steps = (maxSets - 2).coerceAtLeast(0),
                     modifier = Modifier.weight(1f)
                 )
                 Text(

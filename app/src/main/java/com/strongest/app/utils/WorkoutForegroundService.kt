@@ -18,6 +18,7 @@ import androidx.core.content.ContextCompat
 import com.strongest.app.MainActivity
 import com.strongest.app.R
 import kotlinx.coroutines.CoroutineScope
+import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.SupervisorJob
 import kotlinx.coroutines.cancel
@@ -30,7 +31,11 @@ private const val NOTIFICATION_ID = 2001
 
 class WorkoutForegroundService : Service() {
 
-    private val scope = CoroutineScope(SupervisorJob())
+    // Main, not the default pool: notify() must not run concurrently with onDestroy()'s cancel().
+    // A finishing workout emits a last update (rest cancelled) right before the state clears, and
+    // when that notify() landed after the cancel it re-posted an ongoing notification that nothing
+    // owned anymore, leaving it stuck in the shade.
+    private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
     private var collectorJob: Job? = null
 
     private val notificationManager by lazy {
@@ -111,6 +116,8 @@ class WorkoutForegroundService : Service() {
                     ::Triple
                 ).collectLatest { (state, attached, rest) ->
                     if (state == null) {
+                        ServiceCompat.stopForeground(this@WorkoutForegroundService, ServiceCompat.STOP_FOREGROUND_REMOVE)
+                        notificationManager.cancel(NOTIFICATION_ID)
                         stopSelf()
                     } else {
                         notificationManager.notify(NOTIFICATION_ID, buildNotification(state, attached, rest))

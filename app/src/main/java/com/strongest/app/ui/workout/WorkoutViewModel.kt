@@ -27,6 +27,9 @@ import com.strongest.app.data.repository.WorkoutSnapshot
 import com.strongest.app.ui.navigation.WarmUpSetSpec
 import com.strongest.app.utils.ACTION_COMPLETE_SET
 import com.strongest.app.utils.ACTION_FINISH_WORKOUT
+import com.strongest.app.utils.ACTION_RATE_SET
+import com.strongest.app.utils.ACTION_SKIP_RATING
+import com.strongest.app.utils.EXTRA_RPE
 import com.strongest.app.utils.RestTimer
 import com.strongest.app.utils.WorkoutForegroundService
 import com.strongest.app.utils.WorkoutNotificationBus
@@ -258,6 +261,8 @@ class ActiveWorkoutViewModel @Inject constructor(
     // the ongoing-workout notification while a post-workout (e.g. routine-save) dialog is shown.
     private var isFinishing = false
     private var isCancelling = false
+    // The set (by uiKey) completed from the notification that it's asking an RPE for.
+    private var pendingRatingSetKey: Long? = null
     private val persistOrderMutex = Mutex()
 
     private fun ensureWorkoutActionsReceiverRegistered() {
@@ -268,6 +273,11 @@ class ActiveWorkoutViewModel @Inject constructor(
                 when (intent?.action) {
                     ACTION_COMPLETE_SET -> completeCurrentSetFromNotification()
                     ACTION_FINISH_WORKOUT -> doFinishWorkout()
+                    ACTION_RATE_SET -> rateSetFromNotification(intent.getIntExtra(EXTRA_RPE, 0))
+                    ACTION_SKIP_RATING -> {
+                        pendingRatingSetKey = null
+                        publishNotificationState()
+                    }
                 }
             }
         }
@@ -275,6 +285,8 @@ class ActiveWorkoutViewModel @Inject constructor(
         val filter = IntentFilter().apply {
             addAction(ACTION_COMPLETE_SET)
             addAction(ACTION_FINISH_WORKOUT)
+            addAction(ACTION_RATE_SET)
+            addAction(ACTION_SKIP_RATING)
         }
         ContextCompat.registerReceiver(context, receiver, filter, ContextCompat.RECEIVER_NOT_EXPORTED)
         isWorkoutActionsReceiverRegistered = true
@@ -336,15 +348,69 @@ class ActiveWorkoutViewModel @Inject constructor(
         val (ex, set) = next
         val setIndex = ex.sets.indexOf(set)
         if (setIndex >= 0) {
-            logSet(ex.workoutExerciseId, setIndex)
+            // Same rule as the in-app prompt after ticking a set.
+            val askRpe = _state.value.rpeTrackingEnabled && set.rpe == null &&
+                set.setType != SetType.WARM_UP && ex.muscleGroup != MuscleGroup.CARDIO
+            pendingRatingSetKey = if (askRpe) set.uiKey else null
+            logSetInternal(ex.workoutExerciseId, setIndex)
         }
+    }
+
+    private fun rateSetFromNotification(rpe: Int) {
+        val key = pendingRatingSetKey ?: return
+        pendingRatingSetKey = null
+        if (rpe in 1..10) {
+            for (ex in _state.value.workoutExercises) {
+                val index = ex.sets.indexOfFirst { it.uiKey == key }
+                if (index >= 0) {
+                    updateSetRpe(ex.workoutExerciseId, index, rpe.toFloat())
+                    break
+                }
+            }
+        }
+        // Back to the rest bar even when nothing above changed the state.
+        publishNotificationState()
+    }
+
+    /** The set still waiting for its RPE, or null once it's rated, gone, or nothing is waiting. */
+    private fun pendingRatingSet(s: ActiveWorkoutState): Pair<WorkoutExerciseUi, SetUi>? {
+        val key = pendingRatingSetKey ?: return null
+        for (ex in s.workoutExercises) {
+            val set = ex.sets.firstOrNull { it.uiKey == key } ?: continue
+            // Not saved yet (logSet still running): keep waiting, show the usual state meanwhile.
+            if (!set.isCompleted) return null
+            // Rated in the app instead.
+            if (set.rpe != null) break
+            return ex to set
+        }
+        pendingRatingSetKey = null
+        return null
     }
 
     private fun publishNotificationState() {
         val s = _state.value
         if (s.workoutId == null || s.isViewMode || s.isFinished || isFinishing) return
         val name = s.workoutName?.takeIf { it.isNotBlank() } ?: context.getString(R.string.workout_default_name)
+        val base = baseNotificationState(s, name)
+        val rating = pendingRatingSet(s)
+        WorkoutNotificationBus.publish(
+            if (rating == null) base else {
+                val (ex, set) = rating
+                WorkoutNotificationState.RateSet(
+                    workoutName = name,
+                    workoutStartTime = s.startTime,
+                    exerciseName = ex.exerciseName,
+                    setNumber = set.setNumber,
+                    weightKg = set.weight,
+                    reps = set.reps,
+                    then = base,
+                    weightUnit = s.weightUnit
+                )
+            }
+        )
+    }
 
+    private fun baseNotificationState(s: ActiveWorkoutState, name: String): WorkoutNotificationState {
         if (s.isTimerRunning && s.timerRemainingSeconds > 0) {
             val next = findNextUncompletedSet()
             val notif = if (next != null) {
@@ -362,12 +428,11 @@ class ActiveWorkoutViewModel @Inject constructor(
             } else {
                 WorkoutNotificationState.AllDone(name, s.startTime, s.weightUnit)
             }
-            WorkoutNotificationBus.publish(notif)
-            return
+            return notif
         }
 
         val next = findNextUncompletedSet()
-        val notif = when {
+        return when {
             next != null -> {
                 val (ex, set) = next
                 WorkoutNotificationState.SetReady(
@@ -384,7 +449,6 @@ class ActiveWorkoutViewModel @Inject constructor(
             s.workoutExercises.isEmpty() -> WorkoutNotificationState.WaitingForExercises(name, s.startTime, s.weightUnit)
             else -> WorkoutNotificationState.AllDone(name, s.startTime, s.weightUnit)
         }
-        WorkoutNotificationBus.publish(notif)
     }
 
     fun adjustTimer(seconds: Int) {
@@ -1087,6 +1151,12 @@ class ActiveWorkoutViewModel @Inject constructor(
     }
 
     fun logSet(workoutExerciseId: Long, setIndex: Int) {
+        // Ticked in the app, which asks for this set's RPE itself: stop asking for an older one.
+        pendingRatingSetKey = null
+        logSetInternal(workoutExerciseId, setIndex)
+    }
+
+    private fun logSetInternal(workoutExerciseId: Long, setIndex: Int) {
         viewModelScope.launch {
             val exercise = _state.value.workoutExercises.find { it.workoutExerciseId == workoutExerciseId } ?: return@launch
             val set = exercise.sets[setIndex]

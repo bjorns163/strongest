@@ -6,6 +6,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -30,13 +31,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material.icons.filled.Info
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
-import androidx.compose.material3.RangeSlider
-import androidx.compose.material3.RangeSliderState
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
@@ -80,6 +78,7 @@ import com.strongest.app.data.db.WorkoutsPerDay
 import com.strongest.app.data.model.MuscleGroup
 import com.strongest.app.data.model.SECONDARY_MUSCLE_WEIGHT
 import com.strongest.app.data.repository.WeightUnit
+import com.strongest.app.ui.components.DateRangePicker
 import com.strongest.app.ui.components.label
 import com.strongest.app.ui.exercise.FILTERABLE_EQUIPMENT
 import com.strongest.app.ui.exercise.FILTERABLE_MUSCLE_GROUPS
@@ -89,12 +88,10 @@ import com.strongest.app.utils.daySlotCount
 import com.strongest.app.utils.formatDuration
 import com.strongest.app.utils.formatWeightForDisplay
 import com.strongest.app.utils.kgToDisplay
-import com.strongest.app.utils.localDayStart
 import com.strongest.app.utils.rememberLocalizedDateFormat
 import com.strongest.app.utils.weightUnitLabel
 import java.util.Locale
 import java.util.Date
-import kotlin.math.roundToInt
 
 @Composable
 fun ProgressScreen(
@@ -136,12 +133,12 @@ fun ProgressScreen(
 
             item {
                 Column {
-                    RangePicker(
+                    DateRangePicker(
                         current = state.range,
                         startDay = state.startDay,
                         endDay = state.endDay,
                         firstDataDay = state.firstDataDay,
-                        onSelect = { viewModel.setRange(it) },
+                        onSelect = { range -> range?.let { viewModel.setRange(it) } },
                         onSelectCustom = { start, end -> viewModel.setCustomRange(start, end) },
                         modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp)
                     )
@@ -202,6 +199,7 @@ fun ProgressScreen(
             item { SectionHeader(stringResource(R.string.settings_recovery)) }
             item {
                 RecoveryCard(
+                    ready = state.readyMuscles,
                     recovering = state.recoveringMuscles,
                     selected = state.selectedMuscle,
                     onSelect = { viewModel.selectMuscle(it) },
@@ -412,6 +410,7 @@ private fun SectionHeader(text: String, infoTitle: String? = null, infoText: Str
 
 @Composable
 private fun RecoveryCard(
+    ready: List<MuscleReady>,
     recovering: List<MuscleRecovery>,
     selected: MuscleGroup?,
     onSelect: (MuscleGroup) -> Unit,
@@ -425,17 +424,44 @@ private fun RecoveryCard(
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Text(
-                text = stringResource(R.string.recovering_muscles),
+                text = stringResource(R.string.ready_to_train),
                 style = MaterialTheme.typography.labelMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
-            Spacer(modifier = Modifier.height(8.dp))
-            if (recovering.isEmpty()) {
+            Spacer(modifier = Modifier.height(4.dp))
+            if (ready.isEmpty()) {
                 Text(
-                    text = stringResource(R.string.all_recovered),
+                    text = stringResource(R.string.none_ready),
                     style = MaterialTheme.typography.bodyMedium
                 )
             } else {
+                val now = System.currentTimeMillis()
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    ready.forEach { item ->
+                        val name = item.muscleGroup.label()
+                        FilterChip(
+                            selected = selected == item.muscleGroup,
+                            onClick = { onSelect(item.muscleGroup) },
+                            label = {
+                                Text(
+                                    item.lastTrained?.let {
+                                        val days = ((now - it) / 86_400_000L).toInt()
+                                        pluralStringResource(R.plurals.muscle_rested_days, days, name, days)
+                                    } ?: name
+                                )
+                            }
+                        )
+                    }
+                }
+            }
+            if (recovering.isNotEmpty()) {
+                Spacer(modifier = Modifier.height(12.dp))
+                Text(
+                    text = stringResource(R.string.recovering_muscles),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                Spacer(modifier = Modifier.height(8.dp))
                 recovering.forEach { item ->
                     val name = item.muscleGroup.label()
                     val isFocused = selected == item.muscleGroup
@@ -572,187 +598,6 @@ private fun CardioStat(label: String, value: String) {
             color = MaterialTheme.colorScheme.onSurfaceVariant
         )
     }
-}
-
-@Composable
-private fun RangePicker(
-    current: ProgressRange,
-    startDay: Long,
-    endDay: Long,
-    firstDataDay: Long?,
-    onSelect: (ProgressRange) -> Unit,
-    onSelectCustom: (Long, Long) -> Unit,
-    modifier: Modifier = Modifier
-) {
-    var showCustom by remember { mutableStateOf(false) }
-    val dateFormat = rememberLocalizedDateFormat("MMMd")
-    LazyRow(
-        modifier = modifier,
-        horizontalArrangement = Arrangement.spacedBy(8.dp)
-    ) {
-        items(ProgressRange.entries.size) { idx ->
-            val range = ProgressRange.entries[idx]
-            val isCustom = range == ProgressRange.CUSTOM
-            FilterChip(
-                selected = current == range,
-                onClick = { if (isCustom) showCustom = true else onSelect(range) },
-                label = {
-                    // Once picked, the custom chip names its own dates.
-                    Text(
-                        if (isCustom && current == range) {
-                            "${dateFormat.format(Date(startDay))} – ${dateFormat.format(Date(endDay))}"
-                        } else stringResource(range.labelRes)
-                    )
-                },
-                leadingIcon = if (isCustom) {
-                    { Icon(Icons.Default.DateRange, contentDescription = null, modifier = Modifier.size(18.dp)) }
-                } else null
-            )
-        }
-    }
-    if (showCustom) {
-        CustomRangeDialog(
-            firstDataDay = firstDataDay,
-            initialStart = startDay,
-            initialEnd = endDay,
-            onApply = { start, end ->
-                showCustom = false
-                onSelectCustom(start, end)
-            },
-            onDismiss = { showCustom = false }
-        )
-    }
-}
-
-/**
- * Picks a custom range with a two-thumb slider. The slider only spans days the app has data for:
- * from the first finished workout up to today, one step per day.
- */
-@Composable
-private fun CustomRangeDialog(
-    firstDataDay: Long?,
-    initialStart: Long,
-    initialEnd: Long,
-    onApply: (Long, Long) -> Unit,
-    onDismiss: () -> Unit
-) {
-    val today = localDayStart(System.currentTimeMillis())
-    val dateFormat = rememberLocalizedDateFormat("MMMdyyyy")
-    val first = firstDataDay?.coerceAtMost(today)
-    val lastIndex = first?.let { daySlotCount(it, today) - 1 } ?: 0
-    fun dayAt(index: Int): Long = addDays(first!!, index)
-    fun indexOf(day: Long): Int =
-        if (first == null) 0 else (daySlotCount(first, day.coerceIn(first, today)) - 1).coerceIn(0, lastIndex)
-
-    var selection by remember {
-        mutableStateOf(indexOf(initialStart).toFloat()..indexOf(initialEnd).toFloat())
-    }
-    val startIdx = selection.start.roundToInt()
-    val endIdx = selection.endInclusive.roundToInt()
-
-    AlertDialog(
-        onDismissRequest = onDismiss,
-        title = { Text(stringResource(R.string.custom_range)) },
-        text = {
-            if (first == null) {
-                Text(stringResource(R.string.custom_range_no_data))
-            } else Column {
-                Row(
-                    modifier = Modifier.fillMaxWidth(),
-                    horizontalArrangement = Arrangement.SpaceBetween
-                ) {
-                    Column {
-                        Text(
-                            stringResource(R.string.from),
-                            style = MaterialTheme.typography.labelSmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                        Text(
-                            dateFormat.format(Date(dayAt(startIdx))),
-                            style = MaterialTheme.typography.titleMedium,
-                            fontWeight = FontWeight.SemiBold
-                        )
-                    }
-                    Column(horizontalAlignment = Alignment.End) {
-                        Text(
-                            stringResource(R.string.to),
-                            style = MaterialTheme.typography.labelSmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                        Text(
-                            dateFormat.format(Date(dayAt(endIdx))),
-                            style = MaterialTheme.typography.titleMedium,
-                            fontWeight = FontWeight.SemiBold
-                        )
-                    }
-                }
-                Spacer(modifier = Modifier.height(16.dp))
-                if (lastIndex > 0) {
-                    val rangeState = remember(lastIndex) {
-                        RangeSliderState(
-                            startValue = selection.start,
-                            endValue = selection.endInclusive,
-                            trackRange = 0f..lastIndex.toFloat()
-                        )
-                    }
-                    RangeSlider(
-                        state = rangeState,
-                        // Snap to whole days by hand: `steps` would draw a tick per day, which
-                        // turns into a solid dotted bar once there's a year or more of data.
-                        onValueChange = {
-                            val snapped = it.start.roundToInt().toFloat()..it.endInclusive.roundToInt().toFloat()
-                            selection = snapped
-                            // Each setter clamps against the other thumb, so move the far side first.
-                            if (snapped.start > rangeState.endValue) {
-                                rangeState.endValue = snapped.endInclusive
-                                rangeState.startValue = snapped.start
-                            } else {
-                                rangeState.startValue = snapped.start
-                                rangeState.endValue = snapped.endInclusive
-                            }
-                        }
-                    )
-                    Row(
-                        modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween
-                    ) {
-                        Text(
-                            dateFormat.format(Date(first)),
-                            style = MaterialTheme.typography.labelSmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                        Text(
-                            stringResource(R.string.today),
-                            style = MaterialTheme.typography.labelSmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                    }
-                } else {
-                    Text(
-                        stringResource(R.string.all_workouts_today),
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurfaceVariant
-                    )
-                }
-                Spacer(modifier = Modifier.height(8.dp))
-                val days = endIdx - startIdx + 1
-                Text(
-                    pluralStringResource(R.plurals.day_count, days, days),
-                    style = MaterialTheme.typography.bodySmall,
-                    color = MaterialTheme.colorScheme.onSurfaceVariant
-                )
-            }
-        },
-        confirmButton = {
-            TextButton(
-                onClick = { onApply(dayAt(startIdx), dayAt(endIdx)) },
-                enabled = first != null
-            ) { Text(stringResource(R.string.apply)) }
-        },
-        dismissButton = {
-            TextButton(onClick = onDismiss) { Text(stringResource(R.string.cancel)) }
-        }
-    )
 }
 
 @Composable

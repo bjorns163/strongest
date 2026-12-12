@@ -57,6 +57,12 @@ data class MuscleRecovery(
     val fractionRecovered: Float
 )
 
+/** One primary muscle past its recovery window; [lastTrained] is null when it was never trained. */
+data class MuscleReady(
+    val muscleGroup: MuscleGroup,
+    val lastTrained: Long?
+)
+
 data class ProgressUiState(
     val isLoading: Boolean = false,
     val range: ProgressRange = ProgressRange.DAYS_30,
@@ -74,6 +80,8 @@ data class ProgressUiState(
     /** Cardio is kept out of every sets/volume/muscle chart and summarised here instead. */
     val cardio: List<CardioSummary> = emptyList(),
     val recoveringMuscles: List<MuscleRecovery> = emptyList(),
+    /** Longest rested first, never-trained muscles last. */
+    val readyMuscles: List<MuscleReady> = emptyList(),
     /** The muscle the whole tab is focused on: highlighted in every chart, and the PR filter. */
     val selectedMuscle: MuscleGroup? = null,
     val prEquipmentFilter: Equipment? = null
@@ -163,23 +171,36 @@ class ProgressViewModel @Inject constructor(
     /** Recovery is independent of the selected range — it's based on when each muscle was last trained. */
     private suspend fun loadRecovery() {
         val recoveryByMuscle = settingsRepository.settingsFlow.first().recoveryHoursByMuscle
-        val lastTrained = repository.getMuscleLastTrained()
+        val lastTrainedByMuscle = repository.getMuscleLastTrained().mapNotNull { row ->
+            runCatching { MuscleGroup.valueOf(row.muscleGroup) }.getOrNull()?.let { it to row.lastTrained }
+        }.toMap()
         val now = System.currentTimeMillis()
-        val recovering = lastTrained.mapNotNull { row ->
-            val mg = runCatching { MuscleGroup.valueOf(row.muscleGroup) }.getOrNull()
-                ?: return@mapNotNull null
-            // Only muscle groups that have a configured recovery window are tracked.
-            val hours = recoveryByMuscle[mg] ?: return@mapNotNull null
+        val recovering = mutableListOf<MuscleRecovery>()
+        val ready = mutableListOf<MuscleReady>()
+        // Only muscle groups that have a configured recovery window are tracked.
+        for ((mg, hours) in recoveryByMuscle) {
+            val lastTrained = lastTrainedByMuscle[mg]
             val windowMs = hours * 3600_000L
-            val elapsed = now - row.lastTrained
-            if (elapsed < 0 || elapsed >= windowMs) return@mapNotNull null
-            MuscleRecovery(
-                muscleGroup = mg,
-                hoursRemaining = ceil((windowMs - elapsed) / 3600_000.0).toInt(),
-                fractionRecovered = (elapsed.toFloat() / windowMs).coerceIn(0f, 1f)
+            val elapsed = lastTrained?.let { now - it }
+            // A start time in the future (clock changed) says nothing either way; leave it out.
+            if (elapsed != null && elapsed < 0) continue
+            if (elapsed != null && elapsed < windowMs) {
+                recovering += MuscleRecovery(
+                    muscleGroup = mg,
+                    hoursRemaining = ceil((windowMs - elapsed) / 3600_000.0).toInt(),
+                    fractionRecovered = (elapsed.toFloat() / windowMs).coerceIn(0f, 1f)
+                )
+            } else {
+                ready += MuscleReady(mg, lastTrained)
+            }
+        }
+        _state.update {
+            it.copy(
+                recoveringMuscles = recovering.sortedByDescending { r -> r.hoursRemaining }, // least recovered first
+                // Longest rested first, so the top of the list is what's most due; nulls sort last.
+                readyMuscles = ready.sortedWith(compareBy(nullsLast()) { r -> r.lastTrained })
             )
-        }.sortedByDescending { it.hoursRemaining } // least recovered first
-        _state.update { it.copy(recoveringMuscles = recovering) }
+        }
     }
 
     private fun loadRanged() {

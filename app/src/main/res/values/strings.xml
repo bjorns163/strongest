@@ -119,6 +119,7 @@
     <string name="range_1y">1y</string>
     <string name="range_all">All</string>
     <string name="range_custom">Custom</string>
+    <string name="no_workouts_in_range">No workouts in this range.</string>
 
     <!-- Progress metrics -->
     <string name="progress_metric_sets">Sets</string>
@@ -334,6 +335,10 @@
     <string name="theme_light">Light</string>
     <string name="theme_dark">Dark</string>
     <string name="theme_system">System</string>
+    <string name="settings_language">Language</string>
+    <string name="language_system">System default</string>
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_dutch" translatable="false">Nederlands</string>
     <string name="settings_weight_unit">Weight unit</string>
     <string name="settings_weight_unit_desc">Used for every weight you enter and see.</string>
     <string name="kilograms">Kilograms (kg)</string>
@@ -491,8 +496,13 @@
     <string name="muscle_info_workouts">The number of workouts in which a muscle was trained, as the main muscle or as one the exercise also works. A workout counts once per muscle, however many exercises hit it.</string>
     <string name="muscle_info_prs">PRs are counted for the main muscle of the exercise only. A workout\'s total volume PR belongs to no single muscle, so it only shows under PRs per Day.\n\nMuscle Balance and the Muscle Heatmap use the same numbers. Cardio is not counted.</string>
     <string name="how_this_is_counted">How this is counted</string>
-    <string name="recovering_muscles">Recovering muscles</string>
-    <string name="all_recovered">All trained muscles are recovered — ready to train.</string>
+    <string name="ready_to_train">Ready to train</string>
+    <string name="none_ready">Nothing is fully recovered yet.</string>
+    <plurals name="muscle_rested_days">
+        <item quantity="one">%1$s · %2$d day</item>
+        <item quantity="other">%1$s · %2$d days</item>
+    </plurals>
+    <string name="recovering_muscles">Recovering</string>
     <string name="hours_left">%1$dh left</string>
     <string name="no_cardio_in_range">No cardio in this range</string>
     <string name="total_time">Total time</string>

@@ -1,6 +1,11 @@
 package com.strongest.app.ui.workout
 
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.foundation.text.input.setTextAndPlaceCursorAtEnd
+import androidx.compose.foundation.text.input.rememberTextFieldState
+import androidx.compose.foundation.text.input.TextFieldDecorator
+import androidx.compose.foundation.text.input.InputTransformation
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.animation.expandVertically
 import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.background
@@ -23,7 +28,6 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.text.BasicTextField
-import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.TrendingUp
@@ -32,7 +36,6 @@ import androidx.compose.material.icons.filled.ArrowDownward
 import androidx.compose.material.icons.filled.ArrowUpward
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Delete
-import androidx.compose.material.icons.filled.AccessTime
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.EmojiEvents
 import androidx.compose.material.icons.filled.FitnessCenter
@@ -64,27 +67,21 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
-import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.focus.FocusRequester
-import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalView
-import androidx.compose.ui.text.TextRange
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.input.KeyboardType
-import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.strongest.app.data.model.Equipment
@@ -96,15 +93,13 @@ import com.strongest.app.ui.components.AdaptiveTopBar
 import com.strongest.app.ui.components.TopBarCancelAction
 import com.strongest.app.ui.components.TopBarConfirmAction
 import com.strongest.app.ui.components.DurationTextField
-import com.strongest.app.ui.components.reopenKeyboardOnTap
+import com.strongest.app.ui.components.NumberTextField
 import com.strongest.app.ui.exercise.ExercisePickerResultHolder
 import com.strongest.app.ui.theme.LocalSuccessColor
-import com.strongest.app.utils.formatDecimal
 import com.strongest.app.utils.displayToKg
 import com.strongest.app.utils.formatDuration
 import com.strongest.app.utils.formatWeightForDisplay
 import com.strongest.app.utils.kgToDisplay
-import com.strongest.app.utils.parseDecimalInput
 import com.strongest.app.utils.rememberWeightUnit
 import com.strongest.app.utils.weightUnitLabel
 import dagger.hilt.EntryPoint
@@ -360,14 +355,13 @@ fun ActiveWorkoutScreen(
             text = {
                 Column {
                     if (fromRoutine) {
-                        if (!state.hasStructuralChanges) {
-                            TextButton(
-                                onClick = { viewModel.updateRoutineSetsOnlyAndFinish() },
-                                modifier = Modifier.fillMaxWidth()
-                            ) {
-                                Text(stringResource(R.string.update_sets_only), modifier = Modifier.fillMaxWidth())
-                            }
-                        } else {
+                        TextButton(
+                            onClick = { viewModel.updateRoutineSetsOnlyAndFinish() },
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Text(stringResource(R.string.update_sets_only), modifier = Modifier.fillMaxWidth())
+                        }
+                        if (state.hasStructuralChanges) {
                             TextButton(
                                 onClick = { viewModel.updateRoutineFullAndFinish() },
                                 modifier = Modifier.fillMaxWidth()
@@ -654,27 +648,23 @@ fun SelectableTextField(
     modifier: Modifier = Modifier,
     textStyle: androidx.compose.ui.text.TextStyle = MaterialTheme.typography.bodyMedium
 ) {
-    val focusRequester = remember { FocusRequester() }
     var isFocused by remember { mutableStateOf(false) }
-    var textState by remember { mutableStateOf(TextFieldValue(text = value)) }
+    val state = rememberTextFieldState(value)
+    val currentOnValueChange by rememberUpdatedState(onValueChange)
 
     LaunchedEffect(value) {
-        if (!isFocused) {
-            textState = TextFieldValue(text = value)
-        }
+        if (!isFocused && state.text.toString() != value) state.setTextAndPlaceCursorAtEnd(value)
+    }
+
+    // Reports the user's edits only, not the sync from [value] above.
+    val reportEdits = remember {
+        InputTransformation { currentOnValueChange(asCharSequence().toString()) }
     }
 
     BasicTextField(
-        value = textState,
-        onValueChange = { newValue ->
-            textState = newValue
-            onValueChange(newValue.text)
-        },
-        modifier = modifier
-            .focusRequester(focusRequester)
-            .onFocusChanged {
-                isFocused = it.isFocused
-            },
+        state = state,
+        modifier = modifier.onFocusChanged { isFocused = it.isFocused },
+        inputTransformation = reportEdits,
         textStyle = textStyle.copy(
             color = if (isFocused || value.isNotEmpty()) {
                 textStyle.color
@@ -682,7 +672,7 @@ fun SelectableTextField(
                 textStyle.color.copy(alpha = 0.5f)
             }
         ),
-        decorationBox = { innerTextField ->
+        decorator = TextFieldDecorator { innerTextField ->
             Box(modifier = Modifier.padding(horizontal = 4.dp, vertical = 2.dp)) {
                 if (value.isEmpty()) {
                     Text(
@@ -1198,7 +1188,7 @@ fun SwipeableSetRow(
                 textAlign = TextAlign.Center
             )
 
-            SetTextField(
+            NumberTextField(
                 value = kgToDisplay(set.weight, weightUnit),
                 onValueChange = { w -> onUpdateSet(index, displayToKg(w, weightUnit), set.reps) },
                 modifier = Modifier.weight(1f)
@@ -1211,7 +1201,7 @@ fun SwipeableSetRow(
                     modifier = Modifier.weight(1f)
                 )
             } else {
-                SetTextField(
+                NumberTextField(
                     value = set.reps.toFloat(),
                     onValueChange = { r -> onUpdateSet(index, set.weight, r.toInt()) },
                     modifier = Modifier.weight(1f),
@@ -1264,102 +1254,6 @@ fun SwipeableSetRow(
             }
         }
     }
-}
-
-@Composable
-fun SetTextField(
-    value: Float,
-    onValueChange: (Float) -> Unit,
-    modifier: Modifier = Modifier,
-    isInteger: Boolean = false
-) {
-    val focusRequester = remember { FocusRequester() }
-    var isFocused by remember { mutableStateOf(false) }
-    var textState by remember { mutableStateOf(TextFieldValue("")) }
-
-    LaunchedEffect(value) {
-        if (!isFocused) {
-            val current = if (value == 0f) "" else {
-                if (isInteger) value.toInt().toString() else formatDecimal(value)
-            }
-            textState = TextFieldValue(text = current)
-        }
-    }
-
-    BasicTextField(
-        value = textState,
-        onValueChange = { newText ->
-            textState = newText
-            if (isInteger) {
-                val filtered = newText.text.filter { c -> c.isDigit() || c == '-' }
-                textState = textState.copy(text = filtered, selection = TextRange(filtered.length))
-                if (filtered.isEmpty()) {
-                    onValueChange(0f)
-                } else {
-                    filtered.toIntOrNull()?.let { onValueChange(it.toFloat()) }
-                }
-            } else {
-                if (newText.text.isEmpty()) {
-                    onValueChange(0f)
-                } else {
-                    parseDecimalInput(newText.text)?.let { onValueChange(it) }
-                }
-            }
-        },
-        modifier = modifier
-            .focusRequester(focusRequester)
-            .reopenKeyboardOnTap { isFocused }
-            .onFocusChanged {
-                val lostFocus = isFocused && !it.isFocused
-                isFocused = it.isFocused
-                if (lostFocus) {
-                    // Anything that failed to parse never reached `value`, so snap the text back
-                    // to it: what is on screen always matches what will be logged.
-                    textState = TextFieldValue(
-                        text = if (value == 0f) "" else {
-                            if (isInteger) value.toInt().toString() else formatDecimal(value)
-                        }
-                    )
-                }
-            },
-        textStyle = MaterialTheme.typography.bodyMedium.copy(
-            textAlign = TextAlign.Center,
-            color = if (isFocused || textState.text.isNotEmpty()) {
-                MaterialTheme.colorScheme.onSurface
-            } else {
-                MaterialTheme.colorScheme.onSurface.copy(alpha = 0.5f)
-            }
-        ),
-        keyboardOptions = KeyboardOptions(keyboardType = if (isInteger) KeyboardType.Number else KeyboardType.Decimal),
-        decorationBox = { innerTextField ->
-            Box(
-                modifier = Modifier
-                    .padding(horizontal = 2.dp, vertical = 4.dp)
-                    .clickable {
-                        if (!isFocused) {
-                            focusRequester.requestFocus()
-                            val current = textState.text
-                            textState = TextFieldValue(
-                                text = current,
-                                selection = TextRange(0, current.length)
-                            )
-                        }
-                    },
-                contentAlignment = Alignment.Center
-            ) {
-                if (textState.text.isEmpty() && !isFocused) {
-                    Text(
-                        text = "0",
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.5f),
-                        textAlign = TextAlign.Center,
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                }
-                innerTextField()
-            }
-        }
-    )
 }
 
 @Composable

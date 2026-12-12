@@ -11,6 +11,9 @@ import com.strongest.app.data.model.Workout
 import com.strongest.app.data.repository.WeightUnit
 import com.strongest.app.data.repository.WorkoutRepository
 import com.strongest.app.ui.components.labelRes
+import com.strongest.app.ui.progress.ProgressRange
+import com.strongest.app.utils.addDays
+import com.strongest.app.utils.localDayStart
 import com.strongest.app.utils.Cell
 import com.strongest.app.utils.WorkoutPrInfo
 import com.strongest.app.utils.XlsxWriter
@@ -90,6 +93,55 @@ class HistoryViewModel @Inject constructor(
         return byWorkout
     }
 
+    /** null = all workouts; a preset counts back from today; CUSTOM uses the picked days. */
+    private val _range = MutableStateFlow<ProgressRange?>(null)
+    val range: StateFlow<ProgressRange?> = _range.asStateFlow()
+
+    /** The custom range, first and last local day (midnight), both inclusive. */
+    private val _customDays = MutableStateFlow(0L to 0L)
+
+    /** Finished workouts in the selected range, newest first like [workouts]. */
+    val filteredWorkouts: StateFlow<List<Workout>> =
+        combine(workouts, _range, _customDays) { list, range, custom ->
+            val completed = list.filter { !it.isOngoing }
+            val (start, end) = rangeDays(range, custom) ?: return@combine completed
+            val endExclusive = addDays(end, 1)
+            completed.filter { it.startTime >= start && it.startTime < endExclusive }
+        }.stateIn(viewModelScope, SharingStarted.Lazily, emptyList())
+
+    /** First and last day the picker shows as selected; also the custom dialog's starting point. */
+    val rangeDays: StateFlow<Pair<Long, Long>> =
+        combine(_range, _customDays) { range, custom ->
+            rangeDays(range, custom) ?: (0L to localDayStart(System.currentTimeMillis()))
+        }.stateIn(viewModelScope, SharingStarted.Lazily, 0L to 0L)
+
+    /** Local day of the first finished workout: the earliest a custom range can start. */
+    val firstDataDay: StateFlow<Long?> = workouts
+        .map { list -> list.filter { !it.isOngoing }.minOfOrNull { it.startTime }?.let { localDayStart(it) } }
+        .stateIn(viewModelScope, SharingStarted.Lazily, null)
+
+    private fun rangeDays(range: ProgressRange?, custom: Pair<Long, Long>): Pair<Long, Long>? {
+        if (range == null) return null
+        val days = range.days ?: return custom
+        // Re-anchored on each call, so a preset still ends today after midnight passes.
+        val today = localDayStart(System.currentTimeMillis())
+        return addDays(today, -(days - 1)) to today
+    }
+
+    fun setRange(range: ProgressRange?) {
+        if (range == ProgressRange.CUSTOM) return // goes through setCustomRange
+        _range.value = range
+        // A selection made under the old range may include workouts this one hides.
+        _selectedIds.value = emptySet()
+    }
+
+    /** Show [startDay]..[endDay] (local midnights, both inclusive). */
+    fun setCustomRange(startDay: Long, endDay: Long) {
+        _customDays.value = localDayStart(minOf(startDay, endDay)) to localDayStart(maxOf(startDay, endDay))
+        _range.value = ProgressRange.CUSTOM
+        _selectedIds.value = emptySet()
+    }
+
     private val _selectionMode = MutableStateFlow(false)
     val selectionMode: StateFlow<Boolean> = _selectionMode.asStateFlow()
 
@@ -122,7 +174,8 @@ class HistoryViewModel @Inject constructor(
     }
 
     fun selectAll() {
-        val ids = workouts.value.filter { !it.isOngoing }.map { it.id }.toSet()
+        // Only what the range shows: selecting workouts the list hides would be a surprise.
+        val ids = filteredWorkouts.value.map { it.id }.toSet()
         _selectedIds.value = ids
     }
 

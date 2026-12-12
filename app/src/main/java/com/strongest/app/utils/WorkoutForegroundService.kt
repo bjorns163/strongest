@@ -10,6 +10,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.content.pm.ServiceInfo
+import android.content.res.Resources
 import android.os.Build
 import android.os.IBinder
 import android.view.View
@@ -32,6 +33,9 @@ private const val CHANNEL_ID = "workout_active_channel_v2"
 private const val NOTIFICATION_ID = 2001
 
 class WorkoutForegroundService : Service() {
+
+    // The notification follows the language picked in Settings; Android 13+ does this by itself.
+    override fun getResources(): Resources = AppLanguageManager.resources(this, super.getResources())
 
     // Main, not the default pool: notify() must not run concurrently with onDestroy()'s cancel().
     // A finishing workout emits a last update (rest cancelled) right before the state clears, and

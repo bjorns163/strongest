@@ -6,6 +6,13 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.text.BasicTextField
 import androidx.compose.foundation.text.KeyboardOptions
+import androidx.compose.foundation.text.input.InputTransformation
+import androidx.compose.foundation.text.input.TextFieldDecorator
+import androidx.compose.foundation.text.input.TextFieldLineLimits
+import androidx.compose.foundation.text.input.placeCursorAtEnd
+import androidx.compose.foundation.text.input.rememberTextFieldState
+import androidx.compose.foundation.text.input.selectAll
+import androidx.compose.foundation.text.input.setTextAndPlaceCursorAtEnd
 import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedTextField
@@ -15,6 +22,7 @@ import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
@@ -69,53 +77,55 @@ fun DurationTextField(
 ) {
     val focusRequester = remember { FocusRequester() }
     var isFocused by remember { mutableStateOf(false) }
-    var digits by remember { mutableStateOf(secondsToDurationDigits(totalSeconds)) }
+    // Not focused it reads as a clock ("1:30"); while typing it shows the digits so far ("01:30").
+    val idleText = if (totalSeconds > 0) formatDuration(totalSeconds) else ""
+    val state = rememberTextFieldState(idleText)
+    val currentOnValueChange by rememberUpdatedState(onValueChange)
 
-    LaunchedEffect(totalSeconds, isFocused) {
-        if (!isFocused) {
-            digits = secondsToDurationDigits(totalSeconds)
-        }
+    LaunchedEffect(idleText) {
+        if (!isFocused) state.setTextAndPlaceCursorAtEnd(idleText)
     }
 
-    val displayText = when {
-        isFocused -> formatDurationDigits(digits)
-        totalSeconds > 0 -> formatDuration(totalSeconds)
-        else -> ""
-    }
-    var textState by remember { mutableStateOf(TextFieldValue(displayText)) }
-
-    LaunchedEffect(displayText) {
-        if (textState.text != displayText) {
-            textState = TextFieldValue(displayText, TextRange(displayText.length))
+    // User edits only: the colons are re-laid out around the digits and the caret kept at the end.
+    val inputTransformation = remember {
+        InputTransformation {
+            val digits = applyDurationEdit(originalText.toString(), asCharSequence().toString())
+            replace(0, length, formatDurationDigits(digits))
+            placeCursorAtEnd()
+            currentOnValueChange(durationDigitsToSeconds(digits))
         }
     }
 
     BasicTextField(
-        value = textState,
-        onValueChange = { newText ->
-            digits = applyDurationEdit(textState.text, newText.text)
-            onValueChange(durationDigitsToSeconds(digits))
-        },
+        state = state,
         modifier = modifier
             .focusRequester(focusRequester)
             .reopenKeyboardOnTap { isFocused }
             .onFocusChanged { focusState ->
                 val gainedFocus = !isFocused && focusState.isFocused
+                val lostFocus = isFocused && !focusState.isFocused
                 isFocused = focusState.isFocused
                 if (gainedFocus) {
-                    textState = textState.copy(selection = TextRange(0, textState.text.length))
+                    state.edit {
+                        replace(0, length, formatDurationDigits(secondsToDurationDigits(totalSeconds)))
+                        selectAll()
+                    }
+                } else if (lostFocus) {
+                    state.setTextAndPlaceCursorAtEnd(idleText)
                 }
             },
+        inputTransformation = inputTransformation,
         textStyle = MaterialTheme.typography.bodyMedium.copy(
             textAlign = TextAlign.Center,
-            color = if (isFocused || textState.text.isNotEmpty()) {
+            color = if (isFocused || state.text.isNotEmpty()) {
                 MaterialTheme.colorScheme.onSurface
             } else {
                 MaterialTheme.colorScheme.onSurface.copy(alpha = 0.5f)
             }
         ),
         keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-        decorationBox = { innerTextField ->
+        lineLimits = TextFieldLineLimits.SingleLine,
+        decorator = TextFieldDecorator { innerTextField ->
             Box(
                 modifier = Modifier
                     .padding(horizontal = 2.dp, vertical = 4.dp)
@@ -126,7 +136,7 @@ fun DurationTextField(
                     },
                 contentAlignment = Alignment.Center
             ) {
-                if (textState.text.isEmpty()) {
+                if (state.text.isEmpty()) {
                     Text(
                         text = "00:00",
                         style = MaterialTheme.typography.bodyMedium,

@@ -1419,13 +1419,20 @@ class ActiveWorkoutViewModel @Inject constructor(
     fun updateRoutineSetsOnlyAndFinish() {
         viewModelScope.launch {
             val routineId = _state.value.sourceRoutineId
-            if (routineId != null) {
-                val routineExerciseIds = repository.getRoutineWithExercisesAndSets(routineId)
-                    ?.exercises?.map { it.exerciseId }
-                val workoutExerciseIds = _state.value.workoutExercises.map { it.exerciseId }
-                if (routineExerciseIds != null && routineExerciseIds == workoutExerciseIds) {
-                    val setsByPosition = _state.value.workoutExercises.map { ex ->
-                        ex.sets.mapIndexed { idx, s ->
+            val routineExercises = routineId?.let { repository.getRoutineWithExercisesAndSets(it) }?.exercises
+            if (routineId != null && routineExercises != null) {
+                // Match by identity, not position, so this also works after exercises were added,
+                // removed, replaced or reordered: the nth occurrence of an exercise in the routine
+                // takes the sets of its nth occurrence in the workout. Exercises only in the workout
+                // are left out and routine exercises not done keep their sets; changing which
+                // exercises the routine has is what "Update full routine" is for.
+                val remaining = _state.value.workoutExercises
+                    .groupBy { it.exerciseId }
+                    .mapValues { (_, list) -> ArrayDeque(list) }
+                val setsByPosition = routineExercises.map { re ->
+                    remaining[re.exerciseId]?.removeFirstOrNull()?.sets
+                        ?.takeIf { it.isNotEmpty() }
+                        ?.mapIndexed { idx, s ->
                             RoutineSet(
                                 routineExerciseId = 0,
                                 setNumber = idx + 1,
@@ -1435,14 +1442,8 @@ class ActiveWorkoutViewModel @Inject constructor(
                                 setType = s.setType
                             )
                         }
-                    }
-                    repository.updateRoutineSetsOnly(routineId, setsByPosition)
-                } else {
-                    // Position-aligned set writes would land on the wrong exercises once the
-                    // workout no longer matches the routine 1:1; rebuild by identity instead.
-                    val (exercises, setsMap) = buildRoutineFromWorkout()
-                    repository.saveRoutineExercises(routineId, exercises, setsMap)
                 }
+                repository.updateRoutineSetsOnly(routineId, setsByPosition)
             }
             _state.update { it.copy(showRoutineSaveDialog = false) }
             doFinishWorkout()

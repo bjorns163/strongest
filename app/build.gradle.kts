@@ -15,12 +15,29 @@ android {
         applicationId = "com.strongest.app"
         minSdk = 26
         targetSdk = 37
-        versionCode = 10
-        versionName = "1.0.10"
+        versionCode = 11
+        versionName = "1.0.11"
+
+        // The languages the app is translated into; keeps library strings (e.g. Material's) from
+        // showing in a language the rest of the app isn't in. Add a code here with each new values-xx.
+        androidResources.localeFilters += listOf("en", "nl")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
             useSupportLibrary = true
+        }
+    }
+
+    signingConfigs {
+        // The release workflow passes the upload key through the environment. Local builds
+        // without it keep signing release with the debug key.
+        System.getenv("STRONGEST_KEYSTORE_PATH")?.let { path ->
+            create("release") {
+                storeFile = file(path)
+                storePassword = System.getenv("STRONGEST_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("STRONGEST_KEY_ALIAS")
+                keyPassword = System.getenv("STRONGEST_KEY_PASSWORD")
+            }
         }
     }
 
@@ -35,7 +52,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
         }
         debug {
             isMinifyEnabled = false
@@ -52,6 +69,11 @@ android {
     buildFeatures {
         compose = true
         buildConfig = true
+    }
+
+    androidResources {
+        // Lists the app's languages for Android 13+'s per-app language setting.
+        generateLocaleConfig = true
     }
 
     packaging {

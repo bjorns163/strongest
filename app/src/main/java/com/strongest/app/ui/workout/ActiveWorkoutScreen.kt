@@ -360,14 +360,13 @@ fun ActiveWorkoutScreen(
             text = {
                 Column {
                     if (fromRoutine) {
-                        if (!state.hasStructuralChanges) {
-                            TextButton(
-                                onClick = { viewModel.updateRoutineSetsOnlyAndFinish() },
-                                modifier = Modifier.fillMaxWidth()
-                            ) {
-                                Text(stringResource(R.string.update_sets_only), modifier = Modifier.fillMaxWidth())
-                            }
-                        } else {
+                        TextButton(
+                            onClick = { viewModel.updateRoutineSetsOnlyAndFinish() },
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Text(stringResource(R.string.update_sets_only), modifier = Modifier.fillMaxWidth())
+                        }
+                        if (state.hasStructuralChanges) {
                             TextButton(
                                 onClick = { viewModel.updateRoutineFullAndFinish() },
                                 modifier = Modifier.fillMaxWidth()

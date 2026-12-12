@@ -176,14 +176,14 @@ class WorkoutRepository @Inject constructor(
 
     /**
      * Replaces the sets of every routine exercise in [routineId] in the order they appear.
-     * Caller must pass [setsByPosition] sized to match the existing routine exercises (i.e. only
-     * after confirming there are no structural changes); extra entries are ignored, missing
-     * positions skip the corresponding routine exercise. Position-based mapping lets the same
-     * exercise appear multiple times in a routine without one entry overwriting another.
+     * [setsByPosition] is aligned to the existing routine exercises; extra entries are ignored,
+     * and a null or missing position leaves that routine exercise's sets as they are.
+     * Position-based mapping lets the same exercise appear multiple times in a routine without
+     * one entry overwriting another.
      */
     suspend fun updateRoutineSetsOnly(
         routineId: Long,
-        setsByPosition: List<List<RoutineSet>>
+        setsByPosition: List<List<RoutineSet>?>
     ) {
         val routine = routineDao.getRoutineById(routineId) ?: return
         val existing = routineDao.getRoutineExercises(routineId)

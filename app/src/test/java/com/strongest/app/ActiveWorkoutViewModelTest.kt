@@ -572,13 +572,15 @@ class ActiveWorkoutViewModelTest {
     }
 
     @Test
-    fun `reordered workout falls back to a full routine rebuild instead of position writes`() = runTest(dispatcher) {
+    fun `update sets only after a reorder matches exercises by identity`() = runTest(dispatcher) {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
         advanceUntilIdle()
 
         // The workout order (2, 1) differs from the routine order (1, 2).
         seedWorkout(vm, routineId = 7L, pairs = listOf(2L to 11L, 1L to 10L))
+        advanceUntilIdle()
+        vm.updateSet(11L, 0, 50f, 8)
         advanceUntilIdle()
 
         `when`(repository.getRoutineWithExercisesAndSets(7L)).thenReturn(
@@ -595,8 +597,48 @@ class ActiveWorkoutViewModelTest {
         vm.updateRoutineSetsOnlyAndFinish()
         advanceUntilIdle()
 
-        verify(repository, never()).updateRoutineSetsOnly(anyLong(), anyList())
-        verify(repository).saveRoutineExercises(eq(7L), anyList(), anyMap())
+        verify(repository).updateRoutineSetsOnly(
+            7L,
+            listOf(
+                listOf(RoutineSet(routineExerciseId = 0, setNumber = 1, weight = 80f, reps = 8, restSeconds = 90)),
+                listOf(RoutineSet(routineExerciseId = 0, setNumber = 1, weight = 50f, reps = 8, restSeconds = 90))
+            )
+        )
+        verify(repository, never()).saveRoutineExercises(anyLong(), anyList(), anyMap())
+    }
+
+    @Test
+    fun `update sets only leaves added exercises out and skipped ones untouched`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+
+        // Exercise 2 was skipped and exercise 3 added.
+        seedWorkout(vm, routineId = 7L, pairs = listOf(1L to 10L, 3L to 12L))
+        advanceUntilIdle()
+
+        `when`(repository.getRoutineWithExercisesAndSets(7L)).thenReturn(
+            RoutineWithExercisesAndSets(
+                routine = Routine(id = 7L, name = "Routine 7"),
+                exercises = listOf(
+                    RoutineExercise(id = 70L, routineId = 7L, exerciseId = 1L, orderIndex = 0),
+                    RoutineExercise(id = 71L, routineId = 7L, exerciseId = 2L, orderIndex = 1)
+                ),
+                sets = emptyMap()
+            )
+        )
+
+        vm.updateRoutineSetsOnlyAndFinish()
+        advanceUntilIdle()
+
+        verify(repository).updateRoutineSetsOnly(
+            7L,
+            listOf(
+                listOf(RoutineSet(routineExerciseId = 0, setNumber = 1, weight = 80f, reps = 8, restSeconds = 90)),
+                null
+            )
+        )
+        verify(repository, never()).saveRoutineExercises(anyLong(), anyList(), anyMap())
     }
 
     @Test

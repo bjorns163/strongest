@@ -29,6 +29,18 @@ jobs:
       - name: Set up Gradle
         uses: gradle/actions/setup-gradle@v6
 
+      - name: Resolve build plugins
+        # Maven Central sometimes answers GitHub's runners with a 404 for an artifact it does have
+        # (seen with the Hilt plugin marker); a retry gets past it. Only plugin resolution is
+        # retried here, so a failing test still fails the job straight away.
+        run: |
+          for attempt in 1 2 3; do
+            if ./gradlew help --refresh-dependencies -q; then exit 0; fi
+            echo "::warning::Resolving build plugins failed (attempt $attempt); retrying"
+            sleep 20
+          done
+          exit 1
+
       - name: Run unit tests
         run: ./gradlew testDebugUnitTest
 

@@ -119,6 +119,7 @@
     <string name="range_1y">1y</string>
     <string name="range_all">All</string>
     <string name="range_custom">Custom</string>
+    <string name="no_workouts_in_range">No workouts in this range.</string>
 
     <!-- Progress metrics -->
     <string name="progress_metric_sets">Sets</string>

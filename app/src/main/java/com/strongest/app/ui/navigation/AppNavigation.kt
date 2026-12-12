@@ -13,10 +13,13 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.NavigationBar
 import androidx.compose.material3.NavigationBarItem
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.sp
 import androidx.compose.ui.res.stringResource
 import androidx.navigation.NavDestination.Companion.hierarchy
 import androidx.navigation.NavGraph.Companion.findStartDestination
@@ -285,7 +288,18 @@ fun BottomNavigationBar(navController: NavHostController) {
                         contentDescription = label
                     )
                 },
-                label = { Text(label) }
+                label = {
+                    // One line, shrinking a little when a translation runs long ("Geschiedenis")
+                    // rather than wrapping mid-word.
+                    Text(
+                        label,
+                        maxLines = 1,
+                        autoSize = TextAutoSize.StepBased(
+                            minFontSize = 9.sp,
+                            maxFontSize = LocalTextStyle.current.fontSize
+                        )
+                    )
+                }
             )
         }
     }

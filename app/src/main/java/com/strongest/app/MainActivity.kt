@@ -1,5 +1,6 @@
 package com.strongest.app
 
+import android.content.Context
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
@@ -11,6 +12,7 @@ import com.strongest.app.data.repository.SettingsRepository
 import com.strongest.app.ui.navigation.AppNavigation
 import com.strongest.app.ui.theme.StrongestTheme
 import com.strongest.app.ui.whatsnew.WhatsNewHost
+import com.strongest.app.utils.AppLanguageManager
 import dagger.hilt.android.AndroidEntryPoint
 import javax.inject.Inject
 
@@ -19,6 +21,11 @@ class MainActivity : ComponentActivity() {
 
     @Inject
     lateinit var settingsRepository: SettingsRepository
+
+    // The language picked in Settings, before Android 13 made that a system setting.
+    override fun attachBaseContext(newBase: Context) {
+        super.attachBaseContext(AppLanguageManager.wrap(newBase))
+    }
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)

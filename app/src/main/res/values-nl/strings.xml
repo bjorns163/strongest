@@ -1,0 +1,767 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Measurements: categories -->
+    <string name="metric_category_body">Lichaam</string>
+    <string name="metric_category_upper_body">Bovenlichaam</string>
+    <string name="metric_category_core">Core</string>
+    <string name="metric_category_lower_body">Onderlichaam</string>
+
+    <!-- Measurements: metrics -->
+    <string name="metric_weight">Gewicht</string>
+    <string name="metric_weight_instructions">Weeg jezelf \'s ochtends als eerste, na het toiletbezoek en voordat je eet of drinkt. Draag zo min mogelijk kleding voor een consistente meting.</string>
+    <string name="metric_body_fat">Lichaamsvet</string>
+    <string name="metric_body_fat_instructions">Gebruik elke keer dezelfde methode: slimme weegschaal, huidplooimeter of DEXA. Meet onder consistente omstandigheden (bijv. nuchter, \'s ochtends).</string>
+    <string name="metric_caloric_intake">Calorie-inname</string>
+    <string name="metric_caloric_intake_instructions">Log het totale aantal calorieën dat je over de dag hebt binnengekregen. Houd het elke dag op hetzelfde tijdstip bij voor een eerlijke vergelijking.</string>
+    <string name="metric_neck">Nek</string>
+    <string name="metric_neck_instructions">Sta ontspannen met je hoofd recht. Meet rond het midden van de nek, net onder de adamsappel. Het meetlint moet aansluiten, maar niet strak zitten.</string>
+    <string name="metric_shoulders">Schouders</string>
+    <string name="metric_shoulders_instructions">Sta ontspannen met je armen langs je lichaam. Wikkel het meetlint om het breedste deel van je schouders / deltaspieren en houd het recht.</string>
+    <string name="metric_chest">Borst</string>
+    <string name="metric_chest_instructions">Sta ontspannen en adem normaal. Wikkel het meetlint ter hoogte van de tepels om de borst en houd het horizontaal over de rug.</string>
+    <string name="metric_left_bicep">Linker biceps</string>
+    <string name="metric_left_bicep_instructions">Buig je linkerarm in een hoek van 90°. Meet rond het dikste deel van de biceps en houd het meetlint loodrecht op de arm.</string>
+    <string name="metric_right_bicep">Rechter biceps</string>
+    <string name="metric_right_bicep_instructions">Buig je rechterarm in een hoek van 90°. Meet rond het dikste deel van de biceps en houd het meetlint loodrecht op de arm.</string>
+    <string name="metric_left_forearm">Linker onderarm</string>
+    <string name="metric_left_forearm_instructions">Laat je linkerarm langs je zij hangen met de handpalm naar voren. Meet rond het breedste punt van de onderarm onder de elleboog.</string>
+    <string name="metric_right_forearm">Rechter onderarm</string>
+    <string name="metric_right_forearm_instructions">Laat je rechterarm langs je zij hangen met de handpalm naar voren. Meet rond het breedste punt van de onderarm onder de elleboog.</string>
+    <string name="metric_upper_abs">Bovenbuik</string>
+    <string name="metric_upper_abs_instructions">Sta ontspannen en adem normaal uit. Wikkel het meetlint net onder de borst om de bovenbuik. Houd het meetlint recht.</string>
+    <string name="metric_waist">Taille</string>
+    <string name="metric_waist_instructions">Sta ontspannen en adem normaal uit. Meet rond het smalste deel van de taille, meestal rond de navel. Trek je buik niet in.</string>
+    <string name="metric_lower_abs">Onderbuik</string>
+    <string name="metric_lower_abs_instructions">Sta ontspannen en adem normaal uit. Meet rond de onderbuik, ongeveer twee vingers breed onder de navel.</string>
+    <string name="metric_hips">Heupen</string>
+    <string name="metric_hips_instructions">Sta met je voeten tegen elkaar. Meet rond het breedste deel van de heupen / bilspieren. Houd het meetlint rondom waterpas.</string>
+    <string name="metric_left_thigh">Linker bovenbeen</string>
+    <string name="metric_left_thigh_instructions">Sta met je gewicht gelijkmatig verdeeld. Meet rond het dikste deel van het linker bovenbeen, net onder de bil.</string>
+    <string name="metric_right_thigh">Rechter bovenbeen</string>
+    <string name="metric_right_thigh_instructions">Sta met je gewicht gelijkmatig verdeeld. Meet rond het dikste deel van het rechter bovenbeen, net onder de bil.</string>
+    <string name="metric_left_calf">Linker kuit</string>
+    <string name="metric_left_calf_instructions">Sta ontspannen. Meet rond het breedste deel van de linkerkuit en houd het meetlint loodrecht op het been.</string>
+    <string name="metric_right_calf">Rechter kuit</string>
+    <string name="metric_right_calf_instructions">Sta ontspannen. Meet rond het breedste deel van de rechterkuit en houd het meetlint loodrecht op het been.</string>
+
+    <!-- Caliper skinfold sites -->
+    <string name="skinfold_chest">Borst</string>
+    <string name="skinfold_chest_instruction">Diagonale plooi, halverwege de voorste okselplooi en de tepel (mannen) of op een derde van die afstand (vrouwen).</string>
+    <string name="skinfold_abdomen">Buik</string>
+    <string name="skinfold_abdomen_instruction">Verticale plooi ongeveer 2 cm rechts van de navel.</string>
+    <string name="skinfold_thigh">Bovenbeen</string>
+    <string name="skinfold_thigh_instruction">Verticale plooi op de voorkant van het bovenbeen, halverwege de liesplooi en de bovenkant van de knieschijf.</string>
+    <string name="skinfold_triceps">Triceps</string>
+    <string name="skinfold_triceps_instruction">Verticale plooi op de achterkant van de bovenarm, halverwege schouder en elleboog, met ontspannen arm.</string>
+    <string name="skinfold_suprailiac">Supra-iliacaal</string>
+    <string name="skinfold_suprailiac_instruction">Diagonale plooi net boven het heupbot, langs de natuurlijke lijn van de bekkenkam.</string>
+    <string name="skinfold_midaxillary">Mid-axillair</string>
+    <string name="skinfold_midaxillary_instruction">Verticale plooi op de middellijn van de zijkant van de romp, ter hoogte van de onderkant van het borstbeen.</string>
+    <string name="skinfold_subscapular">Subscapulair</string>
+    <string name="skinfold_subscapular_instruction">Diagonale plooi net onder de onderste punt van het schouderblad.</string>
+    <string name="skinfold_biceps">Biceps</string>
+    <string name="skinfold_biceps_instruction">Verticale plooi op de voorkant van de bovenarm, halverwege schouder en elleboog, met ontspannen arm.</string>
+
+    <!-- Muscle groups -->
+    <string name="muscle_chest">Borst</string>
+    <string name="muscle_back">Rug</string>
+    <string name="muscle_shoulders">Schouders</string>
+    <string name="muscle_biceps">Biceps</string>
+    <string name="muscle_triceps">Triceps</string>
+    <string name="muscle_abs">Buikspieren</string>
+    <string name="muscle_quads">Quads</string>
+    <string name="muscle_hamstrings">Hamstrings</string>
+    <string name="muscle_glutes">Bilspieren</string>
+    <string name="muscle_calves">Kuiten</string>
+    <string name="muscle_forearms">Onderarmen</string>
+    <string name="muscle_lower_back">Onderrug</string>
+    <string name="muscle_traps">Trapezius</string>
+    <string name="muscle_full_body">Full body</string>
+    <string name="muscle_cardio">Cardio</string>
+    <string name="muscle_stretching">Stretchen</string>
+    <string name="muscle_other">Overig</string>
+
+    <!-- Equipment -->
+    <string name="equipment_barbell">Barbell</string>
+    <string name="equipment_dumbbell">Dumbbell</string>
+    <string name="equipment_machine">Machine</string>
+    <string name="equipment_cable">Kabel</string>
+    <string name="equipment_bodyweight">Eigen lichaamsgewicht</string>
+    <string name="equipment_kettlebell">Kettlebell</string>
+    <string name="equipment_resistance_band">Weerstandsband</string>
+    <string name="equipment_medicine_ball">Medicijnbal</string>
+    <string name="equipment_suspension">Suspension</string>
+    <string name="equipment_smith_machine">Smith machine</string>
+    <string name="equipment_ez_bar">EZ-stang</string>
+    <string name="equipment_trap_bar">Trap bar</string>
+    <string name="equipment_plate">Schijf</string>
+    <string name="equipment_none">Geen</string>
+    <string name="equipment_other">Overig</string>
+
+    <!-- Exercise types -->
+    <string name="exercise_type_compound">Compound</string>
+    <string name="exercise_type_isolation">Isolatie</string>
+    <string name="exercise_type_isometric">Isometrisch</string>
+
+    <!-- Set types -->
+    <string name="set_type_normal">Normaal</string>
+    <string name="set_type_warm_up">Warming-up</string>
+    <string name="set_type_failure">Falen</string>
+    <string name="set_type_drop_set">Drop set</string>
+
+    <!-- Date ranges (chip labels, keep short) -->
+    <string name="range_7d">7d</string>
+    <string name="range_30d">30d</string>
+    <string name="range_90d">90d</string>
+    <string name="range_6m">6m</string>
+    <string name="range_1y">1j</string>
+    <string name="range_all">Alles</string>
+    <string name="range_custom">Aangepast</string>
+    <string name="no_workouts_in_range">Geen workouts in deze periode.</string>
+
+    <!-- Progress metrics -->
+    <string name="progress_metric_sets">Sets</string>
+    <string name="progress_metric_weight">Gewicht</string>
+    <string name="progress_metric_workouts">Workouts</string>
+    <string name="progress_metric_prs">PR\'s</string>
+
+    <!-- Caliper protocols -->
+    <string name="caliper_mode_3_site">3-punts</string>
+    <string name="caliper_mode_4_site">4-punts</string>
+    <string name="caliper_mode_7_site">7-punts</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_workout">Workout</string>
+    <string name="nav_routines">Schema\'s</string>
+    <string name="nav_history">Geschiedenis</string>
+    <string name="nav_progress">Voortgang</string>
+    <string name="nav_settings">Instellingen</string>
+    <string name="exercise_type_field">Type</string>
+
+    <!-- Common -->
+    <string name="weight">Gewicht</string>
+    <string name="reps">Herhalingen</string>
+    <string name="duration_mm_ss">Duur (mm:ss)</string>
+
+    <!-- Muscle heatmap -->
+    <string name="body_front">Voorkant</string>
+    <string name="body_back">Achterkant</string>
+    <string name="heatmap_untrained">Niet getraind</string>
+    <string name="heatmap_most_volume">Meeste volume</string>
+    <string name="back">Terug</string>
+
+    <!-- Measurements -->
+    <string name="body_measurements">Lichaamsmetingen</string>
+    <plurals name="entry_count">
+        <item quantity="one">%d meting</item>
+        <item quantity="other">%d metingen</item>
+    </plurals>
+    <string name="no_entries_yet">Nog geen metingen</string>
+
+    <!-- Exercises -->
+    <string name="create_custom_exercise">Eigen oefening maken</string>
+    <string name="exercise_name_required">Naam van oefening *</string>
+    <string name="name_is_required">Naam is verplicht</string>
+    <string name="muscle_group">Spiergroep</string>
+    <string name="equipment">Materiaal</string>
+    <string name="instructions_optional">Instructies (optioneel)</string>
+    <string name="create">Aanmaken</string>
+    <string name="cancel">Annuleren</string>
+
+    <!-- Workout home -->
+    <string name="app_tagline">Jouw workout-tracker</string>
+    <string name="start_workout">Start workout</string>
+    <string name="start_empty_workout">Start lege workout</string>
+    <string name="resume_workout">Workout hervatten</string>
+    <string name="your_routines">Jouw schema\'s</string>
+    <string name="ungrouped">Zonder groep</string>
+    <string name="exercises">Oefeningen</string>
+    <string name="filter_all">Alles</string>
+    <string name="search_exercises">Zoek oefeningen…</string>
+    <string name="replace_exercise">Oefening vervangen</string>
+    <string name="add_exercise">Oefening toevoegen</string>
+    <string name="replace">Vervangen</string>
+    <string name="add_count">Toevoegen (%1$d)</string>
+    <string name="no_exercises_found">Geen oefeningen gevonden</string>
+
+    <!-- Measurement detail -->
+    <string name="how_to_measure_title">Zo meet je: %1$s</string>
+    <string name="how_to_measure">Zo meet je</string>
+    <string name="got_it">Begrepen</string>
+    <string name="delete_entry_title">Meting verwijderen</string>
+    <string name="delete_entry">Meting verwijderen</string>
+    <string name="delete_measurement_message">Deze meting verwijderen? Dit kan niet ongedaan worden gemaakt.</string>
+    <string name="delete">Verwijderen</string>
+    <string name="calipers">Huidplooimeter</string>
+    <string name="add_measurement">Meting toevoegen</string>
+    <string name="history">Geschiedenis</string>
+    <string name="no_measurements_yet">Nog geen metingen gelogd. Tik op + om je eerste meting toe te voegen.</string>
+    <string name="chart_empty_add_measurements">Voeg metingen toe om je voortgang te zien</string>
+    <string name="chart_empty_range">Geen metingen in deze periode</string>
+    <string name="chart_empty_need_two">Voeg minstens nog één meting toe om een trend te zien</string>
+    <string name="ok">OK</string>
+    <string name="add_metric_title">%1$s toevoegen</string>
+    <string name="value_with_unit">Waarde (%1$s)</string>
+    <string name="date_optional">Datum (optioneel)</string>
+    <string name="today">Vandaag</string>
+    <string name="pick">Kiezen</string>
+    <string name="change">Wijzigen</string>
+    <string name="reset">Resetten</string>
+    <string name="notes_optional">Notities (optioneel)</string>
+    <string name="save">Opslaan</string>
+
+    <!-- Caliper body fat dialog -->
+    <string name="caliper_your_profile">Jouw profiel</string>
+    <string name="caliper_result_title">Lichaamsvetresultaat</string>
+    <string name="caliper_site_progress">Huidplooi %1$d van %2$d</string>
+    <string name="caliper_profile_explanation">De formule voor de huidplooimeter heeft je geslacht en leeftijd nodig. Dit wordt eenmalig opgeslagen.</string>
+    <string name="sex_male">Man</string>
+    <string name="sex_female">Vrouw</string>
+    <string name="birth_year">Geboortejaar</string>
+    <string name="caliper_sum">%1$s • som %2$s mm</string>
+    <string name="caliper_compute_failed">Berekenen mislukt — controleer de waarden.</string>
+    <string name="caliper_site_location">Huidplooilocatie: %1$s</string>
+    <string name="skinfold_mm">Huidplooi (mm)</string>
+    <string name="next">Volgende</string>
+
+    <!-- History -->
+    <string name="share_count">Delen (%1$d)</string>
+    <string name="share_workouts">Workouts delen</string>
+    <string name="no_workouts_yet">Nog geen workouts</string>
+    <string name="no_workouts_yet_hint">Voltooi je eerste workout om deze hier te zien</string>
+    <string name="exit_selection">Selectie afsluiten</string>
+    <plurals name="selected_count">
+        <item quantity="one">%1$d geselecteerd</item>
+        <item quantity="other">%1$d geselecteerd</item>
+    </plurals>
+    <string name="clear_all">Alles wissen</string>
+    <string name="select_all">Alles selecteren</string>
+    <string name="delete_workout_title">Workout verwijderen</string>
+    <string name="delete_workout_message">Weet je zeker dat je deze workout wilt verwijderen? Dit kan niet ongedaan worden gemaakt.</string>
+    <string name="delete_workout">Workout verwijderen</string>
+    <string name="empty_workout">Lege workout</string>
+    <string name="started_at">Gestart om %1$s</string>
+    <string name="sets">Sets</string>
+    <string name="best_set">Beste set</string>
+    <string name="cardio_level_duration">Niveau %1$s - %2$s</string>
+    <string name="minutes_short">%1$dm</string>
+    <plurals name="pr_count">
+        <item quantity="one">%d PR</item>
+        <item quantity="other">%d PR\'s</item>
+    </plurals>
+
+    <!-- Routines -->
+    <string name="routine_imported">Schema succesvol geïmporteerd</string>
+    <string name="routine_import_failed">Importeren van schema mislukt</string>
+    <string name="create_routine">Schema aanmaken</string>
+    <string name="manage_groups">Groepen beheren</string>
+    <string name="import_routine">Schema importeren</string>
+    <string name="no_routines_yet">Nog geen schema\'s</string>
+    <string name="no_routines_yet_hint">Maak je eerste schema aan om te beginnen</string>
+    <string name="delete_group_title">Groep verwijderen</string>
+    <string name="delete_group_message">“%1$s” verwijderen? Schema\'s in deze groep komen zonder groep te staan.</string>
+    <string name="routine_groups">Schemagroepen</string>
+    <string name="no_groups_yet">Nog geen groepen. Maak er hieronder een aan.</string>
+    <string name="rename">Naam wijzigen</string>
+    <string name="new_group_name">Nieuwe groepsnaam</string>
+    <string name="add">Toevoegen</string>
+    <string name="close">Sluiten</string>
+    <string name="delete_routine_title">Schema verwijderen</string>
+    <string name="delete_routine_message">“%1$s” verwijderen? Dit kan niet ongedaan worden gemaakt.</string>
+    <string name="share_routine">Schema delen</string>
+    <string name="delete_routine">Schema verwijderen</string>
+
+    <!-- Routine builder -->
+    <string name="edit_routine">Schema bewerken</string>
+    <string name="new_routine">Nieuw schema</string>
+    <string name="routine_name">Schemanaam</string>
+    <string name="description_optional">Beschrijving (optioneel)</string>
+    <string name="move_up">Omhoog</string>
+    <string name="move_down">Omlaag</string>
+    <string name="options">Opties</string>
+    <string name="add_note">Notitie toevoegen</string>
+    <string name="edit_note">Notitie bewerken</string>
+    <string name="remove_exercise">Oefening verwijderen</string>
+    <string name="exercise_note">Oefeningsnotitie</string>
+    <string name="note">Notitie</string>
+    <string name="remove_note">Notitie verwijderen</string>
+
+    <!-- Set table column headers (keep short) -->
+    <string name="col_set">Set</string>
+    <string name="col_last">Vorige</string>
+    <string name="col_level">Niveau</string>
+    <string name="col_duration">Duur</string>
+    <string name="col_reps">Herh.</string>
+    <string name="col_rest">Rust</string>
+    <string name="add_set">Set toevoegen</string>
+    <string name="warm_up_set">Warming-upset</string>
+    <string name="mark_as_warm_up">Markeren als warming-upset</string>
+    <string name="group">Groep</string>
+    <string name="select_group">Groep selecteren</string>
+
+    <!-- Plate calculator (%s arguments are a weight with its unit, e.g. "20 kg") -->
+    <string name="empty_bar">Lege stang</string>
+    <string name="plate_calculator">Schijvencalculator</string>
+    <string name="target_weight_optional">Doelgewicht (%1$s, optioneel)</string>
+    <string name="bar">Stang</string>
+    <string name="no_bar">Geen stang</string>
+    <string name="single_side">Enkele kant (bijv. machines met één pin)</string>
+    <string name="add_plates">Schijven toevoegen</string>
+    <string name="add_plates_per_side">Schijven toevoegen (per kant)</string>
+    <string name="fill_to_target">Vullen tot doel</string>
+    <string name="clear_bar">Stang leegmaken</string>
+    <string name="total_on_bar">Totaal op stang: %1$s</string>
+    <string name="per_side_plus_bar">%1$s per kant + %2$s stang</string>
+    <string name="matches_target">Komt overeen met je doel van %1$s</string>
+    <string name="over_target">%1$s boven het doel van %2$s</string>
+    <string name="to_go_to_target">%1$s te gaan tot %2$s</string>
+    <string name="plate_availability_hint">Beschikbaarheid van schijven komt uit Instellingen → Schijvencalculator.</string>
+
+    <!-- Settings -->
+    <string name="data_exported">Gegevens succesvol geëxporteerd</string>
+    <string name="data_imported">%1$s, %2$s geïmporteerd</string>
+    <plurals name="workout_count">
+        <item quantity="one">%d workout</item>
+        <item quantity="other">%d workouts</item>
+    </plurals>
+    <plurals name="exercise_count">
+        <item quantity="one">%d oefening</item>
+        <item quantity="other">%d oefeningen</item>
+    </plurals>
+    <string name="settings_general">Algemeen</string>
+    <string name="settings_theme">Thema</string>
+    <string name="theme_light">Licht</string>
+    <string name="theme_dark">Donker</string>
+    <string name="theme_system">Systeem</string>
+    <string name="settings_language">Taal</string>
+    <string name="language_system">Systeemstandaard</string>
+    <string name="settings_weight_unit">Gewichtseenheid</string>
+    <string name="settings_weight_unit_desc">Wordt gebruikt voor elk gewicht dat je invoert en ziet.</string>
+    <string name="kilograms">Kilogram (kg)</string>
+    <string name="pounds">Ponden (lbs)</string>
+    <string name="settings_rest_timer">Rusttimer</string>
+    <string name="settings_default_rest">Standaardrust</string>
+    <string name="settings_last_set_rest">Rust na laatste set</string>
+    <string name="settings_last_set_rest_desc">Toegepast op de laatste set van een oefening.</string>
+    <string name="settings_adjustment_step">Aanpassingsstap</string>
+    <string name="settings_adjustment_step_desc">Hoeveel de +/- knoppen een lopende timer aanpassen.</string>
+    <string name="seconds_short">%1$ds</string>
+    <string name="hours_short">%1$du</string>
+    <string name="settings_alert_sound">Signaaltoon</string>
+    <string name="select_timer_sound">Timergeluid kiezen</string>
+    <string name="sound_custom">Aangepast</string>
+    <string name="sound_default">Standaard</string>
+    <string name="sound_silent">Stil</string>
+    <string name="settings_keep_screen_on">Scherm aan houden</string>
+    <string name="settings_keep_screen_on_desc">Voorkomt dat het scherm uitschakelt tijdens een actieve workout.</string>
+    <string name="settings_rpe">Sets beoordelen met RPE</string>
+    <string name="settings_rpe_desc">Beoordeel elke set van 1–10 op ervaren inspanning. Cardiosets zijn uitgesloten.</string>
+    <string name="settings_notification">Meldingsbalk</string>
+    <string name="settings_notification_desc">Toont workoutvoortgang, de rusttimer en snelle bediening tijdens het trainen.</string>
+    <string name="settings_calculators">Calculators</string>
+    <string name="settings_1rm_formula">1RM-formule</string>
+    <string name="settings_1rm_formula_desc">Wordt gebruikt door de 1RM-calculator op het detailsscherm van de oefening.</string>
+    <string name="formula_epley">Epley</string>
+    <string name="formula_brzycki">Brzycki</string>
+    <string name="formula_both">Beide (gemiddelde)</string>
+    <string name="settings_available_plates">Beschikbare schijven</string>
+    <string name="settings_available_plates_desc">Hoeveel van elke schijf er in je gym ligt. De calculator laadt alleen schijven die je hebt.</string>
+    <string name="settings_recovery">Herstel</string>
+    <string name="settings_recovery_windows">Herstelvensters</string>
+    <string name="settings_recovery_windows_desc">Hoe lang elke spier nodig heeft voordat deze als uitgerust telt op het tabblad Voortgang.</string>
+    <string name="settings_profile">Profiel</string>
+    <string name="settings_gender">Geslacht</string>
+    <string name="not_set">Niet ingesteld</string>
+    <string name="settings_caliper_method">Huidplooimethode</string>
+    <string name="settings_caliper_method_desc">Huidplooiprotocol dat wordt gebruikt bij de begeleide lichaamsvetmeting.</string>
+    <string name="settings_data">Gegevens</string>
+    <string name="export">Exporteren</string>
+    <string name="import_label">Importeren</string>
+    <string name="settings_about">Over</string>
+    <plurals name="settings_about_desc">
+        <item quantity="one">Gratis workout-tracker met %1$d oefening.</item>
+        <item quantity="other">Gratis workout-tracker met %1$d oefeningen.</item>
+    </plurals>
+    <string name="settings_support">Ontwikkeling steunen</string>
+    <string name="settings_support_desc">Opent het project op GitHub.</string>
+    <string name="default_rest_timer_title">Standaardrusttimer</string>
+    <string name="rest_mm_ss">Rust (mm:ss)</string>
+    <string name="muscle_recovery_title">Herstel: %1$s</string>
+    <string name="hours">Uren</string>
+    <string name="birth_year_title">Geboortejaar</string>
+    <string name="year_hint">Jaar (bijv. 1990)</string>
+    <string name="timer_adjustment_title">Stapgrootte timer</string>
+    <string name="seconds">Seconden</string>
+    <string name="last_set_rest_title">Rusttimer laatste set</string>
+    <string name="import_data_title">Gegevens importeren</string>
+    <string name="import_data_message">Dit VERVANGT alle bestaande gegevens in de app door de geïmporteerde gegevens. Dit kan niet ongedaan worden gemaakt. Zorg dat je je huidige gegevens eerst hebt geëxporteerd als je ze wilt bewaren.\n\nDoorgaan?</string>
+    <string name="continue_label">Doorgaan</string>
+    <string name="selected">Geselecteerd</string>
+    <string name="collapse">Inklappen</string>
+    <string name="expand">Uitklappen</string>
+    <string name="plates_unlimited_hint">999 betekent onbeperkt. Bij een barbell laadt de calculator steeds een paar tegelijk.</string>
+    <string name="error_open_output_file">Kan uitvoerbestand niet openen</string>
+    <string name="error_open_input_file">Kan invoerbestand niet openen</string>
+    <string name="error_invalid_export_file">Ongeldig of beschadigd exportbestand</string>
+    <string name="export_failed">Exporteren mislukt: %1$s</string>
+    <string name="import_failed">Importeren mislukt: %1$s</string>
+    <string name="unknown_error">Onbekende fout</string>
+
+    <!-- Exercise detail -->
+    <string name="exercise_details">Oefeningsdetails</string>
+    <string name="edit_exercise">Oefening bewerken</string>
+    <string name="delete_exercise">Oefening verwijderen</string>
+    <string name="delete_exercise_title">Oefening verwijderen</string>
+    <string name="delete_exercise_message">Weet je zeker dat je deze eigen oefening wilt verwijderen? Dit kan niet ongedaan worden gemaakt.</string>
+    <string name="tab_details">Details</string>
+    <string name="tab_1rm">1RM</string>
+    <string name="tab_warm_up">Warming-up</string>
+    <string name="add_warm_up_sets_to_workout">Warming-upsets aan workout toevoegen</string>
+    <string name="add_warm_up_sets_to_routine">Warming-upsets aan schema toevoegen</string>
+    <string name="add_warm_up_sets">Warming-upsets toevoegen</string>
+    <string name="also_works">Traint ook: %1$s</string>
+    <string name="description">Beschrijving</string>
+    <string name="how_to_perform">Uitvoering</string>
+    <string name="my_note">Mijn notitie</string>
+    <string name="tap_to_add_note">Tik om een notitie toe te voegen…</string>
+    <string name="edit_exercise_title">Oefening bewerken</string>
+    <string name="exercise_name">Naam van oefening</string>
+    <string name="total_sets">Totaal aantal sets</string>
+    <string name="max_level">Max niveau</string>
+    <string name="max_weight">Max gewicht</string>
+    <string name="no_history_yet">Nog geen geschiedenis</string>
+    <string name="no_history_yet_hint">Voltooi een workout om hier de geschiedenis te zien</string>
+    <plurals name="set_count">
+        <item quantity="one">%d set</item>
+        <item quantity="other">%d sets</item>
+    </plurals>
+    <plurals name="times_reps">
+        <item quantity="one">× %d herhaling</item>
+        <item quantity="other">× %d herhalingen</item>
+    </plurals>
+    <string name="rpe_value">RPE %1$s</string>
+    <string name="estimated_one_rep_max">Geschatte one-rep max</string>
+    <string name="formula_change_in_settings">Formule: %1$s — aanpassen in Instellingen.</string>
+    <string name="formula_both_short">Epley + Brzycki (gem.)</string>
+    <string name="weight_with_unit">Gewicht (%1$s)</string>
+    <string name="one_rm_enter_hint">Vul gewicht en herhalingen in om je geschatte 1RM te zien.</string>
+    <string name="estimated_1rm">Geschatte 1RM</string>
+    <string name="epley_brzycki_values">Epley: %1$s  •  Brzycki: %2$s</string>
+    <string name="weight_you_can_do_for">Gewicht dat je kunt doen voor…</string>
+    <string name="rep_max_table_hint">Geschat maximaal gewicht per aantal herhalingen, op basis van je 1RM.</string>
+    <plurals name="rep_count">
+        <item quantity="one">%d herhaling</item>
+        <item quantity="other">%d herhalingen</item>
+    </plurals>
+    <string name="warm_up_sets">Warming-upsets</string>
+    <string name="warm_up_explanation">Doe alle warming-upsets op volgorde vóór je werkset — elke set bouwt voort op de vorige. Rust 30–60 seconden tussen de warming-ups en neem daarna je normale rust vóór de werkset. Het aantal herhalingen daalt naarmate het gewicht oploopt, omdat zwaardere warming-ups bedoeld zijn om te activeren en niet om te vermoeien.</string>
+    <string name="working_with_unit">Werkset (%1$s)</string>
+    <string name="number_of_warm_up_sets">Aantal warming-upsets</string>
+    <string name="warm_up_too_light">Dit gewicht is te licht om voor op te warmen — doe gewoon je werkset.</string>
+    <string name="warm_up_only_one">Dit gewicht ondersteunt maar 1 warming-upset.</string>
+    <plurals name="warm_up_set_count">
+        <item quantity="one">%d warming-upset</item>
+        <item quantity="other">%d warming-upsets</item>
+    </plurals>
+    <string name="warm_up_lighter_hint">Lichtere werkgewichten laten minder ruimte om op te bouwen.</string>
+    <string name="warm_up_enter_hint">Vul je werkgewicht en herhalingen in om warming-upsuggesties te zien.</string>
+    <string name="working_set">Werkset</string>
+    <string name="warm_up_n">Warming-up %1$d</string>
+
+    <!-- Progress -->
+    <string name="view_body_measurements">Lichaamsmetingen bekijken →</string>
+    <string name="nothing_in_range">niets in deze periode</string>
+    <string name="focus_a_muscle">Focus op een spier</string>
+    <string name="focused_muscle_value">%1$s  ·  %2$s — tik opnieuw om te wissen</string>
+    <string name="muscle_balance">Spierbalans</string>
+    <string name="muscle_heatmap">Spier-heatmap</string>
+    <string name="personal_records">Persoonlijke records</string>
+    <string name="no_prs_yet">Voltooi workouts om je persoonlijke records te zien</string>
+    <string name="no_prs_match">Geen records die overeenkomen met de geselecteerde filters</string>
+    <string name="volume_per_day">Volume per dag</string>
+    <string name="sets_per_day">Sets per dag</string>
+    <string name="workouts_per_day">Workouts per dag</string>
+    <string name="prs_per_day">PR\'s per dag</string>
+    <string name="volume_by_muscle_group">Volume per spiergroep</string>
+    <string name="sets_by_muscle_group">Sets per spiergroep</string>
+    <string name="workouts_by_muscle_group">Workouts per spiergroep</string>
+    <string name="prs_by_muscle_group">PR\'s per spiergroep</string>
+    <string name="muscle_info_shared">Spierbalans en de Spier-heatmap gebruiken dezelfde cijfers. Warming-upsets en cardio tellen niet mee.</string>
+    <string name="muscle_info_sets">Elke oefening heeft één hoofd­spier en kan ook andere spieren trainen. Een set telt als 1 set voor de hoofd­spier en %1$s set voor elke andere spier die wordt getraind.\n\nZo telt 1 set Barbell Flat Bench Press bijvoorbeeld als 1 set voor Borst, en %1$s set voor zowel Triceps als Schouders. Daarom kun je halve waarden zien, zoals 7,5 sets.</string>
+    <string name="muscle_info_volume">Volume is gewicht × herhalingen. De hoofd­spier van een oefening krijgt het volledige volume en elke andere spier die wordt getraind krijgt %1$d%%.\n\nZo voegt 100 %2$s × 10 bij Barbell Flat Bench Press bijvoorbeeld 1000 %2$s toe aan Borst, en %3$d %2$s aan zowel Triceps als Schouders.</string>
+    <string name="muscle_info_workouts">Het aantal workouts waarin een spier is getraind, als hoofd­spier of als spier die de oefening ook traint. Een workout telt één keer per spier, ongeacht hoeveel oefeningen deze raken.</string>
+    <string name="muscle_info_prs">PR\'s worden alleen geteld voor de hoofd­spier van de oefening. Het totale volume-PR van een workout hoort bij geen enkele losse spier en verschijnt daarom alleen onder PR\'s per dag.\n\nSpierbalans en de Spier-heatmap gebruiken dezelfde cijfers. Cardio telt niet mee.</string>
+    <string name="how_this_is_counted">Hoe dit wordt geteld</string>
+    <string name="ready_to_train">Klaar om te trainen</string>
+    <string name="none_ready">Er is nog niets volledig hersteld.</string>
+    <plurals name="muscle_rested_days">
+        <item quantity="one">%1$s · %2$d dag</item>
+        <item quantity="other">%1$s · %2$d dagen</item>
+    </plurals>
+    <string name="recovering_muscles">In herstel</string>
+    <string name="hours_left">%1$du resterend</string>
+    <string name="no_cardio_in_range">Geen cardio in deze periode</string>
+    <string name="total_time">Totale tijd</string>
+    <string name="sessions">Sessies</string>
+    <plurals name="session_count">
+        <item quantity="one">%d sessie</item>
+        <item quantity="other">%d sessies</item>
+    </plurals>
+    <string name="max_level_value">max niveau %1$s</string>
+    <string name="last_done">laatst %1$s</string>
+    <string name="custom_range">Aangepaste periode</string>
+    <string name="custom_range_no_data">Voltooi een workout om een periode uit je gegevens te kiezen.</string>
+    <string name="from">Van</string>
+    <string name="to">Tot</string>
+    <string name="all_workouts_today">Al je workouts zijn van vandaag.</string>
+    <plurals name="day_count">
+        <item quantity="one">%d dag</item>
+        <item quantity="other">%d dagen</item>
+    </plurals>
+    <string name="apply">Toepassen</string>
+    <string name="routine_never_done">Nog niet gedaan</string>
+    <string name="routine_last_done_today">Laatst gedaan vandaag</string>
+    <string name="routine_last_done_yesterday">Laatst gedaan gisteren</string>
+    <plurals name="routine_last_done_days_ago">
+        <item quantity="one">%d dag geleden gedaan</item>
+        <item quantity="other">%d dagen geleden gedaan</item>
+    </plurals>
+    <string name="volume_with_unit">Volume (%1$s)</string>
+    <plurals name="set_count_value">
+        <item quantity="one">%s set</item>
+        <item quantity="other">%s sets</item>
+    </plurals>
+    <plurals name="workout_count_value">
+        <item quantity="one">%s workout</item>
+        <item quantity="other">%s workouts</item>
+    </plurals>
+    <plurals name="pr_count_value">
+        <item quantity="one">%s PR</item>
+        <item quantity="other">%s PR\'s</item>
+    </plurals>
+    <string name="no_data_in_range">Geen gegevens in deze periode</string>
+
+    <!-- Active workout -->
+    <string name="notification_permission_title">Meldingsmachtiging</string>
+    <string name="notification_permission_message">Strongest gebruikt de meldingsbalk om je actieve workoutvoortgang, rusttimer en snelle bediening te tonen. Geef meldingstoestemming om deze updates te zien, zelfs wanneer de app op de achtergrond draait.</string>
+    <string name="allow">Toestaan</string>
+    <string name="not_now">Niet nu</string>
+    <string name="cancel_workout">Workout annuleren</string>
+    <string name="cancel_workout_message">Weet je zeker dat je deze workout wilt annuleren? Alle voortgang gaat verloren.</string>
+    <string name="continue_workout">Doorgaan met workout</string>
+    <string name="finish_workout">Workout voltooien</string>
+    <plurals name="uncompleted_sets_message">
+        <item quantity="one">Je hebt %d onvoltooide set. Wat wil je doen?</item>
+        <item quantity="other">Je hebt %d onvoltooide sets. Wat wil je doen?</item>
+    </plurals>
+    <string name="mark_all_completed">Alles als voltooid markeren</string>
+    <string name="discard_unfinished">Onvoltooide verwerpen</string>
+    <string name="active_workout_found">Actieve workout gevonden</string>
+    <string name="active_workout_found_message">Je hebt al een actieve workout. Wil je deze hervatten of annuleren en een nieuwe starten?</string>
+    <string name="resume">Hervatten</string>
+    <string name="cancel_and_start_new">Annuleren &amp; nieuw starten</string>
+    <string name="save_routine_changes">Schemawijzigingen opslaan?</string>
+    <string name="save_as_routine">Opslaan als schema?</string>
+    <string name="update_sets_only">Alleen sets/herhalingen/gewicht bijwerken</string>
+    <string name="update_full_routine">Volledig schema bijwerken</string>
+    <string name="save_as_new_routine">Opslaan als nieuw schema</string>
+    <string name="just_finish">Alleen voltooien</string>
+    <string name="discard_changes_title">Wijzigingen verwerpen?</string>
+    <string name="discard_changes_message">Je wijzigingen aan deze workout worden niet opgeslagen.</string>
+    <string name="discard">Verwerpen</string>
+    <string name="keep_editing">Verder bewerken</string>
+    <string name="edit_workout">Workout bewerken</string>
+    <string name="workout_details">Workoutdetails</string>
+    <string name="active_workout">Actieve workout</string>
+    <string name="edit">Bewerken</string>
+    <string name="finish">Voltooien</string>
+    <string name="workout_name">Workoutnaam</string>
+    <string name="col_rpe">RPE</string>
+    <string name="rest_countdown">Rust: %1$s</string>
+    <string name="skip">Overslaan</string>
+    <string name="delete_completed_set_title">Voltooide set verwijderen</string>
+    <string name="delete_completed_set_message">Deze set is al voltooid. Weet je zeker dat je deze wilt verwijderen?</string>
+    <string name="completed">Voltooid</string>
+    <string name="log_set">Set loggen</string>
+    <string name="workout_complete">Workout voltooid!</string>
+    <string name="workout_complete_message">Goed gedaan! Ga zo door.</string>
+    <string name="back_to_workouts">Terug naar workouts</string>
+    <string name="pick_start_time">Starttijd kiezen</string>
+    <string name="started_label">Gestart:</string>
+    <plurals name="personal_record_count">
+        <item quantity="one">%d persoonlijk record</item>
+        <item quantity="other">%d persoonlijke records</item>
+    </plurals>
+
+    <!-- Personal record lines. %1$s is the exercise name; weights include their unit. -->
+    <string name="pr_heaviest_set">%1$s — zwaarste set %2$s × %3$d</string>
+    <string name="pr_estimated_1rm">%1$s — geschatte 1RM %2$s</string>
+    <string name="pr_reps_at_weight">%1$s — meeste herhalingen op %2$s: %3$d</string>
+    <string name="pr_max_reps">%1$s — meeste herhalingen: %2$d</string>
+    <string name="pr_set_volume">%1$s — beste set %2$s × %3$d (%4$s)</string>
+    <string name="pr_exercise_volume">%1$s — meeste volume %2$s</string>
+    <string name="pr_longest_session">%1$s — langste sessie %2$s</string>
+    <string name="pr_highest_level">%1$s — hoogste niveau %2$s (%3$s)</string>
+    <string name="pr_workout_volume">Workoutvolume-PR %1$s</string>
+
+    <!-- RPE scale -->
+    <string name="rpe_10">Maximale inspanning — geen herhalingen meer over</string>
+    <string name="rpe_9">Erg zwaar — 1 herhaling over</string>
+    <string name="rpe_8">Zwaar — 2 herhalingen over</string>
+    <string name="rpe_7">Redelijk zwaar — 3 herhalingen over</string>
+    <string name="rpe_6">Gemiddeld — 4 herhalingen over</string>
+    <string name="rpe_5">Vrij licht — 5+ herhalingen over</string>
+    <string name="rpe_4">Lichte inspanning</string>
+    <string name="rpe_3">Licht</string>
+    <string name="rpe_2">Erg licht</string>
+    <string name="rpe_1">Nauwelijks tot geen inspanning</string>
+    <string name="rate_this_set">Beoordeel deze set (RPE)</string>
+    <string name="how_hard_did_it_feel">Hoe zwaar voelde deze set?</string>
+    <string name="clear">Wissen</string>
+
+    <!-- Auto-generated workout names (saved with the workout) -->
+    <string name="workout_default_name">Workout</string>
+    <string name="workout_name_morning">Ochtendworkout</string>
+    <string name="workout_name_afternoon">Middagworkout</string>
+    <string name="workout_name_evening">Avondworkout</string>
+    <string name="routine_workout_name_morning">Ochtend: %1$s</string>
+    <string name="routine_workout_name_afternoon">Middag: %1$s</string>
+    <string name="routine_workout_name_evening">Avond: %1$s</string>
+    <string name="unknown_exercise">Onbekend</string>
+    <string name="share_routine_subject">Strongest-schema: %1$s</string>
+
+    <!-- Workout history spreadsheet export -->
+    <string name="xlsx_date">Datum</string>
+    <string name="xlsx_workout_name">Workoutnaam</string>
+    <string name="xlsx_routine">Schema</string>
+    <string name="xlsx_routine_group">Schemagroep</string>
+    <string name="xlsx_duration_min">Duur (min)</string>
+    <string name="xlsx_exercise">Oefening</string>
+    <string name="xlsx_set_number">Setnr.</string>
+    <string name="xlsx_set_type">Settype</string>
+    <string name="xlsx_completed_at">Voltooid op</string>
+    <string name="xlsx_sheet_name">Workoutgeschiedenis</string>
+    <string name="share_history_subject">Strongest-workoutgeschiedenis</string>
+    <string name="share_history">Workoutgeschiedenis delen</string>
+
+    <!-- Workout notification (weights include their unit) -->
+    <string name="notification_channel_desc">Blijvende melding tijdens een actieve workout</string>
+    <string name="notification_starting">Starten…</string>
+    <string name="notification_tap_to_add">Tik om oefeningen toe te voegen</string>
+    <string name="notification_set_ready">%1$s • Set %2$d/%3$d • %4$s × %5$d</string>
+    <plurals name="notification_set_ready_long">
+        <item quantity="one">%1$s\nSet %2$d van %3$d • %4$s × %5$d herhaling</item>
+        <item quantity="other">%1$s\nSet %2$d van %3$d • %4$s × %5$d herhalingen</item>
+    </plurals>
+    <string name="notification_complete_set">Set voltooien</string>
+    <string name="notification_rest">Rust • %1$s</string>
+    <string name="notification_next">Volgende: %1$s • Set %2$d • %3$s × %4$d</string>
+    <string name="notification_all_done">Alle sets voltooid — tik op voltooien om op te slaan</string>
+    <string name="notification_complete_workout">Workout voltooien</string>
+    <string name="notification_rate_set">Beoordeel set %1$d (RPE)</string>
+    <plurals name="notification_rate_set_detail">
+        <item quantity="one">%1$s • %2$s × %3$d herhaling</item>
+        <item quantity="other">%1$s • %2$s × %3$d herhalingen</item>
+    </plurals>
+
+    <!-- Progression suggestions -->
+    <string name="progression_load">%1$s × %2$d</string>
+    <plurals name="progression_reps_only">
+        <item quantity="one">%d herhaling</item>
+        <item quantity="other">%d herhalingen</item>
+    </plurals>
+    <string name="progression_increase">Gewicht verhogen · %1$s</string>
+    <string name="progression_add_reps">Meer herhalingen · %1$s</string>
+    <string name="progression_repeat">Herhalen · %1$s</string>
+    <string name="progression_decrease">Lichter · %1$s</string>
+    <string name="progression_deload">Deload · %1$s</string>
+    <string name="progression_long_break">Rustig inkomen · %1$s</string>
+    <plurals name="progression_basis">
+        <item quantity="one">Vorige: %1$s, %2$d set</item>
+        <item quantity="other">Vorige: %1$s, %2$d sets</item>
+    </plurals>
+    <plurals name="progression_basis_rpe">
+        <item quantity="one">Vorige: %1$s, %2$d set @ RPE %3$s</item>
+        <item quantity="other">Vorige: %1$s, %2$d sets @ RPE %3$s</item>
+    </plurals>
+    <plurals name="progression_basis_stalled">
+        <item quantity="one">Zelfde gewicht %d sessie op rij zonder vooruitgang</item>
+        <item quantity="other">Zelfde gewicht %d sessies op rij zonder vooruitgang</item>
+    </plurals>
+    <plurals name="progression_basis_break">
+        <item quantity="one">%d dag sinds je dit voor het laatst deed</item>
+        <item quantity="other">%d dagen sinds je dit voor het laatst deed</item>
+    </plurals>
+    <string name="progression_tap_to_apply">Tik om in te vullen · houd ingedrukt voor opties</string>
+    <string name="progression_apply">Suggestie invullen</string>
+    <string name="progression_feedback_wrong">Klopt de suggestie niet? Laat het weten</string>
+    <string name="progression_menu">Progressie</string>
+    <string name="progression_dialog_title">Progressie · %1$s</string>
+    <string name="progression_this_routine">In dit schema</string>
+    <string name="progression_rep_range">Herhalingsbereik</string>
+    <string name="progression_rep_min">Van</string>
+    <string name="progression_rep_max">Tot</string>
+    <string name="progression_target_rpe">Doel-RPE</string>
+    <string name="progression_use_defaults">Standaardwaarden gebruiken (%1$s)</string>
+    <string name="progression_this_exercise">Deze oefening (alle schema\'s)</string>
+    <string name="progression_method">Methode</string>
+    <string name="progression_method_double">Dubbele progressie</string>
+    <string name="progression_method_double_desc">Werk omhoog door het herhalingsbereik en verhoog daarna het gewicht</string>
+    <string name="progression_method_linear">Lineair</string>
+    <string name="progression_method_linear_desc">Elke keer evenveel herhalingen; verhoog het gewicht als je ze allemaal haalt</string>
+    <string name="progression_method_off">Uit</string>
+    <string name="progression_method_off_desc">Geen suggesties voor deze oefening</string>
+    <string name="progression_weight_step">Gewichtsstap (%1$s)</string>
+    <string name="progression_weight_step_auto">Laat leeg voor %1$s (op basis van materiaal)</string>
+    <string name="progression_weight_step_reps_only">Laat leeg om alleen op herhalingen vooruit te gaan</string>
+    <string name="progression_range_summary">%1$d–%2$d herh. · RPE %3$d</string>
+    <string name="progression_range_invalid">"Van" moet tussen 1 en 50 liggen en niet hoger zijn dan "Tot"</string>
+
+    <!-- Settings → Progression -->
+    <string name="settings_progression">Progressie</string>
+    <string name="settings_beta_badge">Bèta</string>
+    <string name="settings_progression_enabled">Progressiesuggesties</string>
+    <string name="settings_progression_enabled_desc">Stelt je volgende gewicht en herhalingen voor op basis van je laatste sessie</string>
+    <string name="settings_progression_use_rpe">RPE gebruiken in suggesties</string>
+    <string name="settings_progression_use_rpe_desc">Lichte sets voegen sneller herhalingen toe; sets op maximale inspanning worden herhaald voor het gewicht stijgt</string>
+    <string name="settings_progression_rep_range">Standaard herhalingsbereik</string>
+    <string name="settings_progression_rep_range_desc">Voor oefeningen waarvoor het schema er geen heeft ingesteld</string>
+    <string name="settings_progression_target_rpe">Standaard doel-RPE</string>
+    <string name="settings_progression_long_break">Lange pauze na</string>
+    <string name="settings_progression_long_break_desc">Geen verhoging na zo lang niet trainen van een oefening; ga in plaats daarvan iets lichter</string>
+    <string name="settings_progression_fail_drop">Terugval na mislukte sessie</string>
+    <string name="settings_progression_fail_drop_desc">Onder het herhalingsbereik bij maximale inspanning</string>
+    <string name="settings_progression_plateau">Plateaudetectie na</string>
+    <string name="settings_progression_plateau_desc">Zelfde gewicht dit aantal sessies zonder vooruitgang → stel een deload voor</string>
+    <string name="settings_progression_deload">Deloadhoeveelheid</string>
+    <string name="settings_progression_auto_fill">Suggesties automatisch invullen</string>
+    <string name="settings_progression_auto_fill_desc">Uit: toon alleen de suggestie en behoud de cijfers van de vorige sessie</string>
+    <string name="settings_progression_reset">Standaardwaarden herstellen</string>
+    <string name="settings_progression_feedback">Feedback sturen over suggesties</string>
+    <string name="settings_progression_feedback_desc">Opent een feedbackformulier op GitHub</string>
+    <plurals name="days_count">
+        <item quantity="one">%d dag</item>
+        <item quantity="other">%d dagen</item>
+    </plurals>
+    <plurals name="sessions_count">
+        <item quantity="one">%d sessie</item>
+        <item quantity="other">%d sessies</item>
+    </plurals>
+    <string name="percent_value">%1$d%%</string>
+    <string name="off">Uit</string>
+    <string name="rep_range_value">%1$d–%2$d</string>
+
+    <!-- What's new -->
+    <string name="whats_new_progression_title">Nieuw: progressiesuggesties</string>
+    <string name="whats_new_progression_body">Strongest stelt nu je volgende gewicht en herhalingen voor op basis van je laatste sessie en RPE. Het volgt elke oefening apart en elk schema behoudt zijn eigen spoor.\n\nJe kunt de regels aanpassen via Instellingen → Progressie.</string>
+    <string name="whats_new_turn_on">Inschakelen</string>
+    <string name="whats_new_support_title">Tevreden over Strongest?</string>
+    <string name="whats_new_support_body">De app is gratis en zonder advertenties. Een beoordeling helpt andere sporters hem te vinden.</string>
+    <string name="whats_new_rate">Beoordelen in de Play Store</string>
+    <string name="whats_new_feedback_body">Een bug gevonden of een idee?</string>
+    <string name="whats_new_feedback">Feedback geven op GitHub</string>
+    <string name="done">Gereed</string>
+    <string name="whats_new_dont_show_again">Niet meer tonen</string>
+    <string name="whats_new_page">Pagina %1$d van %2$d</string>
+</resources>

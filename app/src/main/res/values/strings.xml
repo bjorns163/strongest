@@ -335,6 +335,10 @@
     <string name="theme_light">Light</string>
     <string name="theme_dark">Dark</string>
     <string name="theme_system">System</string>
+    <string name="settings_language">Language</string>
+    <string name="language_system">System default</string>
+    <string name="language_english" translatable="false">English</string>
+    <string name="language_dutch" translatable="false">Nederlands</string>
     <string name="settings_weight_unit">Weight unit</string>
     <string name="settings_weight_unit_desc">Used for every weight you enter and see.</string>
     <string name="kilograms">Kilograms (kg)</string>

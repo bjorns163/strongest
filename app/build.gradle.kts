@@ -18,6 +18,10 @@ android {
         versionCode = 11
         versionName = "1.0.11"
 
+        // The languages the app is translated into; keeps library strings (e.g. Material's) from
+        // showing in a language the rest of the app isn't in. Add a code here with each new values-xx.
+        androidResources.localeFilters += listOf("en", "nl")
+
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
             useSupportLibrary = true
@@ -65,6 +69,11 @@ android {
     buildFeatures {
         compose = true
         buildConfig = true
+    }
+
+    androidResources {
+        // Lists the app's languages for Android 13+'s per-app language setting.
+        generateLocaleConfig = true
     }
 
     packaging {

@@ -12,7 +12,7 @@ import com.strongest.app.data.model.MuscleGroup
  * On the next launch, non-custom exercises are re-synced from the seed data without touching the
  * user's workout history, notes, routines, or any exercises they created themselves.
  */
-const val EXERCISE_SEED_VERSION = 4
+const val EXERCISE_SEED_VERSION = 5
 
 @Suppress("MagicNumber", "MaxLineLength")
 val exerciseSeedData: List<Exercise> = listOf(
@@ -4984,5 +4984,15 @@ val exerciseSeedData: List<Exercise> = listOf(
         "Sit on the machine with the padded belt or lever resting across your hips and feet flat on the footplate, shoulder-width apart. Drive through your heels to extend your hips fully toward the ceiling, squeezing your glutes hard at the top. Lower the weight under control until your hips return to the starting position.",
         secondaryMuscles = listOf(MuscleGroup.HAMSTRINGS),
         type = ExerciseType.ISOLATION
+    ),
+    Exercise(
+        522,
+        "Romanian Deadlift (Kettlebell)",
+        MuscleGroup.HAMSTRINGS,
+        Equipment.KETTLEBELL,
+        "Kettlebell hip-hinge variation for the hamstrings.",
+        "Hold a Kettlebell in one hand in front of your thighs. Keep a slight bend in your knees and your back flat. Hinge at the hips lowering the weights close to your legs. Drive your hips forward to stand back up.",
+        secondaryMuscles = listOf(MuscleGroup.GLUTES, MuscleGroup.LOWER_BACK),
+        type = ExerciseType.COMPOUND
     )
 )

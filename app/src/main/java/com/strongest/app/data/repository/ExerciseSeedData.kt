@@ -4991,7 +4991,7 @@ val exerciseSeedData: List<Exercise> = listOf(
         MuscleGroup.HAMSTRINGS,
         Equipment.KETTLEBELL,
         "Kettlebell hip-hinge variation for the hamstrings.",
-        "Hold a Kettlebell in one hand in front of your thighs. Keep a slight bend in your knees and your back flat. Hinge at the hips lowering the weights close to your legs. Drive your hips forward to stand back up.",
+        "Hold a Kettlebell in one hand in front of your thighs. Keep a slight bend in your knees and your back flat. Hinge at the hips lowering the kettlebell close to your legs. Drive your hips forward to stand back up.",
         secondaryMuscles = listOf(MuscleGroup.GLUTES, MuscleGroup.LOWER_BACK),
         type = ExerciseType.COMPOUND
     )

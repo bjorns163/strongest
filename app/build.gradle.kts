@@ -15,12 +15,25 @@ android {
         applicationId = "com.strongest.app"
         minSdk = 26
         targetSdk = 37
-        versionCode = 10
-        versionName = "1.0.10"
+        versionCode = 11
+        versionName = "1.0.11"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
             useSupportLibrary = true
+        }
+    }
+
+    signingConfigs {
+        // The release workflow passes the upload key through the environment. Local builds
+        // without it keep signing release with the debug key.
+        System.getenv("STRONGEST_KEYSTORE_PATH")?.let { path ->
+            create("release") {
+                storeFile = file(path)
+                storePassword = System.getenv("STRONGEST_KEYSTORE_PASSWORD")
+                keyAlias = System.getenv("STRONGEST_KEY_ALIAS")
+                keyPassword = System.getenv("STRONGEST_KEY_PASSWORD")
+            }
         }
     }
 
@@ -35,7 +48,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.findByName("release") ?: signingConfigs.getByName("debug")
         }
         debug {
             isMinifyEnabled = false

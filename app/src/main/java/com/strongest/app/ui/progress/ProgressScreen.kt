@@ -6,6 +6,7 @@ import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
@@ -202,6 +203,7 @@ fun ProgressScreen(
             item { SectionHeader(stringResource(R.string.settings_recovery)) }
             item {
                 RecoveryCard(
+                    ready = state.readyMuscles,
                     recovering = state.recoveringMuscles,
                     selected = state.selectedMuscle,
                     onSelect = { viewModel.selectMuscle(it) },
@@ -412,6 +414,7 @@ private fun SectionHeader(text: String, infoTitle: String? = null, infoText: Str
 
 @Composable
 private fun RecoveryCard(
+    ready: List<MuscleReady>,
     recovering: List<MuscleRecovery>,
     selected: MuscleGroup?,
     onSelect: (MuscleGroup) -> Unit,
@@ -425,17 +428,44 @@ private fun RecoveryCard(
     ) {
         Column(modifier = Modifier.padding(16.dp)) {
             Text(
-                text = stringResource(R.string.recovering_muscles),
+                text = stringResource(R.string.ready_to_train),
                 style = MaterialTheme.typography.labelMedium,
                 color = MaterialTheme.colorScheme.onSurfaceVariant
             )
-            Spacer(modifier = Modifier.height(8.dp))
-            if (recovering.isEmpty()) {
+            Spacer(modifier = Modifier.height(4.dp))
+            if (ready.isEmpty()) {
                 Text(
-                    text = stringResource(R.string.all_recovered),
+                    text = stringResource(R.string.none_ready),
                     style = MaterialTheme.typography.bodyMedium
                 )
             } else {
+                val now = System.currentTimeMillis()
+                FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    ready.forEach { item ->
+                        val name = item.muscleGroup.label()
+                        FilterChip(
+                            selected = selected == item.muscleGroup,
+                            onClick = { onSelect(item.muscleGroup) },
+                            label = {
+                                Text(
+                                    item.lastTrained?.let {
+                                        val days = ((now - it) / 86_400_000L).toInt()
+                                        pluralStringResource(R.plurals.muscle_rested_days, days, name, days)
+                                    } ?: name
+                                )
+                            }
+                        )
+                    }
+                }
+            }
+            if (recovering.isNotEmpty()) {
+                Spacer(modifier = Modifier.height(12.dp))
+                Text(
+                    text = stringResource(R.string.recovering_muscles),
+                    style = MaterialTheme.typography.labelMedium,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant
+                )
+                Spacer(modifier = Modifier.height(8.dp))
                 recovering.forEach { item ->
                     val name = item.muscleGroup.label()
                     val isFocused = selected == item.muscleGroup

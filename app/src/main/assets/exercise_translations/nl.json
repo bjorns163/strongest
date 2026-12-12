@@ -1,0 +1,2090 @@
+{
+  "1": {
+    "description": "Klassiek bankdrukken voor de algehele ontwikkeling van de borst.",
+    "instructions": "Ga plat op de bank liggen met je voeten stevig op de grond. Pak de halterstang iets breder dan schouderbreedte vast. Laat de stang gecontroleerd zakken naar het midden van je borst. Duw hem weer omhoog tot volledige strekking."
+  },
+  "2": {
+    "description": "Bankdrukken op een hellende bank gericht op de bovenste borstvezels.",
+    "instructions": "Zet de bank op een helling van 30 tot 45 graden. Pak de stang iets breder dan schouderbreedte vast. Laat hem gecontroleerd zakken naar je bovenborst. Duw de stang weer omhoog tot je armen volledig gestrekt zijn."
+  },
+  "3": {
+    "description": "Bankdrukken op een dalende bank met nadruk op de onderborst.",
+    "instructions": "Zet je voeten vast aan de bovenkant van de dalende bank. Haal de stang uit het rek en houd hem boven je borst. Laat hem gecontroleerd zakken naar je onderborst. Duw de stang weer omhoog tot volledige strekking."
+  },
+  "4": {
+    "description": "Bankdrukken met smalle greep gericht op de binnenkant van de borst en de triceps.",
+    "instructions": "Ga plat liggen en pak de stang ongeveer op schouderbreedte vast. Laat de stang zakken naar je onderborst terwijl je je ellebogen dicht bij je lichaam houdt. Duw de stang weer omhoog door je armen te strekken. Houd het tempo de hele beweging gecontroleerd."
+  },
+  "5": {
+    "description": "Dumbbell bankdrukken op een vlakke bank voor een grotere bewegingsuitslag.",
+    "instructions": "Ga plat op de bank liggen met in elke hand een dumbbell op borsthoogte. Zet je voeten stevig neer en span je core aan. Duw de dumbbells omhoog tot je armen gestrekt zijn. Laat ze gecontroleerd weer zakken tot borsthoogte."
+  },
+  "6": {
+    "description": "Dumbbell bankdrukken op een hellende bank voor de ontwikkeling van de bovenborst.",
+    "instructions": "Zet de bank op een helling van 30 tot 45 graden. Houd in elke hand een dumbbell op hoogte van je bovenborst. Duw de dumbbells omhoog tot je armen gestrekt zijn. Laat ze gecontroleerd weer zakken."
+  },
+  "7": {
+    "description": "Dumbbell bankdrukken op een dalende bank gericht op de onderborst.",
+    "instructions": "Zet jezelf stevig neer op de dalende bank met in elke hand een dumbbell. Houd de dumbbells boven je onderborst. Duw ze omhoog tot je armen gestrekt zijn. Laat ze gecontroleerd weer zakken."
+  },
+  "8": {
+    "description": "Fly op een vlakke bank voor isolatie en rek van de borst.",
+    "instructions": "Ga plat op de bank liggen met in elke hand een dumbbell boven je borst. Houd een lichte buiging in je ellebogen. Open je armen wijd tot je een rek voelt over je borst. Breng de dumbbells weer samen boven je borst."
+  },
+  "9": {
+    "description": "Fly op een hellende bank gericht op de bovenste borstvezels.",
+    "instructions": "Zet de bank in een helling en houd in elke hand een dumbbell boven je borst. Houd een lichte buiging in je ellebogen. Laat je armen wijd naar buiten zakken tot je een rek voelt. Knijp de dumbbells weer samen boven je borst."
+  },
+  "10": {
+    "description": "Fly op een dalende bank met nadruk op de onderborst.",
+    "instructions": "Zet jezelf stevig neer op de dalende bank met in elke hand een dumbbell. Houd een lichte buiging in je ellebogen. Open je armen wijd om de onderborst te rekken. Breng de dumbbells weer samen boven je borst."
+  },
+  "11": {
+    "description": "Dumbbell pullover voor borstexpansie en activering van de serratus.",
+    "instructions": "Ga dwars over de bank liggen met alleen je bovenrug ondersteund. Houd één dumbbell met beide handen boven je borst. Laat hem achter je hoofd zakken met een lichte buiging in je ellebogen. Trek hem gecontroleerd weer terug boven je borst."
+  },
+  "12": {
+    "description": "Kabel-crossover van hoog naar laag gericht op de onderborst.",
+    "instructions": "Zet beide katrollen hoog en pak in elke hand een handvat. Stap naar voren met een lichte vooroverhelling. Trek de handvatten omlaag en naar elkaar toe in een boog. Span je borst onderin aan en keer langzaam terug."
+  },
+  "13": {
+    "description": "Kabel-crossover van laag naar hoog voor de bovenborst.",
+    "instructions": "Zet beide katrollen laag en pak in elke hand een handvat. Stap naar voren om spanning op te bouwen. Trek de handvatten omhoog en naar elkaar toe in een boog. Span je bovenborst bovenin aan en keer langzaam terug."
+  },
+  "14": {
+    "description": "Kabel-crossover op middelhoogte voor de algehele borstontwikkeling.",
+    "instructions": "Zet beide katrollen op borsthoogte en pak in elke hand een handvat. Stap naar voren met je armen wijd. Trek de handvatten in een boog voor je borst naar elkaar toe. Span je borst aan en keer langzaam en gecontroleerd terug."
+  },
+  "15": {
+    "description": "Pec deck voor een geïsoleerde fly-beweging van de borst.",
+    "instructions": "Ga zitten met je rug plat tegen het kussen. Plaats je onderarmen tegen de kussens of pak de handvatten vast. Breng je armen voor je borst naar elkaar toe. Span je borst aan en keer langzaam terug naar het begin."
+  },
+  "16": {
+    "description": "Zittende chest press-machine voor een geleide duwbeweging.",
+    "instructions": "Ga zitten met je rug plat tegen het kussen en pak de handvatten vast. Zet je voeten stevig op de vloer. Duw de handvatten naar voren tot je armen gestrekt zijn. Breng ze gecontroleerd terug naar de beginpositie."
+  },
+  "17": {
+    "description": "Hellende chest press-machine met focus op de bovenborst.",
+    "instructions": "Stel de zitting zo af dat de handvatten op hoogte van je bovenborst zitten. Pak de handvatten vast en houd je rug stevig tegen het kussen. Duw de handvatten omhoog en naar voren tot je armen gestrekt zijn. Keer langzaam terug naar het begin."
+  },
+  "18": {
+    "description": "Dalende chest press-machine met nadruk op de onderborst.",
+    "instructions": "Stel de zitting zo af dat de handvatten op hoogte van je onderborst zitten. Pak de handvatten vast en houd je rug tegen het kussen. Duw de handvatten omlaag en naar voren tot je armen gestrekt zijn. Keer langzaam en gecontroleerd terug."
+  },
+  "19": {
+    "description": "Met losse schijven geladen hellende chest press gericht op de bovenste borstspieren.",
+    "instructions": "Ga zitten met ondersteuning voor je rug en pak de handvatten vast. Stel de zitting zo af dat de handvatten op hoogte van je bovenborst zitten. Duw de handvatten langs de geleide baan omhoog en naar voren. Breng ze gecontroleerd terug naar het begin."
+  },
+  "20": {
+    "description": "Hefboomgestuurde hellende chest press-machine gericht op de bovenborst.",
+    "instructions": "Stel de zitting af en ga zitten met je borst ondersteund. Pak de handvatten stevig vast. Duw de stang langs de geleide baan omhoog en naar voren. Keer langzaam terug naar de beginpositie."
+  },
+  "21": {
+    "description": "Klassieke push-up voor de borst, schouders en triceps.",
+    "instructions": "Begin in een plankpositie met je handen onder je schouders. Houd je lichaam in een rechte lijn. Laat je borst naar de grond zakken door je ellebogen te buigen. Duw jezelf weer omhoog tot volledige armstrekking."
+  },
+  "22": {
+    "description": "Push-up met brede handplaatsing voor nadruk op de borst.",
+    "instructions": "Begin in een plank met je handen breder dan schouderbreedte geplaatst. Houd je lichaam in een rechte lijn. Laat je borst naar de grond zakken. Duw jezelf weer omhoog tot volledige armstrekking."
+  },
+  "23": {
+    "description": "Push-up met smalle handplaatsing gericht op de binnenkant van de borst en de triceps.",
+    "instructions": "Begin in een plank en zet je handen zo tegen elkaar dat ze een diamantvorm vormen. Houd je lichaam recht en je core aangespannen. Laat je borst naar je handen zakken. Duw jezelf weer omhoog tot volledige armstrekking."
+  },
+  "24": {
+    "description": "Push-up met verhoogde voeten voor focus op de bovenborst.",
+    "instructions": "Plaats je voeten op een verhoogd oppervlak zoals een bank. Zet je handen op de vloer onder je schouders. Laat je borst naar de grond zakken terwijl je lichaam omlaag helt. Duw jezelf weer omhoog tot volledige armstrekking."
+  },
+  "25": {
+    "description": "Push-up met verhoogde handen voor beginners of de onderborst.",
+    "instructions": "Plaats je handen op een verhoogd oppervlak zoals een bank. Houd je lichaam in een rechte lijn. Laat je borst naar de rand van het oppervlak zakken. Duw jezelf weer omhoog tot volledige armstrekking."
+  },
+  "26": {
+    "description": "Explosieve push-up met een klap bovenin voor kracht.",
+    "instructions": "Begin in een plankpositie met je lichaam recht. Laat je borst gecontroleerd naar de grond zakken. Zet explosief af en klap in je handen. Land zacht en vang de impact op in de volgende herhaling."
+  },
+  "27": {
+    "description": "Vooroverleunende dip met nadruk op de borstspieren.",
+    "instructions": "Pak de parallelle stangen vast en ondersteun jezelf met gestrekte armen. Leun met je romp naar voren. Laat je lichaam zakken door je ellebogen te buigen tot je een rek op je borst voelt. Duw jezelf weer omhoog naar de beginpositie."
+  },
+  "28": {
+    "description": "Dip aan turnringen als uitdaging voor de stabiliteit.",
+    "instructions": "Pak de ringen vast en ondersteun jezelf met gestrekte armen. Houd de ringen stabiel en dicht bij je lichaam. Laat jezelf gecontroleerd zakken door je ellebogen te buigen. Duw jezelf weer omhoog terwijl je de ringen stabiliseert."
+  },
+  "29": {
+    "description": "Dip met een bank als ondersteuning, een variant voor borst en triceps.",
+    "instructions": "Plaats je handen achter je op de rand van een bank. Strek je benen voor je uit. Laat je lichaam zakken door je ellebogen te buigen. Duw jezelf weer omhoog tot volledige armstrekking."
+  },
+  "30": {
+    "description": "Geleid bankdrukken met halterstang op het Smith-rek.",
+    "instructions": "Zet de stang op borsthoogte en ga plat op de bank liggen. Haal de stang van de haken door je polsen te draaien. Laat hem gecontroleerd zakken naar het midden van je borst. Duw hem langs de geleide baan weer omhoog."
+  },
+  "31": {
+    "description": "Hellend bankdrukken op het Smith-rek.",
+    "instructions": "Zet een hellende bank onder de stang van het Smith-rek. Haal de stang van de haken en houd hem boven je bovenborst. Laat hem gecontroleerd zakken naar je bovenborst. Duw hem langs de geleide baan weer omhoog."
+  },
+  "32": {
+    "description": "Dalend bankdrukken op het Smith-rek.",
+    "instructions": "Zet een dalende bank onder de stang van het Smith-rek. Haal de stang van de haken en houd hem boven je onderborst. Laat hem gecontroleerd zakken naar je onderborst. Duw hem langs de geleide baan weer omhoog."
+  },
+  "33": {
+    "description": "Landmine press met één arm voor unilaterale borsttraining.",
+    "instructions": "Plaats het ene uiteinde van de halterstang in een landmine-bevestiging. Houd het vrije uiteinde met één hand op schouderhoogte. Duw de stang omhoog en naar voren tot je arm gestrekt is. Laat hem gecontroleerd terugzakken naar je schouder."
+  },
+  "34": {
+    "description": "Landmine press met twee armen voor borstontwikkeling.",
+    "instructions": "Plaats het ene uiteinde van de halterstang in een landmine-bevestiging. Houd het vrije uiteinde met beide handen op borsthoogte. Duw de stang omhoog en naar voren tot je armen gestrekt zijn. Laat hem gecontroleerd terugzakken naar je borst."
+  },
+  "35": {
+    "description": "Bankdrukken vanaf de vloer om de bewegingsuitslag te beperken.",
+    "instructions": "Ga op de vloer liggen met de halterstang boven je borst. Buig je knieën voor stabiliteit. Laat de stang zakken tot je triceps de vloer raken. Duw hem weer omhoog tot volledige armstrekking."
+  },
+  "36": {
+    "description": "Staande kabel chest press voor functionele borstkracht.",
+    "instructions": "Zet beide katrollen op borsthoogte en pak in elke hand een handvat. Ga tussen de kabels staan met één voet naar voren. Duw de handvatten naar voren tot je armen gestrekt zijn. Breng ze gecontroleerd terug naar het begin."
+  },
+  "37": {
+    "description": "Staande kabel fly voor isolatie van de borst.",
+    "instructions": "Zet beide katrollen op borsthoogte en pak in elke hand een handvat. Ga tussen de kabels staan met je armen wijd. Breng de handvatten in een boog voor je borst naar elkaar toe. Span je borst aan en keer langzaam terug."
+  },
+  "38": {
+    "description": "Gevorderde unilaterale push-up voor maximale borstactivatie.",
+    "instructions": "Zet één hand op de vloer en houd de andere achter je rug. Zet je voeten breed uit elkaar voor balans. Laat je borst richting de vloer zakken op de werkende arm. Duw jezelf weer omhoog tot volledige armstrekking."
+  },
+  "39": {
+    "description": "Klassieke optrekbeweging met bovenhandse greep voor de ontwikkeling van de lats.",
+    "instructions": "Hang aan de stang met een bovenhandse greep iets breder dan schouderbreedte. Span je rug aan en trek je kin over de stang. Knijp bovenin je schouderbladen samen. Laat jezelf gecontroleerd zakken tot volledig uithangen."
+  },
+  "40": {
+    "description": "Optrekbeweging met onderhandse greep gericht op de lats en biceps.",
+    "instructions": "Hang aan de stang met een onderhandse greep ongeveer op schouderbreedte. Trek je kin over de stang door je ellebogen omlaag te sturen. Span bovenin de beweging aan. Laat jezelf gecontroleerd zakken tot volledig uithangen."
+  },
+  "41": {
+    "description": "Optrekbeweging met neutrale greep aan parallelle handvatten.",
+    "instructions": "Pak de parallelle handvatten vast met je handpalmen naar elkaar gericht. Hang met volledig gestrekte armen. Trek je kin boven de handvatten door je ellebogen omlaag te sturen. Laat jezelf gecontroleerd zakken tot volledig uithangen."
+  },
+  "42": {
+    "description": "Explosieve optrekbeweging die overgaat in een dip boven de stang.",
+    "instructions": "Hang aan de stang met een stevige bovenhandse greep. Trek explosief omhoog terwijl je naar de stang toe leunt. Draai je polsen over de stang terwijl je omhoogkomt. Duw jezelf omhoog tot je armen recht zijn boven de stang."
+  },
+  "43": {
+    "description": "Optrekbeweging met extra gewicht voor krachtopbouw.",
+    "instructions": "Bevestig een gewichtsriem of klem een dumbbell tussen je voeten. Hang aan de stang met een bovenhandse greep. Trek je kin gecontroleerd over de stang. Laat jezelf langzaam zakken tot volledig uithangen."
+  },
+  "44": {
+    "description": "Ondersteunde optrekbeweging op een machine om beginners trekkracht te laten opbouwen.",
+    "instructions": "Stel het tegengewicht in naar jouw behoefte. Plaats je knieën of voeten op het steunkussen. Pak de handvatten vast met een bovenhandse greep. Trek je kin over de stang terwijl je je lats aanspant. Laat jezelf gecontroleerd zakken tot volledig uithangen."
+  },
+  "45": {
+    "description": "Optrekbeweging met weerstandsband voor progressieve lichaamsgewichttraining.",
+    "instructions": "Lus een weerstandsband om de stang en trek hem door zichzelf heen. Plaats één voet of knie in de onderkant van de band. Pak de stang vast met een bovenhandse greep. Trek je kin over de stang met hulp van de band. Laat jezelf gecontroleerd zakken tot volledig uithangen."
+  },
+  "46": {
+    "description": "Klassieke deadlift voor de algehele ontwikkeling van de achterste keten.",
+    "instructions": "Ga staan met je voeten op heupbreedte en de stang boven je middenvoet. Scharnier in je heupen en pak de stang net buiten je knieën vast. Span je core aan en houd je rug recht. Duw via je hielen omhoog en kom rechtop staan met de heupen op slot. Laat de stang gecontroleerd zakken naar de vloer."
+  },
+  "47": {
+    "description": "Roemeense deadlift gericht op de hamstrings en onderrug.",
+    "instructions": "Houd de halterstang bij je heupen vast met een bovenhandse greep. Houd de hele beweging een lichte buiging in je knieën. Scharnier in je heupen en duw ze naar achteren terwijl de stang langs je benen zakt. Laat zakken tot je een rek in je hamstrings voelt. Duw je heupen naar voren om weer rechtop te staan."
+  },
+  "48": {
+    "description": "Deadlift met brede stand die de belasting op de onderrug vermindert.",
+    "instructions": "Ga breed staan met je tenen naar buiten gericht. Pak de stang vast met je handen binnen je knieën. Span je core aan en houd je borst omhoog. Duw via je hielen omhoog en duw je knieën naar buiten tijdens het opstaan. Zet bovenin je heupen op slot en laat gecontroleerd zakken."
+  },
+  "49": {
+    "description": "Deadlift met een trap bar voor een rechtere romphouding.",
+    "instructions": "Stap in het midden van de trap bar met je voeten op heupbreedte. Scharnier omlaag en pak de handvatten naast je heupen vast. Span je core aan en houd je borst omhoog. Duw via je hielen omhoog om rechtop te staan. Laat de stang gecontroleerd zakken naar de vloer."
+  },
+  "50": {
+    "description": "Roemeense deadlift met dumbbells voor de hamstrings en rug.",
+    "instructions": "Houd in elke hand een dumbbell vast voor je bovenbenen. Houd een lichte buiging in je knieën. Scharnier in je heupen en laat de gewichten dicht langs je benen zakken. Stop zodra je een rek in je hamstrings voelt. Duw je heupen naar voren om weer rechtop te staan."
+  },
+  "51": {
+    "description": "Deadlift met een kettlebell om het heupscharnier te oefenen.",
+    "instructions": "Ga boven de kettlebell staan met je voeten op heupbreedte. Scharnier in je heupen en pak het handvat met beide handen vast. Span je core aan en houd je rug recht. Duw via je hielen omhoog en kom rechtop staan. Laat de kettlebell gecontroleerd zakken naar de vloer."
+  },
+  "52": {
+    "description": "Voorovergebogen barbell row voor het opbouwen van dikte in de bovenrug.",
+    "instructions": "Scharnier in je heupen tot je romp bijna parallel is aan de vloer. Laat de stang hangen met een bovenhandse greep. Trek de halterstang richting je onderborst. Knijp bovenin je schouderbladen samen. Laat de stang gecontroleerd zakken tot volledige strekking."
+  },
+  "53": {
+    "description": "Explosieve row vanuit stilstand op de vloer bij elke herhaling.",
+    "instructions": "Scharnier tot je romp parallel is aan de vloer. Pak de stang met een bovenhandse greep net buiten je knieën vast. Trek de stang explosief naar je onderborst. Laat de stang tussen elke herhaling terugzakken naar de vloer. Reset je houding vóór de volgende trekbeweging."
+  },
+  "54": {
+    "description": "Borstondersteunde barbell row die betrokkenheid van de onderrug uitschakelt.",
+    "instructions": "Ga op je buik liggen op een verhoogde bank met de halterstang onder je. Reik omlaag en pak de stang met een bovenhandse greep vast. Trek de stang omhoog richting de bank. Knijp bovenin je schouderbladen samen. Laat de stang gecontroleerd zakken tot volledige rek."
+  },
+  "55": {
+    "description": "Borstondersteunde dumbbell row die betrokkenheid van de onderrug uitschakelt.",
+    "instructions": "Ga op je buik liggen op een verhoogde bank met dumbbells onder je. Pak in elke hand een dumbbell vast met een neutrale greep. Trek de dumbbells omhoog richting de bank. Knijp bovenin je schouderbladen samen. Laat de gewichten gecontroleerd zakken tot volledige rek."
+  },
+  "56": {
+    "description": "Dumbbell row met één arm voor unilaterale ontwikkeling van de lats.",
+    "instructions": "Plaats één knie en hand op een bank ter ondersteuning. Houd in de andere hand een dumbbell vast met een neutrale greep. Trek de dumbbell richting je heup en houd je elleboog dicht bij je lichaam. Span bovenin je lat aan. Laat het gewicht gecontroleerd zakken tot volledige rek."
+  },
+  "57": {
+    "description": "Hellende borstondersteunde row die momentum en smokkelen elimineert.",
+    "instructions": "Ga op je buik liggen op een hellende bank in een gematigde hoek. Houd in elke hand een dumbbell omlaag hangend vast. Trek de dumbbells omhoog richting je heupen. Knijp bovenin je schouderbladen samen. Laat de gewichten gecontroleerd zakken tot volledige rek."
+  },
+  "58": {
+    "description": "Row vanuit een push-uppositie voor core- en rugstabiliteit.",
+    "instructions": "Begin in een push-uppositie met in elke hand een dumbbell vast. Houd je heupen waterpas en je core aangespannen. Trek één dumbbell omhoog richting je heup. Laat hem gecontroleerd zakken en herhaal aan de andere kant. Voorkom dat je romp draait tijdens de beweging."
+  },
+  "59": {
+    "description": "Zittende kabel row voor de ontwikkeling van de middenrug.",
+    "instructions": "Ga zitten met je voeten stevig op de voetsteun. Pak het handvat vast met een lichte buiging in je knieën. Trek het handvat richting je buik. Knijp bovenin je schouderbladen samen. Strek je armen gecontroleerd uit tot volledige rek."
+  },
+  "60": {
+    "description": "Zittende kabel row met brede greep met nadruk op de bovenrug.",
+    "instructions": "Ga zitten en pak een brede stang met een bovenhandse greep vast. Zet je voeten stevig op de voetsteun. Trek de stang richting je bovenborst. Knijp bovenin je schouderbladen samen. Strek je armen gecontroleerd uit tot volledige rek."
+  },
+  "61": {
+    "description": "Pulldown met gestrekte armen voor isolatie van de lats.",
+    "instructions": "Ga tegenover de kabel staan met de stang hoog ingesteld. Pak de stang vast met gestrekte armen en een lichte vooroverhelling. Houd je armen gestrekt en trek de stang omlaag naar je bovenbenen. Span onderin je lats aan. Breng de stang gecontroleerd terug naar de beginpositie."
+  },
+  "62": {
+    "description": "Lat pulldown met brede greep voor breedte in de lats.",
+    "instructions": "Pak de stang breder dan schouderbreedte vast. Zet je bovenbenen stevig onder de kussens. Trek de stang naar je bovenborst terwijl je je lats aanspant. Houd je borst omhoog en leun niet overdreven naar achteren. Breng de stang gecontroleerd terug tot volledige rek."
+  },
+  "63": {
+    "description": "Lat pulldown met smalle greep met nadruk op de middenrug.",
+    "instructions": "Bevestig een smal handvat en zet je bovenbenen stevig onder de kussens. Pak de handvatten vast met een neutrale greep. Trek het handvat naar je borst en houd je ellebogen dicht bij je lichaam. Span onderin je rug aan. Breng het handvat gecontroleerd terug tot volledige rek."
+  },
+  "64": {
+    "description": "Lat pulldown met onderhandse greep met nadruk op de onderste lats en biceps.",
+    "instructions": "Pak de stang op schouderbreedte vast met een onderhandse greep. Zet je bovenbenen stevig onder de kussens. Trek de stang naar je bovenborst. Span onderin je lats aan. Breng de stang gecontroleerd terug tot volledige rek."
+  },
+  "65": {
+    "description": "Lat pulldown met neutrale greep aan parallelle handvatten.",
+    "instructions": "Bevestig een parallel handvat en zet je bovenbenen stevig onder de kussens. Pak de handvatten vast met je handpalmen naar elkaar gericht. Trek het handvat omlaag richting je borst. Span onderin je lats aan. Breng het handvat gecontroleerd terug tot volledige rek."
+  },
+  "66": {
+    "description": "Unilaterale lat pulldown voor een evenwichtige rugontwikkeling.",
+    "instructions": "Ga zitten of knielen tegenover de kabel met één hoog geplaatst handvat. Pak het handvat met één hand vast. Trek het handvat omlaag richting je schouder. Span onderin je lat aan. Breng het handvat gecontroleerd terug tot volledige rek."
+  },
+  "67": {
+    "description": "Liggende borstondersteunde T-bar row met onderhandse greep.",
+    "instructions": "Ga op je buik op het schuine kussen liggen met je borst ondersteund. Pak de handvatten vast met een omgekeerde onderhandse greep. Trek de handvatten richting je onderborst. Knijp bovenin je schouderbladen samen. Laat het gewicht gecontroleerd zakken tot volledige rek."
+  },
+  "68": {
+    "description": "Buikliggende borstondersteunde T-bar row voor de ontwikkeling van de middenrug.",
+    "instructions": "Ga op je buik op het schuine kussen liggen met je borst ondersteund. Pak de handvatten vast met een bovenhandse greep. Trek de handvatten richting je bovenborst. Knijp bovenin je schouderbladen samen. Laat het gewicht gecontroleerd zakken tot volledige rek."
+  },
+  "69": {
+    "description": "Face pull voor de achterste schouderkoppen en gezondheid van de bovenrug.",
+    "instructions": "Stel een touw op ongeveer hoofdhoogte in. Pak de uiteinden van het touw vast met je duimen naar achteren. Trek het touw naar je gezicht terwijl je je ellebogen naar buiten draait. Draai bovenin je handen naar buiten. Breng het touw gecontroleerd terug naar de beginpositie."
+  },
+  "70": {
+    "description": "Kabel row gericht op de achterste schouders en bovenrug.",
+    "instructions": "Zet de kabels op borsthoogte en pak de handvatten gekruist vast. Stap naar achteren om spanning op te bouwen. Trek de handvatten naar achteren met je armen zijwaarts. Span bovenin je achterste schouders aan. Breng de handvatten gecontroleerd terug naar de beginpositie."
+  },
+  "71": {
+    "description": "Zittende machine row voor geleide rugtraining.",
+    "instructions": "Ga zitten met je borst tegen het steunkussen. Pak de handvatten vast in een prettige greep. Trek de handvatten naar achteren richting je romp. Knijp bovenin je schouderbladen samen. Breng de handvatten gecontroleerd terug tot volledige rek."
+  },
+  "72": {
+    "description": "Machine lat pulldown met een geleide beweging.",
+    "instructions": "Ga zitten en zet je bovenbenen stevig onder de kussens. Pak de handvatten boven je hoofd vast. Trek de handvatten omlaag richting je borst. Span onderin je lats aan. Breng de handvatten gecontroleerd terug tot volledige rek."
+  },
+  "73": {
+    "description": "Hoge row-machine voor de ontwikkeling van de bovenrug.",
+    "instructions": "Ga zitten met je borst tegen het steunkussen. Pak de handvatten vast in de hoge beginpositie. Trek de handvatten omlaag en naar achteren richting je romp. Knijp onderin je schouderbladen samen. Breng de handvatten gecontroleerd terug tot volledige rek."
+  },
+  "74": {
+    "description": "Machine row uitgevoerd met een onderhandse greep.",
+    "instructions": "Ga zitten met je borst tegen het steunkussen. Pak de handvatten vast met een omgekeerde onderhandse greep. Trek de handvatten naar achteren richting je middel. Knijp bovenin je schouderbladen samen. Breng de handvatten gecontroleerd terug tot volledige rek."
+  },
+  "75": {
+    "description": "Row met lichaamsgewicht onder een vaste stang voor rugontwikkeling.",
+    "instructions": "Zet een stang op ongeveer heuphoogte en hang eronder. Pak de stang vast met een bovenhandse greep en houd je lichaam recht. Trek je borst omhoog naar de stang. Knijp bovenin je schouderbladen samen. Laat jezelf gecontroleerd zakken tot volledig uithangen."
+  },
+  "76": {
+    "description": "Inverted row met verhoogde voeten voor extra moeilijkheid.",
+    "instructions": "Zet een stang op heuphoogte en plaats je voeten op een bank. Pak de stang vast met een bovenhandse greep en houd je lichaam horizontaal. Trek je borst omhoog naar de stang. Knijp bovenin je schouderbladen samen. Laat jezelf gecontroleerd zakken tot volledig uithangen."
+  },
+  "77": {
+    "description": "Row met lichaamsgewicht aan turnringen.",
+    "instructions": "Pak de ringen vast en leun naar achteren met een recht lichaam. Houd de hele beweging je core aangespannen. Trek je borst omhoog naar de handvatten terwijl je de ringen controleert. Knijp bovenin je schouderbladen samen. Laat jezelf gecontroleerd zakken tot volledig uithangen."
+  },
+  "78": {
+    "description": "Ring row met lichaamsgewicht en verhoogde voeten voor extra moeilijkheid.",
+    "instructions": "Plaats je voeten op een verhoogd oppervlak en pak de ringen vast. Houd je lichaam horizontaal en je core aangespannen. Trek je borst omhoog naar de handvatten terwijl je de ringen controleert. Knijp bovenin je schouderbladen samen. Laat jezelf gecontroleerd zakken tot volledig uithangen."
+  },
+  "79": {
+    "description": "Voorovergebogen row uitgevoerd op het Smith-rek.",
+    "instructions": "Scharnier in je heupen met je romp bijna parallel aan de vloer. Pak de stang vast met een bovenhandse greep. Trek de stang langs de geleide baan naar je buik. Knijp bovenin je schouderbladen samen. Laat de stang gecontroleerd zakken tot volledige rek."
+  },
+  "80": {
+    "description": "Kabel row met één arm voor unilaterale rugtraining.",
+    "instructions": "Ga zitten of staan tegenover de kabel met één bevestigd handvat. Pak het handvat met één hand vast. Trek het handvat richting de zijkant van je romp. Span bovenin je lat aan. Strek je arm gecontroleerd uit tot volledige rek."
+  },
+  "81": {
+    "description": "Zittende row met een weerstandsband.",
+    "instructions": "Ga zitten met gestrekte benen en lus de band om je voeten. Pak de uiteinden van de band met beide handen vast. Trek de handvatten richting je buik. Knijp bovenin je schouderbladen samen. Breng de band gecontroleerd terug tot volledige rek."
+  },
+  "82": {
+    "description": "Lat pulldown met een weerstandsband.",
+    "instructions": "Zet een weerstandsband stevig boven je vast. Pak de band met beide handen vast en kniel of ga zitten eronder. Trek de band omlaag richting je borst. Span onderin je lats aan. Breng de band gecontroleerd terug tot volledige rek."
+  },
+  "83": {
+    "description": "Face pull met een weerstandsband.",
+    "instructions": "Bevestig een weerstandsband op ongeveer gezichtshoogte. Pak de band met beide handen vast en stap naar achteren voor spanning. Trek de band naar je gezicht terwijl je je ellebogen naar buiten draait. Draai bovenin je handen naar buiten. Breng de band gecontroleerd terug naar de beginpositie."
+  },
+  "84": {
+    "description": "Kettlebell row met één arm voor unilaterale rugontwikkeling.",
+    "instructions": "Scharnier in je heupen met een rechte rug en steun met één hand op je bovenbeen of een bank. Pak de kettlebell met de andere hand vast. Trek de kettlebell richting je heup en houd je elleboog dichtbij. Span bovenin je lat aan. Laat de kettlebell gecontroleerd zakken tot volledige rek."
+  },
+  "85": {
+    "description": "Langzame excentrische optrekbeweging om trekkracht op te bouwen.",
+    "instructions": "Spring of stap omhoog naar de bovenste positie met je kin over de stang. Pak de stang vast met een bovenhandse greep. Laat jezelf zo langzaam mogelijk zakken. Houd de hele afdaling onder controle. Keer terug naar boven en herhaal."
+  },
+  "86": {
+    "description": "Kabel pullover met gestrekte armen voor een sterke rek en aanspanning van de lats.",
+    "instructions": "Ga tegenover de kabel staan met de stang hoog ingesteld. Pak de stang vast met gestrekte armen. Trek de stang in een boog van boven je hoofd omlaag naar je bovenbenen. Span onderin je lats aan. Breng de stang gecontroleerd terug tot volledige rek."
+  },
+  "87": {
+    "description": "Machine pullover die de lats isoleert via een grote boog.",
+    "instructions": "Ga zitten met je borst tegen het kussen en pak de handvatten boven je hoofd vast. Span je core aan en houd je romp rechtop. Trek de handvatten in een vloeiende boog omlaag en naar voren. Span onderin je lats aan en keer gecontroleerd terug."
+  },
+  "88": {
+    "description": "Staande barbell press voor de algehele ontwikkeling van de schouders.",
+    "instructions": "Ga staan met de stang op schouderhoogte en je voeten op schouderbreedte. Span je core aan en knijp je bilspieren samen. Duw de stang recht omhoog tot volledige strekking. Laat hem gecontroleerd terugzakken naar je schouders."
+  },
+  "89": {
+    "description": "Zittende barbell overhead press met minder betrokkenheid van het onderlichaam.",
+    "instructions": "Ga op een bank met rugleuning zitten met de stang op schouderhoogte. Span je core aan en houd je rug tegen het kussen. Duw de stang recht omhoog tot volledige strekking. Laat hem gecontroleerd terugzakken naar je schouders."
+  },
+  "90": {
+    "description": "Overhead press met beenkracht om zwaardere gewichten te verplaatsen.",
+    "instructions": "Ga staan met de stang op schouderhoogte. Zak iets in door je knieën te buigen. Duw explosief omhoog vanuit je benen en duw de stang boven je hoofd. Laat hem gecontroleerd terugzakken naar je schouders."
+  },
+  "91": {
+    "description": "Zittende dumbbell press voor een evenwichtige schouderontwikkeling.",
+    "instructions": "Ga op een bank met rugleuning zitten met de dumbbells op schouderhoogte. Span je core aan en houd je polsen recht boven je gewrichten. Duw de dumbbells boven je hoofd tot je armen gestrekt zijn. Laat ze gecontroleerd terugzakken naar schouderhoogte."
+  },
+  "92": {
+    "description": "Draaiende dumbbell press die alle drie de schouderkoppen raakt.",
+    "instructions": "Ga zitten met de dumbbells voor je schouders en je handpalmen naar je toe gericht. Draai je handpalmen naar buiten terwijl je de gewichten boven je hoofd duwt. Strek bovenin je armen volledig uit. Draai de beweging terug terwijl je zakt naar het begin."
+  },
+  "93": {
+    "description": "Dumbbell lateral raise gericht op de middelste schouderkop.",
+    "instructions": "Ga staan met in elke hand een dumbbell langs je zij. Houd een lichte buiging in je ellebogen. Hef de dumbbells zijwaarts op tot schouderhoogte. Laat ze langzaam weer zakken."
+  },
+  "94": {
+    "description": "Dumbbell front raise gericht op de voorste schouderkop.",
+    "instructions": "Ga staan met de dumbbells rustend voor je bovenbenen. Houd een lichte buiging in je ellebogen. Hef de dumbbells naar voren tot schouderhoogte. Laat ze gecontroleerd weer zakken."
+  },
+  "95": {
+    "description": "Voorovergebogen fly die de achterste schouderkoppen isoleert.",
+    "instructions": "Scharnier naar voren in je heupen met de dumbbells hangend onder je borst. Houd een lichte buiging in je ellebogen en een rechte rug. Hef de dumbbells zijwaarts op terwijl je je achterste schouders aanspant. Laat ze langzaam weer zakken."
+  },
+  "96": {
+    "description": "Kabel lateral raise voor constante spanning op de middelste schouders.",
+    "instructions": "Ga zijwaarts bij een lage kabel staan en pak het handvat voor je lichaam vast. Houd een lichte buiging in je elleboog. Hef het handvat zijwaarts op tot schouderhoogte. Laat het gecontroleerd weer zakken."
+  },
+  "97": {
+    "description": "Kabel front raise gericht op de voorste schouderkop.",
+    "instructions": "Ga met je gezicht van een lage kabel af staan met het handvat tussen je benen. Houd een lichte buiging in je elleboog. Hef het handvat naar voren tot schouderhoogte. Laat het gecontroleerd weer zakken."
+  },
+  "98": {
+    "description": "Omgekeerde kabel fly die de achterste schouderkoppen isoleert.",
+    "instructions": "Zet twee kabels op schouderhoogte en pak de tegenoverliggende handvatten vast zodat de kabels voor je kruisen. Houd je armen licht gebogen. Trek de handvatten naar buiten en achteren terwijl je je achterste schouders aanspant. Keer gecontroleerd terug naar het begin."
+  },
+  "99": {
+    "description": "Kabel upright row voor de zijdelingse schouders en de monnikskapspier.",
+    "instructions": "Ga tegenover een lage kabel staan met een rechte stang. Trek de stang langs je lichaam omhoog met je ellebogen voorop. Breng hem tot borsthoogte en houd je ellebogen hoger dan je polsen. Laat hem gecontroleerd weer zakken."
+  },
+  "100": {
+    "description": "Kabel face pull voor de achterste schouders en de gezondheid van de rotator cuff.",
+    "instructions": "Stel een touw op hoogte van je bovenborst in en pak beide uiteinden vast. Trek het touw naar je gezicht terwijl je je ellebogen naar buiten draait. Draai aan het einde van de trekbeweging je handen naar buiten. Keer gecontroleerd terug naar het begin."
+  },
+  "101": {
+    "description": "Zittende machine shoulder press langs een geleide baan.",
+    "instructions": "Ga zitten met je rug tegen het kussen en pak de handvatten vast. Span je core aan en houd je voeten stevig op de grond. Duw de handvatten boven je hoofd tot je armen gestrekt zijn. Laat ze gecontroleerd terugzakken naar schouderhoogte."
+  },
+  "102": {
+    "description": "Machine lateral raise die de middelste schouders isoleert.",
+    "instructions": "Ga zitten met je bovenarmen tegen de kussens. Houd je romp rechtop en stil. Hef je armen zijwaarts op tegen de weerstand in. Laat ze langzaam weer zakken."
+  },
+  "103": {
+    "description": "Omgekeerde machine fly die de achterste schouderkoppen isoleert.",
+    "instructions": "Ga met je gezicht naar het kussen zitten en pak de handvatten op schouderhoogte vast. Houd je armen licht gebogen. Duw de handvatten naar achteren en naar buiten terwijl je je achterste schouders aanspant. Keer gecontroleerd terug naar het begin."
+  },
+  "104": {
+    "description": "Shoulder press op het Smith-rek voor extra stabiliteit.",
+    "instructions": "Ga op een bank zitten onder de stang van het Smith-rek. Pak de stang op schouderhoogte vast met je handen iets breder dan schouderbreedte. Duw de stang langs de geleide baan recht omhoog tot volledige strekking. Laat hem gecontroleerd terugzakken naar je schouders."
+  },
+  "105": {
+    "description": "Kettlebell overhead press voor schouderkracht en stabiliteit.",
+    "instructions": "Houd een kettlebell in de rack-positie bij je schouder. Span je core aan en houd je pols recht. Duw de kettlebell boven je hoofd tot je arm gestrekt is. Laat hem gecontroleerd terugzakken naar de rack-positie."
+  },
+  "106": {
+    "description": "Band pull-apart voor de achterste schouders en bovenrug.",
+    "instructions": "Houd een weerstandsband voor je op schouderhoogte met beide handen vast. Houd je armen gestrekt. Trek de band uit elkaar terwijl je je schouderbladen samenknijpt. Keer langzaam terug naar het begin."
+  },
+  "107": {
+    "description": "Pike push-up die de schouders belast met lichaamsgewicht.",
+    "instructions": "Begin in een downward dog-positie met je heupen hoog in een omgekeerde V. Houd je armen gestrekt en je hoofd tussen je handen. Buig je ellebogen om je hoofd richting de grond te laten zakken. Duw jezelf weer omhoog naar de beginpositie."
+  },
+  "108": {
+    "description": "Gevorderde overhead push met volledig lichaamsgewicht tegen een muur.",
+    "instructions": "Schop omhoog in een handstand met je hielen tegen een muur. Span je core aan en houd je lichaam recht. Buig je ellebogen om je hoofd richting de vloer te laten zakken. Duw jezelf weer omhoog tot volledige armstrekking."
+  },
+  "109": {
+    "description": "Y-raise gericht op de onderste vezels van de monnikskapspier en achterste schouders.",
+    "instructions": "Scharnier naar voren in je heupen met de dumbbells omlaag hangend. Houd je armen grotendeels gestrekt. Hef de dumbbells diagonaal omhoog en naar buiten tot een Y-vorm. Laat ze gecontroleerd weer zakken."
+  },
+  "110": {
+    "description": "Externe rotatie aan de kabel voor de gezondheid van de rotator cuff.",
+    "instructions": "Ga zijwaarts bij de kabel staan met je elleboog dicht tegen je zij. Buig je elleboog tot negentig graden terwijl je het handvat voor je lichaam houdt. Draai je onderarm naar buiten weg van je lichaam tegen de weerstand in. Keer langzaam terug naar het begin."
+  },
+  "111": {
+    "description": "Interne rotatie aan de kabel voor het versterken van de rotator cuff.",
+    "instructions": "Ga zijwaarts bij de kabel staan met je elleboog dicht tegen je zij. Buig je elleboog tot negentig graden terwijl je het handvat van je lichaam af houdt. Draai je onderarm naar binnen over je lichaam tegen de weerstand in. Keer gecontroleerd terug naar het begin."
+  },
+  "112": {
+    "description": "Landmine press met één arm voor de schouders onder een hoek.",
+    "instructions": "Houd het uiteinde van een landmine-stang met één hand bij je schouder. Span je core aan en zet je voeten in een lichte spreidstand. Duw de stang omhoog en naar voren tot je arm gestrekt is. Laat hem gecontroleerd terugzakken naar je schouder."
+  },
+  "113": {
+    "description": "Zittende overhead press op de vloer die veel core- en schouderkracht vraagt.",
+    "instructions": "Ga op de vloer zitten met je benen recht voor je uitgestrekt. Houd de stang op schouderhoogte en span je core stevig aan. Duw de stang recht omhoog tot volledige strekking. Laat hem gecontroleerd terugzakken naar je schouders."
+  },
+  "114": {
+    "description": "Raise in het scapulaire vlak voor gezonde schouders.",
+    "instructions": "Ga staan met de dumbbells voor je bovenbenen en je handpalmen naar elkaar gericht. Houd een lichte buiging in je ellebogen. Hef de dumbbells omhoog en naar buiten onder een hoek van ongeveer dertig graden tot schouderhoogte. Laat ze langzaam weer zakken."
+  },
+  "115": {
+    "description": "Combinatie-raise voor volledige training van de achterste schouders en bovenrug.",
+    "instructions": "Ga op je buik liggen op een hellende bank of op de vloer met lichte dumbbells. Hef je armen boven je hoofd in een Y-vorm. Laat zakken en hef ze daarna zijwaarts in een T-vorm. Trek tot slot je ellebogen naar achteren in een W-vorm voordat je laat zakken."
+  },
+  "116": {
+    "description": "Cuban press die rotatie en duwen combineert voor gezonde schouders.",
+    "instructions": "Houd de dumbbells vast met een neutrale greep en je ellebogen gebogen langs je zij. Draai je onderarmen extern omhoog tot schouderhoogte. Duw de dumbbells boven je hoofd tot je armen strekken. Draai de volgorde om om terug te keren naar het begin."
+  },
+  "117": {
+    "description": "Kettlebell overhead press met één arm voor unilaterale kracht.",
+    "instructions": "Houd een kettlebell in de rack-positie bij één schouder. Span je core aan om zijwaarts leunen te voorkomen. Duw de kettlebell boven je hoofd tot je arm gestrekt is. Laat hem zakken naar de rack-positie en wissel af van arm."
+  },
+  "118": {
+    "description": "Klassieke staande barbell curl voor bicepsmassa.",
+    "instructions": "Ga staan met de halterstang op heuphoogte met een onderhandse greep. Houd je ellebogen dicht langs je zij. Curl de stang omhoog terwijl je je biceps aanspant. Laat hem gecontroleerd weer zakken."
+  },
+  "119": {
+    "description": "EZ-bar curl voor een comfortabelere polspositie.",
+    "instructions": "Ga staan en pak de EZ-bar vast bij de schuine binnengrepen. Houd je ellebogen strak langs je zij. Curl de stang omhoog terwijl je je biceps aanspant. Laat hem langzaam weer zakken."
+  },
+  "120": {
+    "description": "Standaard dumbbell curl voor de ontwikkeling van de biceps.",
+    "instructions": "Ga staan met in elke hand een dumbbell langs je zij en je handpalmen naar voren. Houd je ellebogen dichtbij. Curl de dumbbells omhoog terwijl je je biceps aanspant. Laat ze gecontroleerd weer zakken."
+  },
+  "121": {
+    "description": "Hammer curl voor de brachialis en onderarmen.",
+    "instructions": "Ga staan met de dumbbells langs je zij met een neutrale greep. Houd de hele beweging je handpalmen naar elkaar gericht. Curl de dumbbells omhoog terwijl je je ellebogen dichtbij houdt. Laat ze langzaam weer zakken."
+  },
+  "122": {
+    "description": "Hellende curl die de lange kop van de biceps rekt.",
+    "instructions": "Leun achterover op een hellende bank met in elke hand een dumbbell. Laat je armen recht omlaag hangen achter je romp. Curl de dumbbells vanuit de uitgerekte positie omhoog terwijl je je biceps aanspant. Laat ze gecontroleerd weer zakken."
+  },
+  "123": {
+    "description": "Preacher curl met een dumbbell voor strikte isolatie van de biceps.",
+    "instructions": "Leg je bovenarm op het preacher-kussen met een dumbbell in je hand. Laat je arm langs het kussen strekken. Curl de dumbbell omhoog terwijl je je biceps aanspant. Laat hem langzaam terugzakken naar de uitgerekte positie."
+  },
+  "124": {
+    "description": "Concentration curl voor een geïsoleerde piekspanning op de biceps.",
+    "instructions": "Ga op een bank zitten en steun je werkende elleboog tegen de binnenkant van je bovenbeen. Laat de dumbbell op armlengte hangen. Curl hem omhoog terwijl je de piek van je biceps aanspant. Laat hem gecontroleerd weer zakken."
+  },
+  "125": {
+    "description": "Zottman curl met een geproneerde neerwaartse fase voor de onderarmen.",
+    "instructions": "Ga staan met de dumbbells langs je zij en je handpalmen naar voren. Curl de dumbbells omhoog met een gesupineerde greep. Draai bovenin je handpalmen naar beneden. Laat de dumbbells zakken met een bovenhandse greep en draai onderin weer terug."
+  },
+  "126": {
+    "description": "Kabel biceps curl voor constante spanning door de hele beweging.",
+    "instructions": "Ga tegenover een lage kabel staan en pak de stang of het handvat vast. Houd je ellebogen dicht langs je zij. Curl het hulpstuk omhoog terwijl je je biceps aanspant. Laat het langzaam weer zakken."
+  },
+  "127": {
+    "description": "Hammer curl met een touw aan de kabel voor de brachialis.",
+    "instructions": "Ga tegenover een lage kabel staan en pak een touw vast met een neutrale greep. Houd je handpalmen naar elkaar gericht en je ellebogen dichtbij. Curl het touw omhoog terwijl je je biceps aanspant. Laat het gecontroleerd weer zakken."
+  },
+  "128": {
+    "description": "Preacher curl aan de kabel voor constante spanning.",
+    "instructions": "Leg je bovenarmen op het preacher-kussen en pak het kabelhandvat vast. Laat je armen langs het kussen strekken. Curl het handvat omhoog terwijl je je biceps aanspant. Laat het gecontroleerd terugzakken naar de uitgerekte positie."
+  },
+  "129": {
+    "description": "Machine biceps curl voor een geleide isolatiebeweging.",
+    "instructions": "Ga zitten met je bovenarmen rustend op het kussen en pak de handvatten vast. Houd je romp rechtop. Curl de handvatten omhoog terwijl je je biceps aanspant. Laat ze langs de baan van de machine weer zakken."
+  },
+  "130": {
+    "description": "Machine preacher curl met armsteun voor geïsoleerde bicepstraining.",
+    "instructions": "Ga zitten en leg de achterkant van je armen plat tegen het kussen. Pak de handvatten vast met je handpalmen omhoog. Curl de handvatten omhoog door je biceps aan te spannen. Laat gecontroleerd terugzakken naar de uitgerekte positie."
+  },
+  "131": {
+    "description": "Optrekbeweging met onderhandse greep die de nadruk legt op de biceps en rug.",
+    "instructions": "Pak de stang op ongeveer schouderbreedte vast met je handpalmen naar je toe. Hang met volledig gestrekte armen en een aangespannen core. Trek je kin over de stang door je ellebogen omlaag te sturen. Laat jezelf gecontroleerd zakken tot volledig uithangen."
+  },
+  "132": {
+    "description": "Barbell curl met bovenhandse greep gericht op de brachialis en onderarmstrekkers.",
+    "instructions": "Houd de halterstang op schouderbreedte vast met een bovenhandse greep. Houd je ellebogen dicht langs je zij. Curl de stang omhoog terwijl je je polsen stevig houdt. Laat de stang langzaam terugzakken naar de beginpositie."
+  },
+  "133": {
+    "description": "Biceps curl uitgevoerd met een kettlebell.",
+    "instructions": "Houd de kettlebell bij het handvat vast met je handpalm omhoog. Houd je elleboog strak tegen je zij. Curl de kettlebell omhoog door je biceps aan te spannen. Laat hem langzaam weer zakken tot volledige strekking."
+  },
+  "134": {
+    "description": "Preacher curl met een EZ-bar voor meer polscomfort.",
+    "instructions": "Leg de achterkant van je armen op het preacher-kussen. Pak de EZ-bar vast bij de schuine delen. Curl de stang omhoog terwijl je je biceps aanspant. Laat hem gecontroleerd zakken tot volledige rek."
+  },
+  "135": {
+    "description": "Kabel pushdown met rechte stang voor de ontwikkeling van de triceps.",
+    "instructions": "Ga tegenover de kabel staan met de stang op borsthoogte. Pak de stang vast met je handpalmen omlaag en je ellebogen dichtbij. Duw de stang omlaag tot je armen volledig gestrekt zijn. Span je triceps aan en keer gecontroleerd terug."
+  },
+  "136": {
+    "description": "Kabel pushdown met een touw voor een sterke piekspanning op de triceps.",
+    "instructions": "Ga tegenover de kabel staan en pak het touw met beide handen vast. Houd je ellebogen dicht langs je zij. Duw omlaag en trek onderin het touw uit elkaar. Span je triceps aan en keer langzaam terug."
+  },
+  "137": {
+    "description": "Kabel pushdown met één arm voor unilaterale training van de triceps.",
+    "instructions": "Ga tegenover de kabel staan en pak het handvat met één hand vast. Houd die elleboog dicht tegen je zij. Duw het handvat omlaag tot de arm volledig gestrekt is. Span je triceps aan en keer gecontroleerd terug."
+  },
+  "138": {
+    "description": "Overhead kabel extensie met nadruk op de lange kop van de triceps.",
+    "instructions": "Ga met je gezicht van de kabel af staan met het touw laag ingesteld. Houd het touw boven je hoofd met gebogen ellebogen. Strek je armen naar voren en omhoog tot ze recht zijn. Span je triceps aan en laat gecontroleerd zakken."
+  },
+  "139": {
+    "description": "Liggende barbell skull crusher voor tricepsmassa.",
+    "instructions": "Ga plat op een bank liggen met de halterstang boven je borst. Houd je bovenarmen verticaal en stil. Buig je ellebogen om de stang richting je voorhoofd te laten zakken. Strek je armen om de stang weer omhoog te duwen."
+  },
+  "140": {
+    "description": "EZ-bar skull crusher voor de triceps met polscomfort.",
+    "instructions": "Ga plat op een bank liggen met de EZ-bar boven je borst. Houd je bovenarmen stabiel en omhoog gericht. Laat de stang richting je voorhoofd zakken door je ellebogen te buigen. Strek je armen weer omhoog naar het begin."
+  },
+  "141": {
+    "description": "Liggende dumbbell skull crusher waarmee elke arm afzonderlijk werkt.",
+    "instructions": "Ga plat op een bank liggen met in elke hand een dumbbell boven je borst. Houd je bovenarmen stil en verticaal. Laat de dumbbells zakken tot naast je hoofd. Strek je armen weer omhoog naar de top."
+  },
+  "142": {
+    "description": "Zittende overhead dumbbell extensie voor de lange kop van de triceps.",
+    "instructions": "Ga rechtop zitten en houd met beide handen een dumbbell boven je hoofd. Houd je ellebogen dicht bij je hoofd. Laat de dumbbell achter je hoofd zakken door je ellebogen te buigen. Strek je armen om hem weer boven je hoofd te duwen."
+  },
+  "143": {
+    "description": "Voorovergebogen dumbbell kickback voor isolatie van de triceps.",
+    "instructions": "Scharnier naar voren in je heupen met een rechte rug. Houd een dumbbell vast met je bovenarm parallel aan je romp. Strek je arm recht naar achteren tot volledige strekking. Span je triceps aan en keer gecontroleerd terug."
+  },
+  "144": {
+    "description": "Bankdrukken met smalle greep dat tricepsmassa opbouwt.",
+    "instructions": "Ga plat op de bank liggen en pak de stang op schouderbreedte vast. Laat de stang zakken naar je onderborst en houd je ellebogen dicht bij je lichaam. Duw de stang weer omhoog tot volledige strekking. Houd de hele beweging je polsen recht."
+  },
+  "145": {
+    "description": "Push-up met smalle handplaatsing met nadruk op de triceps.",
+    "instructions": "Zet je handen onder je borst tegen elkaar aan in een diamantvorm. Houd je lichaam in een rechte lijn van hoofd tot hielen. Laat je borst naar je handen zakken door je ellebogen te buigen. Duw jezelf omhoog met focus op je triceps."
+  },
+  "146": {
+    "description": "Rechtopstaande dip aan parallelle stangen voor de ontwikkeling van de triceps.",
+    "instructions": "Pak de parallelle stangen vast en ondersteun jezelf met gestrekte armen. Houd je romp rechtop om de nadruk op de triceps te leggen. Laat je lichaam zakken door je ellebogen te buigen. Duw jezelf weer omhoog tot volledige strekking."
+  },
+  "147": {
+    "description": "Bench dip voor isolatie van de triceps met lichaamsgewicht.",
+    "instructions": "Plaats je handen achter je op de rand van een bank. Strek je benen voor je uit met je hielen op de vloer. Laat je lichaam zakken door je ellebogen te buigen. Duw jezelf weer omhoog tot je armen recht zijn."
+  },
+  "148": {
+    "description": "Triceps-extensie aan turnringen.",
+    "instructions": "Pak de ringen vast en leun naar voren met gestrekte armen. Houd je lichaam recht en je core aangespannen. Buig je ellebogen om je lichaam naar voren te laten zakken. Strek je armen om je lichaam terug te duwen naar het begin."
+  },
+  "149": {
+    "description": "Machine triceps-extensie voor een geleide bewegingsbaan.",
+    "instructions": "Ga zitten met je armen rustend op het kussen. Pak de handvatten vast met gebogen ellebogen. Strek de handvatten omlaag door je armen recht te maken. Span je triceps aan en keer langs de baan van de machine terug."
+  },
+  "150": {
+    "description": "Triceps pushdown met een weerstandsband.",
+    "instructions": "Bevestig de band stevig boven je. Pak de handvatten vast met je ellebogen dicht langs je zij. Duw de handvatten omlaag tot je armen volledig gestrekt zijn. Span je triceps aan en keer langzaam terug tegen de band in."
+  },
+  "151": {
+    "description": "Overhead triceps-extensie met een weerstandsband.",
+    "instructions": "Ga op de band staan en houd de handvatten achter je hoofd. Houd je ellebogen naar voren gericht en dicht bij je hoofd. Strek je armen boven je hoofd tegen de weerstand van de band in. Laat gecontroleerd terugzakken naar het begin."
+  },
+  "152": {
+    "description": "Overhead triceps-extensie met een kettlebell.",
+    "instructions": "Houd de kettlebell met beide handen boven je hoofd. Houd je ellebogen dicht bij je hoofd. Laat de kettlebell achter je hoofd zakken door je ellebogen te buigen. Strek je armen om hem weer boven je hoofd te duwen."
+  },
+  "153": {
+    "description": "Staande overhead triceps-extensie met een EZ-bar.",
+    "instructions": "Ga rechtop staan of zitten en houd de EZ-bar boven je hoofd. Houd je ellebogen naar voren gericht en dichtbij. Laat de stang achter je hoofd zakken door je ellebogen te buigen. Strek je armen om de stang weer omhoog te duwen."
+  },
+  "154": {
+    "description": "Liggende dumbbell extensie met één arm voor unilaterale triceps-training.",
+    "instructions": "Ga plat op een bank liggen met één dumbbell boven je schouder. Houd je bovenarm stil en verticaal. Laat de dumbbell naast je hoofd zakken door je elleboog te buigen. Strek je arm om hem weer omhoog te duwen."
+  },
+  "155": {
+    "description": "Basis-crunch gericht op de bovenste buikspieren.",
+    "instructions": "Ga op je rug liggen met gebogen knieën en je voeten plat op de vloer. Plaats je handen achter je hoofd of gekruist op je borst. Krul je schouders van de vloer door je buikspieren aan te spannen. Laat gecontroleerd weer zakken."
+  },
+  "156": {
+    "description": "Crunch met extra gewicht voor progressieve overbelasting van de buikspieren.",
+    "instructions": "Ga op je rug liggen met gebogen knieën en je voeten plat op de vloer. Houd een gewichtsschijf tegen je borst. Krul je schouders van de vloer tegen het extra gewicht in. Laat gecontroleerd weer zakken."
+  },
+  "157": {
+    "description": "Reverse crunch gericht op de onderste buikspieren.",
+    "instructions": "Ga op je rug liggen met je handen langs je zij. Buig je knieën en breng ze boven je heupen. Krul je heupen van de vloer door je knieën richting je borst te trekken. Laat gecontroleerd weer zakken."
+  },
+  "158": {
+    "description": "Bicycle crunch gericht op de buikspieren en schuine buikspieren.",
+    "instructions": "Ga op je rug liggen met je handen achter je hoofd. Til je schouders en benen van de vloer. Breng één elleboog richting de tegenovergestelde knie terwijl je het andere been strekt. Wissel af in een vloeiende fietsbeweging."
+  },
+  "159": {
+    "description": "Zijwaartse crunch gericht op de schuine buikspieren.",
+    "instructions": "Ga op je rug liggen met gebogen knieën die naar één kant vallen. Plaats je handen achter je hoofd. Krul je schouder omhoog richting je heup om de schuine buikspieren te raken. Laat weer zakken en herhaal voordat je van kant wisselt."
+  },
+  "160": {
+    "description": "Knielende kabel-crunch voor verzwaarde buikspiercontractie.",
+    "instructions": "Kniel tegenover de kabel en houd het touw naast je hoofd. Houd je heupen op hun plaats. Krul je romp omlaag en breng je ellebogen richting je bovenbenen. Span je buikspieren aan en keer gecontroleerd terug."
+  },
+  "161": {
+    "description": "Kabel woodchop voor roterende core-kracht.",
+    "instructions": "Zet de kabel hoog en pak het handvat met beide handen vast. Ga zijwaarts staan met je voeten op schouderbreedte. Trek de kabel diagonaal voor je lichaam langs van hoog naar laag. Roteer vanuit je core en keer gecontroleerd terug."
+  },
+  "162": {
+    "description": "Hangende beenheffing gericht op de onderste buikspieren.",
+    "instructions": "Hang aan een stang met volledig gestrekte armen. Houd je benen recht en je core aangespannen. Hef je benen tot horizontaal of hoger door je bekken te kantelen. Laat ze langzaam zakken zonder te zwaaien."
+  },
+  "163": {
+    "description": "Hangende knieheffing gericht op de onderste buikspieren.",
+    "instructions": "Hang aan een stang met volledig gestrekte armen. Houd je core aangespannen en voorkom zwaaien. Trek je knieën richting je borst door je bekken te kantelen. Laat ze langzaam terugzakken naar de hangpositie."
+  },
+  "164": {
+    "description": "Hangende ruitenwisser gericht op de schuine buikspieren.",
+    "instructions": "Hang aan een stang en hef je benen tot ze omhoog wijzen. Houd je benen tegen elkaar en je core strak. Draai je benen van links naar rechts als een ruitenwisser. Beweeg gecontroleerd door de volledige uitslag."
+  },
+  "165": {
+    "description": "Liggende beenheffing gericht op de onderste buikspieren.",
+    "instructions": "Ga plat op je rug liggen met je handen langs je zij. Houd je benen recht en tegen elkaar. Hef je benen tot negentig graden terwijl je onderrug op de vloer blijft. Laat ze langzaam zakken zonder de vloer te raken."
+  },
+  "166": {
+    "description": "V-up voor de algehele ontwikkeling van de buikspieren.",
+    "instructions": "Ga plat op je rug liggen met je armen boven je hoofd gestrekt. Span je core aan om te beginnen. Hef tegelijkertijd je benen en romp om naar je tenen te reiken. Laat gecontroleerd terugzakken naar het begin."
+  },
+  "167": {
+    "description": "Standaard onderarmplank voor core-stabiliteit.",
+    "instructions": "Steun op je onderarmen met je ellebogen onder je schouders. Strek je benen naar achteren met je tenen op de vloer. Houd je lichaam in een rechte lijn van hoofd tot hielen. Span je core aan en houd de positie vast."
+  },
+  "168": {
+    "description": "Zijplank voor schuine en laterale core-stabiliteit.",
+    "instructions": "Ga op je zij liggen en steun op één onderarm. Stapel je voeten op elkaar en til je heupen van de vloer. Houd je lichaam in een rechte lijn van hoofd tot voeten. Span je core aan, houd vast en wissel van kant."
+  },
+  "169": {
+    "description": "Onderarmplank met extra gewicht voor een grotere core-uitdaging.",
+    "instructions": "Steun op je onderarmen met je lichaam in een rechte lijn. Laat een trainingspartner een gewichtsschijf op je bovenrug plaatsen. Span je core aan en houd je heupen waterpas. Houd de positie zo lang als gewenst vast."
+  },
+  "170": {
+    "description": "Hoge plank op de handen voor core-stabiliteit.",
+    "instructions": "Plaats je handen onder je schouders met gestrekte armen. Strek je benen naar achteren met je tenen op de vloer. Houd je lichaam in een rechte lijn van hoofd tot hielen. Span je core aan en houd de positie vast."
+  },
+  "171": {
+    "description": "Knielende ab wheel rollout voor core-kracht.",
+    "instructions": "Kniel op de vloer en pak het ab wheel onder je schouders vast. Span je core aan en kantel je bekken licht. Rol het wiel naar voren en strek je lichaam zover uit als je kunt controleren. Trek het wiel met je buikspieren terug om te keren."
+  },
+  "172": {
+    "description": "Staande ab wheel rollout voor gevorderde core-kracht.",
+    "instructions": "Ga staan en buig omlaag om het ab wheel op de vloer vast te pakken. Span je core stevig aan voordat je beweegt. Rol het wiel naar voren tot bijna een plankpositie. Trek het wiel met je buikspieren terug om weer rechtop te staan."
+  },
+  "173": {
+    "description": "Roterende core-oefening gericht op de schuine buikspieren.",
+    "instructions": "Ga op de vloer zitten met gebogen knieën en je voeten iets van de grond. Leun iets naar achteren om je core te activeren en houd je wervelkolom lang. Draai je romp naar één kant en tik de vloer naast je heup aan. Draai naar de andere kant en herhaal gecontroleerd om en om."
+  },
+  "174": {
+    "description": "Verzwaarde rotatie-twist voor de schuine buikspieren met een medicijnbal.",
+    "instructions": "Ga op de vloer zitten met gebogen knieën en je voeten van de grond. Houd een medicijnbal met beide handen dicht bij je borst. Leun iets naar achteren en draai je romp om de bal naast een heup aan te tikken. Draai naar de andere kant en blijf gecontroleerd afwisselen."
+  },
+  "175": {
+    "description": "Dynamische core- en cardio-oefening vanuit een plankpositie.",
+    "instructions": "Begin in een hoge plank met je handen onder je schouders. Span je core aan en houd je heupen waterpas. Trek één knie richting je borst en wissel snel van been. Blijf in een rap tempo afwisselen terwijl je rug recht blijft."
+  },
+  "176": {
+    "description": "Kruislingse mountain climber met nadruk op de schuine buikspieren.",
+    "instructions": "Begin in een hoge plank met je handen onder je schouders. Houd je heupen laag en je core aangespannen. Trek één knie diagonaal onder je lichaam door richting de tegenovergestelde elleboog. Keer terug en herhaal aan de andere kant, snel afwisselend."
+  },
+  "177": {
+    "description": "Core-stabiliteitsoefening die anti-extensie traint.",
+    "instructions": "Ga op je rug liggen met je armen richting het plafond en je knieën gebogen boven je heupen. Duw je onderrug in de vloer om je core aan te spannen. Strek langzaam één arm boven je hoofd en het tegenovergestelde been richting de vloer. Keer terug naar het begin en herhaal gecontroleerd aan de andere kant."
+  },
+  "178": {
+    "description": "Dead bug met gewicht voor extra core-stabiliteit.",
+    "instructions": "Ga op je rug liggen met een medicijnbal in je handen en je armen gestrekt boven je borst. Buig je knieën boven je heupen en duw je onderrug in de vloer. Laat langzaam één been richting de vloer zakken terwijl je de bal stil boven je houdt. Keer terug naar het begin en wissel gecontroleerd van been."
+  },
+  "179": {
+    "description": "Isometrische houding die core-uithoudingsvermogen en spanning opbouwt.",
+    "instructions": "Ga plat op je rug liggen met je armen gestrekt boven je hoofd. Duw je onderrug in de vloer en span je buikspieren aan. Til je schouders en benen van de grond tot een lichte banaanvorm. Houd de positie vast terwijl je rustig blijft ademen."
+  },
+  "180": {
+    "description": "Crunch-variant gericht op de bovenste buikspieren.",
+    "instructions": "Ga op je rug liggen met je benen recht omhoog richting het plafond. Reik met beide handen omhoog richting je tenen. Krul je bovenrug van de vloer door je buikspieren aan te spannen. Laat gecontroleerd weer zakken en herhaal."
+  },
+  "181": {
+    "description": "Klassieke sit-up voor de algehele ontwikkeling van de buikspieren.",
+    "instructions": "Ga op je rug liggen met gebogen knieën en je voeten plat op de vloer. Plaats je handen gekruist op je borst of achter je hoofd. Krul je romp omhoog tot je borst richting je knieën beweegt. Laat jezelf gecontroleerd weer zakken en herhaal."
+  },
+  "182": {
+    "description": "Sit-up met gewicht voor progressieve overbelasting van de buikspieren.",
+    "instructions": "Ga op je rug liggen met gebogen knieën en je voeten plat op de vloer. Houd een gewichtsschijf met beide handen tegen je borst. Krul je romp omhoog richting je knieën en houd de schijf stevig vast. Laat gecontroleerd weer zakken en herhaal."
+  },
+  "183": {
+    "description": "Gevorderde core-oefening die spanning over het hele lichaam traint.",
+    "instructions": "Ga op een bank liggen en pak de rand achter je hoofd vast voor steun. Span je core aan en til je hele lichaam op zodat het in een rechte lijn omhoog wijst. Houd je lichaam stijf terwijl je het langzaam richting de bank laat zakken. Stop net voordat je de bank raakt en herhaal."
+  },
+  "184": {
+    "description": "Isometrische houding voor core- en heupbuigerkracht.",
+    "instructions": "Ondersteun je lichaamsgewicht op je handen of op een paar parallelle stangen. Duw door je handen omlaag en til je heupen op. Strek je benen recht voor je uit tot een L-vorm. Houd de positie vast terwijl je je core strak houdt."
+  },
+  "185": {
+    "description": "Knie-intrekking met een zijwaartse draai om de schuine buikspieren te activeren.",
+    "instructions": "Ga zitten of leun achterover zodat je romp iets van je knieën weg helt. Span je core aan om je wervelkolom te ondersteunen. Trek je knieën richting je borst terwijl je je romp naar één kant draait. Laat zakken, herhaal en wissel de draai af naar elke kant."
+  },
+  "186": {
+    "description": "Knieheffing in de captain's chair gericht op de onderste buikspieren.",
+    "instructions": "Leg je onderarmen op de kussens en pak de handvatten van de captain's chair vast. Laat je benen recht omlaag hangen met je rug tegen het kussen. Hef je knieën richting je borst door je onderste buikspieren aan te spannen. Laat je benen langzaam terugzakken naar het begin en herhaal."
+  },
+  "187": {
+    "description": "Anti-rotatie core-press aan de kabel.",
+    "instructions": "Ga zijwaarts bij een kabelmachine staan met het handvat bij je borst. Zet je voeten op schouderbreedte en span je core aan. Duw het handvat recht voor je uit terwijl je elke rotatie tegengaat. Houd kort vast, breng terug naar je borst en herhaal voordat je van kant wisselt."
+  },
+  "188": {
+    "description": "Kabelrotatie voor kracht in de schuine buikspieren.",
+    "instructions": "Ga zijwaarts bij een kabelmachine staan en pak het handvat met beide handen vast. Houd je armen gestrekt en je core aangespannen. Draai je romp om het handvat voor je lichaam langs te trekken. Keer gecontroleerd terug naar het begin en herhaal voordat je van kant wisselt."
+  },
+  "189": {
+    "description": "Dumbbell pullover op een stabiliteitsbal die de borst, lats en core traint.",
+    "instructions": "Ga op een stabiliteitsbal zitten en loop met je voeten naar voren tot je bovenrug ondersteund is en je heupen in een brug omhoog zijn. Houd één dumbbell met beide handen recht boven je borst met gestrekte armen. Laat de dumbbell in een boog achter je hoofd zakken met een lichte buiging in je ellebogen. Trek hem terug boven je borst terwijl je je core aanspant en je lats samenknijpt."
+  },
+  "190": {
+    "description": "Crunch op een stabiliteitsbal voor een grotere bewegingsuitslag.",
+    "instructions": "Ga op een stabiliteitsbal zitten en loop met je voeten naar voren tot je onderrug op de bal rust. Plaats je handen achter je hoofd of gekruist op je borst. Strek iets achterover over de bal en crunch je bovenlichaam omhoog door je buikspieren aan te spannen. Laat gecontroleerd terugzakken over de bal en herhaal."
+  },
+  "191": {
+    "description": "Staande zijwaartse buiging met een dumbbell voor de schuine buikspieren.",
+    "instructions": "Ga rechtop staan met één dumbbell in één hand langs je zij. Houd je voeten op schouderbreedte en je core aangespannen. Buig zijwaarts richting de kant met het gewicht en laat de dumbbell langs je been zakken. Kom rechtop door je schuine buikspieren aan te spannen en herhaal voordat je van kant wisselt."
+  },
+  "192": {
+    "description": "Staande zijwaartse buiging aan de kabel voor de schuine buikspieren.",
+    "instructions": "Ga zijwaarts bij een lage kabel staan en pak het handvat met de dichtstbijzijnde hand vast. Zet je voeten op schouderbreedte en span je core aan. Buig zijwaarts weg van de machine tegen de kabelweerstand in. Kom rechtop door je schuine buikspieren aan te spannen en herhaal voordat je van kant wisselt."
+  },
+  "193": {
+    "description": "Knielende rollout met een beladen halterstang om de core uit te dagen.",
+    "instructions": "Kniel op de vloer en pak een beladen halterstang met beide handen vast. Span je core aan en houd je rug recht. Rol de stang naar voren en strek je lichaam uit tot een rechte lijn. Trek de stang richting je knieën door je buikspieren aan te spannen."
+  },
+  "194": {
+    "description": "Klassieke back squat voor de algehele kracht van het onderlichaam.",
+    "instructions": "Leg de stang over je bovenrug en stap uit het rek. Zet je voeten op schouderbreedte met je tenen licht naar buiten. Zak omlaag tot je bovenbenen minstens parallel aan de vloer zijn. Duw omhoog via je hielen om weer rechtop te staan."
+  },
+  "195": {
+    "description": "Front squat met nadruk op de quadriceps en bovenrug.",
+    "instructions": "Laat de stang rusten op je voorste schouders met je ellebogen naar voren gericht. Stap uit het rek en zet je voeten op schouderbreedte. Zak omlaag terwijl je je romp rechtop en je borst hoog houdt. Duw omhoog via je hielen om weer rechtop te staan."
+  },
+  "196": {
+    "description": "Overhead squat die mobiliteit en core-stabiliteit vraagt.",
+    "instructions": "Houd de halterstang gestrekt boven je hoofd met een brede greep. Zet je voeten op schouderbreedte en span je core aan. Zak omlaag terwijl je de stang recht boven je hoofd in balans houdt. Duw omhoog via je hielen om weer rechtop te staan."
+  },
+  "197": {
+    "description": "Goblet squat met een dumbbell bij de borst.",
+    "instructions": "Houd een dumbbell verticaal met beide handen tegen je borst. Zet je voeten op schouderbreedte met je tenen licht naar buiten. Zak omlaag terwijl je je romp rechtop en je ellebogen binnen je knieën houdt. Duw omhoog via je hielen om weer rechtop te staan."
+  },
+  "198": {
+    "description": "Stationaire split squat voor unilaterale ontwikkeling van de quadriceps.",
+    "instructions": "Ga in een split-stand staan met in elke hand een dumbbell. Houd je voorste voet plat op de vloer en je romp rechtop. Laat je achterste knie richting de vloer zakken door beide benen te buigen. Duw omhoog via je voorste hiel en herhaal voordat je van been wisselt."
+  },
+  "199": {
+    "description": "Split squat op één been met de achterste voet verhoogd.",
+    "instructions": "Houd in elke hand een dumbbell en plaats je achterste voet op een bank. Zet je voorste voet ver genoeg naar voren voor een comfortabele stand. Laat je achterste knie richting de vloer zakken terwijl je je romp rechtop houdt. Duw omhoog via je voorste hiel en herhaal voordat je van been wisselt."
+  },
+  "200": {
+    "description": "Split squat met verhoogde achterste voet en een halterstang op de rug.",
+    "instructions": "Leg de stang over je bovenrug en plaats je achterste voet op een bank. Zet je voorste voet naar voren voor een stabiele stand. Laat je achterste knie richting de vloer zakken terwijl je je borst omhoog houdt. Duw omhoog via je voorste hiel en herhaal voordat je van been wisselt."
+  },
+  "201": {
+    "description": "Opstapbeweging op een box met dumbbells in je handen.",
+    "instructions": "Houd in elke hand een dumbbell en ga voor een stevige box staan. Plaats één voet plat bovenop de box. Duw via die hiel omhoog tot je been volledig gestrekt is. Stap gecontroleerd omlaag en herhaal, afwisselend van been."
+  },
+  "202": {
+    "description": "Opstapbeweging op een box met een halterstang op de rug.",
+    "instructions": "Leg de stang over je bovenrug en ga voor een stevige box staan. Plaats één voet plat bovenop de box. Duw via die hiel omhoog tot je been volledig gestrekt is. Stap gecontroleerd omlaag en herhaal, afwisselend van been."
+  },
+  "203": {
+    "description": "Machine leg press voor het opbouwen van kracht in het onderlichaam.",
+    "instructions": "Ga in de leg press zitten met je voeten op schouderbreedte op de voetplaat. Ontgrendel de veiligheidshendels en pak de handvatten vast. Laat de plaat zakken door je knieën richting je borst te buigen. Duw weer omhoog via je hielen zonder je knieën op slot te zetten."
+  },
+  "204": {
+    "description": "Leg press op één been voor een evenwichtige unilaterale ontwikkeling.",
+    "instructions": "Ga in de leg press zitten en plaats één voet in het midden van de plaat. Ontgrendel de veiligheidshendels en pak de handvatten vast. Laat de plaat zakken door die knie richting je borst te buigen. Duw weer omhoog via je hiel en herhaal voordat je van been wisselt."
+  },
+  "205": {
+    "description": "Machine leg extension die de quadriceps isoleert.",
+    "instructions": "Ga in de machine zitten met je schenen achter het gewatteerde kussen. Stel het kussen zo af dat het net boven je enkels rust. Strek je benen tot ze recht zijn en span bovenin je quadriceps aan. Laat het gewicht langzaam terugzakken naar het begin en herhaal."
+  },
+  "206": {
+    "description": "Leg extension op één been voor geïsoleerde unilaterale quadriceps-training.",
+    "instructions": "Ga in de machine zitten met één scheen achter het gewatteerde kussen. Stel het kussen zo af dat het net boven je enkel zit. Strek dat been tot het recht is en span bovenin de quadriceps aan. Laat langzaam terugzakken naar het begin en herhaal voordat je van been wisselt."
+  },
+  "207": {
+    "description": "Machine hack squat gericht op de quadriceps.",
+    "instructions": "Positioneer jezelf in de hack squat-machine met je schouders onder de kussens. Zet je voeten op schouderbreedte op de voetplaat. Zak omlaag door je knieën te buigen tot je bovenbenen parallel zijn. Duw via je hielen terug omhoog naar het begin."
+  },
+  "208": {
+    "description": "Geleide squat op het Smith-rek voor extra stabiliteit.",
+    "instructions": "Leg de stang over je bovenrug en haal hem van de haken door de haken te draaien. Zet je voeten op schouderbreedte en iets voor je. Squat omlaag langs de geleide baan tot je bovenbenen parallel zijn. Duw via je hielen omhoog om weer rechtop te staan."
+  },
+  "209": {
+    "description": "Voorwaartse lunge met één dumbbell in één hand.",
+    "instructions": "Ga rechtop staan met één dumbbell in één hand langs je zij. Stap naar voren met het tegenovergestelde been in een lunge. Laat je achterste knie richting de vloer zakken terwijl je je romp rechtop houdt. Duw via je voorste hiel terug naar het begin en herhaal voordat je van kant wisselt."
+  },
+  "210": {
+    "description": "Diepe lunge met dumbbells om de rek op de heupbuigers te benadrukken.",
+    "instructions": "Ga staan met in elke hand een dumbbell langs je zij. Stap met één voet ver naar voren in een diepe lunge. Laat je heupen omlaag zakken en houd de onderste positie kort vast voor een diepe rek. Duw via je voorste hiel terug naar het begin en herhaal aan de andere kant."
+  },
+  "211": {
+    "description": "Zijwaartse lunge gecombineerd met afwisselende golven met battle ropes.",
+    "instructions": "Houd in elke hand een uiteinde van een battle rope met je voeten breder dan schouderbreedte. Stap zijwaarts uit in een side lunge op één been. Maak tijdens de lunge afwisselende golven door de touwen op en neer te zwiepen. Keer terug naar het midden en herhaal naar de andere kant terwijl je de touwen in beweging houdt."
+  },
+  "212": {
+    "description": "Curtsy lunge-variant met suspension straps voor balans.",
+    "instructions": "Houd in elke hand een handvat van de suspension straps vast voor steun. Ga rechtop op één been staan als je werkende been. Stap met het andere been naar achteren en kruisend achter je standbeen terwijl je je heupen laat zakken. Duw omhoog naar stand en herhaal voordat je van kant wisselt."
+  },
+  "213": {
+    "description": "Samengestelde beweging die een voorwaartse lunge combineert met een overhead press.",
+    "instructions": "Houd een kettlebell op schouderhoogte in de rack-positie. Stap naar voren in een lunge en laat je achterste knie richting de vloer zakken. Terwijl je uit de lunge omhoog komt, duw je de kettlebell boven je hoofd. Laat het gewicht terugzakken naar je schouder en herhaal voordat je van kant wisselt."
+  },
+  "214": {
+    "description": "Stationaire lunge met gewicht voor training op één been.",
+    "instructions": "Houd in elke hand een dumbbell langs je zij. Stap met één been naar voren of naar achteren in een lunge. Laat je achterste knie richting de vloer zakken terwijl je je romp rechtop houdt. Duw via je voorste hiel terug naar het begin en herhaal, afwisselend van been."
+  },
+  "215": {
+    "description": "Lopende lunge uitgevoerd met dumbbells.",
+    "instructions": "Houd in elke hand een dumbbell langs je zij. Stap naar voren in een lunge en laat je achterste knie richting de vloer zakken. Duw via je voorste hiel af en breng je achterste been naar voren in de volgende lunge. Blijf naar voren lopen en wissel bij elke stap van been."
+  },
+  "216": {
+    "description": "Sissy squat voor isolatie van de quadriceps.",
+    "instructions": "Ga rechtop staan en kom op de bal van je voeten. Leun met je romp naar achteren terwijl je je knieën naar voren stuurt. Laat je lichaam zakken tot je een diepe rek in je quadriceps voelt. Duw via je tenen terug naar de beginpositie."
+  },
+  "217": {
+    "description": "Squat op één been voor unilaterale beenkracht.",
+    "instructions": "Ga op één been staan met het andere been recht voor je uitgestrekt. Laat jezelf langzaam zakken in een diepe squat op het werkende been. Houd je borst omhoog en je armen naar voren voor balans. Duw via je hiel omhoog om weer te gaan staan."
+  },
+  "218": {
+    "description": "Isometrische muurzit voor het uithoudingsvermogen van de quadriceps.",
+    "instructions": "Ga staan met je rug plat tegen een muur. Glijd omlaag tot je bovenbenen parallel aan de grond zijn. Houd je knieën recht boven je enkels. Houd de positie vast voor de voorgeschreven tijd."
+  },
+  "219": {
+    "description": "Squat met een kettlebell bij de borst.",
+    "instructions": "Houd een kettlebell met beide handen dicht tegen je borst. Zet je voeten op schouderbreedte. Squat omlaag terwijl je je romp rechtop en je ellebogen binnen je knieën houdt. Duw via je hielen omhoog om weer te gaan staan."
+  },
+  "220": {
+    "description": "Squat die de heupen belast zonder de wervelkolom te belasten.",
+    "instructions": "Bevestig de gewichtsriem om je heupen en ga op het platform staan. Span je core aan en pak de handvatten vast voor balans. Zak in een squat tot je bovenbenen parallel zijn. Duw via je hielen omhoog om weer rechtop te staan."
+  },
+  "221": {
+    "description": "Squat met het uiteinde van een landmine-stang bij de borst.",
+    "instructions": "Houd het uiteinde van de landmine-stang met beide handen tegen je borst. Ga staan met je voeten op schouderbreedte. Squat omlaag terwijl je je romp rechtop houdt. Duw via je hielen omhoog om weer te gaan staan."
+  },
+  "222": {
+    "description": "Squat uitgevoerd in een trap bar voor een rechte romphouding.",
+    "instructions": "Stap in de trap bar en pak de handvatten naast je heupen vast. Zet je voeten op schouderbreedte en span je core aan. Squat omlaag en duw daarna via je hielen omhoog. Houd de hele tilbeweging je borst hoog."
+  },
+  "223": {
+    "description": "Gevorderde squat op één been met de achterste voet vastgehouden.",
+    "instructions": "Ga op één been staan en houd de andere voet achter je vast. Laat jezelf zakken tot je achterste knie de vloer bijna raakt. Houd je borst omhoog en bewaar je balans. Duw via je standhiel omhoog om terug te keren naar boven."
+  },
+  "224": {
+    "description": "Explosieve sprong op een verhoogde box.",
+    "instructions": "Ga voor een stevige box staan met je voeten op schouderbreedte. Zak in een kwart squat en zwaai je armen naar achteren. Spring explosief omhoog en land zacht bovenop de box met gebogen knieën. Stap omlaag en herhaal."
+  },
+  "225": {
+    "description": "Explosieve squat met een sprong bovenin.",
+    "instructions": "Ga staan met je voeten op schouderbreedte. Zak in een squat terwijl je je borst omhoog houdt. Spring explosief omhoog van de grond. Land zacht met gebogen knieën en zak direct door in de volgende herhaling."
+  },
+  "226": {
+    "description": "Explosieve lunge waarbij je in de lucht van been wisselt.",
+    "instructions": "Begin in een split-stand met één voet voor en één achter. Zak in een lunge tot beide knieën gebogen zijn. Spring explosief omhoog en wissel in de lucht van beenpositie. Land zacht in de tegenovergestelde lunge en herhaal."
+  },
+  "227": {
+    "description": "Heupscharnier-deadliftvariant voor de ontwikkeling van de hamstrings.",
+    "instructions": "Houd de halterstang bij je heupen vast met een bovenhandse greep. Houd een lichte buiging in je knieën en span je core aan. Scharnier in je heupen, duw je bilspieren naar achteren en laat de stang langs je benen zakken. Voel een rek in je hamstrings en duw daarna je heupen naar voren om terug te keren."
+  },
+  "228": {
+    "description": "Dumbbell heupscharniervariant voor de hamstrings.",
+    "instructions": "Houd in elke hand een dumbbell vast voor je bovenbenen. Houd een lichte buiging in je knieën en een rechte rug. Scharnier in je heupen en laat de gewichten dicht langs je benen zakken. Duw je heupen naar voren om weer rechtop te staan."
+  },
+  "229": {
+    "description": "Deadlift met bijna gestrekte benen met nadruk op de hamstrings.",
+    "instructions": "Houd de halterstang vast met een bovenhandse greep en houd je benen bijna recht. Span je core aan en houd een rechte rug. Scharnier in je heupen en laat de stang richting de vloer zakken. Span je hamstrings en bilspieren aan om weer rechtop te staan."
+  },
+  "230": {
+    "description": "Heupscharnier op één been voor unilaterale hamstringtraining.",
+    "instructions": "Ga op één been staan met een dumbbell in de tegenovergestelde hand. Scharnier naar voren in je heupen terwijl je je vrije been achter je uitstrekt. Laat de dumbbell richting de vloer zakken met een rechte rug. Duw via je standhiel omhoog om weer rechtop te komen."
+  },
+  "231": {
+    "description": "Liggende machine curl voor isolatie van de hamstrings.",
+    "instructions": "Ga op je buik op de machine liggen met het kussen tegen je onderkuiten. Pak de handvatten vast en houd je heupen in de bank gedrukt. Curl je benen omhoog terwijl je je hamstrings aanspant. Laat het gewicht gecontroleerd weer zakken."
+  },
+  "232": {
+    "description": "Liggende curl op één been voor unilaterale hamstringtraining.",
+    "instructions": "Ga op je buik op de machine liggen met één enkel achter het kussen. Houd je heupen omlaag in de bank gedrukt. Curl één been omhoog terwijl je de hamstring aanspant. Laat gecontroleerd zakken en herhaal voordat je van been wisselt."
+  },
+  "233": {
+    "description": "Zittende curl op één been voor de ontwikkeling van de hamstrings.",
+    "instructions": "Ga in de machine zitten met één been over het kussen en het bovenbeensteunkussen vergrendeld. Houd je rug tegen de zitting. Curl je been omlaag terwijl je de hamstring aanspant. Keer langzaam terug naar het begin en herhaal voordat je van been wisselt."
+  },
+  "234": {
+    "description": "Zittende machine curl voor de ontwikkeling van de hamstrings.",
+    "instructions": "Ga in de machine zitten met beide benen over het kussen en het bovenbeensteunkussen vergrendeld. Houd je rug tegen de zitting. Curl je benen omlaag terwijl je de hamstrings aanspant. Keer langzaam en gecontroleerd terug naar de beginpositie."
+  },
+  "235": {
+    "description": "Excentrische curl met lichaamsgewicht voor hamstringkracht.",
+    "instructions": "Kniel rechtop met je enkels vastgezet onder een kussen of vastgehouden door een partner. Houd je heupen gestrekt en je lichaam in een rechte lijn. Laat je romp zo langzaam als je kunt controleren naar voren zakken. Vang jezelf op met je handen en duw terug naar het begin."
+  },
+  "236": {
+    "description": "Achterste-ketenheffing op een glute-ham developer.",
+    "instructions": "Positioneer jezelf in de machine met je voeten vastgeklemd en je knieën op het kussen. Laat je romp naar voren zakken terwijl je je lichaam recht houdt. Gebruik je hamstrings en bilspieren om jezelf weer omhoog te trekken. Beheers de beweging door de hele uitslag."
+  },
+  "237": {
+    "description": "Heupscharnier met halterstang voor de hamstrings en onderrug.",
+    "instructions": "Leg de halterstang over je bovenrug en zet je voeten op schouderbreedte. Houd een lichte buiging in je knieën en span je core aan. Scharnier in je heupen en laat je romp zakken tot bijna parallel aan de vloer. Duw je heupen naar voren om weer rechtop te staan."
+  },
+  "238": {
+    "description": "Hyperextension op een bank van 45 graden met een romp-draai.",
+    "instructions": "Positioneer je heupen op het kussen met je enkels vastgezet. Laat je romp gecontroleerd richting de vloer zakken. Strek weer omhoog door je onderrug aan te spannen. Draai bovenin de beweging je bovenlichaam naar één kant."
+  },
+  "239": {
+    "description": "Kabel curl voor isolatie van de hamstrings.",
+    "instructions": "Bevestig een enkelband aan een lage kabel en zet deze om je enkel. Ga tegenover de machine staan en houd je vast voor balans. Curl je been naar achteren terwijl je je hamstring aanspant. Keer langzaam en gecontroleerd terug en herhaal."
+  },
+  "240": {
+    "description": "Heupscharnier aan de kabel voor de achterste keten.",
+    "instructions": "Ga met je gezicht van een lage kabel af staan met het touw tussen je benen. Scharnier naar achteren in je heupen en laat de kabel je handen tussen je benen trekken. Houd je rug recht en je knieën licht gebogen. Duw je heupen krachtig naar voren om rechtop te staan en span je bilspieren aan."
+  },
+  "241": {
+    "description": "Bankondersteunde barbell hip thrust voor de ontwikkeling van de bilspieren.",
+    "instructions": "Ga zitten met je bovenrug tegen een bank en rol de halterstang over je heupen. Zet je voeten plat op de vloer op schouderbreedte. Duw via je hielen omhoog en stoot je heupen uit tot je romp parallel is aan de vloer. Span bovenin je bilspieren aan en laat gecontroleerd zakken."
+  },
+  "242": {
+    "description": "Barbell bridge op de vloer voor de bilspieren.",
+    "instructions": "Ga op je rug liggen met de halterstang rustend over je heupen. Zet je voeten plat op de vloer dicht bij je bilspieren. Duw via je hielen omhoog en stoot je heupen richting het plafond. Span bovenin je bilspieren aan en laat gecontroleerd zakken."
+  },
+  "243": {
+    "description": "Bankondersteunde dumbbell hip thrust voor de bilspieren.",
+    "instructions": "Ga zitten met je bovenrug tegen een bank en houd een dumbbell op je heupen. Zet je voeten plat op de vloer op schouderbreedte. Duw via je hielen omhoog en stoot je heupen uit. Span bovenin je bilspieren aan en laat gecontroleerd zakken."
+  },
+  "244": {
+    "description": "Bankondersteunde hip thrust op één been voor unilaterale biltraining.",
+    "instructions": "Leg je bovenrug op een bank met één voet plat op de vloer. Strek het andere been recht uit. Duw via je geplante hiel omhoog en stoot je heupen uit. Span bovenin je bilspier aan en laat gecontroleerd zakken."
+  },
+  "245": {
+    "description": "Shrug op het Smith-rek voor de ontwikkeling van de monnikskapspier.",
+    "instructions": "Ga in het Smith-rek staan en pak de stang op heuphoogte vast. Haal de stang van de haken en laat hem hangen met gestrekte armen. Trek je schouders recht omhoog richting je oren. Laat langzaam en gecontroleerd weer zakken."
+  },
+  "246": {
+    "description": "Kabel kickback voor isolatie van de bilspieren.",
+    "instructions": "Bevestig een enkelband aan een lage kabel en zet deze om je enkel. Ga tegenover de machine staan en houd je vast voor steun. Strek je been recht naar achteren terwijl je je bilspier aanspant. Keer langzaam en gecontroleerd terug en herhaal."
+  },
+  "247": {
+    "description": "Zittende abductiemachine voor de gluteus medius.",
+    "instructions": "Ga in de machine zitten met de buitenste kussens tegen je bovenbenen. Houd je rug tegen de zitting. Duw je benen naar buiten tegen de weerstand in. Keer langzaam en gecontroleerd terug naar de beginpositie."
+  },
+  "248": {
+    "description": "Zittende adductiemachine voor de binnenkant van de bovenbenen.",
+    "instructions": "Ga in de machine zitten met de kussens tegen de binnenkant van je bovenbenen. Houd je rug tegen de zitting. Knijp je benen naar elkaar toe tegen de weerstand in. Keer langzaam en gecontroleerd terug naar de open positie."
+  },
+  "249": {
+    "description": "Clamshell met weerstandsband voor activatie van de bilspieren.",
+    "instructions": "Ga op je zij liggen met een band net boven je knieën en gebogen knieën. Stapel je heupen op elkaar en houd je voeten tegen elkaar. Open je bovenste knie richting het plafond als een schelp. Laat gecontroleerd weer zakken en herhaal."
+  },
+  "250": {
+    "description": "Zijwaartse pas met weerstandsband voor activatie van de bilspieren.",
+    "instructions": "Plaats een band net boven je knieën en zak in een kwart squat. Houd de hele beweging spanning op de band. Stap zijwaarts met één voet en sluit aan met de andere. Blijf in één richting stappen en keer daarna om."
+  },
+  "251": {
+    "description": "Kruislunge gericht op de bilspieren.",
+    "instructions": "Ga rechtop staan met je voeten op heupbreedte. Stap met één been naar achteren en kruislings achter je lichaam. Zak in een lunge tot beide knieën gebogen zijn. Duw via je voorste hiel omhoog om weer te gaan staan."
+  },
+  "252": {
+    "description": "Frog pump voor activatie van de bilspieren.",
+    "instructions": "Ga op je rug liggen met de voetzolen tegen elkaar en je knieën wijd naar buiten. Laat je hielen dicht bij je lichaam rusten. Stoot je heupen omhoog en span bovenin je bilspieren aan. Laat gecontroleerd weer zakken en herhaal."
+  },
+  "253": {
+    "description": "Reverse hyper-machine voor de bilspieren en onderrug.",
+    "instructions": "Ga op je buik op de machine liggen met je heupen aan de rand van het kussen. Pak de handvatten vast en laat je benen omlaag hangen. Hef je benen achter je op tot ze op gelijke hoogte zijn met je romp. Laat gecontroleerd zakken terwijl je de hele weg je bilspieren aanspant."
+  },
+  "254": {
+    "description": "Dumbbell squat met brede stand voor de bilspieren.",
+    "instructions": "Ga breed staan met je tenen naar buiten gericht. Houd een dumbbell verticaal tussen je benen. Squat omlaag terwijl je je borst hoog houdt en je knieën boven je tenen laat sporen. Duw via je hielen omhoog om te gaan staan en span je bilspieren aan."
+  },
+  "255": {
+    "description": "Hip thrust op een Smith-rek om de bilspieren te trainen langs een vaste verticale baan.",
+    "instructions": "Zet een bank achter je en leg de stang van het Smith-rek over je heupen, eventueel met een kussen voor comfort. Zet je voeten plat op de vloer op schouderbreedte. Haal de stang van de haken en duw via je hielen omhoog om je heupen volledig te strekken, waarbij je bovenin je bilspieren stevig aanspant. Laat je heupen gecontroleerd zakken tot vlak boven de vloer voordat je aan de volgende herhaling begint."
+  },
+  "256": {
+    "description": "Achterwaartse lunge met dumbbells.",
+    "instructions": "Houd in elke hand een dumbbell langs je zij. Stap met één voet naar achteren en zak in een lunge tot beide knieën gebogen zijn. Houd je voorste scheen verticaal en je romp rechtop. Duw via je voorste hiel omhoog om weer te gaan staan."
+  },
+  "257": {
+    "description": "Machine kickback voor isolatie van de bilspieren.",
+    "instructions": "Positioneer jezelf in de machine met één voet tegen het hefboomkussen. Pak de handvatten vast en houd je romp ondersteund. Strek je been naar achteren terwijl je je bilspier aanspant. Keer langzaam en gecontroleerd terug en herhaal voordat je van been wisselt."
+  },
+  "258": {
+    "description": "Staande machine kuitheffing voor de gastrocnemius.",
+    "instructions": "Ga op het platform staan met je schouders onder de kussens en de bal van je voeten op de rand. Laat je hielen zakken voor een volledige rek. Kom zo hoog mogelijk op je tenen omhoog. Laat langzaam en gecontroleerd weer zakken."
+  },
+  "259": {
+    "description": "Staande kuitheffing met een halterstang over de bovenrug.",
+    "instructions": "Leg een halterstang over je bovenrug en ga met de bal van je voeten op een verhoogd blok staan. Houd je benen recht en je romp rechtop. Kom zo hoog mogelijk op je tenen omhoog. Laat je hielen onder het blok zakken voor een volledige rek en herhaal."
+  },
+  "260": {
+    "description": "Staande kuitheffing met dumbbells langs je zij.",
+    "instructions": "Houd in elke hand een dumbbell met je armen langs je zij. Ga met de bal van je voeten op een verhoogd blok staan. Duw jezelf zo hoog als je kunt op je tenen. Laat je hielen gecontroleerd zakken voor een volledige rek en herhaal."
+  },
+  "261": {
+    "description": "Kuitheffing op één been voor één kuit tegelijk.",
+    "instructions": "Ga met de bal van één voet op het platform staan en trek het andere been achter je in. Houd je vast aan een steun voor balans. Kom op je tenen omhoog en span bovenin de kuit aan. Laat je hiel langzaam zakken voor een volledige rek en herhaal voordat je van been wisselt."
+  },
+  "262": {
+    "description": "Zittende kuitheffing met nadruk op de soleus.",
+    "instructions": "Ga op de machine zitten en plaats de bal van je voeten op het platform. Stel het kussen stevig af over je knieën. Duw jezelf omhoog op je tenen en span bovenin je kuiten aan. Laat je hielen zakken voor een diepe rek en herhaal."
+  },
+  "263": {
+    "description": "Donkey calf raise die de gastrocnemius rekt.",
+    "instructions": "Plaats de bal van je voeten op het platform en buig voorover in je heupen. Leg het gewichtskussen over je onderrug. Kom zo hoog mogelijk op je tenen omhoog. Laat je hielen onder het platform zakken voor een volledige rek en herhaal."
+  },
+  "264": {
+    "description": "Kuitheffing uitgevoerd op de leg press-machine.",
+    "instructions": "Ga in de leg press zitten en plaats de bal van je voeten op de onderrand van de plaat. Houd je benen bijna recht. Duw de plaat weg door je tenen te strekken. Laat je hielen terugzakken voor een volledige rek en herhaal."
+  },
+  "265": {
+    "description": "Staande kuitheffing met lichaamsgewicht op een opstapje.",
+    "instructions": "Ga met de bal van je voeten op de rand van een opstapje staan. Houd je vast aan een muur of leuning voor balans. Kom zo hoog mogelijk op je tenen omhoog. Laat je hielen onder het opstapje zakken voor een volledige rek en herhaal."
+  },
+  "266": {
+    "description": "Kuitheffing met lichaamsgewicht op één been op een opstapje.",
+    "instructions": "Ga op één voet staan met de bal van die voet op de rand van een opstapje. Houd je vast aan een steun voor balans. Kom op je tenen omhoog en span de kuit aan. Laat je hiel onder het opstapje zakken voor een volledige rek en herhaal voordat je van been wisselt."
+  },
+  "267": {
+    "description": "Touwtjespringen voor het uithoudingsvermogen en de conditie van de kuiten.",
+    "instructions": "Houd de handvatten van het touw vast en ga rechtop staan met een lichte buiging in je knieën. Veer licht op de bal van je voeten terwijl je het touw draait. Houd je sprongen laag en continu om de kuiten te activeren. Houd een vast ritme aan voor de gewenste duur."
+  },
+  "268": {
+    "description": "Explosieve jump squat met een trap bar om kracht in het onderlichaam op te bouwen.",
+    "instructions": "Stap in de trap bar en pak de handvatten vast met een rechte romp. Zak in een kwart squat terwijl je je borst omhoog houdt. Duw krachtig vanuit je benen en spring explosief omhoog. Land zacht en vang de impact op vóór de volgende herhaling."
+  },
+  "269": {
+    "description": "Polscurl gericht op de buigspieren van de onderarm.",
+    "instructions": "Ga zitten en leg je onderarmen op een bank met je handpalmen omhoog. Laat de halterstang naar je vingertoppen rollen. Curl de stang omhoog met alleen je polsen. Laat gecontroleerd zakken en herhaal."
+  },
+  "270": {
+    "description": "Omgekeerde polscurl gericht op de strekspieren van de onderarm.",
+    "instructions": "Ga zitten en leg je onderarmen op een bank met je handpalmen omlaag. Laat je polsen richting de vloer zakken. Curl de stang omhoog met alleen je polsen. Laat langzaam zakken en herhaal."
+  },
+  "271": {
+    "description": "Curl met neutrale greep met nadruk op de brachioradialis.",
+    "instructions": "Houd in elke hand een dumbbell met je handpalmen naar elkaar gericht. Houd je ellebogen dicht langs je zij. Curl de dumbbells omhoog terwijl je de neutrale greep behoudt. Laat gecontroleerd zakken en herhaal."
+  },
+  "272": {
+    "description": "Barbell curl met bovenhandse greep die de onderarmen traint.",
+    "instructions": "Pak de halterstang op schouderbreedte vast met je handpalmen omlaag. Houd je ellebogen dicht langs je zij. Curl de stang omhoog richting je schouders. Laat langzaam terugzakken naar het begin en herhaal."
+  },
+  "273": {
+    "description": "Wandelbeweging met gewicht die grijp- en onderarmkracht opbouwt.",
+    "instructions": "Pak in elke hand een zware dumbbell en ga rechtop staan. Span je core aan en houd je schouders naar achteren. Loop naar voren met gecontroleerde stappen en houd een stevige greep. Ga door voor de gewenste afstand en zet de gewichten veilig neer."
+  },
+  "274": {
+    "description": "Knijpgreep die de vingers en onderarmen versterkt.",
+    "instructions": "Klem één of meer gewichtsschijven tussen je vingers en duim. Ga rechtop staan en laat je arm langs je zij hangen. Houd de schijven stevig vast zonder ze te laten glijden. Houd de greep vast of loop voor de gewenste tijd."
+  },
+  "275": {
+    "description": "Handknijper-oefening voor knijpkracht.",
+    "instructions": "Houd de handknijper in je palm met de handvatten over je vingers. Knijp de handvatten volledig tegen elkaar aan. Houd kort vast bij volledige sluiting. Laat langzaam en gecontroleerd los en herhaal."
+  },
+  "276": {
+    "description": "Polsroller-oefening voor het uithoudingsvermogen van de onderarmen.",
+    "instructions": "Houd de polsroller voor je met een gewicht aan het touw. Strek je armen uit op schouderhoogte. Rol het gewicht omhoog door afwisselend met je polsen te draaien. Laat het gecontroleerd weer zakken en herhaal."
+  },
+  "277": {
+    "description": "Passief uithangen aan een stang voor grijp-uithoudingsvermogen.",
+    "instructions": "Reik omhoog en pak een optrekstang met beide handen vast. Hang met volledig gestrekte armen en je voeten van de grond. Houd je schouders licht aangespannen en ontspan je onderlichaam. Houd zo lang mogelijk vast en laat veilig los."
+  },
+  "278": {
+    "description": "Reverse hyperextension gericht op de onderrug en bilspieren.",
+    "instructions": "Ga op je buik op het kussen liggen met je heupen aan de rand en je benen omlaag hangend. Pak de handvatten vast voor steun. Hef je benen achter je op tot ze op gelijke hoogte zijn met je romp. Span je bilspieren en onderrug aan, laat gecontroleerd zakken en herhaal."
+  },
+  "279": {
+    "description": "Rugstrekking gericht op de onderrug en bilspieren.",
+    "instructions": "Positioneer je heupen op het kussen met je voeten vastgezet onder de steunen. Kruis je armen of plaats je handen achter je hoofd. Laat je romp zakken door te scharnieren in je heupen. Kom weer omhoog naar een neutrale positie terwijl je je bilspieren aanspant en herhaal."
+  },
+  "280": {
+    "description": "Verzwaarde rugstrekking voor de onderrug en bilspieren.",
+    "instructions": "Positioneer je heupen op het kussen en houd een gewichtsschijf tegen je borst. Zet je voeten vast onder de steunen. Laat je romp zakken door te scharnieren in je heupen. Kom weer omhoog naar neutraal terwijl je je bilspieren aanspant en herhaal."
+  },
+  "281": {
+    "description": "Een zittende machine-oefening die de triceps traint met een verticale neerwaartse duwbeweging.",
+    "instructions": "Stel de zithoogte zo af dat de handvatten vlak bij borsthoogte zitten. Ga rechtop op de bank zitten zonder achterover te leunen en pak de handvatten vast. Houd je ellebogen dicht langs je zij en duw de handvatten recht omlaag tot je armen volledig gestrekt zijn. Span onderin je triceps aan en breng je handen daarna langzaam en gecontroleerd weer omhoog."
+  },
+  "282": {
+    "description": "Heupscharnierbeweging voor de hamstrings en onderrug.",
+    "instructions": "Leg een halterstang over je bovenrug en ga staan met je voeten op heupbreedte. Houd een lichte buiging in je knieën en een rechte rug. Scharnier naar voren in je heupen tot je romp bijna parallel is aan de vloer. Duw je heupen naar voren om weer te gaan staan en herhaal."
+  },
+  "283": {
+    "description": "Buikliggende houding die het uithoudingsvermogen van de onderrug opbouwt.",
+    "instructions": "Ga op je buik op de vloer liggen met je armen gestrekt boven je hoofd. Til tegelijkertijd je armen, borst en benen van de grond. Span bovenin je onderrug en bilspieren aan. Houd kort vast, laat gecontroleerd zakken en herhaal."
+  },
+  "284": {
+    "description": "Stabiliteitsoefening op handen en knieën voor de core en onderrug.",
+    "instructions": "Begin op handen en knieën met je handen onder je schouders en je knieën onder je heupen. Strek tegelijkertijd één arm naar voren en het tegenovergestelde been naar achteren. Houd je heupen waterpas en je core aangespannen. Houd kort vast, keer terug naar het begin en wissel van kant."
+  },
+  "285": {
+    "description": "Gedeeltelijke deadlift vanaf veiligheidssteunen voor de onder- en bovenrug.",
+    "instructions": "Zet de veiligheidssteunen net onder kniehoogte en belaad de halterstang. Pak de stang vast met je handen buiten je knieën en span je rug aan. Duw vanuit je benen en strek je heupen om de stang op te tillen. Laat hem gecontroleerd terugzakken op de steunen en herhaal."
+  },
+  "286": {
+    "description": "Buikliggende houding die de onderrug en houding versterkt.",
+    "instructions": "Ga op je buik liggen met je armen langs je zij en je handpalmen omlaag. Til je borst van de grond terwijl je je onderrug aanspant. Draai je duimen naar buiten en trek je schouderbladen naar elkaar toe. Houd de positie vast, laat gecontroleerd zakken en herhaal."
+  },
+  "287": {
+    "description": "Barbell shrug voor de ontwikkeling van de monnikskapspier.",
+    "instructions": "Houd een halterstang voor je bovenbenen vast met een bovenhandse greep. Ga rechtop staan met gestrekte armen. Trek je schouders recht omhoog richting je oren. Span bovenin aan, laat langzaam zakken en herhaal."
+  },
+  "288": {
+    "description": "Dumbbell shrug voor isolatie van de monnikskapspier.",
+    "instructions": "Houd in elke hand een dumbbell langs je zij met gestrekte armen. Ga rechtop staan met je borst omhoog. Trek je schouders recht omhoog richting je oren. Houd bovenin kort vast, laat gecontroleerd zakken en herhaal."
+  },
+  "289": {
+    "description": "Explosieve trekbeweging voor de monnikskapspier en bovenrug.",
+    "instructions": "Houd een halterstang op armlengte voor je bovenbenen. Zak iets in en strek explosief je heupen. Trek de stang omhoog tot borsthoogte met je ellebogen voorop. Laat gecontroleerd zakken en reset voor de volgende herhaling."
+  },
+  "290": {
+    "description": "Upright row voor de monnikskapspier en zijdelingse schouders.",
+    "instructions": "Houd een halterstang voor je bovenbenen vast op schouderbreedte. Houd de stang dicht bij je lichaam terwijl je trekt. Hef hem tot borsthoogte met je ellebogen voorop. Laat langzaam terugzakken naar het begin en herhaal."
+  },
+  "291": {
+    "description": "Dumbbell upright row voor de monnikskapspier en schouders.",
+    "instructions": "Houd in elke hand een dumbbell voor je bovenbenen. Houd de dumbbells dicht bij je lichaam. Trek ze langs je romp omhoog met je ellebogen voorop. Laat gecontroleerd zakken en herhaal."
+  },
+  "292": {
+    "description": "Kabel upright row voor constante spanning.",
+    "instructions": "Bevestig een rechte stang aan een lage katrol en pak deze op schouderbreedte vast. Ga rechtop staan met je armen omlaag gestrekt. Trek de stang omhoog richting je borst met je ellebogen voorop. Laat langzaam zakken om spanning te houden en herhaal."
+  },
+  "293": {
+    "description": "Kabel face pull voor de achterste schouders en bovenste monnikskapspier.",
+    "instructions": "Bevestig een touw aan een hoge katrol en pak beide uiteinden vast met je handpalmen naar binnen. Stap naar achteren en houd je armen gestrekt. Trek het touw naar je gezicht terwijl je je handen naar buiten draait. Knijp je schouderbladen samen, keer gecontroleerd terug en herhaal."
+  },
+  "294": {
+    "description": "Shrug uitgevoerd met een trap bar voor de monnikskapspier.",
+    "instructions": "Stap in de trap bar en pak de handvatten naast je heupen vast. Ga rechtop staan met gestrekte armen. Trek je schouders recht omhoog richting je oren. Span bovenin aan, laat langzaam zakken en herhaal."
+  },
+  "295": {
+    "description": "Conditie-oefening voor het hele lichaam die een squat, plank en sprong combineert.",
+    "instructions": "Begin staand, squat omlaag en zet je handen op de vloer. Spring met je voeten naar achteren tot een push-uppositie. Spring met je voeten terug richting je handen. Spring explosief omhoog en land zacht vóór de volgende herhaling."
+  },
+  "296": {
+    "description": "Barbell thruster die een front squat en overhead press combineert.",
+    "instructions": "Houd de halterstang voor op je schouders met je ellebogen omhoog. Zak in een diepe front squat. Duw explosief vanuit je benen omhoog uit de squat. Gebruik dat momentum om de stang boven je hoofd te duwen, laat zakken naar je schouders en herhaal."
+  },
+  "297": {
+    "description": "Tilbeweging voor het hele lichaam waarbij de halterstang van de vloer naar boven het hoofd gaat.",
+    "instructions": "Pak de halterstang op de vloer vast met je handen net buiten je knieën. Strek explosief je heupen om de stang in een clean naar je schouders te brengen. Duw de stang boven je hoofd tot volledige strekking. Laat gecontroleerd terugzakken naar de vloer en herhaal."
+  },
+  "298": {
+    "description": "Olympische lift die een clean combineert met een explosieve overhead jerk.",
+    "instructions": "Trek de halterstang van de vloer en vang hem op je schouders in een clean. Kom volledig rechtop en zak iets door je knieën. Duw de stang omhoog terwijl je je benen in een split zet om hem boven je hoofd op te vangen. Herstel tot staande positie, laat zakken en herhaal."
+  },
+  "299": {
+    "description": "Olympische lift waarbij de halterstang in één vloeiende beweging van de vloer naar boven het hoofd gaat.",
+    "instructions": "Pak de halterstang breed vast en houd je rug recht boven de stang. Strek explosief je heupen en trek de stang omhoog. Duik onder de stang en vang hem in een squat boven je hoofd op. Kom overeind tot volledige strekking, laat zakken en herhaal."
+  },
+  "300": {
+    "description": "Explosieve lift waarbij de halterstang van de vloer naar de schouders wordt getrokken.",
+    "instructions": "Positioneer je boven de halterstang met je handen net buiten je knieën en een rechte rug. Strek explosief je heupen en trek op met je schouders om de stang omhoog te sturen. Trek jezelf eronder en vang de stang op je schouders in een kwart squat. Kom rechtop staan, laat zakken en herhaal."
+  },
+  "301": {
+    "description": "Ballistische heupscharnier-swing voor kracht en conditie.",
+    "instructions": "Ga staan met je voeten op schouderbreedte en pak de kettlebell met beide handen vast. Scharnier in je heupen en zwaai de kettlebell tussen je benen naar achteren. Duw explosief je heupen naar voren om de kettlebell tot borsthoogte te zwiepen. Laat hem terugzwaaien en herhaal in een vloeiend ritme."
+  },
+  "302": {
+    "description": "Turkish get-up voor stabiliteit en controle over het hele lichaam.",
+    "instructions": "Ga op je rug liggen en duw de kettlebell met één arm recht omhoog. Rol op naar je elleboog en daarna naar je hand. Zwaai je been naar achteren en kom in een lunge. Ga volledig rechtop staan terwijl je de kettlebell boven je hoofd gestrekt houdt. Keer elke stap om om terug te keren naar de vloer."
+  },
+  "303": {
+    "description": "Explosieve sprong waarbij de knieën hoog richting de borst worden getrokken.",
+    "instructions": "Begin in een kwart squat met je armen klaar. Spring verticaal met maximale kracht. Trek bovenin beide knieën omhoog richting je borst. Land zacht met gebogen knieën en reset voor de volgende herhaling."
+  },
+  "304": {
+    "description": "Burpee gecombineerd met een dumbbell snatch voor explosieve kracht.",
+    "instructions": "Leg twee dumbbells op de vloer en zak in een burpee. Laat je borst tot de grond zakken tussen de dumbbells. Duw omhoog en zwaai de dumbbells in één beweging van de vloer naar boven je hoofd. Zet de gewichten boven je hoofd op slot en keer terug naar het begin."
+  },
+  "305": {
+    "description": "Dumbbell snatch met één arm van de vloer naar boven het hoofd voor kracht.",
+    "instructions": "Ga staan met de dumbbell op de vloer tussen je voeten. Scharnier omlaag en pak hem met één hand vast. Strek explosief je heupen en trek de dumbbell omhoog. Stuur je hand omhoog om hem in één beweging boven je hoofd op slot te zetten."
+  },
+  "306": {
+    "description": "Battle ropes voor conditie en uithoudingsvermogen over het hele lichaam.",
+    "instructions": "Houd in elke hand een uiteinde van een touw in een lichte squat. Span je core aan en houd je rug recht. Beweeg je armen op en neer om afwisselende golven te maken. Houd het hele interval een snel en vast ritme aan."
+  },
+  "307": {
+    "description": "Explosieve slam boven het hoofd aangestuurd vanuit de core.",
+    "instructions": "Ga staan met de medicijnbal in beide handen. Hef hem volledig boven je hoofd terwijl je je lichaam strekt. Smijt hem met maximale kracht met behulp van je core op de vloer. Pak of vang de bal op en herhaal."
+  },
+  "308": {
+    "description": "Front squat en overhead press in één vloeiende beweging.",
+    "instructions": "Houd bij elke schouder een dumbbell en ga rechtop staan. Squat omlaag tot je bovenbenen parallel aan de vloer zijn. Duw explosief omhoog via je hielen. Gebruik het momentum om beide dumbbells boven je hoofd te duwen. Laat ze terugzakken naar je schouders en herhaal."
+  },
+  "309": {
+    "description": "Hardlopen in een vast tempo voor cardiovasculair uithoudingsvermogen.",
+    "instructions": "Begin met een lichte warming-up om je hartslag te verhogen. Loop in een vast, vol te houden tempo. Houd je ademhaling gelijkmatig en ontspannen. Behoud de hele tijd een rechte houding en een soepele pas."
+  },
+  "310": {
+    "description": "Sprinten op maximale inspanning voor anaëroob vermogen.",
+    "instructions": "Warm goed op voordat je gaat sprinten. Versnel naar maximale inspanning over een korte afstand. Pomp met je armen en til je knieën krachtig op. Rust volledig uit tussen sprints en herhaal."
+  },
+  "311": {
+    "description": "Fietsen in een vast tempo voor cardiovasculair uithoudingsvermogen.",
+    "instructions": "Stel het zadel zo af dat je benen onderin bijna volledig strekken. Begin met trappen in een rustig warming-uptempo. Ga over op een vaste, gelijkmatige cadans. Houd de hele rit een soepele, gelijkmatige trapbeweging aan."
+  },
+  "312": {
+    "description": "Roeimachine voor full-body cardio-conditie.",
+    "instructions": "Zet je voeten vast en pak het handvat met gestrekte armen. Duw eerst krachtig naar achteren vanuit je benen. Leun iets naar achteren en trek het handvat naar je borst. Keer terug door eerst je armen te strekken en daarna gecontroleerd je knieën te buigen."
+  },
+  "313": {
+    "description": "Touwtjespringen voor cardio en coördinatie.",
+    "instructions": "Houd de handvatten vast met het touw achter je. Draai het touw met je polsen boven je hoofd. Veer licht op de bal van je voeten terwijl het passeert. Houd de hele tijd een vast, gelijkmatig ritme aan."
+  },
+  "314": {
+    "description": "Airbike voor intensieve full-body cardio.",
+    "instructions": "Ga op de fiets zitten en pak de bewegende handvatten vast. Duw en trek aan de handvatten terwijl je trapt. Ga voor maximale inspanning tijdens hoge-intensiteitsintervallen. Herstel in een rustig tempo tussen de intervallen."
+  },
+  "315": {
+    "description": "Laagbelastend fietsen in een achterovergeleunde houding.",
+    "instructions": "Leun achterover in de zitfiets met ondersteuning voor je rug. Plaats je voeten op de pedalen en kies een prettige weerstand. Trap soepel in een vaste cadans. Houd gedurende de hele sessie een gelijkmatige inspanning aan."
+  },
+  "316": {
+    "description": "Traplopen voor cardio en uithoudingsvermogen in de benen.",
+    "instructions": "Begin onderaan de trap met een rechte houding. Klim in een vast, gecontroleerd tempo. Duw bij elke stap met je hele voet af. Houd de hele tijd een vast ritme en gelijkmatige ademhaling aan."
+  },
+  "317": {
+    "description": "Crosstrainer voor laagbelastende cardio.",
+    "instructions": "Stap op de pedalen en pak de bewegende handvatten vast. Begin met een soepele, elliptische loopbeweging. Houd een vast tempo en weerstandsniveau aan. Houd je houding rechtop en je core aangespannen."
+  },
+  "318": {
+    "description": "Staande vooroverbuiging om de hamstrings te rekken.",
+    "instructions": "Ga rechtop staan met je voeten op heupbreedte. Scharnier naar voren in je heupen met een lange wervelkolom. Reik met je handen richting je tenen of de vloer. Ontspan je nek en houd de rek vast terwijl je diep ademt."
+  },
+  "319": {
+    "description": "Landmine row met één arm gericht op de lats en middenrug.",
+    "instructions": "Plaats het ene uiteinde van de halterstang in een landmine of hoek. Ga naast het beladen uiteinde staan en scharnier naar voren in je heupen. Pak de stang dicht bij de schijven met één hand vast. Trek de stang omhoog richting je heup en span je rug aan. Laat gecontroleerd zakken en herhaal."
+  },
+  "320": {
+    "description": "Rusthouding die de rug en heupen rekt.",
+    "instructions": "Kniel op de vloer en ga met je zitvlak op je hielen zitten. Vouw je romp naar voren over je bovenbenen. Strek je armen voor je uit op de grond. Ontspan en houd de houding vast terwijl je langzaam ademt."
+  },
+  "321": {
+    "description": "Heupopenende houding die de bilspieren rekt.",
+    "instructions": "Breng vanuit handen en knieën één knie naar voren achter je pols. Strek het tegenovergestelde been recht achter je uit. Laat je heupen richting de vloer zakken. Buig naar voren over het voorste been en houd de rek vast."
+  },
+  "322": {
+    "description": "Zittende rek voor de binnenkant van de bovenbenen en heupen.",
+    "instructions": "Ga rechtop zitten en breng de voetzolen tegen elkaar. Houd je enkels met beide handen vast. Duw je knieën voorzichtig omlaag richting de vloer. Houd de rek vast terwijl je je rug recht houdt."
+  },
+  "323": {
+    "description": "Knielende rek voor de voorkant van de heup.",
+    "instructions": "Kniel op één knie met de andere voet voor je op de grond. Houd je romp rechtop en je core aangespannen. Duw je heupen naar voren tot je een rek voelt aan de voorkant van de heup. Houd vast en wissel daarna van kant."
+  },
+  "324": {
+    "description": "Staande rek voor de quadriceps.",
+    "instructions": "Ga rechtop staan en houd je indien nodig ergens aan vast. Buig één knie en pak je enkel achter je vast. Trek je hiel richting je bil. Houd je knieën bij elkaar en houd de rek vast voordat je van been wisselt."
+  },
+  "325": {
+    "description": "Liggende rek voor de hamstrings.",
+    "instructions": "Ga op je rug liggen met beide benen gestrekt. Hef één been op en houd het achter je bovenbeen vast. Trek het been voorzichtig richting je borst terwijl je het vrijwel recht houdt. Houd de rek vast en wissel daarna van been."
+  },
+  "326": {
+    "description": "Rek tegen een muur voor de kuitspieren.",
+    "instructions": "Plaats beide handen op borsthoogte tegen een muur. Zet één voet naar achteren en houd dat been gestrekt. Duw de achterste hiel omlaag in de vloer. Houd de rek vast en wissel daarna van been."
+  },
+  "327": {
+    "description": "Rek in een deuropening voor de borst en voorkant van de schouders.",
+    "instructions": "Ga in een deuropening staan en plaats je onderarm tegen het kozijn. Buig je elleboog tot ongeveer negentig graden. Stap naar voren en leun met je gewicht in de deuropening. Voel de rek over je borst en houd vast."
+  },
+  "328": {
+    "description": "Kruislingse rek voor de achterkant van de schouder.",
+    "instructions": "Breng één arm recht voor je lichaam langs. Gebruik de andere hand om net boven de elleboog vast te pakken. Trek de arm voorzichtig dichter naar je borst. Houd de rek vast en wissel daarna van arm."
+  },
+  "329": {
+    "description": "Knieën-naar-borst-rek voor de onderrug.",
+    "instructions": "Ga plat op je rug op de vloer liggen. Trek beide knieën omhoog richting je borst. Sla je armen zachtjes om je schenen en houd vast. Ontspan je onderrug en adem rustig door tijdens de rek."
+  },
+  "330": {
+    "description": "Liggende wervelkolomdraai voor de mobiliteit van de wervelkolom.",
+    "instructions": "Ga op je rug liggen met je armen zijwaarts uitgespreid. Buig je knieën en breng ze richting je borst. Laat beide knieën naar één kant zakken terwijl je je schouders op de vloer houdt. Draai je hoofd in de tegenovergestelde richting, houd vast en wissel van kant."
+  },
+  "331": {
+    "description": "Foamrollen van de bovenrug voor myofasciale ontspanning.",
+    "instructions": "Ga op je rug liggen met de foamroller onder je bovenrug. Ondersteun je hoofd met je handen. Rol langzaam op en neer langs je bovenrug. Pauzeer op stijve plekken en adem rustig."
+  },
+  "332": {
+    "description": "Foamrollen van de IT-band voor ontspanning aan de buitenkant van het been.",
+    "instructions": "Ga op je zij liggen met de foamroller onder de buitenkant van je bovenbeen. Ondersteun jezelf met je onderarm en bovenste voet. Rol langzaam van heup naar knie langs de buitenkant van het bovenbeen. Pauzeer op gevoelige plekken en adem er rustig doorheen."
+  },
+  "333": {
+    "description": "Dynamische beenzwaaien voor heupmobiliteit.",
+    "instructions": "Ga rechtop staan en houd je vast aan een muur of leuning voor steun. Zwaai één been in een gecontroleerde boog naar voren en naar achteren. Houd je romp rechtop en je core aangespannen. Maak meerdere zwaaien en wissel daarna van been."
+  },
+  "334": {
+    "description": "Reik- en draaibeweging in meerdere posities voor mobiliteit over het hele lichaam.",
+    "instructions": "Stap met één voet naar voren in een diepe lunge. Zet beide handen op de vloer aan de binnenkant van je voorste voet. Draai je romp en reik met één arm omhoog richting het plafond. Zet je hand terug en strek het voorste been om de hamstring te rekken. Herhaal aan de andere kant."
+  },
+  "335": {
+    "description": "Zittende 90-90 rek voor heuprotatie.",
+    "instructions": "Ga op de vloer zitten met één been voor je gebogen op negentig graden. Plaats het andere been zijwaarts gebogen op negentig graden. Houd je rug lang en leun naar voren over het voorste scheenbeen. Houd de rek vast en wissel daarna van kant."
+  },
+  "336": {
+    "description": "Unilaterale optrekvariant voor rugkracht.",
+    "instructions": "Hang aan een brede stang met een bovenhandse greep. Trek je lichaam omhoog en richting één hand. Houd de tegenovergestelde arm gestrekt langs de stang. Laat gecontroleerd zakken en wissel elke herhaling van kant."
+  },
+  "337": {
+    "description": "Machine-ondersteunde chin-up voor de rug en biceps.",
+    "instructions": "Stel het tegengewicht in en kniel op het kussen van de machine. Pak de handvatten op schouderbreedte vast met een onderhandse greep. Trek je borst omhoog richting de stang. Laat jezelf gecontroleerd zakken tot je armen gestrekt zijn."
+  },
+  "338": {
+    "description": "Machine-ondersteunde dip voor de triceps en borst.",
+    "instructions": "Stel het tegengewicht in en kniel of sta op het kussen. Pak de parallelle handvatten vast en ondersteun je gewicht. Laat je lichaam zakken tot je bovenarmen parallel aan de vloer zijn. Duw jezelf weer omhoog tot volledige strekking."
+  },
+  "339": {
+    "description": "Pullover met rechte stang op een dalende bank gericht op de onderborst en lats.",
+    "instructions": "Ga op een dalende bank liggen met je voeten vastgezet en houd de stang boven je borst met een lichte buiging in je ellebogen. Laat de stang in een boog achter je hoofd zakken tot je een diepe rek voelt in je borst en lats. Trek de stang weer omhoog naar de beginpositie met je onderborst en lats."
+  },
+  "340": {
+    "description": "Box squat met halterstang voor quadricepskracht en dieptecontrole.",
+    "instructions": "Zet een box achter je en leg de halterstang over je bovenrug. Ga naar achteren en omlaag tot je de box licht raakt. Pauzeer kort zonder te verslappen. Duw krachtig via je hielen omhoog om te gaan staan."
+  },
+  "341": {
+    "description": "Barbell front raise voor de voorste schouderkop.",
+    "instructions": "Ga staan met de halterstang tegen je bovenbenen met een bovenhandse greep. Houd je armen bijna recht. Hef de stang naar voren tot schouderhoogte. Laat gecontroleerd weer zakken."
+  },
+  "342": {
+    "description": "Bovenborst-press waarbij de stang richting de nek wordt verlaagd.",
+    "instructions": "Ga op een vlakke bank liggen met een brede greep op de stang. Laat de halterstang langzaam zakken richting je bovenborst vlak bij je nek. Houd je ellebogen naar buiten gericht. Duw de stang weer omhoog tot volledige strekking."
+  },
+  "343": {
+    "description": "Borstondersteunde row op een hellende bank voor dikte in de bovenrug.",
+    "instructions": "Ga met je borst omlaag op een hellende bank liggen met een halterstang in je handen. Laat je armen recht omlaag hangen richting de vloer. Trek de stang omhoog richting je borst terwijl je je schouderbladen samenknijpt. Laat gecontroleerd zakken."
+  },
+  "344": {
+    "description": "Bankdrukken met verhoogde voeten om beenkracht uit te schakelen.",
+    "instructions": "Ga op een vlakke bank liggen en til je voeten van de vloer. Pak de halterstang iets breder dan schouderbreedte vast. Laat de stang gecontroleerd zakken naar het midden van je borst. Duw hem weer omhoog tot volledige strekking terwijl je je core strak houdt."
+  },
+  "345": {
+    "description": "Klassieke barbell pullover voor de borst en lats.",
+    "instructions": "Ga dwars over een vlakke bank liggen met alleen je bovenrug ondersteund. Houd de halterstang boven je borst met licht gebogen armen. Laat de stang in een boog achter je hoofd zakken tot je een rek voelt. Trek hem terug boven je borst terwijl je je borst en lats aanspant."
+  },
+  "346": {
+    "description": "Lopende lunge met een halterstang voor beenontwikkeling.",
+    "instructions": "Leg de halterstang over je bovenrug en ga rechtop staan. Stap naar voren in een lunge tot beide knieën ongeveer negentig graden gebogen zijn. Duw via je voorste hiel om je achterste voet naar voren te brengen. Blijf afwisselend van been naar voren lopen."
+  },
+  "347": {
+    "description": "Barbell overhead press uitgevoerd vanaf achter de nek.",
+    "instructions": "Ga rechtop zitten met de halterstang achter je nek op je monnikskapspier. Pak de stang breder dan schouderbreedte vast. Duw de stang recht boven je hoofd tot je armen op slot gaan. Laat hem gecontroleerd terugzakken achter je nek."
+  },
+  "348": {
+    "description": "Glute bridge met lichaamsgewicht voor activatie van de bilspieren.",
+    "instructions": "Ga op je rug liggen met gebogen knieën en je voeten plat op de vloer. Duw je heupen omhoog door je bilspieren aan te spannen. Maak bovenin een rechte lijn van je knieën naar je schouders. Laat je heupen langzaam terugzakken naar de vloer."
+  },
+  "349": {
+    "description": "Kabel-RDL voor een rek op de hamstrings en bilspieren.",
+    "instructions": "Ga tegenover een lage kabel staan en houd het handvat met beide handen vast. Scharnier in je heupen en duw ze naar achteren terwijl je je rug recht houdt. Laat je romp zakken tot je een rek in je hamstrings voelt. Duw je heupen naar voren om weer rechtop te staan."
+  },
+  "350": {
+    "description": "Kabel curl met één arm voor de piek van de biceps.",
+    "instructions": "Ga zitten of staan naast een lage katrol met één arm. Steun je elleboog tegen de binnenkant van je bovenbeen of houd hem strak langs je zij. Curl het handvat omhoog richting je schouder. Span bovenin de biceps aan en laat langzaam zakken."
+  },
+  "351": {
+    "description": "Kabel shrug voor constante spanning op de monnikskapspier.",
+    "instructions": "Houd de kabelhandvatten langs je zij met gestrekte armen. Houd je borst omhoog en begin met ontspannen schouders. Trek je schouders recht omhoog richting je oren. Houd bovenin kort vast en laat gecontroleerd zakken."
+  },
+  "352": {
+    "description": "Polsextensie aan de kabel voor de strekspieren van de onderarm.",
+    "instructions": "Houd een lage kabel achter je rug vast met een bovenhandse greep. Houd je arm recht en stil. Strek je pols omhoog tegen de weerstand in. Laat langzaam terugzakken naar de beginpositie."
+  },
+  "353": {
+    "description": "Opstapbeweging met kabelweerstand voor unilaterale quadriceps-training.",
+    "instructions": "Bevestig een kabel aan je enkel en ga naast een stevige box staan. Plaats het beladen been bovenop de box. Duw via die hiel omhoog om op de box te stappen. Laat gecontroleerd zakken en herhaal voordat je van been wisselt."
+  },
+  "354": {
+    "description": "Polscurl aan de kabel voor de buigspieren van de onderarm.",
+    "instructions": "Ga zitten met je onderarm rustend op je knie terwijl je een lage kabel vasthoudt. Houd je handpalm omhoog. Curl je pols omhoog tegen de weerstand in. Laat het handvat langzaam zakken om de onderarm te rekken."
+  },
+  "355": {
+    "description": "Binnenborst-press waarbij je de dumbbells stevig tegen elkaar duwt.",
+    "instructions": "Ga op een vlakke bank liggen met twee dumbbells stevig tegen elkaar gedrukt. Houd ze boven je borst tegen elkaar aan. Laat ze zakken naar je borst terwijl je de druk behoudt. Duw ze weer omhoog terwijl je de dumbbells tegen elkaar blijft drukken."
+  },
+  "356": {
+    "description": "Dumbbell press met verhoogde voeten met nadruk op de borst.",
+    "instructions": "Ga op een vlakke bank liggen met je voeten van de grond. Houd in elke hand een dumbbell boven je borst. Laat de dumbbells gecontroleerd zakken tot borsthoogte. Duw ze weer omhoog tot volledige strekking zonder af te zetten met je benen."
+  },
+  "357": {
+    "description": "Staande dumbbell polsextensie voor de strekspieren.",
+    "instructions": "Ga staan met een dumbbell achter je rug met een bovenhandse greep. Houd de hele beweging je arm recht. Strek je pols omhoog tegen de zwaartekracht in. Laat hem langzaam weer zakken."
+  },
+  "358": {
+    "description": "Zittende polsextensie over de knie voor de strekspieren.",
+    "instructions": "Ga zitten en leg je onderarm op je knie met je handpalm omlaag. Houd een dumbbell vast met een bovenhandse greep. Strek je pols zo hoog mogelijk omhoog. Laat hem langzaam zakken om de strekspieren te rekken."
+  },
+  "359": {
+    "description": "EZ-bar pullover voor een rek op de borst en lats.",
+    "instructions": "Ga op een vlakke bank liggen met de EZ-bar boven je borst. Houd je armen licht gebogen. Laat de stang in een boog achter je hoofd zakken tot je een rek voelt. Trek hem gecontroleerd terug boven je borst."
+  },
+  "360": {
+    "description": "Kabel triceps-extensie met een diagonale trekboog.",
+    "instructions": "Houd een kabelhandvat met één arm omhoog naast je hoofd. Houd je bovenarm stabiel. Strek je arm omlaag in een diagonale boog alsof je een zwaard trekt. Keer langzaam terug naar het begin en herhaal."
+  },
+  "361": {
+    "description": "Omgekeerde kabel polscurl voor de strekspieren van de onderarm.",
+    "instructions": "Ga zitten met je onderarm op je knie terwijl je een lage kabel bovenhands vasthoudt. Laat je pols richting de vloer zakken. Curl je pols omhoog tegen de weerstand in. Laat hem langzaam weer zakken."
+  },
+  "362": {
+    "description": "Bankdrukken met omgekeerde greep met nadruk op de bovenborst.",
+    "instructions": "Ga op een vlakke bank liggen en pak de stang vast met een gesupineerde onderhandse greep. Haal de stang van de haken en houd hem boven je borst. Laat hem gecontroleerd zakken naar je onderborst. Duw hem weer omhoog tot volledige strekking."
+  },
+  "363": {
+    "description": "Omgekeerde plank voor het uithoudingsvermogen van de onderrug en bilspieren.",
+    "instructions": "Ga op de vloer zitten met je benen voor je uitgestrekt. Plaats je handen achter je heupen met je vingers naar voren gericht. Til je heupen op tot je lichaam een rechte lijn vormt. Houd de positie vast terwijl je je bilspieren aanspant."
+  },
+  "364": {
+    "description": "Ski-ergometer voor full-body cardio.",
+    "instructions": "Ga tegenover het apparaat staan en pak de handvatten boven je hoofd vast. Scharnier in je heupen terwijl je de handvatten omlaag duwt. Trek ze langs je heupen in een dubbele skibeweging. Keer terug naar boven en herhaal in een vast ritme."
+  },
+  "365": {
+    "description": "Borstondersteunde hellende row voor dikte in de middenrug.",
+    "instructions": "Ga met je borst omlaag op een bank van vijfenveertig graden liggen. Laat de dumbbells recht omlaag hangen met gestrekte armen. Trek ze omhoog richting je heupen terwijl je je schouderbladen samenknijpt. Laat ze langzaam terugzakken naar de rekpositie."
+  },
+  "366": {
+    "description": "Behendigheidsoefening met vijf stippen voor coördinatie en snelheid.",
+    "instructions": "Zet vijf stippen in een X-patroon op de vloer. Spring zo snel mogelijk in de voorgeschreven volgorde tussen de stippen. Land licht op de bal van je voeten. Houd je knieën soepel en bewaar een snel ritme."
+  },
+  "367": {
+    "description": "Armcirkels voor schouder-warming-up en mobiliteit.",
+    "instructions": "Ga rechtop staan en strek je armen recht zijwaarts uit. Begin met kleine cirkels naar voren. Vergroot de cirkels geleidelijk tot een grotere omvang. Draai de richting om en herhaal naar achteren."
+  },
+  "368": {
+    "description": "Kruislingse armzwaaien voor mobiliteit van de schouders en borst.",
+    "instructions": "Ga rechtop staan en strek je armen zijwaarts uit. Zwaai ze voor je lichaam langs zodat ze elkaar kruisen. Open ze weer zijwaarts. Herhaal en wissel af welke arm bovenop kruist."
+  },
+  "369": {
+    "description": "Hybride JM press-beweging voor tricepsmassa.",
+    "instructions": "Ga op een vlakke bank liggen met de halterstang boven je borst. Laat de stang richting je nek zakken terwijl je je ellebogen naar voren houdt. Stop wanneer je onderarmen dicht bij je biceps komen. Duw de stang weer omhoog vanuit je triceps."
+  },
+  "370": {
+    "description": "Zittende kuitheffing met een halterstang over de knieën.",
+    "instructions": "Ga op een bank zitten met de bal van je voeten op een verhoogd platform. Leg een halterstang over je onderste bovenbenen. Hef je hielen door op je tenen omhoog te duwen. Span bovenin je kuiten aan en laat langzaam zakken."
+  },
+  "371": {
+    "description": "Bear crawl voor full-body conditie en core-stabiliteit.",
+    "instructions": "Begin op handen en voeten met je knieën net boven de vloer. Houd je rug recht en je core aangespannen. Kruip naar voren door de tegenovergestelde hand en voet tegelijk te verplaatsen. Blijf doorgaan met je heupen laag en stabiel."
+  },
+  "372": {
+    "description": "Barbell shrug achter het lichaam voor de monnikskapspier.",
+    "instructions": "Ga staan met een halterstang achter je heupen vastgehouden met een bovenhandse greep. Houd je armen recht en je borst omhoog. Trek je schouders recht omhoog richting je oren. Houd kort vast en laat de stang gecontroleerd zakken."
+  },
+  "373": {
+    "description": "Voorovergebogen row met twee armen en dumbbells voor rugdikte.",
+    "instructions": "Scharnier in je heupen met een rechte rug en in elke hand een dumbbell. Laat de dumbbells recht omlaag hangen. Trek beide dumbbells omhoog richting de zijkant van je romp. Knijp je schouderbladen samen en laat gecontroleerd zakken."
+  },
+  "374": {
+    "description": "Dynamische plank voor anti-extensie core-kracht.",
+    "instructions": "Ga in een onderarmplank staan met je voeten op sliders of een gladde ondergrond. Span je core aan en houd je heupen waterpas. Schuif je lichaam met je schouders naar voren en naar achteren. Houd de beweging gecontroleerd en je wervelkolom neutraal."
+  },
+  "375": {
+    "description": "Plié squat met brede stand voor de binnenkant van de bovenbenen en quadriceps.",
+    "instructions": "Ga breed staan met je tenen naar buiten gedraaid. Houd je borst omhoog en je core aangespannen. Squat recht omlaag terwijl je je knieën boven je tenen laat sporen. Duw via je hielen omhoog om weer rechtop te staan."
+  },
+  "376": {
+    "description": "Stevig doorwandelen voor laagbelastende cardiovasculaire conditie.",
+    "instructions": "Loop in een vlot, doelgericht tempo. Houd een rechte lichaamshouding met je borst omhoog. Zwaai je armen natuurlijk mee met je pas. Houd je ademhaling de hele sessie gelijkmatig."
+  },
+  "377": {
+    "description": "Burpee met een verspringing naar voren voor explosieve conditie.",
+    "instructions": "Zak in een squat en spring met je voeten naar achteren tot een plank. Spring met je voeten terug richting je handen. Spring explosief omhoog en naar voren in een verre sprong. Land zacht met gebogen knieën en reset voor de volgende herhaling."
+  },
+  "378": {
+    "description": "Burpee inclusief een volledige push-up voor bovenlichaamstraining.",
+    "instructions": "Zak omlaag en spring met je voeten naar achteren tot een push-uppositie. Voer een volledige push-up uit tot de vloer. Spring met je voeten terug richting je handen. Spring explosief omhoog en reset."
+  },
+  "379": {
+    "description": "Lat pulldown naar achter de nek voor breedte in de bovenste lats.",
+    "instructions": "Ga bij het pulldown-station zitten en pak de stang breder dan schouderbreedte vast. Houd je romp rechtop. Trek de stang omlaag achter je hoofd tot nekhoogte. Breng hem gecontroleerd terug naar boven."
+  },
+  "380": {
+    "description": "Unilaterale kabel curl met neutrale greep voor de brachialis.",
+    "instructions": "Ga zijwaarts bij een lage kabel staan en pak het handvat vast met een neutrale greep. Houd je elleboog strak langs je zij. Curl het handvat omhoog richting je schouder. Laat langzaam terugzakken naar het begin."
+  },
+  "381": {
+    "description": "Staande kuitheffing met een weerstandsband.",
+    "instructions": "Ga op het midden van de band staan en houd de handvatten bij je schouders. Houd je benen recht en je core aangespannen. Kom zo hoog mogelijk op je tenen omhoog. Span je kuiten aan en laat langzaam zakken."
+  },
+  "382": {
+    "description": "Plyometrische depth jump gevolgd door een sprong over een horde voor reactieve kracht.",
+    "instructions": "Stap van een box af en land zacht op beide voeten. Spring direct explosief omhoog om over de horde te springen. Minimaliseer je grondcontacttijd tussen de landing en de sprong. Reset en herhaal met volledig herstel."
+  },
+  "383": {
+    "description": "Zijwaartse squat met een dumbbell voor mobiliteit en beenkracht.",
+    "instructions": "Ga breed staan met een dumbbell bij je borst. Verplaats je gewicht naar één kant en squat diep. Houd het tegenovergestelde been recht met de tenen omhoog. Duw terug naar het midden en herhaal aan de andere kant."
+  },
+  "384": {
+    "description": "Standaard deadliftbeweging uitgevoerd met dumbbells.",
+    "instructions": "Ga staan met aan weerszijden van je voeten een dumbbell. Duw je heupen naar achteren en buig omlaag om de handvatten vast te pakken. Houd je rug recht terwijl je via je hielen omhoog duwt. Kom volledig rechtop staan en laat de dumbbells gecontroleerd zakken."
+  },
+  "385": {
+    "description": "Shrug op een dalende bank gericht op de onderste vezels van de monnikskapspier.",
+    "instructions": "Ga met je gezicht omlaag op een dalende bank liggen met in elke hand een dumbbell. Laat je armen recht omlaag hangen. Trek je schouders omhoog en naar achteren. Houd kort vast en laat gecontroleerd zakken."
+  },
+  "386": {
+    "description": "Good morning met een dumbbell bij de borst voor de hamstrings.",
+    "instructions": "Houd een dumbbell met beide handen tegen je borst. Houd je knieën licht gebogen en je rug recht. Scharnier naar voren in je heupen tot je een rek in je hamstrings voelt. Duw je heupen naar voren om weer rechtop te staan."
+  },
+  "387": {
+    "description": "Shrug op een hellende bank met nadruk op de bovenste monnikskapspier.",
+    "instructions": "Ga met je gezicht omlaag op een hellende bank liggen met in elke hand een dumbbell. Laat je armen recht richting de vloer hangen. Trek je schouders omhoog richting je oren. Houd kort vast en laat langzaam zakken."
+  },
+  "388": {
+    "description": "Verzwaarde wervelkolom-flexie die de hamstrings en achterste keten rekt.",
+    "instructions": "Ga rechtop op een verhoogd platform staan met een dumbbell voor je. Trek je kin in en rol je wervelkolom langzaam wervel voor wervel omlaag. Laat de dumbbell hangen terwijl je de rek door je hamstrings voelt. Keer de beweging om en stapel je wervelkolom weer op tot stand."
+  },
+  "389": {
+    "description": "Overhead press aangedreven door de benen om zwaardere dumbbells te verplaatsen.",
+    "instructions": "Houd bij elke schouder een dumbbell met je voeten op heupbreedte. Zak iets in door je knieën te buigen. Duw explosief vanuit je benen omhoog en duw de dumbbells boven je hoofd. Laat ze gecontroleerd terugzakken naar je schouders."
+  },
+  "390": {
+    "description": "Zittende diagonale shrug gericht op de bovenste monnikskapspier.",
+    "instructions": "Ga op een bank zitten met in elke hand een dumbbell. Trek je schouders in een vloeiende cirkelbeweging naar voren en omhoog. Span bovenin de monnikskapspier aan. Laat weer zakken en herhaal gecontroleerd."
+  },
+  "391": {
+    "description": "Zittende polscurl met neutrale greep voor de buigspieren van de onderarm.",
+    "instructions": "Ga zitten en leg je onderarm langs je bovenbeen met een neutrale greep op de dumbbell. Laat je pols omlaag zakken richting de vloer. Curl je pols omhoog en span de onderarm aan. Laat langzaam weer zakken en herhaal."
+  },
+  "392": {
+    "description": "Deadlift met brede stand en een dumbbell tussen de benen.",
+    "instructions": "Ga breed staan met je tenen naar buiten gedraaid. Pak een dumbbell met beide handen tussen je benen vast. Scharnier in je heupen en buig je knieën om hem te laten zakken. Duw je heupen naar voren om rechtop te staan en zet op slot."
+  },
+  "393": {
+    "description": "Klassieke polscurl met een dumbbell voor de buigspieren van de onderarm.",
+    "instructions": "Leg je onderarm op een bank met je handpalm omhoog. Houd een dumbbell vast en laat je pols omlaag strekken. Curl je pols omhoog terwijl je de onderarm aanspant. Laat gecontroleerd terugzakken naar het begin."
+  },
+  "394": {
+    "description": "Gevorderde statische houding waarbij het lichaam horizontaal en parallel aan de grond wordt gehouden.",
+    "instructions": "Plaats je handen op de vloer met gespreide vingers voor stabiliteit. Leun met je gewicht naar voren over je handen. Til je voeten op en strek je benen recht achter je uit. Houd een stijve, horizontale lichaamslijn vast voor de gewenste tijd."
+  },
+  "395": {
+    "description": "Kuitheffing op één been uitgevoerd op de hack squat-machine.",
+    "instructions": "Plaats de bal van één voet op de rand van het hack squat-platform. Laat je hiel zakken om de kuit te rekken. Duw jezelf zo hoog mogelijk op je tenen. Laat gecontroleerd zakken en herhaal voordat je van been wisselt."
+  },
+  "396": {
+    "description": "Kuitheffing uitgevoerd op de hack squat-machine.",
+    "instructions": "Plaats de bal van beide voeten op de onderrand van het hack squat-platform. Laat je hielen zakken om de kuiten te rekken. Duw jezelf zo hoog mogelijk op je tenen. Laat langzaam zakken en herhaal."
+  },
+  "397": {
+    "description": "Goblet squat met verhoogde hielen voor extra activering van de quadriceps.",
+    "instructions": "Houd een dumbbell verticaal tegen je borst. Plaats je hielen op een schijf of wig voor verhoging. Squat omlaag terwijl je je romp rechtop houdt. Duw via je voeten omhoog om weer te gaan staan."
+  },
+  "398": {
+    "description": "Muscle-up met hulp van een weerstandsband als opbouwvariant.",
+    "instructions": "Lus een weerstandsband over de stang en plaats je voeten of knieën erin. Pak de stang vast en trek explosief richting je borst. Draai je polsen over de stang terwijl je omhoogkomt. Duw jezelf omhoog tot volledige strekking boven de stang."
+  },
+  "399": {
+    "description": "Machine fly op een hellende stand om de bovenborst te isoleren.",
+    "instructions": "Stel de machine in op een helling en ga zitten met je rug tegen het kussen. Pak de handvatten vast met een lichte buiging in je ellebogen. Breng je armen in een wijde boog voor je naar elkaar toe. Keer langzaam terug om de rek over de bovenborst te voelen."
+  },
+  "400": {
+    "description": "Shrug uitgevoerd op een hefboommachine voor de monnikskapspier.",
+    "instructions": "Ga staan of zitten bij de hefboommachine en pak de handvatten vast. Houd je armen recht en je houding rechtop. Trek je schouders recht omhoog richting je oren. Laat gecontroleerd zakken en herhaal."
+  },
+  "401": {
+    "description": "Verzwaarde zijwaartse nekbuiging voor nekkracht.",
+    "instructions": "Ga op je zij op een bank liggen met je hoofd over de rand. Houd een klein gewicht tegen de zijkant van je hoofd vlak bij je slaap. Laat je hoofd gecontroleerd richting de vloer zakken. Til het zijwaarts weer op en herhaal."
+  },
+  "402": {
+    "description": "Explosieve rotatie-worp met een medicijnbal voor core-kracht.",
+    "instructions": "Ga zijwaarts bij een muur staan met een medicijnbal bij je middel. Draai je heupen en romp van de muur weg om op te laden. Draai explosief terug en gooi de bal tegen de muur. Vang de stuit op en reset voor de volgende herhaling."
+  },
+  "403": {
+    "description": "Kabel pushdown met één arm en onderhandse greep voor de triceps.",
+    "instructions": "Ga tegenover de kabel staan en pak het handvat met één hand vast met een onderhandse greep. Houd je elleboog dicht langs je zij. Duw het handvat omlaag tot je arm volledig gestrekt is. Span je triceps aan en keer gecontroleerd terug."
+  },
+  "404": {
+    "description": "Gevorderde bench dip in balans op één arm en één been.",
+    "instructions": "Plaats één hand achter je op de rand van een bank. Strek één been recht voor je uit. Laat je lichaam zakken door de ondersteunende elleboog te buigen. Duw jezelf weer omhoog tot volledige strekking en herhaal."
+  },
+  "405": {
+    "description": "Shrug met de halterstang boven het hoofd gericht op de bovenste monnikskapspier.",
+    "instructions": "Duw een halterstang boven je hoofd en houd hem vast met gestrekte armen. Houd je core aangespannen en je houding rechtop. Trek je schouders omhoog richting je oren. Laat weer zakken en herhaal gecontroleerd."
+  },
+  "406": {
+    "description": "Continue lunge waarbij voorwaartse en achterwaartse lunges zonder reset worden afgewisseld.",
+    "instructions": "Stap naar voren in een voorwaartse lunge en zak tot beide knieën buigen. Duw af met je voorste voet en zwaai dat been door naar een achterwaartse lunge. Beweeg continu tussen voor en achter. Houd de hele slingerbeweging je romp rechtop."
+  },
+  "407": {
+    "description": "Een gewichtsschijf over de vloer duwen voor full-body conditie.",
+    "instructions": "Leg een gewichtsschijf op een gladde vloer. Neem een lage, atletische houding aan met je heupen laag. Duw vanuit je benen om de schijf naar voren te schuiven. Blijf in beweging voor de voorgeschreven afstand of tijd."
+  },
+  "408": {
+    "description": "Explosieve plyometrische lunge voor beenkracht.",
+    "instructions": "Zak in een lunge met je voorste bovenbeen bijna parallel. Spring explosief af met je voorste voet. Wissel van been of land op hetzelfde been zoals gewenst. Vang de landing zacht op en herhaal."
+  },
+  "409": {
+    "description": "Heupscharnieroefening met een PVC-buis om de juiste techniek in te slijpen.",
+    "instructions": "Houd een PVC-buis verticaal langs je rug zodat hij je hoofd, bovenrug en stuitje raakt. Duw je heupen naar achteren terwijl je de drie contactpunten behoudt. Scharnier tot je een rek in je hamstrings voelt. Duw je heupen naar voren om weer rechtop te staan."
+  },
+  "410": {
+    "description": "Lichte nekrotatie voor mobiliteit van de nekwervels.",
+    "instructions": "Ga rechtop zitten of staan met ontspannen schouders. Draai je hoofd langzaam naar één kant tot je een lichte rek voelt. Houd kort vast en keer terug naar het midden. Herhaal de draaiing naar de andere kant."
+  },
+  "411": {
+    "description": "Zittende machine-rugstrekking voor kracht in de onderrug.",
+    "instructions": "Ga in de machine zitten met je bovenrug tegen het kussen. Stel de machine zo af dat je comfortabel zit. Strek je romp naar achteren tegen de weerstand in. Keer gecontroleerd terug naar het begin en herhaal."
+  },
+  "412": {
+    "description": "Vingercurl met een halterstang voor grijp- en onderarmkracht.",
+    "instructions": "Ga zitten met je onderarmen op je bovenbenen en de halterstang in je vingertoppen. Laat de stang naar je vingers rollen. Krul je vingers om de stang in je handpalmen te rollen. Laat hem terugrollen naar de vingertoppen en herhaal."
+  },
+  "413": {
+    "description": "Schaduwboksen voor cardio-conditie en coördinatie.",
+    "instructions": "Ga in een bokshouding staan met je handen hoog. Maak combinaties van stoten op een denkbeeldige tegenstander. Voeg ontwijkingen, voetenwerk en hoofdbewegingen toe tussen de stoten. Houd een vast tempo aan om je hartslag hoog te houden."
+  },
+  "414": {
+    "description": "Zijwaartse nekrek voor flexibiliteit van de nek.",
+    "instructions": "Ga rechtop zitten of staan met ontspannen schouders. Kantel je hoofd richting één schouder tot je een rek voelt. Houd de positie enkele ademhalingen vast. Keer terug naar het midden en herhaal aan de andere kant."
+  },
+  "415": {
+    "description": "Zijplank-adductie gericht op de binnenkant van het bovenbeen en de gluteus medius.",
+    "instructions": "Steun op één onderarm met je bovenste voet rustend op een bank. Til je heupen op zodat je lichaam een rechte lijn vormt. Hef je onderste been omhoog richting de bank. Houd vast of pulseer en wissel daarna van kant."
+  },
+  "416": {
+    "description": "Ondersteunde zijwaartse nekrek voor een diepere ontspanning van de nek.",
+    "instructions": "Ga rechtop zitten of staan en kantel je hoofd naar één kant. Plaats je hand aan dezelfde kant over de bovenkant van je hoofd. Begeleid je hoofd voorzichtig verder in de rek. Houd kort vast, laat los en herhaal aan de andere kant."
+  },
+  "417": {
+    "description": "Verzwaarde zijplank op één been voor de schuine buikspieren en core-stabiliteit.",
+    "instructions": "Ga in een zijplank op je onderarm staan met je lichaam in een rechte lijn. Til je bovenste voet van de onderste af om op één been te balanceren. Leg een dumbbell op je bovenste heup voor extra weerstand. Houd de positie vast en wissel daarna van kant."
+  },
+  "418": {
+    "description": "Overhead press achter de nek uitgevoerd op het Smith-rek.",
+    "instructions": "Ga onder de stang van het Smith-rek zitten met de stang achter je nek. Pak de stang breder dan schouderbreedte vast. Duw hem recht omhoog tot volledige strekking. Laat hem gecontroleerd terugzakken naar de basis van je nek."
+  },
+  "419": {
+    "description": "Staande concentration curl met een halterstang om de piek van de biceps op te bouwen.",
+    "instructions": "Ga voorovergebogen in de heupen staan met een halterstang in één of beide handen. Steun je elleboog tegen de binnenkant van je bovenbeen of tegen je romp. Curl de stang omhoog terwijl je de biceps aanspant. Laat langzaam zakken tot volledige strekking en herhaal."
+  },
+  "420": {
+    "description": "Isometrische core-oefening gericht op de dwarse buikspier.",
+    "instructions": "Ga of kniel rechtop en adem alle lucht uit. Trek je navel zo ver mogelijk in richting je wervelkolom. Houd de aanspanning enkele seconden vast terwijl je oppervlakkig ademt. Ontspan en herhaal voor het gewenste aantal herhalingen."
+  },
+  "421": {
+    "description": "Rotatie-worp met een stap naar achteren voor explosiviteit.",
+    "instructions": "Ga zijwaarts bij een muur staan met een medicijnbal. Stap met één voet achter de andere om je heupen te laden. Draai krachtig en gooi de bal tegen de muur. Vang de stuit op en reset voor de volgende worp."
+  },
+  "422": {
+    "description": "Gedeeltelijke optrekbeweging in de bovenste helft van het bewegingsbereik.",
+    "instructions": "Trek jezelf omhoog tot je kin over de stang is. Laat jezelf slechts halverwege zakken. Trek jezelf weer omhoog naar de top van de beweging. Houd je herhalingen in de bovenste helft van de beweging."
+  },
+  "423": {
+    "description": "Lat-rek met één arm tegen een muur als steun.",
+    "instructions": "Ga onder een lichte hoek tegenover een muur staan. Strek één arm boven je hoofd en plaats je hand tegen de muur. Verschuif je heupen van de muur weg om de rek te verdiepen. Houd vast en wissel daarna naar de andere kant."
+  },
+  "424": {
+    "description": "Biceps curl waarbij je een gewichtsschijf plat vasthoudt als een dienblad.",
+    "instructions": "Houd een gewichtsschijf plat in beide handpalmen met gespreide vingers. Houd je ellebogen voor je lichaam. Curl de schijf omhoog richting je schouders. Laat langzaam zakken met focus op de aanspanning van de biceps."
+  },
+  "425": {
+    "description": "Wandelen voor de algehele cardiovasculaire gezondheid.",
+    "instructions": "Ga rechtop staan met een rechte houding. Loop in een comfortabel, vast tempo. Laat je armen natuurlijk langs je zij meezwaaien. Houd je ritme aan voor de gewenste duur."
+  },
+  "426": {
+    "description": "Verzwaarde nekstrekking voor de achterste nekspieren.",
+    "instructions": "Ga op je buik op een bank liggen met je hoofd over de rand. Houd een klein gewicht tegen de achterkant van je hoofd. Laat je hoofd gecontroleerd richting de vloer zakken. Strek je nek om je hoofd weer omhoog te tillen."
+  },
+  "427": {
+    "description": "Verzwaarde nekbuiging voor de voorste nekspieren.",
+    "instructions": "Ga op je rug op een bank liggen met je hoofd over de rand. Houd een klein gewicht tegen je voorhoofd. Laat je hoofd gecontroleerd naar achteren zakken. Buig je nek om je kin richting je borst te krullen."
+  },
+  "428": {
+    "description": "Muscle-up met extra gewicht voor een gevorderde opbouw.",
+    "instructions": "Draag een gewichtsriem of -vest en hang aan de stang. Trek explosief omhoog richting je borst. Draai je polsen over de stang terwijl je omhoogkomt. Duw jezelf omhoog tot volledige strekking boven de stang."
+  },
+  "429": {
+    "description": "Polscirkels voor polsmobiliteit.",
+    "instructions": "Strek je armen recht voor je uit. Maak grote cirkels met je polsen. Draai meerdere herhalingen in één richting. Keer om en draai in de tegenovergestelde richting."
+  },
+  "430": {
+    "description": "Polsrotatie-oefening om de onderarmen en polsen op te warmen.",
+    "instructions": "Houd je armen voor je uit. Draai je polsen door hun volledige bewegingsbereik. Draai ze meerdere herhalingen met de klok mee. Draai ze daarna tegen de klok in om af te ronden."
+  },
+  "431": {
+    "description": "Zittende kabel chest press voor het opbouwen van de borst met constante spanning.",
+    "instructions": "Ga tussen de kabels zitten met ondersteuning voor je rug. Pak in elke hand een handvat op borsthoogte. Duw de handvatten naar voren tot je armen bijna recht zijn. Breng ze in een boog naar elkaar toe en span je borst aan. Keer gecontroleerd terug naar het begin."
+  },
+  "432": {
+    "description": "Met losse schijven geladen row voor onafhankelijke unilaterale rugontwikkeling.",
+    "instructions": "Ga met je gezicht naar het borstkussen zitten met je voeten stevig op de grond. Pak de handvatten stevig vast. Trek naar achteren terwijl je je ellebogen omlaag en naar achteren stuurt. Knijp aan het eind je schouderbladen samen. Keer langzaam terug tot volledige rek."
+  },
+  "433": {
+    "description": "Zittende row-machine voor de ontwikkeling van de middenrug.",
+    "instructions": "Ga met je gezicht naar de machine zitten met je borst tegen het kussen. Pak de handvatten met beide handen vast. Trek richting je romp terwijl je je schouderbladen samenknijpt. Keer gecontroleerd terug tot volledige rek."
+  },
+  "434": {
+    "description": "Machine row met één arm voor geïsoleerde ontwikkeling van de lats en middenrug.",
+    "instructions": "Ga met je gezicht naar de machine zitten met je borst ondersteund. Pak één handvat vast met een neutrale greep. Trek richting je romp om één kant tegelijk te trainen. Span bovenin je rug aan. Laat het gewicht langzaam zakken en herhaal aan de andere kant."
+  },
+  "435": {
+    "description": "Staande T-bar row met nadruk op dikte in de middenrug.",
+    "instructions": "Ga schrijlings over het platform van de machine staan met licht gebogen knieën. Scharnier naar voren en pak de handvatten stevig vast. Trek het gewicht richting je romp. Knijp bovenin je schouderbladen samen. Laat gecontroleerd zakken tot volledige rek."
+  },
+  "436": {
+    "description": "T-bar row met onderhandse greep om de nadruk op de onderste lats te leggen.",
+    "instructions": "Ga schrijlings over het platform van de machine staan met licht gebogen knieën. Pak de handvatten vast met een omgekeerde onderhandse greep. Trek het gewicht richting je middel. Span bovenin de beweging je rug aan. Laat langzaam zakken tot volledige rek."
+  },
+  "437": {
+    "description": "Hellende kabel-press met nadruk op de bovenborst.",
+    "instructions": "Zet een bank tussen de kabels en stel hem in op een helling. Leun achterover en pak in elke hand een handvat. Duw de handvatten omhoog en naar voren tot ze in het midden samenkomen. Span bovenin je bovenborst aan. Keer gecontroleerd terug naar het begin."
+  },
+  "438": {
+    "description": "Zittende unilaterale chest press om de borstspieren te isoleren.",
+    "instructions": "Ga zijwaarts in de machine zitten met je romp uitgelijnd met het handvat. Pak het handvat met één hand stevig vast. Duw voor je lichaam langs tot je arm bijna recht is. Span aan het eind van de duwbeweging je borst aan. Keer langzaam terug en herhaal aan de andere kant."
+  },
+  "439": {
+    "description": "Borst-fly met één arm op de vloer met behulp van een landmine.",
+    "instructions": "Ga plat op de vloer liggen naast de beladen halterstang. Houd de stang met één hand vast en met een lichte buiging in je elleboog. Beweeg het gewicht in een boog naar binnen over je borst. Span bovenin je borstspier aan. Laat gecontroleerd zakken naar de zijkant."
+  },
+  "440": {
+    "description": "Zittende borst-fly op een bank aan een kabelmachine.",
+    "instructions": "Ga op een bank zitten tussen de kabels. Pak in elke hand een handvat vast met een lichte buiging in je elleboog. Breng je handen in een wijde boog voor je borst naar elkaar toe. Span bovenin je borst aan. Keer langzaam terug tot volledige rek."
+  },
+  "441": {
+    "description": "Borstondersteunde kabel-fly die momentum uitschakelt voor strikte isolatie.",
+    "instructions": "Leun met je borst tegen een hellend bankkussen met je gezicht van de kabels af. Houd in elke hand een kabelhandvat vast. Zwaai je armen in een wijde boog naar voren tot ze elkaar raken. Span bovenin je borst aan. Keer gecontroleerd terug tot een rek."
+  },
+  "442": {
+    "description": "Dalende borst-fly met één arm liggend op een bank aan een kabel.",
+    "instructions": "Ga op een dalende bank liggen naast de katrol. Pak het handvat met één hand vast en houd een lichte buiging in je elleboog. Zwaai je arm naar binnen en over je borst. Span bovenin je borstspier aan. Laat langzaam zakken en herhaal aan de andere kant."
+  },
+  "443": {
+    "description": "Dumbbell borst-fly met één arm in balans op een fitnessbal.",
+    "instructions": "Ga liggen met je bovenrug ondersteund op de bal en je heupen omhoog. Houd één dumbbell in één hand boven je borst. Laat hem in een wijde boog zijwaarts zakken met een lichte buiging in je elleboog. Span je borst aan terwijl je hem weer optilt. Herhaal aan de andere kant."
+  },
+  "444": {
+    "description": "Shrug met een weerstandsband gericht op de bovenste monnikskapspier.",
+    "instructions": "Ga op het midden van de band staan met je voeten op schouderbreedte. Pak de handvatten of uiteinden langs je zij vast. Hef je schouders richting je oren. Houd de aanspanning kort vast. Laat langzaam zakken naar het begin."
+  },
+  "445": {
+    "description": "Zittende barbell shrug die de bovenste monnikskapspier isoleert door beenkracht uit te schakelen.",
+    "instructions": "Ga op een bank zitten met je voeten plat op de vloer. Houd de halterstang over je bovenbenen met een bovenhandse greep. Hef je schouders richting je oren. Pauzeer en span bovenin je monnikskapspier aan. Laat de stang gecontroleerd zakken."
+  },
+  "446": {
+    "description": "Shrug op het Smith-rek met de stang achter de rug gericht op de bovenste monnikskapspier.",
+    "instructions": "Ga met je gezicht van de stang van het Smith-rek af staan. Pak de stang achter je bilspieren vast met een bovenhandse greep. Trek je schouders recht omhoog richting je oren. Span bovenin je monnikskapspier aan. Laat de stang langzaam zakken naar het begin."
+  },
+  "447": {
+    "description": "Liggende kabel shrug op een bank om de monnikskapspier te isoleren.",
+    "instructions": "Ga plat op je rug liggen met je gezicht naar de kabelkatrol. Pak de stang met beide handen vast en strek je armen uit. Trek je schouderbladen omhoog richting je oren. Houd de aanspanning kort vast. Keer gecontroleerd terug tot een rek."
+  },
+  "448": {
+    "description": "Zittende horizontale kabel shrug gericht op de middelste monnikskapspier en ruitvormige spieren.",
+    "instructions": "Ga tegenover de kabelzuil zitten met je voeten stevig geplaatst. Houd de handvatten vast met je armen voor je gestrekt. Trek je schouderbladen recht naar achteren. Span aan het eind je middenrug aan. Keer langzaam terug tot volledige rek."
+  },
+  "449": {
+    "description": "Shrug met lichaamsgewicht aan dipstangen om de schoudergordel te isoleren.",
+    "instructions": "Houd jezelf op dipstangen met gestrekte armen. Laat je schouders omhoog optrekken richting je oren. Duw via je handpalmen om je schouders omlaag te drukken. Houd de onderste positie kort vast. Herhaal in een gecontroleerd ritme."
+  },
+  "450": {
+    "description": "Kettlebell shrug die de bovenste monnikskapspier traint met een neutrale greep.",
+    "instructions": "Houd in elke hand een kettlebell langs je zij. Ga rechtop staan met je core aangespannen. Hef je schouders richting je oren. Span bovenin je monnikskapspier aan. Laat de kettlebells langzaam zakken naar het begin."
+  },
+  "451": {
+    "description": "Machine shrug met kussens om de monnikskapspier te isoleren zonder vermoeidheid in de greep.",
+    "instructions": "Plaats je onderarmen of schouders tegen de kussens van de machine. Ga rechtop staan met je core aangespannen. Hef je schouders richting je oren. Houd de aanspanning bovenin vast. Laat het gewicht gecontroleerd zakken."
+  },
+  "452": {
+    "description": "Schouderblad-shrug met lichaamsgewicht hangend aan een stang voor stabiliteit van de schouderbladen.",
+    "instructions": "Hang aan een optrekstang met gestrekte armen. Houd je armen op slot en trek je schouderbladen omlaag en naar achteren. Laat bovenin je schouders weer omhoogkomen. Herhaal de schouderbladbeweging gecontroleerd. Houd de hele tijd je core aangespannen."
+  },
+  "453": {
+    "description": "Shrug met lichaamsgewicht vanuit een inverted row-positie.",
+    "instructions": "Ga onder een stang of straps liggen met je lichaam in een rechte lijn. Houd je armen recht en je hielen op de vloer. Trek je schouderbladen naar elkaar toe om je romp op te tillen. Houd de aanspanning kort vast. Laat gecontroleerd zakken naar het begin."
+  },
+  "454": {
+    "description": "Explosieve barbell shrug met heupkracht om vermogen op te bouwen.",
+    "instructions": "Houd een halterstang met een bovenhandse greep voor je bovenbenen. Scharnier iets in je heupen met een rechte rug. Strek explosief je heupen en knieën terwijl je het gewicht omhoogtrekt. Land zacht en reset je stand. Herhaal bij elke herhaling met volle kracht."
+  },
+  "455": {
+    "description": "Liggende machine-crunch die de bovenste buikspieren belast langs een geleide baan.",
+    "instructions": "Ga achterover op het kussen liggen en pak de handvatten naast je schouders vast. Haak je voeten onder de rollers en span je core aan. Krul je ribbenkast richting je bekken en til je schouders van het kussen. Laat gecontroleerd zakken tot je buikspieren op rek zijn en herhaal."
+  },
+  "456": {
+    "description": "Voorovergebogen row met een hex-bar en neutrale greep voor de middenrug.",
+    "instructions": "Stap in de trap bar en scharnier in je heupen met een rechte rug. Pak de handvatten vast met een neutrale greep. Trek de stang richting je onderborst. Knijp bovenin je schouderbladen samen. Laat gecontroleerd zakken tot volledige rek."
+  },
+  "457": {
+    "description": "Zware wandelbeweging met een trap bar voor grijpkracht en core-stabiliteit.",
+    "instructions": "Stap in de trap bar en pak de handvatten vast. Deadlift de stang tot een staande positie. Span je core aan en houd je schouders naar achteren. Neem korte, gecontroleerde stappen naar voren. Zet de stang aan het eind veilig neer."
+  },
+  "458": {
+    "description": "Zittende overhead extensie met een EZ-bar om de triceps te isoleren.",
+    "instructions": "Ga rechtop zitten en houd de EZ-bar met beide handen boven je hoofd. Houd je ellebogen dicht bij je hoofd. Laat het gewicht achter je hoofd zakken door je ellebogen te buigen. Strek je armen weer uit tot volledige strekking. Span bovenin je triceps aan."
+  },
+  "459": {
+    "description": "Staande onderarmextensie met een bovenhandse omgekeerde greep.",
+    "instructions": "Houd de EZ-bar met een bovenhandse greep voor je bovenbenen. Houd je armen stil en je ellebogen op hun plaats. Strek je polsen omhoog om het gewicht te tillen. Pauzeer bovenin de beweging. Laat de stang langzaam zakken naar het begin."
+  },
+  "460": {
+    "description": "Borstondersteunde overhead press liggend met je gezicht omlaag op een hellende bank.",
+    "instructions": "Ga met je borst omlaag op een hellende bank liggen. Houd de EZ-bar op schouderhoogte onder je. Duw hem recht omhoog tegen de zwaartekracht in. Span bovenin je schouders aan. Laat gecontroleerd zakken naar het begin."
+  },
+  "461": {
+    "description": "Core-rollout met een beladen EZ-bar als wiel.",
+    "instructions": "Kniel op de vloer en pak de EZ-bar met beide handen vast. Span je core aan en houd je rug recht. Rol de stang zo ver naar voren als je kunt controleren. Trek de stang richting je knieën met je buikspieren. Keer terug naar de rechtopstaande beginpositie."
+  },
+  "462": {
+    "description": "Dalende press met smalle greep waarbij je richting het gezicht zakt om de triceps te trainen.",
+    "instructions": "Ga op een dalende bank liggen met je voeten vastgezet. Houd de EZ-bar met een smalle greep boven je borst. Laat hem richting je voorhoofd zakken door je ellebogen te buigen. Duw de stang weer omhoog tot volledige strekking. Span bovenin je triceps aan."
+  },
+  "463": {
+    "description": "Staande polscurl met een EZ-bar voor de buigspieren van de onderarm.",
+    "instructions": "Houd de EZ-bar voor je met een onderhandse greep. Houd je armen stil en je ellebogen gestrekt. Buig je polsen omhoog richting je lichaam. Pauzeer bovenin de curl. Laat de stang langzaam zakken tot volledige rek."
+  },
+  "464": {
+    "description": "Hellende borstondersteunde front raise gericht op de voorste schouders.",
+    "instructions": "Ga met je borst omlaag op een hellende bank liggen met de EZ-bar in je handen. Laat je armen recht omlaag hangen. Hef je armen naar voren tot ze parallel aan de vloer zijn. Pauzeer kort bovenin. Laat gecontroleerd zakken naar het begin."
+  },
+  "465": {
+    "description": "Zittende polsextensie met een EZ-bar om de strekspieren van de onderarm te isoleren.",
+    "instructions": "Ga op een bank zitten met je onderarmen rustend op je bovenbenen. Houd de stang vast met een bovenhandse greep en je polsen over je knieën. Strek je polsen omhoog om het gewicht te tillen. Pauzeer bovenin. Laat de stang langzaam zakken tot een rek."
+  },
+  "466": {
+    "description": "Borstondersteunde biceps curl op een hellende bank om momentum te voorkomen.",
+    "instructions": "Ga met je borst omlaag op een hellende bank liggen. Laat je armen recht omlaag hangen met de EZ-bar in je handen. Curl het gewicht omhoog richting je schouders. Span bovenin je biceps aan. Laat gecontroleerd zakken tot volledige rek."
+  },
+  "467": {
+    "description": "Zittende overhead press met een smalle greep op een EZ-bar.",
+    "instructions": "Ga rechtop op een bank zitten met rugsteun. Houd de EZ-bar op schouderhoogte met een smalle greep. Duw hem recht omhoog boven je hoofd tot volledige strekking. Pauzeer kort bovenin. Laat de stang gecontroleerd zakken naar je schouders."
+  },
+  "468": {
+    "description": "Hellende skull crusher voor een diepere rek op de lange kop van de triceps.",
+    "instructions": "Ga op een hellende bank liggen met de EZ-bar boven je hoofd. Houd je bovenarmen iets naar achteren gericht. Buig je ellebogen om de stang voorbij je hoofd te laten zakken. Strek je armen weer uit tot volledige strekking. Span bovenin je triceps aan."
+  },
+  "469": {
+    "description": "Voorovergebogen row met een onderhandse greep op een EZ-bar.",
+    "instructions": "Scharnier naar voren in je heupen met een rechte rug. Houd de EZ-bar vast met een onderhandse greep. Trek hem richting je onderbuik. Knijp bovenin je schouderbladen samen. Laat gecontroleerd zakken tot volledige rek."
+  },
+  "470": {
+    "description": "Zittende concentration curl met beide handen aan een EZ-bar om de biceps te isoleren.",
+    "instructions": "Ga op een bank zitten en leun iets naar voren. Leg je ellebogen tegen de binnenkant van je bovenbenen. Houd de EZ-bar vast met een smalle onderhandse greep. Curl de stang omhoog richting je schouders. Laat langzaam zakken tot volledige rek."
+  },
+  "471": {
+    "description": "Staande overhead triceps-extensie met een EZ-bar.",
+    "instructions": "Ga rechtop staan en houd de EZ-bar met beide handen boven je hoofd. Houd je ellebogen dicht bij je hoofd. Laat het gewicht achter je hoofd zakken door je ellebogen te buigen. Strek je armen weer uit tot volledige strekking. Span bovenin je triceps aan."
+  },
+  "472": {
+    "description": "Bankdrukken met smalle greep op een EZ-bar om polsbelasting te verminderen.",
+    "instructions": "Ga plat op een bank liggen met je voeten stevig op de grond. Houd de EZ-bar met een smalle greep boven je borst. Laat hem gecontroleerd zakken naar je borstbeen. Duw de stang weer omhoog tot volledige strekking. Houd de hele beweging je ellebogen dichtbij."
+  },
+  "473": {
+    "description": "Hellende skull crusher langs een vaste baan voor strikte isolatie van de triceps.",
+    "instructions": "Zet een hellende bank in het Smith-rek. Leun achterover en pak de stang met een smalle greep vast. Laat de stang soepel richting je voorhoofd zakken. Strek je ellebogen om de stang weer omhoog te duwen. Span bovenin je triceps aan."
+  },
+  "474": {
+    "description": "Strikte biceps curl aan de geleide stang van het Smith-rek om zwaaien te voorkomen.",
+    "instructions": "Ga tegenover de stang staan en pak hem op schouderbreedte vast met een onderhandse greep. Houd je ellebogen dicht langs je zij. Curl de stang omhoog langs de vaste verticale baan. Span bovenin je biceps aan en laat gecontroleerd zakken."
+  },
+  "475": {
+    "description": "Kabel-isolatieoefening gericht op de adductoren aan de binnenkant van het bovenbeen.",
+    "instructions": "Bevestig een enkelband aan de lage katrol en ga zijwaarts bij de machine staan. Span je core aan en houd je standbeen stabiel. Zwaai je werkende been voor je lichaam langs tegen de weerstand in. Keer langzaam terug naar de beginpositie."
+  },
+  "476": {
+    "description": "Kabel-isolatieoefening gericht op de buitenste bilspieren en heupabductoren.",
+    "instructions": "Bevestig een enkelband aan de lage katrol en ga zijwaarts bij de machine staan. Houd je romp rechtop en je core aangespannen. Zwaai je buitenste been weg van je lichaam tegen de weerstand in. Laat het langzaam en gecontroleerd terugzakken."
+  },
+  "477": {
+    "description": "Liggende preacher curl-variant die unieke spanningshoeken biedt om de biceps te isoleren.",
+    "instructions": "Ga op je buik op een bank liggen met je bovenarmen ondersteund tegen een kussen. Houd een halterstang vast met een onderhandse greep. Curl de stang omhoog richting je gezicht. Laat hem langzaam zakken tot je armen bijna recht zijn."
+  },
+  "478": {
+    "description": "Staande preacher curl met dumbbells voor geïsoleerde armontwikkeling.",
+    "instructions": "Ga achter een preacher-bank staan en leg je bovenarmen op het kussen. Houd in elke hand een dumbbell met een onderhandse greep. Curl de dumbbells omhoog richting je schouders. Laat ze gecontroleerd zakken tot volledige rek."
+  },
+  "479": {
+    "description": "Preacher curl met neutrale greep gericht op de brachialis en brachioradialis.",
+    "instructions": "Leg je armen op een preacher-kussen met dumbbells in een neutrale greep. Houd de hele beweging je handpalmen naar elkaar gericht. Curl de dumbbells richting je schouders. Laat ze langzaam terugzakken naar het begin."
+  },
+  "480": {
+    "description": "Klassieke barbell preacher curl voor strikte biceps-isolatie zonder momentum.",
+    "instructions": "Ga aan een preacher-bank zitten en leg je bovenarmen volledig op het kussen. Houd een halterstang vast met een onderhandse greep. Curl de stang omhoog zonder je ellebogen van het kussen te tillen. Laat hem langzaam zakken tot bijna volledige strekking."
+  },
+  "481": {
+    "description": "Unilaterale preacher curl met een Zottman-rotatie voor de biceps en onderarmen.",
+    "instructions": "Leg één arm op het preacher-kussen en houd een dumbbell vast met een onderhandse greep. Curl de dumbbell omhoog richting je schouder. Draai bovenin je pols naar een bovenhandse greep. Laat het gewicht langzaam weer zakken."
+  },
+  "482": {
+    "description": "Knielende preacher curl-variant met kabelspanning voor constante weerstand.",
+    "instructions": "Kniel tegenover een kabelmachine en leg je ellebogen op een bankkussen. Pak de kabelstang vast met een onderhandse greep. Curl de stang richting je voorhoofd. Laat hem langzaam zakken terwijl je spanning op de kabel houdt."
+  },
+  "483": {
+    "description": "Roterende core-beweging waarbij je een wijde boog maakt met een landmine-halterstang.",
+    "instructions": "Ga tegenover de landmine staan en houd het uiteinde van de stang met beide handen vast. Strek je armen voor je uit en span je core aan. Draai de stang in een vloeiende boog van de ene heup naar de andere. Beheers de beweging en houd je heupen actief."
+  },
+  "484": {
+    "description": "Squatvariant waarbij je de landmine-stang op borsthoogte vasthoudt voor nadruk op de quadriceps.",
+    "instructions": "Ga tegenover de stang staan en houd het uiteinde met beide handen tegen je borst. Houd je borst omhoog en je core aangespannen. Zak in een diepe squat tegen de schuine weerstand in. Duw via je hielen omhoog om weer te gaan staan."
+  },
+  "485": {
+    "description": "Unilaterale schouder-isolatie die de natuurlijke boog van een landmine volgt.",
+    "instructions": "Ga zijwaarts bij de landmine-stang staan en pak het uiteinde met je buitenste hand vast. Houd een lichte buiging in je elleboog. Hef je arm zijwaarts op langs de boog van de stang. Laat hem langzaam weer zakken."
+  },
+  "486": {
+    "description": "Squat met brede stand en landmine-halterstang gericht op de quadriceps, adductoren en bilspieren.",
+    "instructions": "Neem een brede stand aan tegenover de stang en houd het uiteinde omlaag tussen je benen. Wijs met je tenen licht naar buiten. Laat je heupen zakken terwijl je je knieën naar buiten duwt. Duw via je hielen weer omhoog."
+  },
+  "487": {
+    "description": "Landmine row met één arm en borststeun op een bank om de onderrug te ontlasten.",
+    "instructions": "Ga met je borst omlaag op een hellende bank liggen naast de landmine. Pak de stang met één hand vast en laat je arm hangen. Trek de stang omhoog richting je middel terwijl je je schouderblad samenknijpt. Laat gecontroleerd zakken tot volledige rek."
+  },
+  "488": {
+    "description": "Dynamische core- en heupbuigerbeweging waarbij je de knie omhoogtrekt tegen landmine-weerstand.",
+    "instructions": "Ga tegenover de stang staan en houd het uiteinde met één hand bij je schouder. Stap naar achteren in een lichte spreidstand en span je core aan. Trek diezelfde knie naar voren en omhoog in een hoge knieheffing. Zet het been gecontroleerd terug en herhaal."
+  },
+  "489": {
+    "description": "Achterwaartse lunge met de landmine-stang voor een vaste, stabiele bewegingsbaan.",
+    "instructions": "Ga tegenover de halterstang staan en houd het uiteinde bij je borst. Stap met één been naar achteren in een lunge tot je achterste knie bijna de vloer raakt. Houd je romp rechtop en je core aangespannen. Duw via je voorste hiel terug naar het begin."
+  },
+  "490": {
+    "description": "Squatvariant waarbij je licht tegen de landmine-stang aanleunt voor nadruk op de quadriceps.",
+    "instructions": "Ga met je gezicht van de landmine af staan en leg het uiteinde van de stang op één schouder. Leun iets naar achteren in de stang met een aangespannen core. Squat omlaag tot je bovenbenen parallel zijn. Duw via je hielen omhoog om rechtop te staan."
+  },
+  "491": {
+    "description": "Heupscharnier met een landmine-halterstang gericht op de hamstrings en bilspieren.",
+    "instructions": "Ga tegenover de stang staan en houd het uiteinde met beide handen vast. Houd een rechte rug en soepele knieën. Scharnier naar voren in je heupen tot je een rek in je hamstrings voelt. Span je bilspieren aan om weer rechtop te komen."
+  },
+  "492": {
+    "description": "Unilaterale heupstrekking met een landmine-halterstang over één heup.",
+    "instructions": "Ga op de vloer zitten met je bovenrug tegen een bank. Leg het uiteinde van de landmine over één heup en zet die voet plat op de grond. Til het andere been op en duw via je hiel je heupen omhoog. Laat gecontroleerd zakken en herhaal."
+  },
+  "493": {
+    "description": "Heupscharnier op één been langs de landmine-boog voor balans en hamstringkracht.",
+    "instructions": "Ga tegenover de stang staan en houd het uiteinde in één hand. Balanceer op één been met een lichte kniebuiging. Scharnier in je heupen terwijl je het niet-werkende been recht achter je uitstrekt. Kom rechtop door je bilspier aan te spannen."
+  },
+  "494": {
+    "description": "Zittende leg extension aan een lage katrol om de quadriceps te isoleren.",
+    "instructions": "Ga op een bank zitten met je gezicht van de katrol af en een enkelband om je enkel. Zet jezelf stevig neer en houd de bank vast voor stabiliteit. Strek je knie naar voren tot je been recht is. Laat langzaam terugzakken naar de gebogen positie."
+  },
+  "495": {
+    "description": "Kabel curl met één arm voor constante spanning om de biceps te isoleren.",
+    "instructions": "Ga tegenover de lage katrol staan en houd het enkele handvat vast met een onderhandse greep. Houd je elleboog dicht langs je zij. Curl het handvat omhoog richting je schouder. Laat langzaam zakken terwijl je kabelspanning behoudt."
+  },
+  "496": {
+    "description": "Zittende kuitheffing op een verhoogd platform voor een grotere bewegingsuitslag.",
+    "instructions": "Ga zitten met je bovenbenen vastgezet onder de kussens en de bal van je voeten op het platform. Laat je hielen zakken voor een volledige rek. Duw zo hoog mogelijk omhoog via je tenen. Pauzeer bovenin en laat gecontroleerd zakken."
+  },
+  "497": {
+    "description": "Unilaterale kuitheffing op de vloer met behulp van een Smith-rek voor balans.",
+    "instructions": "Leg de stang van het Smith-rek over je schouders en balanceer op één voet. Houd je standbeen licht gebogen voor stabiliteit. Til je hiel zo hoog mogelijk op om de kuit aan te spannen. Laat hem langzaam terugzakken naar de vloer."
+  },
+  "498": {
+    "description": "Kuitstrekking uitgevoerd zittend aan een leg press-machine.",
+    "instructions": "Ga in de machine zitten en plaats de bal van je tenen op de onderrand van de slede. Ontgrendel de veiligheid en houd je benen bijna recht. Strek je enkels om de slede weg te duwen. Laat je hielen terugzakken voor een diepe rek."
+  },
+  "499": {
+    "description": "Zittende kuitheffing met de stang van een Smith-rek als weerstand.",
+    "instructions": "Ga op een bank zitten met je tenen op een blok en de Smith-stang met een kussen over je onderste bovenbenen. Haal de stang van de haken. Hef je hielen omhoog door je enkels te strekken. Laat ze langzaam zakken voor een volledige rek."
+  },
+  "500": {
+    "description": "Staande kuitheffing aan een lage katrol voor constante spanning.",
+    "instructions": "Ga met je gezicht van een lage katrol af staan met een heupriem om of handvatten vast. Plaats de bal van je voeten op een blok. Hef je hielen zo hoog mogelijk op tegen de weerstand in. Laat ze langzaam zakken voor een diepe rek."
+  },
+  "501": {
+    "description": "Strikte kuit-press waarbij je de slede met je enkels langs een horizontale baan duwt.",
+    "instructions": "Leun achterover tegen het kussen en strek je benen volledig uit. Plaats je tenen op de onderrand van de plaat. Duw de slede weg door je enkels te strekken. Laat je hielen langzaam terugzakken om de kuiten te rekken."
+  },
+  "502": {
+    "description": "Verticale leg press-variant waarbij je met je voeten tegen een Smith-halterstang duwt.",
+    "instructions": "Ga plat op je rug onder de stang liggen en plaats je voeten stevig tegen de onderkant van de halterstang. Ontgrendel de stang van de veiligheidshaken. Laat het gewicht zakken door je knieën richting je borst te buigen. Duw omhoog tot je benen bijna recht zijn."
+  },
+  "503": {
+    "description": "Machine-crunch waarbij het bovenlichaam en de heupen tegelijk bewegen.",
+    "instructions": "Ga in de machine zitten, zet je voeten vast en pak de handvatten vast. Span je buikspieren aan om te beginnen. Crunch je borst en knieën naar elkaar toe. Keer langzaam terug naar de uitgerekte beginpositie."
+  },
+  "504": {
+    "description": "Rotatiemachine ontworpen om de interne en externe schuine buikspieren te isoleren.",
+    "instructions": "Ga rechtop zitten met een rechte houding en pak de handvatten vast of leun tegen het bovenste kussen. Houd je heupen naar voren gericht. Draai je romp naar één kant tegen de weerstand in. Beheers de terugweg en herhaal naar de andere kant."
+  },
+  "505": {
+    "description": "Zittende core-machine gericht op buiging van de bovenste buikspieren.",
+    "instructions": "Ga comfortabel tegen het kussen zitten en pak de handgrepen boven je vast. Houd je heupen stabiel. Buig je romp naar voren door je buikspieren aan te spannen. Keer langzaam en gecontroleerd terug naar de rechtopstaande positie."
+  },
+  "506": {
+    "description": "Zittende isolatiemachine die gecontroleerde weerstand biedt voor de rechte buikspier.",
+    "instructions": "Ga in de machine zitten en leg je armen of borst tegen de gewatteerde hefbomen. Span je core aan voordat je beweegt. Span je buikspieren aan om de last naar voren te duwen. Keer langzaam terug naar het begin zonder je door het gewicht te laten terugtrekken."
+  },
+  "507": {
+    "description": "Klassieke barbell skull crusher op een vlakke bank om de triceps te isoleren.",
+    "instructions": "Ga op een vlakke bank liggen met de halterstang boven je borst met een smalle greep. Houd je bovenarmen verticaal en je ellebogen stil. Buig je ellebogen om de stang richting je voorhoofd te laten zakken. Strek je armen om de stang weer omhoog te duwen."
+  },
+  "508": {
+    "description": "Skull crusher op de vloer met dumbbells om momentum te beperken en de ellebogen te ontlasten.",
+    "instructions": "Ga plat op de vloer liggen met in elke hand een dumbbell met een neutrale greep. Plaats je armen verticaal boven je schouders. Laat de dumbbells naast je oren zakken door je ellebogen te buigen. Strek je armen om ze weer omhoog te duwen."
+  },
+  "509": {
+    "description": "Skull crusher op een hellende bank die de rek op de lange kop van de triceps vergroot.",
+    "instructions": "Ga op een hellende bank liggen met de halterstang boven je hoofd met een smalle greep. Houd je bovenarmen iets naar achteren gericht. Laat de stang voorbij de bovenkant van je hoofd zakken door je ellebogen te buigen. Duw de stang weer omhoog tot volledige strekking."
+  },
+  "510": {
+    "description": "Skull crusher op een vlakke bank met kettlebells om het weerstandsprofiel te variëren.",
+    "instructions": "Ga op een bank liggen met in elke hand een kettlebell aan het handvat. Plaats je armen verticaal boven je borst. Laat de kettlebells gecontroleerd zakken richting je schouders. Strek je armen om ze weer boven je hoofd te duwen."
+  },
+  "511": {
+    "description": "Dalende beweging die een press met smalle greep combineert met een skull crusher voor de triceps.",
+    "instructions": "Ga op een dalende bank liggen met de halterstang met een smalle greep in je handen. Laat de stang richting je voorhoofd zakken door je ellebogen te buigen. Duw hem daarna in een smalle greep omhoog en naar voren boven je borst. Herhaal de gecombineerde beweging gecontroleerd."
+  },
+  "512": {
+    "description": "Skull crusher op een hellende bank aan een kabel voor constante spanning door de hele boog.",
+    "instructions": "Zet een hellende bank met het gezicht van een lage kabelkatrol af. Houd de stang boven je hoofd vast met je bovenarmen stil. Laat hem achter je hoofd zakken door je ellebogen te buigen. Strek je armen om de stang weer omhoog te duwen."
+  },
+  "513": {
+    "description": "Skull crusher met onderhandse greep om de belasting richting de middelste kop te verleggen.",
+    "instructions": "Ga op een vlakke bank liggen met de halterstang vastgehouden met een omgekeerde onderhandse greep. Houd je bovenarmen verticaal en je ellebogen stil. Laat de stang gecontroleerd zakken richting je voorhoofd. Strek je armen om de stang weer omhoog te duwen."
+  },
+  "514": {
+    "description": "Triceps-isolatieoefening met een elastische band voor progressieve weerstand.",
+    "instructions": "Bevestig een band achter je en houd de uiteinden vast terwijl je plat ligt of staat. Houd je bovenarmen stil en je ellebogen naar voren gericht. Buig je ellebogen om je handen richting je hoofd te laten zakken. Strek je armen volledig uit tegen de weerstand van de band."
+  },
+  "515": {
+    "description": "Een samengestelde oefening voor het onderlichaam die de benen traint met ondersteuning voor de onderrug.",
+    "instructions": "Ga stevig in de machine zitten met je rug plat tegen het kussen. Plaats je voeten op schouderbreedte op de slede. Ontgrendel de veiligheidshendels en laat het gewicht gecontroleerd zakken tot je knieën een hoek van 90 graden maken. Duw de plaat weer omhoog met je hele voet en zorg dat je je knieën niet op slot zet."
+  },
+  "516": {
+    "description": "Kabel-kickback voor isolatie van de triceps.",
+    "instructions": "Stel de kabelkatrol laag of middellaag in en bevestig een enkel D-handvat. Pak het handvat met één hand vast en stap achteruit van de machine. Scharnier naar voren in je heupen tot je romp ongeveer parallel is aan de vloer en steun met je vrije hand op je knie of de machine. Hef je bovenarm tot hij parallel is aan de vloer en zet hem vast met je elleboog op 90 graden gebogen. Strek je onderarm naar achteren door je elleboog te strekken en span bij volledige strekking je triceps krachtig aan. Houd de volledig gestrekte positie een korte pauze vast. Buig langzaam je elleboog om terug te keren naar de beginpositie zonder je bovenarm te laten zakken. Doe alle herhalingen op één arm voordat je naar de andere kant wisselt."
+  },
+  "517": {
+    "description": "Staande machine-kickback voor isolatie van de bilspieren, één been tegelijk.",
+    "instructions": "Stel de machine af op jouw lichaam. Je knieën moeten naar voren wijzen en vlak bij de onderkant van het kussen rusten. Leg je onderarmen op het bovenste kussen en pak de handvatten vast. Zorg er daarna voor dat de arm van de machine onder je knie zit. Span je core aan, houd je lichaam stil en begin je been naar achteren en omhoog te duwen door je bilspier te activeren. Duw het been zo ver omhoog als je kunt zonder in je heupen te draaien en keer daarna terug naar de beginpositie. Doe eerst alle herhalingen aan één kant en wissel daarna naar het andere been."
+  },
+  "518": {
+    "description": "Overhead shoulder press aan twee lage kabelkatrollen voor constante spanning.",
+    "instructions": "Bevestig D-handvatten aan twee lage kabelkatrollen. Ga zitten of staan tussen de kabels en trek de handvatten tot schouderhoogte met je handpalmen naar voren. Duw boven je hoofd tot je armen volledig gestrekt zijn en laat daarna langzaam en gecontroleerd weer zakken tot schouderhoogte."
+  },
+  "519": {
+    "description": "Row met één arm op een Smith-rek gericht op de lats en bovenrug langs een vaste baan.",
+    "instructions": "Ga zijwaarts of met je gezicht naar de stang van het Smith-rek staan, scharnier in je heupen met een rechte rug en pak de stang met één hand vast. Haal het gewicht van de haken en trek de stang omhoog richting je heup, waarbij je bovenin je rug aanspant. Laat de stang gecontroleerd terugzakken tot volledige rek."
+  },
+  "520": {
+    "description": "Zittende triceps pushdown op een met losse schijven geladen hefboommachine voor aanpasbare weerstand.",
+    "instructions": "Ga stevig zitten met je rug tegen het kussen en pak de handvatten vast. Span je core aan en duw de handvatten omlaag met je triceps tot je armen volledig gestrekt zijn. Pauzeer onderin kort en keer daarna langzaam en gecontroleerd terug naar de beginpositie."
+  },
+  "521": {
+    "description": "Machine-oefening met losse schijven of steekpen om de bilspieren te isoleren en spiergroei te stimuleren.",
+    "instructions": "Ga op de machine zitten met de gewatteerde riem of hefboom over je heupen en je voeten plat op de voetplaat op schouderbreedte. Duw via je hielen omhoog om je heupen volledig richting het plafond te strekken en span bovenin je bilspieren stevig aan. Laat het gewicht gecontroleerd zakken tot je heupen terug zijn in de beginpositie."
+  },
+  "522": {
+    "description": "Kettlebell-heupscharniervariant voor de hamstrings.",
+    "instructions": "Houd een kettlebell met één hand voor je bovenbenen vast. Houd een lichte buiging in je knieën en je rug recht. Scharnier in je heupen en laat de gewichten dicht langs je benen zakken. Duw je heupen naar voren om weer rechtop te staan."
+  }
+}

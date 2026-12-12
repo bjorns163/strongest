@@ -339,6 +339,10 @@
     <string name="language_system">System default</string>
     <string name="language_english" translatable="false">English</string>
     <string name="language_dutch" translatable="false">Nederlands</string>
+    <string name="language_german" translatable="false">Deutsch</string>
+    <string name="language_french" translatable="false">Français</string>
+    <string name="language_spanish" translatable="false">Español</string>
+    <string name="language_portuguese" translatable="false">Português</string>
     <string name="settings_weight_unit">Weight unit</string>
     <string name="settings_weight_unit_desc">Used for every weight you enter and see.</string>
     <string name="kilograms">Kilograms (kg)</string>

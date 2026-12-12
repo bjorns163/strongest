@@ -883,6 +883,10 @@ private fun LanguageRow() {
                     AppLanguage.SYSTEM -> R.string.language_system
                     AppLanguage.ENGLISH -> R.string.language_english
                     AppLanguage.DUTCH -> R.string.language_dutch
+                    AppLanguage.GERMAN -> R.string.language_german
+                    AppLanguage.FRENCH -> R.string.language_french
+                    AppLanguage.SPANISH -> R.string.language_spanish
+                    AppLanguage.PORTUGUESE -> R.string.language_portuguese
                 }
             )
         },

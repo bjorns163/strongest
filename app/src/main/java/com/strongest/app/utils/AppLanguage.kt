@@ -18,7 +18,11 @@ import java.util.Locale
 enum class AppLanguage(val tag: String?) {
     SYSTEM(null),
     ENGLISH("en"),
-    DUTCH("nl")
+    DUTCH("nl"),
+    GERMAN("de"),
+    FRENCH("fr"),
+    SPANISH("es"),
+    PORTUGUESE("pt")
 }
 
 /**

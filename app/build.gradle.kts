@@ -20,7 +20,7 @@ android {
 
         // The languages the app is translated into; keeps library strings (e.g. Material's) from
         // showing in a language the rest of the app isn't in. Add a code here with each new values-xx.
-        androidResources.localeFilters += listOf("en", "nl")
+        androidResources.localeFilters += listOf("en", "nl", "de", "fr", "es", "pt")
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {

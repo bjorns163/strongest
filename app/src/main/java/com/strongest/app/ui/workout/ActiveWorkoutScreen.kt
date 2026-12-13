@@ -577,8 +577,8 @@ fun ActiveWorkoutScreen(
                             viewModel.logSet(exercise.workoutExerciseId, setIndex)
                         },
                         onAddSet = { viewModel.addSet(exercise.workoutExerciseId) },
-                        onDeleteSet = { setIndex ->
-                            viewModel.deleteSet(exercise.workoutExerciseId, setIndex)
+                        onDeleteSet = { setUiKey ->
+                            viewModel.deleteSet(exercise.workoutExerciseId, setUiKey)
                         },
                         onRemoveExercise = { viewModel.removeExercise(exercise.workoutExerciseId) },
                         onApplySuggestion = { viewModel.applySuggestion(exercise.workoutExerciseId) },
@@ -700,7 +700,7 @@ fun ExerciseBlock(
     onToggleWarmUp: (Int) -> Unit,
     onLogSet: (Int) -> Unit,
     onAddSet: () -> Unit,
-    onDeleteSet: (Int) -> Unit,
+    onDeleteSet: (setUiKey: Long) -> Unit,
     onRemoveExercise: () -> Unit,
     onReplaceExercise: (Long) -> Unit = {},
     onMoveUp: () -> Unit = {},
@@ -1055,7 +1055,7 @@ fun SwipeableSetRow(
     onUpdateRpe: (Float?) -> Unit = {},
     onToggleWarmUp: () -> Unit,
     onLogSet: (Int) -> Unit,
-    onDeleteSet: (Int) -> Unit,
+    onDeleteSet: (setUiKey: Long) -> Unit,
     isViewMode: Boolean = false
 ) {
     var offsetX by remember { mutableFloatStateOf(0f) }
@@ -1098,7 +1098,7 @@ fun SwipeableSetRow(
                 TextButton(
                     onClick = {
                         showDeleteConfirm = false
-                        onDeleteSet(index)
+                        onDeleteSet(set.uiKey)
                     }
                 ) {
                     Text(stringResource(R.string.delete), color = MaterialTheme.colorScheme.error)
@@ -1126,7 +1126,7 @@ fun SwipeableSetRow(
                         if (offsetX <= -deleteThreshold && !isViewMode && !set.isCompleted) {
                             // The row is about to be removed: moving it back now would queue a
                             // re-placement for a node that is being detached.
-                            onDeleteSet(index)
+                            onDeleteSet(set.uiKey)
                         } else {
                             if (offsetX <= -deleteThreshold && !isViewMode) showDeleteConfirm = true
                             offsetX = 0f

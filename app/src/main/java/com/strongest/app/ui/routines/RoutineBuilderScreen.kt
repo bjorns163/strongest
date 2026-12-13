@@ -236,8 +236,8 @@ fun RoutineBuilderScreen(
                             viewModel.toggleWarmUp(exercise.routineExerciseId, setIndex)
                         },
                         onAddSet = { viewModel.addSet(exercise.routineExerciseId) },
-                        onDeleteSet = { setIndex ->
-                            viewModel.deleteSet(exercise.routineExerciseId, setIndex)
+                        onDeleteSet = { setUiKey ->
+                            viewModel.deleteSet(exercise.routineExerciseId, setUiKey)
                         },
                         onRemoveExercise = { viewModel.removeExercise(exercise.routineExerciseId) },
                         onUpdateProgressionTarget = { target ->
@@ -295,7 +295,7 @@ fun RoutineExerciseBlock(
     onUpdateSetRest: (Int, Int) -> Unit,
     onToggleWarmUp: (Int) -> Unit,
     onAddSet: () -> Unit,
-    onDeleteSet: (Int) -> Unit,
+    onDeleteSet: (setUiKey: Long) -> Unit,
     onRemoveExercise: () -> Unit,
     onReplaceExercise: (Long) -> Unit = {},
     onMoveUp: () -> Unit = {},
@@ -561,7 +561,7 @@ fun SwipeableRoutineSetRow(
     onUpdateSet: (Int, Float, Int) -> Unit,
     onUpdateRest: (Int) -> Unit,
     onToggleWarmUp: () -> Unit,
-    onDeleteSet: (Int) -> Unit
+    onDeleteSet: (setUiKey: Long) -> Unit
 ) {
     var offsetX by remember { mutableFloatStateOf(0f) }
     val deleteThreshold = 120f
@@ -588,7 +588,7 @@ fun SwipeableRoutineSetRow(
                     onDragStopped = {
                         if (offsetX <= -deleteThreshold) {
                             // Removed next frame; don't queue a re-placement for it now.
-                            onDeleteSet(index)
+                            onDeleteSet(set.uiKey)
                         } else {
                             offsetX = 0f
                         }

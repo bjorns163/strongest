@@ -271,11 +271,14 @@ class RoutineBuilderViewModel @Inject constructor(
         _state.update { it.copy(exercises = updatedExercises) }
     }
 
-    fun deleteSet(routineExerciseId: Long, setIndex: Int) {
+    /** Deletes the set whose row has [setUiKey]; found by key since a swipe's position can be stale. */
+    fun deleteSet(routineExerciseId: Long, setUiKey: Long) {
         val exerciseIndex = _state.value.exercises.indexOfFirst { it.routineExerciseId == routineExerciseId }
         if (exerciseIndex == -1) return
 
         val exercise = _state.value.exercises[exerciseIndex]
+        val setIndex = exercise.sets.indexOfFirst { it.uiKey == setUiKey }
+        if (setIndex == -1) return
         val wasLastSet = setIndex == exercise.sets.lastIndex
         val updatedSets = exercise.sets.toMutableList()
         updatedSets.removeAt(setIndex)

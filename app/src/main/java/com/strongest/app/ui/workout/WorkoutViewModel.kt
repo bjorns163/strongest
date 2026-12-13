@@ -264,6 +264,7 @@ class ActiveWorkoutViewModel @Inject constructor(
     // The set (by uiKey) completed from the notification that it's asking an RPE for.
     private var pendingRatingSetKey: Long? = null
     private val persistOrderMutex = Mutex()
+    private val setDeleteMutex = Mutex()
 
     private fun ensureWorkoutActionsReceiverRegistered() {
         if (isWorkoutActionsReceiverRegistered) return
@@ -1199,51 +1200,66 @@ class ActiveWorkoutViewModel @Inject constructor(
         }
     }
 
-    fun deleteSet(workoutExerciseId: Long, setIndex: Int) {
+    /**
+     * Deletes the set whose row has [setUiKey]. Found by key rather than position: a swipe's
+     * position can be stale by the time it lands (a repeated drag-stop, or a second swipe while
+     * the first delete is still running), which deleted the wrong set or crashed. A set that is
+     * already gone is ignored. Deletes run one at a time, each against the latest state.
+     */
+    fun deleteSet(workoutExerciseId: Long, setUiKey: Long) {
         viewModelScope.launch {
-            val exercise = _state.value.workoutExercises.find { it.workoutExerciseId == workoutExerciseId } ?: return@launch
-            val set = exercise.sets[setIndex]
-
-            if (set.setId != null) {
-                repository.deleteSet(
-                    com.strongest.app.data.model.SetLog(
-                        id = set.setId,
-                        workoutExerciseId = workoutExerciseId,
-                        setNumber = set.setNumber,
-                        weightKg = set.weight,
-                        reps = set.reps,
-                        setType = set.setType
-                    )
-                )
-            }
-
-            val wasLastSet = setIndex == exercise.sets.lastIndex
-            val updatedSets = exercise.sets.toMutableList()
-            updatedSets.removeAt(setIndex)
-
-            val renumberedSets = updatedSets.mapIndexed { idx, s ->
-                s.copy(
-                    setNumber = idx + 1,
-                    previousSetInfo = exercise.previousSets.getOrNull(idx)
-                )
-            }.toMutableList()
-            if (wasLastSet && renumberedSets.isNotEmpty()) {
-                val lastIdx = renumberedSets.lastIndex
-                renumberedSets[lastIdx] = renumberedSets[lastIdx].copy(restSeconds = _state.value.lastSetRestSeconds)
-            }
-
-            // Write the new numbering back. Without this the DB keeps the pre-delete numbers
-            // (1, 3, 4), which resurface when the workout is reloaded, misalign the
-            // previous-session hints (looked up by setNumber) and carry the gaps into exports.
-            // Every set is rewritten rather than just the shifted tail: the last set's rest time
-            // may also have changed, and a handful of rows is not worth the bookkeeping.
-            renumberedSets.forEach { persistSetNow(workoutExerciseId, it) }
-
-            val updatedExercises = _state.value.workoutExercises.toMutableList()
-            val exerciseIndex = updatedExercises.indexOfFirst { it.workoutExerciseId == workoutExerciseId }
-            updatedExercises[exerciseIndex] = exercise.copy(sets = renumberedSets)
-            _state.update { it.copy(workoutExercises = updatedExercises) }
+            setDeleteMutex.withLock { deleteSetLocked(workoutExerciseId, setUiKey) }
         }
+    }
+
+    private suspend fun deleteSetLocked(workoutExerciseId: Long, setUiKey: Long) {
+        val exercise = _state.value.workoutExercises.find { it.workoutExerciseId == workoutExerciseId } ?: return
+        val setIndex = exercise.sets.indexOfFirst { it.uiKey == setUiKey }
+        if (setIndex == -1) return
+        val set = exercise.sets[setIndex]
+
+        val wasLastSet = setIndex == exercise.sets.lastIndex
+        val updatedSets = exercise.sets.toMutableList()
+        updatedSets.removeAt(setIndex)
+
+        val renumberedSets = updatedSets.mapIndexed { idx, s ->
+            s.copy(
+                setNumber = idx + 1,
+                previousSetInfo = exercise.previousSets.getOrNull(idx)
+            )
+        }.toMutableList()
+        if (wasLastSet && renumberedSets.isNotEmpty()) {
+            val lastIdx = renumberedSets.lastIndex
+            renumberedSets[lastIdx] = renumberedSets[lastIdx].copy(restSeconds = _state.value.lastSetRestSeconds)
+        }
+
+        // Update the screen before the database work, so the next delete (and any row still
+        // showing this set) sees the set gone straight away.
+        _state.update { state ->
+            state.copy(workoutExercises = state.workoutExercises.map {
+                if (it.workoutExerciseId == workoutExerciseId) it.copy(sets = renumberedSets) else it
+            })
+        }
+
+        if (set.setId != null) {
+            repository.deleteSet(
+                com.strongest.app.data.model.SetLog(
+                    id = set.setId,
+                    workoutExerciseId = workoutExerciseId,
+                    setNumber = set.setNumber,
+                    weightKg = set.weight,
+                    reps = set.reps,
+                    setType = set.setType
+                )
+            )
+        }
+
+        // Write the new numbering back. Without this the DB keeps the pre-delete numbers
+        // (1, 3, 4), which resurface when the workout is reloaded, misalign the
+        // previous-session hints (looked up by setNumber) and carry the gaps into exports.
+        // Every set is rewritten rather than just the shifted tail: the last set's rest time
+        // may also have changed, and a handful of rows is not worth the bookkeeping.
+        renumberedSets.forEach { persistSetNow(workoutExerciseId, it) }
     }
 
     fun startRestTimer(setId: Long?, durationSeconds: Int) {

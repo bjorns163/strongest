@@ -191,6 +191,27 @@ class RoutineBuilderViewModelTest {
         assertEquals(listOf(5, 5, 5), sets.map { it.reps })
     }
 
+    /** Regression: a swipe-delete with a stale position crashed, like the workout screen's did. */
+    @Test
+    fun `deleting a set that is already gone changes nothing`() = runTest(dispatcher) {
+        `when`(repository.getPreviousSessionSets(1L)).thenReturn(emptyList())
+        `when`(repository.getNote(1L)).thenReturn(null)
+        val vm = RoutineBuilderViewModel(repository, settingsRepository)
+        advanceUntilIdle()
+
+        vm.addExercise(1L)
+        advanceUntilIdle()
+        val routineExerciseId = vm.state.value.exercises.single().routineExerciseId
+        val keys = vm.state.value.exercises.single().sets.map { it.uiKey }
+
+        vm.deleteSet(routineExerciseId, keys.last())
+        vm.deleteSet(routineExerciseId, keys.last())
+
+        val sets = vm.state.value.exercises.single().sets
+        assertEquals(keys.dropLast(1), sets.map { it.uiKey })
+        assertEquals(listOf(1, 2), sets.map { it.setNumber })
+    }
+
     /**
      * Regression: the editor loaded the exercise list once when it opened, so an exercise created
      * from the picker afterwards was silently dropped when added (or used as a replacement).

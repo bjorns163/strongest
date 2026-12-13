@@ -105,7 +105,7 @@ class ActiveWorkoutViewModelTest {
         assertEquals(listOf(1, 2, 3), vm.state.value.workoutExercises.single().sets.map { it.setNumber })
 
         // Drop the middle set.
-        vm.deleteSet(workoutExerciseId = 10L, setIndex = 1)
+        vm.deleteSet(workoutExerciseId = 10L, setUiKey = vm.state.value.workoutExercises.single().sets[1].uiKey)
         advanceUntilIdle()
 
         val sets = vm.state.value.workoutExercises.single().sets
@@ -129,6 +129,54 @@ class ActiveWorkoutViewModelTest {
                 completedAt = 0L
             )
         )
+    }
+
+    /**
+     * Regression (Play crash, 1.0.9): a swipe-delete that landed after its set was already gone
+     * carried a stale position, and deleteSet crashed with IndexOutOfBoundsException (or, with
+     * more sets left, deleted the wrong one). Deleting the same set twice now only deletes it once.
+     */
+    @Test
+    fun `deleting a set that is already gone changes nothing`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+
+        seedWorkoutWithThreeSets(vm)
+        advanceUntilIdle()
+        val lastKey = vm.state.value.workoutExercises.single().sets.last().uiKey
+
+        // Two swipe-deletes of the last set, the second before the first has finished.
+        vm.deleteSet(workoutExerciseId = 10L, setUiKey = lastKey)
+        vm.deleteSet(workoutExerciseId = 10L, setUiKey = lastKey)
+        advanceUntilIdle()
+        // And one after it has.
+        vm.deleteSet(workoutExerciseId = 10L, setUiKey = lastKey)
+        advanceUntilIdle()
+
+        val sets = vm.state.value.workoutExercises.single().sets
+        assertEquals(listOf(1000L, 1001L), sets.map { it.setId })
+        assertEquals(listOf(1, 2), sets.map { it.setNumber })
+    }
+
+    /** Two different sets deleted in quick succession: both go, neither comes back. */
+    @Test
+    fun `deleting two sets in quick succession removes both`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+
+        seedWorkoutWithThreeSets(vm)
+        advanceUntilIdle()
+        val keys = vm.state.value.workoutExercises.single().sets.map { it.uiKey }
+
+        vm.deleteSet(workoutExerciseId = 10L, setUiKey = keys[0])
+        vm.deleteSet(workoutExerciseId = 10L, setUiKey = keys[2])
+        advanceUntilIdle()
+
+        val sets = vm.state.value.workoutExercises.single().sets
+        assertEquals(listOf(1001L), sets.map { it.setId })
+        assertEquals(listOf(1), sets.map { it.setNumber })
     }
 
     /** Stubs one ongoing exercise carrying three sets, so a middle delete has a tail to renumber. */

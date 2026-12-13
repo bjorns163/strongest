@@ -2,12 +2,12 @@ package com.strongest.app.ui.components
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.FlowRow
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.DateRange
 import androidx.compose.material3.AlertDialog
@@ -55,34 +55,39 @@ fun DateRangePicker(
 ) {
     var showCustom by remember { mutableStateOf(false) }
     val dateFormat = rememberLocalizedDateFormat("MMMd")
-    LazyRow(
+    // Wraps rather than scrolls, so no chip ends up half off-screen on a narrow phone.
+    FlowRow(
         modifier = modifier,
         horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
         if (showAll) {
-            item {
-                FilterChip(
-                    selected = current == null,
-                    onClick = { onSelect(null) },
-                    label = { Text(stringResource(R.string.range_all)) }
-                )
-            }
+            FilterChip(
+                selected = current == null,
+                onClick = { onSelect(null) },
+                label = { Text(stringResource(R.string.range_all)) }
+            )
         }
-        items(ProgressRange.entries.size) { idx ->
-            val range = ProgressRange.entries[idx]
+        ProgressRange.entries.forEach { range ->
             val isCustom = range == ProgressRange.CUSTOM
             FilterChip(
                 selected = current == range,
                 onClick = { if (isCustom) showCustom = true else onSelect(range) },
                 label = {
-                    // Once picked, the custom chip names its own dates.
-                    Text(
-                        if (isCustom && current == range) {
+                    when {
+                        // Once picked, the custom chip names its own dates...
+                        isCustom && current == range -> Text(
                             "${dateFormat.format(Date(startDay))} – ${dateFormat.format(Date(endDay))}"
-                        } else stringResource(range.labelRes)
-                    )
+                        )
+                        // ...until then the calendar icon is enough, which keeps the row short.
+                        isCustom -> Icon(
+                            Icons.Default.DateRange,
+                            contentDescription = stringResource(range.labelRes),
+                            modifier = Modifier.size(18.dp)
+                        )
+                        else -> Text(stringResource(range.labelRes))
+                    }
                 },
-                leadingIcon = if (isCustom) {
+                leadingIcon = if (isCustom && current == range) {
                     { Icon(Icons.Default.DateRange, contentDescription = null, modifier = Modifier.size(18.dp)) }
                 } else null
             )

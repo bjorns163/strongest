@@ -41,6 +41,7 @@ import androidx.compose.runtime.setValue
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb
+import androidx.compose.ui.platform.LocalConfiguration
 import androidx.compose.ui.platform.LocalResources
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
@@ -80,6 +81,7 @@ import com.strongest.app.data.model.SECONDARY_MUSCLE_WEIGHT
 import com.strongest.app.data.repository.WeightUnit
 import com.strongest.app.ui.components.DateRangePicker
 import com.strongest.app.ui.components.label
+import com.strongest.app.ui.components.labelRes
 import com.strongest.app.ui.exercise.FILTERABLE_EQUIPMENT
 import com.strongest.app.ui.exercise.FILTERABLE_MUSCLE_GROUPS
 import com.strongest.app.utils.addDays
@@ -90,6 +92,7 @@ import com.strongest.app.utils.formatWeightForDisplay
 import com.strongest.app.utils.kgToDisplay
 import com.strongest.app.utils.rememberLocalizedDateFormat
 import com.strongest.app.utils.weightUnitLabel
+import java.text.Collator
 import java.util.Locale
 import java.util.Date
 
@@ -436,8 +439,15 @@ private fun RecoveryCard(
                 )
             } else {
                 val now = System.currentTimeMillis()
+                // Alphabetical by the name shown, so the order follows the app language.
+                val resources = LocalResources.current
+                val locale = LocalConfiguration.current.locales[0]
+                val sorted = remember(ready, locale) {
+                    val collator = Collator.getInstance(locale)
+                    ready.sortedWith(compareBy(collator) { resources.getString(it.muscleGroup.labelRes) })
+                }
                 FlowRow(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    ready.forEach { item ->
+                    sorted.forEach { item ->
                         val name = item.muscleGroup.label()
                         FilterChip(
                             selected = selected == item.muscleGroup,

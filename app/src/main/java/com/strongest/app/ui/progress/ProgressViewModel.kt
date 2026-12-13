@@ -80,7 +80,7 @@ data class ProgressUiState(
     /** Cardio is kept out of every sets/volume/muscle chart and summarised here instead. */
     val cardio: List<CardioSummary> = emptyList(),
     val recoveringMuscles: List<MuscleRecovery> = emptyList(),
-    /** Longest rested first, never-trained muscles last. */
+    /** Unordered: the screen sorts them by their translated name. */
     val readyMuscles: List<MuscleReady> = emptyList(),
     /** The muscle the whole tab is focused on: highlighted in every chart, and the PR filter. */
     val selectedMuscle: MuscleGroup? = null,
@@ -197,8 +197,7 @@ class ProgressViewModel @Inject constructor(
         _state.update {
             it.copy(
                 recoveringMuscles = recovering.sortedByDescending { r -> r.hoursRemaining }, // least recovered first
-                // Longest rested first, so the top of the list is what's most due; nulls sort last.
-                readyMuscles = ready.sortedWith(compareBy(nullsLast()) { r -> r.lastTrained })
+                readyMuscles = ready
             )
         }
     }

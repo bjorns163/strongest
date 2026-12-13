@@ -135,7 +135,7 @@ class ProgressRecoveryRefreshTest {
     }
 
     @Test
-    fun `ready muscles list the longest rested first and never-trained ones last`() = runTest(dispatcher) {
+    fun `ready muscles are the rested and never-trained ones`() = runTest(dispatcher) {
         val hour = 3600_000L
         val now = System.currentTimeMillis()
         `when`(repository.getMuscleLastTrained()).thenReturn(
@@ -153,8 +153,8 @@ class ProgressRecoveryRefreshTest {
         val state = vm.state.value
         assertEquals(listOf(MuscleGroup.CHEST), state.recoveringMuscles.map { it.muscleGroup })
         val ready = state.readyMuscles.map { it.muscleGroup }
-        assertEquals(listOf(MuscleGroup.BACK, MuscleGroup.BICEPS), ready.take(2))
-        assertTrue(state.readyMuscles.drop(2).all { it.lastTrained == null })
+        assertTrue(MuscleGroup.BACK in ready && MuscleGroup.BICEPS in ready)
+        assertEquals(2, state.readyMuscles.count { it.lastTrained != null })
         assertTrue(MuscleGroup.CHEST !in ready && MuscleGroup.ABS !in ready)
         assertTrue(MuscleGroup.CARDIO !in ready)
     }

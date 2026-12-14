@@ -34,7 +34,8 @@ class HistoryEditRestoreTest {
             db.exerciseDao(),
             db.routineDao(),
             db.workoutDao(),
-            SettingsRepository(ApplicationProvider.getApplicationContext())
+            SettingsRepository(ApplicationProvider.getApplicationContext()),
+            ApplicationProvider.getApplicationContext()
         )
     }
 

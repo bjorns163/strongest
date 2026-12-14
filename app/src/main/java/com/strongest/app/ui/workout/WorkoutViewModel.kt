@@ -106,6 +106,7 @@ class WorkoutViewModel @Inject constructor(
         viewModelScope.launch {
             _uiState.update { it.copy(isLoading = true) }
             repository.seedExercisesIfEmpty()
+            repository.syncRoutineNamesIntoHistory()
             val ongoing = repository.getOngoingWorkout()
             _uiState.update {
                 it.copy(

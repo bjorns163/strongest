@@ -1,5 +1,6 @@
 package com.strongest.app
 
+import android.content.Context
 import com.strongest.app.data.db.ExerciseDao
 import com.strongest.app.data.db.ExerciseWorkoutVolume
 import com.strongest.app.data.db.RoutineDao
@@ -47,7 +48,8 @@ class MuscleVolumeCardioTest {
             exerciseDao,
             mock(RoutineDao::class.java),
             workoutDao,
-            mock(SettingsRepository::class.java)
+            mock(SettingsRepository::class.java),
+            mock(Context::class.java)
         )
 
         val muscles = repository.getMuscleVolume(0L, Long.MAX_VALUE)

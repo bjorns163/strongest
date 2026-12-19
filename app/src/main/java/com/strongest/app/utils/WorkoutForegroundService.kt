@@ -49,8 +49,8 @@ class WorkoutForegroundService : Service() {
         getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
     }
 
-    // The rest-timer buttons are handled here rather than by the workout screen, so they keep
-    // working after that screen is gone. Set and finish actions still need the screen.
+    // The rest-timer and cardio pause buttons are handled here rather than by the workout screen,
+    // so they keep working after that screen is gone. Set and finish actions still need the screen.
     private val timerActionsReceiver = object : BroadcastReceiver() {
         override fun onReceive(context: Context, intent: Intent) {
             val adjustment = (WorkoutNotificationBus.state.value as? WorkoutNotificationState.Resting)
@@ -59,6 +59,8 @@ class WorkoutForegroundService : Service() {
                 ACTION_TIMER_ADD -> RestTimer.adjust(context, adjustment)
                 ACTION_TIMER_SUBTRACT -> RestTimer.adjust(context, -adjustment)
                 ACTION_SKIP_REST -> RestTimer.cancel()
+                ACTION_PAUSE_CARDIO -> CardioTimer.pause()
+                ACTION_RESUME_CARDIO -> CardioTimer.resume(context)
             }
         }
     }
@@ -70,6 +72,8 @@ class WorkoutForegroundService : Service() {
             addAction(ACTION_TIMER_ADD)
             addAction(ACTION_TIMER_SUBTRACT)
             addAction(ACTION_SKIP_REST)
+            addAction(ACTION_PAUSE_CARDIO)
+            addAction(ACTION_RESUME_CARDIO)
         }
         ContextCompat.registerReceiver(this, timerActionsReceiver, filter, ContextCompat.RECEIVER_NOT_EXPORTED)
     }
@@ -93,7 +97,8 @@ class WorkoutForegroundService : Service() {
         val initial = buildNotification(
             WorkoutNotificationBus.state.value,
             WorkoutNotificationBus.attached.value,
-            RestTimer.state.value
+            RestTimer.state.value,
+            CardioTimer.state.value
         )
         try {
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.UPSIDE_DOWN_CAKE) {
@@ -120,14 +125,15 @@ class WorkoutForegroundService : Service() {
                     WorkoutNotificationBus.state,
                     WorkoutNotificationBus.attached,
                     RestTimer.state,
-                    ::Triple
-                ).collectLatest { (state, attached, rest) ->
+                    CardioTimer.state
+                ) { state, attached, rest, cardio -> Timers(state, attached, rest, cardio) }
+                    .collectLatest { (state, attached, rest, cardio) ->
                     if (state == null) {
                         ServiceCompat.stopForeground(this@WorkoutForegroundService, ServiceCompat.STOP_FOREGROUND_REMOVE)
                         notificationManager.cancel(NOTIFICATION_ID)
                         stopSelf()
                     } else {
-                        notificationManager.notify(NOTIFICATION_ID, buildNotification(state, attached, rest))
+                        notificationManager.notify(NOTIFICATION_ID, buildNotification(state, attached, rest, cardio))
                     }
                 }
             }
@@ -156,7 +162,8 @@ class WorkoutForegroundService : Service() {
     private fun buildNotification(
         state: WorkoutNotificationState?,
         attached: Boolean,
-        rest: RestTimerState?
+        rest: RestTimerState?,
+        cardio: CardioTimerState?
     ): Notification {
         val openAppIntent = Intent(this, MainActivity::class.java).apply {
             flags = Intent.FLAG_ACTIVITY_SINGLE_TOP
@@ -180,7 +187,7 @@ class WorkoutForegroundService : Service() {
         
         // Rating needs the workout screen to take the answer; without it, skip straight on.
         if (state is WorkoutNotificationState.RateSet && !attached) {
-            return buildNotification(state.then, attached, rest)
+            return buildNotification(state.then, attached, rest, cardio)
         }
 
         if (state != null && state.workoutStartTime > 0L) {
@@ -227,10 +234,51 @@ class WorkoutForegroundService : Service() {
                     .setContentText(text)
                     .setStyle(NotificationCompat.BigTextStyle().bigText(bigText))
                 if (attached) {
+                    // A cardio set is timed: it starts here and is completed when it's finished.
+                    if (state.isCardio) {
+                        builder.addAction(
+                            0,
+                            getString(R.string.start_set),
+                            broadcastPending(REQ_START_CARDIO, ACTION_START_CARDIO)
+                        )
+                    } else {
+                        builder.addAction(
+                            0,
+                            getString(R.string.notification_complete_set),
+                            broadcastPending(REQ_COMPLETE, ACTION_COMPLETE_SET)
+                        )
+                    }
+                }
+            }
+            is WorkoutNotificationState.CardioRunning -> {
+                val detail = getString(
+                    R.string.notification_cardio_detail,
+                    state.exerciseName,
+                    state.setNumber,
+                    formatWeightForDisplay(state.level, state.weightUnit)
+                )
+                if (cardio == null) {
+                    builder.setContentTitle(state.workoutName).setContentText(detail)
+                    return builder.build()
+                }
+                val clock = cardioClock(cardio)
+                builder.setContentTitle(cardioTimeLabel(cardio, clock))
+                    .setContentText(detail)
+                    .setShortCriticalText(clock)
+                if (cardio.targetSeconds > 0) {
+                    val progress = (cardio.elapsedSeconds * 100 / cardio.targetSeconds).coerceAtMost(100)
+                    builder.setProgress(100, progress, false)
+                }
+                if (cardio.isPaused) {
+                    builder.addAction(0, getString(R.string.resume), broadcastPending(REQ_CARDIO_PAUSE, ACTION_RESUME_CARDIO))
+                } else {
+                    builder.addAction(0, getString(R.string.pause), broadcastPending(REQ_CARDIO_PAUSE, ACTION_PAUSE_CARDIO))
+                }
+                if (attached) {
                     builder.addAction(
                         0,
-                        getString(R.string.notification_complete_set),
-                        broadcastPending(REQ_COMPLETE, ACTION_COMPLETE_SET)
+                        getString(R.string.finish_set),
+                        broadcastPending(REQ_FINISH_CARDIO, ACTION_FINISH_CARDIO)
                     )
                 }
             }
@@ -344,6 +392,19 @@ class WorkoutForegroundService : Service() {
     private fun cardioLoad(level: Float, seconds: Int, unit: WeightUnit): String =
         getString(R.string.cardio_level_duration, formatWeightForDisplay(level, unit), formatDuration(seconds))
 
+    /** "14:32" while counting down, "+02:13" past the target, the time so far without one. */
+    private fun cardioClock(cardio: CardioTimerState): String = when {
+        cardio.targetSeconds <= 0 -> formatDuration(cardio.elapsedSeconds)
+        cardio.remainingSeconds >= 0 -> formatDuration(cardio.remainingSeconds)
+        else -> "+" + formatDuration(-cardio.remainingSeconds)
+    }
+
+    private fun cardioTimeLabel(cardio: CardioTimerState, clock: String): String = when {
+        cardio.isPaused -> getString(R.string.cardio_paused, clock)
+        cardio.targetSeconds > 0 && cardio.remainingSeconds >= 0 -> getString(R.string.cardio_time_left, clock)
+        else -> clock
+    }
+
     private fun broadcastPending(
         requestCode: Int,
         action: String,
@@ -369,6 +430,9 @@ class WorkoutForegroundService : Service() {
         private const val REQ_MINUS = 14
         private const val REQ_FINISH = 15
         private const val REQ_SKIP_RATING = 16
+        private const val REQ_START_CARDIO = 17
+        private const val REQ_CARDIO_PAUSE = 18
+        private const val REQ_FINISH_CARDIO = 19
         // One request code per RPE value (101–110) so each button keeps its own extra.
         private const val REQ_RATE_BASE = 100
 
@@ -392,3 +456,10 @@ class WorkoutForegroundService : Service() {
         }
     }
 }
+
+private data class Timers(
+    val state: WorkoutNotificationState?,
+    val attached: Boolean,
+    val rest: RestTimerState?,
+    val cardio: CardioTimerState?
+)

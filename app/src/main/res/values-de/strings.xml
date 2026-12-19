@@ -657,6 +657,13 @@
     <string name="notification_set_ready_cardio">%1$s • Satz %2$d/%3$d • %4$s</string>
     <string name="notification_set_ready_long_cardio">%1$s\nSatz %2$d von %3$d • %4$s</string>
     <string name="notification_next_cardio">Als Nächstes: %1$s • Satz %2$d • %3$s</string>
+    <string name="start_set">Satz starten</string>
+    <string name="start_set_hint">Satz starten. Gedrückt halten, um ihn ohne Timer einzutragen</string>
+    <string name="pause">Pause</string>
+    <string name="finish_set">Satz beenden</string>
+    <string name="notification_cardio_detail">%1$s • Satz %2$d • Stufe %3$s</string>
+    <string name="cardio_paused">Pausiert • %1$s</string>
+    <string name="cardio_time_left">Noch %1$s</string>
     <string name="notification_complete_set">Satz abschließen</string>
     <string name="notification_rest">Pause • %1$s</string>
     <string name="notification_next">Als Nächstes: %1$s • Satz %2$d • %3$s × %4$d</string>

@@ -6,6 +6,7 @@ import com.strongest.app.data.model.Equipment
 import com.strongest.app.data.model.Exercise
 import com.strongest.app.data.model.ExerciseNote
 import com.strongest.app.data.model.ExerciseType
+import com.strongest.app.data.model.MuscleGroup
 import com.strongest.app.data.model.Routine
 import com.strongest.app.data.model.RoutineExercise
 import com.strongest.app.data.model.RoutineGroup
@@ -189,7 +190,7 @@ class RoutineBuilderViewModel @Inject constructor(
                         setNumber = i + 1,
                         weight = prev?.weightKg ?: defaultWeight,
                         reps = prev?.reps ?: defaultReps,
-                        restSeconds = if (i == defaultSetCount - 1) lastSetRestSeconds else defaultRestSeconds,
+                        restSeconds = restFor(found.muscleGroup.name, isLastSet = i == defaultSetCount - 1),
                         setType = prev?.setType ?: SetType.NORMAL,
                         previousSetInfo = previousSetInfos.getOrNull(i)
                     )
@@ -207,6 +208,13 @@ class RoutineBuilderViewModel @Inject constructor(
      */
     private suspend fun findExercise(exerciseId: Long): Exercise? =
         _exercises.value.find { it.id == exerciseId } ?: repository.getExerciseById(exerciseId)
+
+    /** Rest for a new set. Cardio sets don't rest by default. */
+    private fun restFor(muscleGroup: String, isLastSet: Boolean): Int = when {
+        muscleGroup == MuscleGroup.CARDIO.name -> 0
+        isLastSet -> lastSetRestSeconds
+        else -> defaultRestSeconds
+    }
 
     fun addExercises(exerciseIds: List<Long>) {
         exerciseIds.forEach { addExercise(it) }
@@ -229,7 +237,7 @@ class RoutineBuilderViewModel @Inject constructor(
             setNumber = newSetNumber,
             weight = lastSet?.weight ?: 0f,
             reps = lastSet?.reps ?: 10,
-            restSeconds = lastSetRestSeconds,
+            restSeconds = restFor(exercise.muscleGroup, isLastSet = true),
             setType = lastSet?.setType ?: SetType.NORMAL,
             previousSetInfo = exercise.previousSets.getOrNull(newSetNumber - 1)
         )
@@ -237,7 +245,8 @@ class RoutineBuilderViewModel @Inject constructor(
         val updatedExercises = _state.value.exercises.toMutableList()
         val updatedSets = exercise.sets.toMutableList()
         if (updatedSets.isNotEmpty()) {
-            updatedSets[updatedSets.lastIndex] = updatedSets[updatedSets.lastIndex].copy(restSeconds = defaultRestSeconds)
+            updatedSets[updatedSets.lastIndex] = updatedSets[updatedSets.lastIndex]
+                .copy(restSeconds = restFor(exercise.muscleGroup, isLastSet = false))
         }
         updatedSets.add(newSet)
         updatedExercises[exerciseIndex] = exercise.copy(sets = updatedSets)
@@ -290,7 +299,8 @@ class RoutineBuilderViewModel @Inject constructor(
             )
         }.toMutableList()
         if (wasLastSet && renumbered.isNotEmpty()) {
-            renumbered[renumbered.lastIndex] = renumbered[renumbered.lastIndex].copy(restSeconds = lastSetRestSeconds)
+            renumbered[renumbered.lastIndex] = renumbered[renumbered.lastIndex]
+                .copy(restSeconds = restFor(exercise.muscleGroup, isLastSet = true))
         }
 
         val updatedExercises = _state.value.exercises.toMutableList()
@@ -380,7 +390,7 @@ class RoutineBuilderViewModel @Inject constructor(
                     setNumber = i + 1,
                     weight = prev?.weightKg ?: 0f,
                     reps = prev?.reps ?: 10,
-                    restSeconds = if (i == setCount - 1) lastSetRestSeconds else defaultRestSeconds,
+                    restSeconds = restFor(newExercise.muscleGroup.name, isLastSet = i == setCount - 1),
                     setType = prev?.setType ?: SetType.NORMAL,
                     previousSetInfo = previousSetInfos.getOrNull(i)
                 )

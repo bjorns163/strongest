@@ -1,5 +1,9 @@
 package com.strongest.app.ui.workout
 
+import com.strongest.app.utils.CardioTimerState
+import androidx.compose.material3.LocalContentColor
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.semantics.Role
 import androidx.compose.animation.AnimatedVisibility
 import androidx.compose.foundation.text.input.setTextAndPlaceCursorAtEnd
 import androidx.compose.foundation.text.input.rememberTextFieldState
@@ -10,6 +14,7 @@ import androidx.compose.animation.expandVertically
 import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.gestures.Orientation
 import androidx.compose.foundation.gestures.draggable
 import androidx.compose.foundation.gestures.rememberDraggableState
@@ -43,6 +48,9 @@ import androidx.compose.material.icons.filled.LocalFireDepartment
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.SwapHoriz
 import androidx.compose.material.icons.filled.SkipNext
+import androidx.compose.material.icons.filled.Stop
+import androidx.compose.material.icons.filled.Pause
+import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
@@ -576,6 +584,11 @@ fun ActiveWorkoutScreen(
                         onLogSet = { setIndex ->
                             viewModel.logSet(exercise.workoutExerciseId, setIndex)
                         },
+                        timedCardioSetId = state.cardioTimer?.setId,
+                        onStartCardio = { setIndex ->
+                            viewModel.startCardioSet(exercise.workoutExerciseId, setIndex)
+                        },
+                        onFinishCardio = { viewModel.finishCardioSet() },
                         onAddSet = { viewModel.addSet(exercise.workoutExerciseId) },
                         onDeleteSet = { setUiKey ->
                             viewModel.deleteSet(exercise.workoutExerciseId, setUiKey)
@@ -623,8 +636,38 @@ fun ActiveWorkoutScreen(
                 }
             }
 
+            val cardio = state.cardioTimer
+            // The bar keeps its last time through the exit animation, when the timer is already gone.
+            var lastCardio by remember { mutableStateOf<CardioTimerState?>(null) }
+            LaunchedEffect(cardio) { if (cardio != null) lastCardio = cardio }
             AnimatedVisibility(
-                visible = state.isTimerRunning,
+                visible = cardio != null,
+                enter = expandVertically(),
+                exit = shrinkVertically()
+            ) {
+                (cardio ?: lastCardio)?.let { timer ->
+                    val timed = state.workoutExercises.firstNotNullOfOrNull { ex ->
+                        ex.sets.firstOrNull { it.setId == timer.setId }?.let { ex to it }
+                    }
+                    CardioTimerBar(
+                        timer = timer,
+                        title = timed?.let { (ex, set) ->
+                            stringResource(
+                                R.string.notification_cardio_detail,
+                                ex.exerciseName,
+                                set.setNumber,
+                                formatWeightForDisplay(set.weight, weightUnit)
+                            )
+                        } ?: "",
+                        onPause = { viewModel.pauseCardioSet() },
+                        onResume = { viewModel.resumeCardioSet() },
+                        onFinish = { viewModel.finishCardioSet() }
+                    )
+                }
+            }
+
+            AnimatedVisibility(
+                visible = state.isTimerRunning && cardio == null,
                 enter = expandVertically(),
                 exit = shrinkVertically()
             ) {
@@ -699,6 +742,10 @@ fun ExerciseBlock(
     onUpdateSetRpe: (Int, Float?) -> Unit = { _, _ -> },
     onToggleWarmUp: (Int) -> Unit,
     onLogSet: (Int) -> Unit,
+    /** The set id of the cardio set being timed, in any exercise. */
+    timedCardioSetId: Long? = null,
+    onStartCardio: (Int) -> Unit = {},
+    onFinishCardio: () -> Unit = {},
     onAddSet: () -> Unit,
     onDeleteSet: (setUiKey: Long) -> Unit,
     onRemoveExercise: () -> Unit,
@@ -974,6 +1021,9 @@ fun ExerciseBlock(
                         onUpdateRpe = { rpe -> onUpdateSetRpe(setIndex, rpe) },
                         onToggleWarmUp = { onToggleWarmUp(setIndex) },
                         onLogSet = onLogSet,
+                        timedCardioSetId = timedCardioSetId,
+                        onStartCardio = onStartCardio,
+                        onFinishCardio = onFinishCardio,
                         onDeleteSet = onDeleteSet,
                         isViewMode = isViewMode
                     )
@@ -1043,6 +1093,78 @@ fun RestTimerBar(
     }
 }
 
+/** The timed cardio set: time left (or past the target), pause and finish. */
+@Composable
+fun CardioTimerBar(
+    timer: CardioTimerState,
+    title: String,
+    onPause: () -> Unit,
+    onResume: () -> Unit,
+    onFinish: () -> Unit
+) {
+    val clock = when {
+        timer.targetSeconds <= 0 -> formatDuration(timer.elapsedSeconds)
+        timer.remainingSeconds >= 0 -> formatDuration(timer.remainingSeconds)
+        else -> "+" + formatDuration(-timer.remainingSeconds)
+    }
+    val label = when {
+        timer.isPaused -> stringResource(R.string.cardio_paused, clock)
+        timer.targetSeconds > 0 && timer.remainingSeconds >= 0 -> stringResource(R.string.cardio_time_left, clock)
+        else -> clock
+    }
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(MaterialTheme.colorScheme.primaryContainer)
+            .padding(horizontal = 16.dp, vertical = 8.dp)
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = label,
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.Bold,
+                    color = MaterialTheme.colorScheme.onPrimaryContainer
+                )
+                if (title.isNotEmpty()) {
+                    Text(
+                        text = title,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onPrimaryContainer,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+            }
+            if (timer.isPaused) {
+                TextButton(onClick = onResume) {
+                    Icon(Icons.Default.PlayArrow, null, Modifier.padding(end = 4.dp))
+                    Text(stringResource(R.string.resume))
+                }
+            } else {
+                TextButton(onClick = onPause) {
+                    Icon(Icons.Default.Pause, null, Modifier.padding(end = 4.dp))
+                    Text(stringResource(R.string.pause))
+                }
+            }
+            TextButton(onClick = onFinish) {
+                Icon(Icons.Default.Stop, null, Modifier.padding(end = 4.dp))
+                Text(stringResource(R.string.finish_set))
+            }
+        }
+        if (timer.targetSeconds > 0) {
+            Spacer(modifier = Modifier.height(4.dp))
+            LinearProgressIndicator(
+                progress = { (timer.elapsedSeconds.toFloat() / timer.targetSeconds).coerceAtMost(1f) },
+                modifier = Modifier.fillMaxWidth()
+            )
+        }
+    }
+}
+
 @Composable
 fun SwipeableSetRow(
     set: SetUi,
@@ -1055,10 +1177,14 @@ fun SwipeableSetRow(
     onUpdateRpe: (Float?) -> Unit = {},
     onToggleWarmUp: () -> Unit,
     onLogSet: (Int) -> Unit,
+    timedCardioSetId: Long? = null,
+    onStartCardio: (Int) -> Unit = {},
+    onFinishCardio: () -> Unit = {},
     onDeleteSet: (setUiKey: Long) -> Unit,
     isViewMode: Boolean = false
 ) {
     var offsetX by remember { mutableFloatStateOf(0f) }
+    val focusManager = LocalFocusManager.current
     var showDeleteConfirm by remember { mutableStateOf(false) }
     var showRpePicker by remember { mutableStateOf(false) }
 
@@ -1239,6 +1365,45 @@ fun SwipeableSetRow(
                     tint = MaterialTheme.colorScheme.primary,
                     modifier = Modifier.weight(0.3f)
                 )
+            } else if (isCardio && set.setId != null && set.setId == timedCardioSetId) {
+                IconButton(
+                    onClick = {
+                        focusManager.clearFocus()
+                        onFinishCardio()
+                    },
+                    modifier = Modifier.weight(0.3f)
+                ) {
+                    Icon(Icons.Default.Stop, stringResource(R.string.finish_set), tint = MaterialTheme.colorScheme.primary)
+                }
+            } else if (isCardio) {
+                // Cardio is timed: tap starts the countdown, a long press logs the typed time.
+                // Focus is cleared first: a still-focused duration field ignores the time logged.
+                val canStart = timedCardioSetId == null
+                Box(
+                    modifier = Modifier
+                        .weight(0.3f)
+                        .size(48.dp)
+                        .combinedClickable(
+                            onClick = {
+                                focusManager.clearFocus()
+                                if (canStart) onStartCardio(index)
+                            },
+                            onLongClick = {
+                                focusManager.clearFocus()
+                                onLogSet(index)
+                            },
+                            onClickLabel = stringResource(R.string.start_set),
+                            onLongClickLabel = stringResource(R.string.log_set),
+                            role = Role.Button
+                        ),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        Icons.Default.PlayArrow,
+                        stringResource(R.string.start_set_hint),
+                        tint = if (canStart) LocalContentColor.current else LocalContentColor.current.copy(alpha = 0.38f)
+                    )
+                }
             } else {
                 IconButton(
                     onClick = {

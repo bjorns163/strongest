@@ -26,7 +26,11 @@ import com.strongest.app.data.repository.WorkoutRepository
 import com.strongest.app.data.repository.WorkoutSnapshot
 import com.strongest.app.ui.navigation.WarmUpSetSpec
 import com.strongest.app.utils.ACTION_COMPLETE_SET
+import com.strongest.app.utils.ACTION_FINISH_CARDIO
 import com.strongest.app.utils.ACTION_FINISH_WORKOUT
+import com.strongest.app.utils.ACTION_START_CARDIO
+import com.strongest.app.utils.CardioTimer
+import com.strongest.app.utils.CardioTimerState
 import com.strongest.app.utils.ACTION_RATE_SET
 import com.strongest.app.utils.ACTION_SKIP_RATING
 import com.strongest.app.utils.EXTRA_RPE
@@ -148,6 +152,7 @@ class WorkoutViewModel @Inject constructor(
             repository.getOngoingWorkout()?.let { ongoing ->
                 // Its screen may be long gone while the notification and rest timer live on.
                 RestTimer.cancelFor(ongoing.id)
+                CardioTimer.cancelFor(ongoing.id)
                 WorkoutNotificationBus.clear()
                 repository.deleteWorkout(ongoing)
             }
@@ -184,6 +189,8 @@ data class ActiveWorkoutState(
     val timerRemainingSeconds: Int = 0,
     val timerTotalSeconds: Int = 0,
     val isTimerRunning: Boolean = false,
+    /** The cardio set of this workout being timed, if any. */
+    val cardioTimer: CardioTimerState? = null,
     val showFinishDialog: Boolean = false,
     val uncompletedSetsCount: Int = 0,
     val showExistingWorkoutDialog: Boolean = false,
@@ -275,6 +282,8 @@ class ActiveWorkoutViewModel @Inject constructor(
                 when (intent?.action) {
                     ACTION_COMPLETE_SET -> completeCurrentSetFromNotification()
                     ACTION_FINISH_WORKOUT -> doFinishWorkout()
+                    ACTION_START_CARDIO -> startNextCardioSetFromNotification()
+                    ACTION_FINISH_CARDIO -> finishCardioSet()
                     ACTION_RATE_SET -> rateSetFromNotification(intent.getIntExtra(EXTRA_RPE, 0))
                     ACTION_SKIP_RATING -> {
                         pendingRatingSetKey = null
@@ -287,6 +296,8 @@ class ActiveWorkoutViewModel @Inject constructor(
         val filter = IntentFilter().apply {
             addAction(ACTION_COMPLETE_SET)
             addAction(ACTION_FINISH_WORKOUT)
+            addAction(ACTION_START_CARDIO)
+            addAction(ACTION_FINISH_CARDIO)
             addAction(ACTION_RATE_SET)
             addAction(ACTION_SKIP_RATING)
         }
@@ -413,6 +424,19 @@ class ActiveWorkoutViewModel @Inject constructor(
     }
 
     private fun baseNotificationState(s: ActiveWorkoutState, name: String): WorkoutNotificationState {
+        s.cardioTimer?.let { timer ->
+            for (ex in s.workoutExercises) {
+                val set = ex.sets.firstOrNull { it.setId == timer.setId } ?: continue
+                return WorkoutNotificationState.CardioRunning(
+                    workoutName = name,
+                    workoutStartTime = s.startTime,
+                    exerciseName = ex.exerciseName,
+                    setNumber = set.setNumber,
+                    level = set.weight,
+                    weightUnit = s.weightUnit
+                )
+            }
+        }
         if (s.isTimerRunning && s.timerRemainingSeconds > 0) {
             val next = findNextUncompletedSet()
             val notif = if (next != null) {
@@ -493,6 +517,12 @@ class ActiveWorkoutViewModel @Inject constructor(
             }
         }
         viewModelScope.launch {
+            // Like the rest timer, a timed cardio set keeps running without this screen.
+            combine(CardioTimer.state, _state.map { it.workoutId }.distinctUntilChanged()) { cardio, workoutId ->
+                cardio?.takeIf { workoutId != null && it.workoutId == workoutId }
+            }.collect { cardio -> _state.update { it.copy(cardioTimer = cardio) } }
+        }
+        viewModelScope.launch {
             _state.collect { publishNotificationState() }
         }
         viewModelScope.launch {
@@ -509,6 +539,7 @@ class ActiveWorkoutViewModel @Inject constructor(
 
     private fun onWorkoutDeletedElsewhere(workoutId: Long) {
         RestTimer.cancelFor(workoutId)
+        CardioTimer.cancelFor(workoutId)
         stopServiceAndClearNotification()
         unregisterWorkoutActionsReceiver()
         loadedWorkoutId = null
@@ -603,6 +634,7 @@ class ActiveWorkoutViewModel @Inject constructor(
             val existing = repository.getOngoingWorkout()
             if (existing != null) {
                 RestTimer.cancelFor(existing.id)
+                CardioTimer.cancelFor(existing.id)
                 repository.deleteWorkout(existing)
             }
             _state.update { it.copy(showExistingWorkoutDialog = false) }
@@ -660,7 +692,8 @@ class ActiveWorkoutViewModel @Inject constructor(
                     val weight = saved?.weight ?: re.defaultWeight
                     val reps = saved?.reps ?: re.defaultReps
                     val setType = saved?.setType ?: SetType.NORMAL
-                    val restSec = if (setIdx == setCount - 1) {
+                    // Cardio keeps the routine's own rest, which is none by default.
+                    val restSec = if (setIdx == setCount - 1 && exercise?.muscleGroup != MuscleGroup.CARDIO) {
                         _state.value.lastSetRestSeconds
                     } else {
                         saved?.restSeconds ?: re.restSeconds
@@ -799,8 +832,8 @@ class ActiveWorkoutViewModel @Inject constructor(
             val exercise = repository.getExerciseById(exerciseId)
             val previousSets = repository.getPreviousSessionSets(exerciseId)
                 .map { PreviousSetInfo(it.weightKg, it.reps, it.setType) }
-            val defaultRest = _state.value.restTimerSeconds
-            val lastSetRest = _state.value.lastSetRestSeconds
+            val defaultRest = defaultRestFor(exercise?.muscleGroup, isLastSet = false)
+            val lastSetRest = defaultRestFor(exercise?.muscleGroup, isLastSet = true)
             val note = repository.getNote(exerciseId)
 
             val setCount = if (previousSets.isNotEmpty()) previousSets.size else 1
@@ -852,8 +885,6 @@ class ActiveWorkoutViewModel @Inject constructor(
     fun addExercises(exerciseIds: List<Long>) {
         viewModelScope.launch {
             val workoutId = _state.value.workoutId ?: return@launch
-            val defaultRest = _state.value.restTimerSeconds
-            val lastSetRest = _state.value.lastSetRestSeconds
             val newExercises = mutableListOf<WorkoutExerciseUi>()
             for (exerciseId in exerciseIds) {
                 val orderIndex = _state.value.workoutExercises.size + newExercises.size
@@ -862,6 +893,8 @@ class ActiveWorkoutViewModel @Inject constructor(
                 val previousSets = repository.getPreviousSessionSets(exerciseId)
                     .map { PreviousSetInfo(it.weightKg, it.reps, it.setType) }
                 val note = repository.getNote(exerciseId)
+                val defaultRest = defaultRestFor(exercise?.muscleGroup, isLastSet = false)
+                val lastSetRest = defaultRestFor(exercise?.muscleGroup, isLastSet = true)
 
                 val setCount = if (previousSets.isNotEmpty()) previousSets.size else 1
                 val uiSets = mutableListOf<SetUi>()
@@ -914,6 +947,8 @@ class ActiveWorkoutViewModel @Inject constructor(
 
     fun removeExercise(workoutExerciseId: Long) {
         viewModelScope.launch {
+            _state.value.workoutExercises.find { it.workoutExerciseId == workoutExerciseId }
+                ?.let { ex -> cancelCardioTimerFor(ex.sets.map { it.setId }) }
             repository.removeExerciseFromWorkout(workoutExerciseId)
             _state.update {
                 it.copy(
@@ -941,8 +976,8 @@ class ActiveWorkoutViewModel @Inject constructor(
             val exercise = _state.value.workoutExercises[exerciseIndex]
             val lastSet = exercise.sets.lastOrNull()
             val newSetNumber = (lastSet?.setNumber ?: 0) + 1
-            val defaultRest = _state.value.restTimerSeconds
-            val lastSetRest = _state.value.lastSetRestSeconds
+            val defaultRest = defaultRestFor(exercise.muscleGroup, isLastSet = false)
+            val lastSetRest = defaultRestFor(exercise.muscleGroup, isLastSet = true)
 
             val prevInfo = exercise.previousSets.getOrNull(newSetNumber - 1)
 
@@ -1161,8 +1196,12 @@ class ActiveWorkoutViewModel @Inject constructor(
     }
 
     private fun logSetInternal(workoutExerciseId: Long, setIndex: Int) {
-        viewModelScope.launch {
-            val exercise = _state.value.workoutExercises.find { it.workoutExerciseId == workoutExerciseId } ?: return@launch
+        viewModelScope.launch { logSetNow(workoutExerciseId, setIndex) }
+    }
+
+    private suspend fun logSetNow(workoutExerciseId: Long, setIndex: Int, startRest: Boolean = true) {
+        run {
+            val exercise = _state.value.workoutExercises.find { it.workoutExerciseId == workoutExerciseId } ?: return
             val set = exercise.sets[setIndex]
             // Preserve the existing completedAt if this set was already completed; only stamp now on first completion.
             val completedAt = if (set.isCompleted && set.completedAt > 0) set.completedAt else System.currentTimeMillis()
@@ -1199,8 +1238,69 @@ class ActiveWorkoutViewModel @Inject constructor(
             val exerciseIndex = updatedExercises.indexOfFirst { it.workoutExerciseId == workoutExerciseId }
             updatedExercises[exerciseIndex] = exercise.copy(sets = updatedSets)
             _state.update { it.copy(workoutExercises = updatedExercises) }
-            startRestTimer(resolvedSetId, set.restSeconds)
+            if (startRest) startRestTimer(resolvedSetId, set.restSeconds)
         }
+    }
+
+    /** Rest for a new set. Cardio sets don't rest by default: a rest timer after a bike ride is noise. */
+    private fun defaultRestFor(muscleGroup: MuscleGroup?, isLastSet: Boolean): Int = when {
+        muscleGroup == MuscleGroup.CARDIO -> 0
+        isLastSet -> _state.value.lastSetRestSeconds
+        else -> _state.value.restTimerSeconds
+    }
+
+    // --- Timed cardio sets ---
+
+    private fun timedCardioHere(): CardioTimerState? =
+        CardioTimer.state.value?.takeIf { it.workoutId == _state.value.workoutId }
+
+    /** Starts timing a cardio set, counting down from its duration. One at a time. */
+    fun startCardioSet(workoutExerciseId: Long, setIndex: Int) {
+        val workoutId = _state.value.workoutId ?: return
+        val set = _state.value.workoutExercises
+            .find { it.workoutExerciseId == workoutExerciseId }?.sets?.getOrNull(setIndex) ?: return
+        val setId = set.setId ?: return
+        if (set.isCompleted || timedCardioHere() != null) return
+        // Starting the next set ends the rest before it.
+        cancelRestTimer()
+        CardioTimer.start(context, workoutId, setId, set.reps, _state.value.notificationSoundUri)
+    }
+
+    private fun startNextCardioSetFromNotification() {
+        val (ex, set) = findNextUncompletedSet() ?: return
+        if (ex.muscleGroup != MuscleGroup.CARDIO) return
+        startCardioSet(ex.workoutExerciseId, ex.sets.indexOf(set))
+    }
+
+    fun pauseCardioSet() = CardioTimer.pause()
+
+    fun resumeCardioSet() = CardioTimer.resume(context)
+
+    /** Logs the timed cardio set with the time it actually ran, then rests if it has rest. */
+    fun finishCardioSet() {
+        viewModelScope.launch { completeTimedCardioSet(startRest = true) }
+    }
+
+    private suspend fun completeTimedCardioSet(startRest: Boolean) {
+        val timed = timedCardioHere() ?: return
+        val elapsed = CardioTimer.stop() ?: return
+        val exercise = _state.value.workoutExercises
+            .find { ex -> ex.sets.any { it.setId == timed.setId } } ?: return
+        val setIndex = exercise.sets.indexOfFirst { it.setId == timed.setId }
+        // Only this set takes the time done; the sets after it keep their planned duration.
+        _state.update { s ->
+            s.copy(workoutExercises = s.workoutExercises.map { ex ->
+                if (ex.workoutExerciseId != exercise.workoutExerciseId) ex
+                else ex.copy(sets = ex.sets.mapIndexed { i, set -> if (i == setIndex) set.copy(reps = elapsed) else set })
+            })
+        }
+        logSetNow(exercise.workoutExerciseId, setIndex, startRest)
+    }
+
+    /** Stops timing when the set being timed is among [setIds] (deleted, or its exercise removed). */
+    private fun cancelCardioTimerFor(setIds: Collection<Long?>) {
+        val timed = timedCardioHere() ?: return
+        if (timed.setId in setIds) CardioTimer.cancel()
     }
 
     /**
@@ -1220,6 +1320,7 @@ class ActiveWorkoutViewModel @Inject constructor(
         val setIndex = exercise.sets.indexOfFirst { it.uiKey == setUiKey }
         if (setIndex == -1) return
         val set = exercise.sets[setIndex]
+        cancelCardioTimerFor(listOf(set.setId))
 
         val wasLastSet = setIndex == exercise.sets.lastIndex
         val updatedSets = exercise.sets.toMutableList()
@@ -1233,7 +1334,9 @@ class ActiveWorkoutViewModel @Inject constructor(
         }.toMutableList()
         if (wasLastSet && renumberedSets.isNotEmpty()) {
             val lastIdx = renumberedSets.lastIndex
-            renumberedSets[lastIdx] = renumberedSets[lastIdx].copy(restSeconds = _state.value.lastSetRestSeconds)
+            renumberedSets[lastIdx] = renumberedSets[lastIdx].copy(
+                restSeconds = defaultRestFor(exercise.muscleGroup, isLastSet = true)
+            )
         }
 
         // Update the screen before the database work, so the next delete (and any row still
@@ -1267,6 +1370,11 @@ class ActiveWorkoutViewModel @Inject constructor(
 
     fun startRestTimer(setId: Long?, durationSeconds: Int) {
         val workoutId = _state.value.workoutId ?: return
+        // No rest (cardio's default): nothing to count down, and no alert a second later.
+        if (durationSeconds <= 0) {
+            cancelRestTimer()
+            return
+        }
         RestTimer.start(context, workoutId, setId, durationSeconds, _state.value.notificationSoundUri)
     }
 
@@ -1274,11 +1382,29 @@ class ActiveWorkoutViewModel @Inject constructor(
         RestTimer.cancelFor(_state.value.workoutId)
     }
 
+    /** The workout is ending: stop its rest and any cardio set being timed. */
+    private fun cancelTimers() {
+        cancelRestTimer()
+        CardioTimer.cancelFor(_state.value.workoutId)
+    }
+
     fun skipRestTimer() {
         cancelRestTimer()
     }
 
     fun finishWorkout() {
+        // A cardio set still being timed counts as done with the time it ran.
+        if (timedCardioHere() != null) {
+            viewModelScope.launch {
+                completeTimedCardioSet(startRest = false)
+                askToFinishWorkout()
+            }
+        } else {
+            askToFinishWorkout()
+        }
+    }
+
+    private fun askToFinishWorkout() {
         val uncompletedCount = _state.value.workoutExercises
             .flatMap { it.sets }
             .count { !it.isCompleted }
@@ -1374,7 +1500,7 @@ class ActiveWorkoutViewModel @Inject constructor(
         // isFinishing keeps the _state collector from re-publishing the notification while that
         // dialog is open (a non-routine/empty workout doesn't set isFinished until doFinishWorkout).
         isFinishing = true
-        cancelRestTimer()
+        cancelTimers()
         stopServiceAndClearNotification()
         viewModelScope.launch {
             val sourceRoutineId = _state.value.sourceRoutineId
@@ -1566,7 +1692,7 @@ class ActiveWorkoutViewModel @Inject constructor(
     private fun doFinishWorkout() {
         // Block publishNotificationState() from re-publishing while we tear down.
         isFinishing = true
-        cancelRestTimer()
+        cancelTimers()
         stopServiceAndClearNotification()
         unregisterWorkoutActionsReceiver()
         _state.update { it.copy(showFinishDialog = false, uncompletedSetsCount = 0) }
@@ -1587,8 +1713,9 @@ class ActiveWorkoutViewModel @Inject constructor(
             val newExercise = repository.getExerciseById(newExerciseId) ?: return@launch
             val previousSets = repository.getPreviousSessionSets(newExerciseId)
                 .map { PreviousSetInfo(it.weightKg, it.reps, it.setType) }
-            val defaultRest = _state.value.restTimerSeconds
-            val lastSetRest = _state.value.lastSetRestSeconds
+            val defaultRest = defaultRestFor(newExercise.muscleGroup, isLastSet = false)
+            val lastSetRest = defaultRestFor(newExercise.muscleGroup, isLastSet = true)
+            cancelCardioTimerFor(oldExercise.sets.map { it.setId })
             // Notes are per-exercise: refresh so the replaced exercise doesn't keep the old note.
             val newNote = repository.getNote(newExerciseId)
 
@@ -1787,7 +1914,7 @@ class ActiveWorkoutViewModel @Inject constructor(
     fun cancelWorkout(onCancelled: () -> Unit) {
         // Deleting below would otherwise also trip the deleted-elsewhere watcher.
         isCancelling = true
-        cancelRestTimer()
+        cancelTimers()
         stopServiceAndClearNotification()
         unregisterWorkoutActionsReceiver()
         viewModelScope.launch {

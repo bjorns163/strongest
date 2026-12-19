@@ -664,6 +664,13 @@
     <string name="notification_set_ready_cardio">%1$s • Set %2$d/%3$d • %4$s</string>
     <string name="notification_set_ready_long_cardio">%1$s\nSet %2$d of %3$d • %4$s</string>
     <string name="notification_next_cardio">Next: %1$s • Set %2$d • %3$s</string>
+    <string name="start_set">Start set</string>
+    <string name="start_set_hint">Start set. Hold to log it without the timer</string>
+    <string name="pause">Pause</string>
+    <string name="finish_set">Finish set</string>
+    <string name="notification_cardio_detail">%1$s • Set %2$d • Level %3$s</string>
+    <string name="cardio_paused">Paused • %1$s</string>
+    <string name="cardio_time_left">%1$s left</string>
     <string name="notification_complete_set">Complete set</string>
     <string name="notification_rest">Rest • %1$s</string>
     <string name="notification_next">Next: %1$s • Set %2$d • %3$s × %4$d</string>

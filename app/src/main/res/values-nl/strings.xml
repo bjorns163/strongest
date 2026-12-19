@@ -657,6 +657,13 @@
     <string name="notification_set_ready_cardio">%1$s • Set %2$d/%3$d • %4$s</string>
     <string name="notification_set_ready_long_cardio">%1$s\nSet %2$d van %3$d • %4$s</string>
     <string name="notification_next_cardio">Volgende: %1$s • Set %2$d • %3$s</string>
+    <string name="start_set">Set starten</string>
+    <string name="start_set_hint">Set starten. Houd ingedrukt om hem zonder timer te loggen</string>
+    <string name="pause">Pauze</string>
+    <string name="finish_set">Set voltooien</string>
+    <string name="notification_cardio_detail">%1$s • Set %2$d • Niveau %3$s</string>
+    <string name="cardio_paused">Gepauzeerd • %1$s</string>
+    <string name="cardio_time_left">Nog %1$s</string>
     <string name="notification_complete_set">Set voltooien</string>
     <string name="notification_rest">Rust • %1$s</string>
     <string name="notification_next">Volgende: %1$s • Set %2$d • %3$s × %4$d</string>

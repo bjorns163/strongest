@@ -1,6 +1,11 @@
 package com.strongest.app
 
 import android.content.Context
+import kotlinx.coroutines.test.runCurrent
+import kotlinx.coroutines.test.advanceTimeBy
+import com.strongest.app.utils.RestTimer
+import com.strongest.app.utils.CardioTimer
+import android.os.SystemClock
 import androidx.test.core.app.ApplicationProvider
 import com.strongest.app.data.db.RoutineWithExercisesAndSets
 import com.strongest.app.data.model.Equipment
@@ -420,12 +425,8 @@ class ActiveWorkoutViewModelTest {
         assertEquals("", replaced.noteText)
     }
 
-    /** Regression (#97): a cardio set showed in the notification as "5 kg × 1200". */
-    @Test
-    fun `a cardio set reaches the notification as cardio`() = runTest(dispatcher) {
-        val context = ApplicationProvider.getApplicationContext<Context>()
-        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
-        advanceUntilIdle()
+    /** Loads workout 5 with one cardio exercise (workoutExercise 10): one set, level 5 for 20:00. */
+    private suspend fun seedCardioWorkout(vm: ActiveWorkoutViewModel, restSeconds: Int = 0) {
         val workout = Workout(id = 5L, workoutName = "Workout", startTime = 1000L, isOngoing = true)
         `when`(repository.getWorkoutById(5L)).thenReturn(workout)
         `when`(repository.getWorkoutWithDetails(5L)).thenReturn(
@@ -434,7 +435,7 @@ class ActiveWorkoutViewModelTest {
                 exercises = listOf(
                     WorkoutExerciseWithSets(
                         workoutExercise = WorkoutExercise(id = 10L, workoutId = 5L, exerciseId = 1L, orderIndex = 0),
-                        sets = listOf(SetLog(1000L, 10L, 1, 5f, 1200, null, SetType.NORMAL, 90, 0L))
+                        sets = listOf(SetLog(1000L, 10L, 1, 5f, 1200, null, SetType.NORMAL, restSeconds, 0L))
                     )
                 )
             )
@@ -444,8 +445,16 @@ class ActiveWorkoutViewModelTest {
         )
         `when`(repository.getPreviousSessionSets(1L)).thenReturn(emptyList())
         `when`(repository.getNote(1L)).thenReturn(null)
-
         vm.loadWorkout(5L)
+    }
+
+    /** Regression (#97): a cardio set showed in the notification as "5 kg × 1200". */
+    @Test
+    fun `a cardio set reaches the notification as cardio`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+        seedCardioWorkout(vm)
         advanceUntilIdle()
 
         val state = WorkoutNotificationBus.state.value as WorkoutNotificationState.SetReady
@@ -453,6 +462,54 @@ class ActiveWorkoutViewModelTest {
         assertEquals(5f, state.weightKg)
         assertEquals(1200, state.reps)
         WorkoutNotificationBus.clear()
+    }
+
+    @Test
+    fun `a timed cardio set is logged with the time it actually ran`() = runTest(dispatcher) {
+        CardioTimer.now = { dispatcher.scheduler.currentTime }
+        try {
+            val context = ApplicationProvider.getApplicationContext<Context>()
+            val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+            advanceUntilIdle()
+            seedCardioWorkout(vm, restSeconds = 0)
+            advanceUntilIdle()
+
+            vm.startCardioSet(10L, 0)
+            // The timer ticks forever, so step the clock rather than running until idle.
+            advanceTimeBy(600_000); runCurrent()
+            assertEquals(1000L, vm.state.value.cardioTimer?.setId)
+            assertTrue(WorkoutNotificationBus.state.value is WorkoutNotificationState.CardioRunning)
+
+            vm.finishCardioSet()
+            advanceUntilIdle()
+
+            val set = vm.state.value.workoutExercises.single().sets.single()
+            assertTrue(set.isCompleted)
+            assertEquals(600, set.reps)
+            assertNull(CardioTimer.state.value)
+            // No rest is set, so none starts.
+            assertNull(RestTimer.state.value)
+        } finally {
+            CardioTimer.cancel()
+            CardioTimer.now = SystemClock::elapsedRealtime
+            WorkoutNotificationBus.clear()
+        }
+    }
+
+    @Test
+    fun `new cardio sets get no rest`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+        seedCardioWorkout(vm, restSeconds = 0)
+        advanceUntilIdle()
+        // Rest 0: only stubbed for the rest cardio should get, so anything else fails the test.
+        `when`(repository.logSet(10L, 2, 5f, 1200, null, SetType.NORMAL, 0, 0L)).thenReturn(1001L)
+
+        vm.addSet(10L)
+        advanceUntilIdle()
+
+        assertEquals(listOf(0, 0), vm.state.value.workoutExercises.single().sets.map { it.restSeconds })
     }
 
     /**

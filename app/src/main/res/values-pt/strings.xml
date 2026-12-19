@@ -657,6 +657,13 @@
     <string name="notification_set_ready_cardio">%1$s • Série %2$d/%3$d • %4$s</string>
     <string name="notification_set_ready_long_cardio">%1$s\nSérie %2$d de %3$d • %4$s</string>
     <string name="notification_next_cardio">A seguir: %1$s • Série %2$d • %3$s</string>
+    <string name="start_set">Iniciar série</string>
+    <string name="start_set_hint">Iniciar série. Mantenha pressionado para registrá-la sem o timer</string>
+    <string name="pause">Pausar</string>
+    <string name="finish_set">Concluir série</string>
+    <string name="notification_cardio_detail">%1$s • Série %2$d • Nível %3$s</string>
+    <string name="cardio_paused">Pausado • %1$s</string>
+    <string name="cardio_time_left">Faltam %1$s</string>
     <string name="notification_complete_set">Concluir série</string>
     <string name="notification_rest">Descanso • %1$s</string>
     <string name="notification_next">A seguir: %1$s • Série %2$d • %3$s × %4$d</string>

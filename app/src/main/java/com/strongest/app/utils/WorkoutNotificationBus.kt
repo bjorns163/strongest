@@ -12,6 +12,10 @@ const val ACTION_TIMER_ADD = "com.strongest.app.TIMER_ADD"
 const val ACTION_TIMER_SUBTRACT = "com.strongest.app.TIMER_SUBTRACT"
 const val ACTION_RATE_SET = "com.strongest.app.RATE_SET"
 const val ACTION_SKIP_RATING = "com.strongest.app.SKIP_RATING"
+const val ACTION_START_CARDIO = "com.strongest.app.START_CARDIO"
+const val ACTION_PAUSE_CARDIO = "com.strongest.app.PAUSE_CARDIO"
+const val ACTION_RESUME_CARDIO = "com.strongest.app.RESUME_CARDIO"
+const val ACTION_FINISH_CARDIO = "com.strongest.app.FINISH_CARDIO"
 const val EXTRA_RPE = "com.strongest.app.extra.RPE"
 
 sealed interface WorkoutNotificationState {
@@ -50,6 +54,16 @@ sealed interface WorkoutNotificationState {
         override val weightUnit: WeightUnit = WeightUnit.KG,
         /** The next set is cardio: a level in [nextWeightKg] and seconds in [nextReps]. */
         val nextIsCardio: Boolean = false
+    ) : WorkoutNotificationState
+
+    /** A cardio set is being timed; the time itself comes from [CardioTimer]. */
+    data class CardioRunning(
+        override val workoutName: String,
+        override val workoutStartTime: Long,
+        val exerciseName: String,
+        val setNumber: Int,
+        val level: Float,
+        override val weightUnit: WeightUnit = WeightUnit.KG
     ) : WorkoutNotificationState
 
     data class AllDone(

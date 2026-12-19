@@ -1,0 +1,38 @@
+name: Progression feedback
+description: A weight or rep suggestion that seemed wrong, or an idea for progression suggestions
+title: "Progression: "
+labels: ["progression"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping make the suggestions better. The app fills in what it can when you open this form from a suggestion.
+  - type: input
+    id: exercise
+    attributes:
+      label: Exercise
+      placeholder: e.g. Dumbbell Bench Press
+  - type: input
+    id: suggestion
+    attributes:
+      label: What the app suggested
+      placeholder: e.g. Add weight · 32 kg × 8 — Last: 30 kg × 12, 3 sets @ RPE 8
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected instead, and why
+    validations:
+      required: true
+  - type: textarea
+    id: history
+    attributes:
+      label: Your last few sessions of this exercise (optional)
+      description: Weight × reps and RPE per set, if you have them.
+      placeholder: |
+        Mon: 30 kg × 12, 12, 11 @ RPE 8, 9, 9
+        Thu: 30 kg × 12, 12, 12 @ RPE 8, 8, 9
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      placeholder: e.g. 1.0.10

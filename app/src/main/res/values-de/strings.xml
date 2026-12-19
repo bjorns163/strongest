@@ -1,0 +1,779 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Measurements: categories -->
+    <string name="metric_category_body">Körper</string>
+    <string name="metric_category_upper_body">Oberkörper</string>
+    <string name="metric_category_core">Rumpf</string>
+    <string name="metric_category_lower_body">Unterkörper</string>
+
+    <!-- Measurements: metrics -->
+    <string name="metric_weight">Gewicht</string>
+    <string name="metric_weight_instructions">Wiege dich morgens direkt nach dem Toilettengang und vor dem Essen oder Trinken. Trage für konsistente Ergebnisse möglichst wenig Kleidung.</string>
+    <string name="metric_body_fat">Körperfett</string>
+    <string name="metric_body_fat_instructions">Verwende jedes Mal dieselbe Methode: smarte Waage, Caliper oder DEXA. Miss unter gleichen Bedingungen (z. B. nüchtern am Morgen).</string>
+    <string name="metric_caloric_intake">Kalorienzufuhr</string>
+    <string name="metric_caloric_intake_instructions">Erfasse die Gesamtzahl der Kalorien, die du über den Tag aufgenommen hast. Tracke jeden Tag zur gleichen Zeit für verlässliche Vergleiche.</string>
+    <string name="metric_neck">Hals</string>
+    <string name="metric_neck_instructions">Stehe entspannt mit geradem Kopf. Miss um die Mitte des Halses, direkt unterhalb des Adamsapfels. Das Maßband sollte anliegen, aber nicht einschneiden.</string>
+    <string name="metric_shoulders">Schultern</string>
+    <string name="metric_shoulders_instructions">Stehe entspannt mit den Armen an den Seiten. Lege das Maßband um die breiteste Stelle deiner Schultern / Deltamuskeln und halte es waagerecht.</string>
+    <string name="metric_chest">Brust</string>
+    <string name="metric_chest_instructions">Stehe entspannt und atme normal. Lege das Maßband auf Höhe der Brustwarzen um die Brust und halte es am Rücken waagerecht.</string>
+    <string name="metric_left_bicep">Linker Bizeps</string>
+    <string name="metric_left_bicep_instructions">Winkle deinen linken Arm um 90° an. Miss um die dickste Stelle des Bizeps und halte das Maßband rechtwinklig zum Arm.</string>
+    <string name="metric_right_bicep">Rechter Bizeps</string>
+    <string name="metric_right_bicep_instructions">Winkle deinen rechten Arm um 90° an. Miss um die dickste Stelle des Bizeps und halte das Maßband rechtwinklig zum Arm.</string>
+    <string name="metric_left_forearm">Linker Unterarm</string>
+    <string name="metric_left_forearm_instructions">Lass deinen linken Arm locker an der Seite hängen, die Handfläche zeigt nach vorne. Miss um die breiteste Stelle des Unterarms unterhalb des Ellbogens.</string>
+    <string name="metric_right_forearm">Rechter Unterarm</string>
+    <string name="metric_right_forearm_instructions">Lass deinen rechten Arm locker an der Seite hängen, die Handfläche zeigt nach vorne. Miss um die breiteste Stelle des Unterarms unterhalb des Ellbogens.</string>
+    <string name="metric_upper_abs">Oberbauch</string>
+    <string name="metric_upper_abs_instructions">Stehe entspannt und atme normal aus. Lege das Maßband direkt unterhalb der Brust um den Oberbauch. Halte das Maßband waagerecht.</string>
+    <string name="metric_waist">Taille</string>
+    <string name="metric_waist_instructions">Stehe entspannt und atme normal aus. Miss um die schmalste Stelle der Taille, meist auf Höhe des Bauchnabels. Zieh den Bauch nicht ein.</string>
+    <string name="metric_lower_abs">Unterbauch</string>
+    <string name="metric_lower_abs_instructions">Stehe entspannt und atme normal aus. Miss um den Unterbauch, etwa zwei Fingerbreit unterhalb des Bauchnabels.</string>
+    <string name="metric_hips">Hüfte</string>
+    <string name="metric_hips_instructions">Stehe mit geschlossenen Füßen. Miss um die breiteste Stelle der Hüfte / des Gesäßes. Halte das Maßband rundherum waagerecht.</string>
+    <string name="metric_left_thigh">Linker Oberschenkel</string>
+    <string name="metric_left_thigh_instructions">Stehe mit gleichmäßig verteiltem Gewicht. Miss um die dickste Stelle des linken Oberschenkels, direkt unterhalb des Gesäßes.</string>
+    <string name="metric_right_thigh">Rechter Oberschenkel</string>
+    <string name="metric_right_thigh_instructions">Stehe mit gleichmäßig verteiltem Gewicht. Miss um die dickste Stelle des rechten Oberschenkels, direkt unterhalb des Gesäßes.</string>
+    <string name="metric_left_calf">Linke Wade</string>
+    <string name="metric_left_calf_instructions">Stehe entspannt. Miss um die breiteste Stelle der linken Wade und halte das Maßband rechtwinklig zum Bein.</string>
+    <string name="metric_right_calf">Rechte Wade</string>
+    <string name="metric_right_calf_instructions">Stehe entspannt. Miss um die breiteste Stelle der rechten Wade und halte das Maßband rechtwinklig zum Bein.</string>
+
+    <!-- Caliper skinfold sites -->
+    <string name="skinfold_chest">Brust</string>
+    <string name="skinfold_chest_instruction">Diagonale Falte auf halber Strecke zwischen der vorderen Achselfalte und der Brustwarze (Männer) bzw. auf einem Drittel der Strecke (Frauen).</string>
+    <string name="skinfold_abdomen">Bauch</string>
+    <string name="skinfold_abdomen_instruction">Vertikale Falte etwa 2 cm rechts neben dem Bauchnabel.</string>
+    <string name="skinfold_thigh">Oberschenkel</string>
+    <string name="skinfold_thigh_instruction">Vertikale Falte auf der Vorderseite des Oberschenkels, mittig zwischen Hüftbeuge und oberem Rand der Kniescheibe.</string>
+    <string name="skinfold_triceps">Trizeps</string>
+    <string name="skinfold_triceps_instruction">Vertikale Falte auf der Rückseite des Oberarms, mittig zwischen Schulter und Ellbogen, bei entspanntem Arm.</string>
+    <string name="skinfold_suprailiac">Suprailiakal</string>
+    <string name="skinfold_suprailiac_instruction">Diagonale Falte direkt oberhalb des Hüftknochens, entlang des natürlichen Verlaufs des Beckenkamms.</string>
+    <string name="skinfold_midaxillary">Midaxillär</string>
+    <string name="skinfold_midaxillary_instruction">Vertikale Falte auf der mittleren Seitenlinie des Oberkörpers, auf Höhe des unteren Endes des Brustbeins.</string>
+    <string name="skinfold_subscapular">Subskapulär</string>
+    <string name="skinfold_subscapular_instruction">Diagonale Falte direkt unterhalb der unteren Spitze des Schulterblatts.</string>
+    <string name="skinfold_biceps">Bizeps</string>
+    <string name="skinfold_biceps_instruction">Vertikale Falte auf der Vorderseite des Oberarms, mittig zwischen Schulter und Ellbogen, bei entspanntem Arm.</string>
+
+    <!-- Muscle groups -->
+    <string name="muscle_chest">Brust</string>
+    <string name="muscle_back">Rücken</string>
+    <string name="muscle_shoulders">Schultern</string>
+    <string name="muscle_biceps">Bizeps</string>
+    <string name="muscle_triceps">Trizeps</string>
+    <string name="muscle_abs">Bauch</string>
+    <string name="muscle_quads">Quadrizeps</string>
+    <string name="muscle_hamstrings">Beinbeuger</string>
+    <string name="muscle_glutes">Gesäß</string>
+    <string name="muscle_calves">Waden</string>
+    <string name="muscle_forearms">Unterarme</string>
+    <string name="muscle_lower_back">Unterer Rücken</string>
+    <string name="muscle_traps">Trapezmuskel</string>
+    <string name="muscle_full_body">Ganzkörper</string>
+    <string name="muscle_cardio">Cardio</string>
+    <string name="muscle_stretching">Dehnen</string>
+    <string name="muscle_other">Sonstige</string>
+
+    <!-- Equipment -->
+    <string name="equipment_barbell">Langhantel</string>
+    <string name="equipment_dumbbell">Kurzhantel</string>
+    <string name="equipment_machine">Maschine</string>
+    <string name="equipment_cable">Kabelzug</string>
+    <string name="equipment_bodyweight">Körpergewicht</string>
+    <string name="equipment_kettlebell">Kettlebell</string>
+    <string name="equipment_resistance_band">Widerstandsband</string>
+    <string name="equipment_medicine_ball">Medizinball</string>
+    <string name="equipment_suspension">Schlingentrainer</string>
+    <string name="equipment_smith_machine">Multipresse</string>
+    <string name="equipment_ez_bar">SZ-Stange</string>
+    <string name="equipment_trap_bar">Trap Bar</string>
+    <string name="equipment_plate">Hantelscheibe</string>
+    <string name="equipment_none">Keines</string>
+    <string name="equipment_other">Sonstiges</string>
+
+    <!-- Exercise types -->
+    <string name="exercise_type_compound">Verbundübung</string>
+    <string name="exercise_type_isolation">Isolationsübung</string>
+    <string name="exercise_type_isometric">Isometrisch</string>
+
+    <!-- Set types -->
+    <string name="set_type_normal">Normal</string>
+    <string name="set_type_warm_up">Aufwärmsatz</string>
+    <string name="set_type_failure">Muskelversagen</string>
+    <string name="set_type_drop_set">Dropsatz</string>
+
+    <!-- Date ranges (chip labels, keep short) -->
+    <string name="range_7d">7T</string>
+    <string name="range_30d">30T</string>
+    <string name="range_90d">90T</string>
+    <string name="range_6m">6M</string>
+    <string name="range_1y">1J</string>
+    <string name="range_all">Alle</string>
+    <string name="range_custom">Eigener</string>
+    <string name="no_workouts_in_range">Keine Workouts in diesem Zeitraum.</string>
+
+    <!-- Progress metrics -->
+    <string name="progress_metric_sets">Sätze</string>
+    <string name="progress_metric_weight">Gewicht</string>
+    <string name="progress_metric_workouts">Workouts</string>
+    <string name="progress_metric_prs">PRs</string>
+
+    <!-- Caliper protocols -->
+    <string name="caliper_mode_3_site">3-Punkt</string>
+    <string name="caliper_mode_4_site">4-Punkt</string>
+    <string name="caliper_mode_7_site">7-Punkt</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_workout">Workout</string>
+    <string name="nav_routines">Trainingspläne</string>
+    <string name="nav_history">Verlauf</string>
+    <string name="nav_progress">Fortschritt</string>
+    <string name="nav_settings">Einstellungen</string>
+    <string name="exercise_type_field">Typ</string>
+
+    <!-- Common -->
+    <string name="weight">Gewicht</string>
+    <string name="reps">Wdh.</string>
+    <string name="duration_mm_ss">Dauer (mm:ss)</string>
+
+    <!-- Muscle heatmap -->
+    <string name="body_front">Vorderseite</string>
+    <string name="body_back">Rückseite</string>
+    <string name="heatmap_untrained">Untrainiert</string>
+    <string name="heatmap_most_volume">Meistes Volumen</string>
+    <string name="back">Zurück</string>
+
+    <!-- Measurements -->
+    <string name="body_measurements">Körpermaße</string>
+    <plurals name="entry_count">
+        <item quantity="one">%d Eintrag</item>
+        <item quantity="other">%d Einträge</item>
+    </plurals>
+    <string name="no_entries_yet">Noch keine Einträge</string>
+
+    <!-- Exercises -->
+    <string name="create_custom_exercise">Eigene Übung erstellen</string>
+    <string name="exercise_name_required">Übungsname *</string>
+    <string name="name_is_required">Name ist erforderlich</string>
+    <string name="muscle_group">Muskelgruppe</string>
+    <string name="equipment">Equipment</string>
+    <string name="instructions_optional">Anleitung (optional)</string>
+    <string name="create">Erstellen</string>
+    <string name="cancel">Abbrechen</string>
+
+    <!-- Workout home -->
+    <string name="app_tagline">Dein Workout-Tracker</string>
+    <string name="start_workout">Workout starten</string>
+    <string name="start_empty_workout">Leeres Workout starten</string>
+    <string name="resume_workout">Workout fortsetzen</string>
+    <string name="your_routines">Deine Trainingspläne</string>
+    <string name="ungrouped">Ohne Gruppe</string>
+    <string name="exercises">Übungen</string>
+    <string name="filter_all">Alle</string>
+    <string name="search_exercises">Übungen suchen…</string>
+    <string name="replace_exercise">Übung ersetzen</string>
+    <string name="add_exercise">Übung hinzufügen</string>
+    <string name="replace">Ersetzen</string>
+    <string name="add_count">Hinzufügen (%1$d)</string>
+    <string name="no_exercises_found">Keine Übungen gefunden</string>
+
+    <!-- Measurement detail -->
+    <string name="how_to_measure_title">So misst du: %1$s</string>
+    <string name="how_to_measure">Messanleitung</string>
+    <string name="got_it">Verstanden</string>
+    <string name="delete_entry_title">Eintrag löschen</string>
+    <string name="delete_entry">Eintrag löschen</string>
+    <string name="delete_measurement_message">Diesen Messwert löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.</string>
+    <string name="delete">Löschen</string>
+    <string name="calipers">Caliper</string>
+    <string name="add_measurement">Messwert hinzufügen</string>
+    <string name="history">Verlauf</string>
+    <string name="no_measurements_yet">Noch keine Messwerte erfasst. Tippe auf +, um deinen ersten Eintrag hinzuzufügen.</string>
+    <string name="chart_empty_add_measurements">Füge Messwerte hinzu, um deinen Fortschritt zu sehen</string>
+    <string name="chart_empty_range">Keine Messwerte in diesem Zeitraum</string>
+    <string name="chart_empty_need_two">Füge mindestens einen weiteren Eintrag hinzu, um einen Trend zu sehen</string>
+    <string name="ok">OK</string>
+    <string name="add_metric_title">%1$s hinzufügen</string>
+    <string name="value_with_unit">Wert (%1$s)</string>
+    <string name="date_optional">Datum (optional)</string>
+    <string name="today">Heute</string>
+    <string name="pick">Auswählen</string>
+    <string name="change">Ändern</string>
+    <string name="reset">Zurücksetzen</string>
+    <string name="notes_optional">Notizen (optional)</string>
+    <string name="save">Speichern</string>
+
+    <!-- Caliper body fat dialog -->
+    <string name="caliper_your_profile">Dein Profil</string>
+    <string name="caliper_result_title">Körperfett-Ergebnis</string>
+    <string name="caliper_site_progress">Hautfalte %1$d von %2$d</string>
+    <string name="caliper_profile_explanation">Die Caliper-Formel benötigt dein Geschlecht und dein Alter. Diese Angaben werden einmalig gespeichert.</string>
+    <string name="sex_male">Männlich</string>
+    <string name="sex_female">Weiblich</string>
+    <string name="birth_year">Geburtsjahr</string>
+    <string name="caliper_sum">%1$s • Summe %2$s mm</string>
+    <string name="caliper_compute_failed">Berechnung fehlgeschlagen — bitte überprüfe die Werte.</string>
+    <string name="caliper_site_location">Messstelle: %1$s</string>
+    <string name="skinfold_mm">Hautfalte (mm)</string>
+    <string name="next">Weiter</string>
+
+    <!-- History -->
+    <string name="share_count">Teilen (%1$d)</string>
+    <string name="share_workouts">Workouts teilen</string>
+    <string name="no_workouts_yet">Noch keine Workouts</string>
+    <string name="no_workouts_yet_hint">Schließe dein erstes Workout ab, um es hier zu sehen</string>
+    <string name="exit_selection">Auswahl beenden</string>
+    <plurals name="selected_count">
+        <item quantity="one">%1$d ausgewählt</item>
+        <item quantity="other">%1$d ausgewählt</item>
+    </plurals>
+    <string name="clear_all">Alle abwählen</string>
+    <string name="select_all">Alle auswählen</string>
+    <string name="delete_workout_title">Workout löschen</string>
+    <string name="delete_workout_message">Möchtest du dieses Workout wirklich löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.</string>
+    <string name="delete_workout">Workout löschen</string>
+    <string name="empty_workout">Leeres Workout</string>
+    <string name="started_at">Gestartet um %1$s</string>
+    <string name="sets">Sätze</string>
+    <string name="best_set">Bester Satz</string>
+    <string name="cardio_level_duration">Stufe %1$s - %2$s</string>
+    <string name="minutes_short">%1$d Min.</string>
+    <plurals name="pr_count">
+        <item quantity="one">%d PR</item>
+        <item quantity="other">%d PRs</item>
+    </plurals>
+
+    <!-- Routines -->
+    <string name="routine_imported">Trainingsplan erfolgreich importiert</string>
+    <string name="routine_import_failed">Importieren des Trainingsplans fehlgeschlagen</string>
+    <string name="create_routine">Trainingsplan erstellen</string>
+    <string name="manage_groups">Gruppen verwalten</string>
+    <string name="import_routine">Trainingsplan importieren</string>
+    <string name="no_routines_yet">Noch keine Trainingspläne</string>
+    <string name="no_routines_yet_hint">Erstelle deinen ersten Trainingsplan, um loszulegen</string>
+    <string name="delete_group_title">Gruppe löschen</string>
+    <string name="delete_group_message">„%1$s“ löschen? Trainingspläne in dieser Gruppe werden keiner Gruppe mehr zugeordnet.</string>
+    <string name="routine_groups">Trainingsplan-Gruppen</string>
+    <string name="no_groups_yet">Noch keine Gruppen. Erstelle unten eine neue.</string>
+    <string name="rename">Umbenennen</string>
+    <string name="new_group_name">Neuer Gruppenname</string>
+    <string name="add">Hinzufügen</string>
+    <string name="close">Schließen</string>
+    <string name="delete_routine_title">Trainingsplan löschen</string>
+    <string name="delete_routine_message">„%1$s“ löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.</string>
+    <string name="share_routine">Trainingsplan teilen</string>
+    <string name="delete_routine">Trainingsplan löschen</string>
+
+    <!-- Routine builder -->
+    <string name="edit_routine">Trainingsplan bearbeiten</string>
+    <string name="new_routine">Neuer Trainingsplan</string>
+    <string name="routine_name">Name des Trainingsplans</string>
+    <string name="description_optional">Beschreibung (optional)</string>
+    <string name="move_up">Nach oben</string>
+    <string name="move_down">Nach unten</string>
+    <string name="options">Optionen</string>
+    <string name="add_note">Notiz hinzufügen</string>
+    <string name="edit_note">Notiz bearbeiten</string>
+    <string name="remove_exercise">Übung entfernen</string>
+    <string name="exercise_note">Übungsnotiz</string>
+    <string name="note">Notiz</string>
+    <string name="remove_note">Notiz entfernen</string>
+
+    <!-- Set table column headers (keep short) -->
+    <string name="col_set">Satz</string>
+    <string name="col_last">Letzte</string>
+    <string name="col_level">Stufe</string>
+    <string name="col_duration">Dauer</string>
+    <string name="col_reps">Wdh.</string>
+    <string name="col_rest">Pause</string>
+    <string name="add_set">Satz hinzufügen</string>
+    <string name="warm_up_set">Aufwärmsatz</string>
+    <string name="mark_as_warm_up">Als Aufwärmsatz markieren</string>
+    <string name="group">Gruppe</string>
+    <string name="select_group">Gruppe auswählen</string>
+
+    <!-- Plate calculator (%s arguments are a weight with its unit, e.g. "20 kg") -->
+    <string name="empty_bar">Leere Stange</string>
+    <string name="plate_calculator">Scheibenrechner</string>
+    <string name="target_weight_optional">Zielgewicht (%1$s, optional)</string>
+    <string name="bar">Stange</string>
+    <string name="no_bar">Keine Stange</string>
+    <string name="single_side">Einseitig (z. B. Maschinen mit einem Pin)</string>
+    <string name="add_plates">Scheiben hinzufügen</string>
+    <string name="add_plates_per_side">Scheiben hinzufügen (pro Seite)</string>
+    <string name="fill_to_target">Bis Ziel auffüllen</string>
+    <string name="clear_bar">Stange abräumen</string>
+    <string name="total_on_bar">Gesamt auf der Stange: %1$s</string>
+    <string name="per_side_plus_bar">%1$s pro Seite + %2$s Stange</string>
+    <string name="matches_target">Entspricht deinem Ziel von %1$s</string>
+    <string name="over_target">%1$s über dem Ziel von %2$s</string>
+    <string name="to_go_to_target">Noch %1$s bis %2$s</string>
+    <string name="plate_availability_hint">Die verfügbaren Scheiben stammen aus Einstellungen → Scheibenrechner.</string>
+
+    <!-- Settings -->
+    <string name="data_exported">Daten erfolgreich exportiert</string>
+    <string name="data_imported">%1$s, %2$s importiert</string>
+    <plurals name="workout_count">
+        <item quantity="one">%d Workout</item>
+        <item quantity="other">%d Workouts</item>
+    </plurals>
+    <plurals name="exercise_count">
+        <item quantity="one">%d Übung</item>
+        <item quantity="other">%d Übungen</item>
+    </plurals>
+    <string name="settings_general">Allgemein</string>
+    <string name="settings_theme">Design</string>
+    <string name="theme_light">Hell</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="theme_system">System</string>
+    <string name="settings_language">Sprache</string>
+    <string name="language_system">Systemstandard</string>
+    <string name="settings_weight_unit">Gewichtseinheit</string>
+    <string name="settings_weight_unit_desc">Wird für jedes Gewicht verwendet, das du eingibst und siehst.</string>
+    <string name="kilograms">Kilogramm (kg)</string>
+    <string name="pounds">Pfund (lbs)</string>
+    <string name="settings_rest_timer">Pausentimer</string>
+    <string name="settings_default_rest">Standardpause</string>
+    <string name="settings_last_set_rest">Pause nach letztem Satz</string>
+    <string name="settings_last_set_rest_desc">Wird auf den letzten Satz einer Übung angewendet.</string>
+    <string name="settings_adjustment_step">Anpassungsschritt</string>
+    <string name="settings_adjustment_step_desc">Um wie viel die +/- Tasten einen laufenden Timer verändern.</string>
+    <string name="seconds_short">%1$d Sek.</string>
+    <string name="hours_short">%1$d Std.</string>
+    <string name="settings_alert_sound">Signalton</string>
+    <string name="select_timer_sound">Timerton auswählen</string>
+    <string name="sound_custom">Eigener</string>
+    <string name="sound_default">Standard</string>
+    <string name="sound_silent">Lautlos</string>
+    <string name="settings_keep_screen_on">Bildschirm eingeschaltet lassen</string>
+    <string name="settings_keep_screen_on_desc">Verhindert, dass sich der Bildschirm während eines aktiven Workouts ausschaltet.</string>
+    <string name="settings_rpe">Sätze mit RPE bewerten</string>
+    <string name="settings_rpe_desc">Bewerte jeden Satz von 1–10 nach gefühlter Anstrengung. Cardio-Sätze sind ausgenommen.</string>
+    <string name="settings_notification">Benachrichtigungsleiste</string>
+    <string name="settings_notification_desc">Zeigt Workout-Fortschritt, Pausentimer und Schnellsteuerung während des Trainings.</string>
+    <string name="settings_calculators">Rechner</string>
+    <string name="settings_1rm_formula">1RM-Formel</string>
+    <string name="settings_1rm_formula_desc">Wird vom 1RM-Rechner auf der Detailseite der Übung verwendet.</string>
+    <string name="formula_epley">Epley</string>
+    <string name="formula_brzycki">Brzycki</string>
+    <string name="formula_both">Beide (Durchschnitt)</string>
+    <string name="settings_available_plates">Verfügbare Scheiben</string>
+    <string name="settings_available_plates_desc">Wie viele Scheiben jedes Gewichts dein Gym hat. Der Rechner verwendet nur Scheiben, die du besitzt.</string>
+    <string name="settings_recovery">Erholung</string>
+    <string name="settings_recovery_windows">Erholungszeiten</string>
+    <string name="settings_recovery_windows_desc">Wie lange jeder Muskel braucht, bis er im Tab „Fortschritt“ wieder als erholt gilt.</string>
+    <string name="settings_profile">Profil</string>
+    <string name="settings_gender">Geschlecht</string>
+    <string name="not_set">Nicht festgelegt</string>
+    <string name="settings_caliper_method">Caliper-Methode</string>
+    <string name="settings_caliper_method_desc">Hautfalten-Protokoll für die geführte Körperfettmessung.</string>
+    <string name="settings_data">Daten</string>
+    <string name="export">Exportieren</string>
+    <string name="import_label">Importieren</string>
+    <string name="settings_about">Über</string>
+    <plurals name="settings_about_desc">
+        <item quantity="one">Kostenloser Workout-Tracker mit %1$d Übung.</item>
+        <item quantity="other">Kostenloser Workout-Tracker mit %1$d Übungen.</item>
+    </plurals>
+    <string name="settings_support">Entwicklung unterstützen</string>
+    <string name="settings_support_desc">Öffnet das Projekt auf GitHub.</string>
+    <string name="default_rest_timer_title">Standard-Pausentimer</string>
+    <string name="rest_mm_ss">Pause (mm:ss)</string>
+    <string name="muscle_recovery_title">Erholung: %1$s</string>
+    <string name="hours">Stunden</string>
+    <string name="birth_year_title">Geburtsjahr</string>
+    <string name="year_hint">Jahr (z. B. 1990)</string>
+    <string name="timer_adjustment_title">Schrittweite für Timer</string>
+    <string name="seconds">Sekunden</string>
+    <string name="last_set_rest_title">Pausentimer nach letztem Satz</string>
+    <string name="import_data_title">Daten importieren</string>
+    <string name="import_data_message">Dadurch werden ALLE vorhandenen Daten in der App durch die importierten Daten ERSETZT. Dies kann nicht rückgängig gemacht werden. Exportiere deine aktuellen Daten vorher, falls du sie behalten möchtest.\n\nFortfahren?</string>
+    <string name="continue_label">Fortfahren</string>
+    <string name="selected">Ausgewählt</string>
+    <string name="collapse">Einklappen</string>
+    <string name="expand">Ausklappen</string>
+    <string name="plates_unlimited_hint">999 bedeutet unbegrenzt. Bei einer Langhantel lädt der Rechner immer ein Paar gleichzeitig.</string>
+    <string name="error_open_output_file">Ausgabedatei konnte nicht geöffnet werden</string>
+    <string name="error_open_input_file">Eingabedatei konnte nicht geöffnet werden</string>
+    <string name="error_invalid_export_file">Ungültige oder beschädigte Exportdatei</string>
+    <string name="export_failed">Export fehlgeschlagen: %1$s</string>
+    <string name="import_failed">Import fehlgeschlagen: %1$s</string>
+    <string name="unknown_error">Unbekannter Fehler</string>
+
+    <!-- Exercise detail -->
+    <string name="exercise_details">Übungsdetails</string>
+    <string name="edit_exercise">Übung bearbeiten</string>
+    <string name="delete_exercise">Übung löschen</string>
+    <string name="delete_exercise_title">Übung löschen</string>
+    <string name="delete_exercise_message">Möchtest du diese eigene Übung wirklich löschen? Dieser Vorgang kann nicht rückgängig gemacht werden.</string>
+    <string name="tab_details">Details</string>
+    <string name="tab_1rm">1RM</string>
+    <string name="tab_warm_up">Aufwärmen</string>
+    <string name="add_warm_up_sets_to_workout">Aufwärmsätze zum Workout hinzufügen</string>
+    <string name="add_warm_up_sets_to_routine">Aufwärmsätze zum Trainingsplan hinzufügen</string>
+    <string name="add_warm_up_sets">Aufwärmsätze hinzufügen</string>
+    <string name="also_works">Trainiert auch: %1$s</string>
+    <string name="description">Beschreibung</string>
+    <string name="how_to_perform">Ausführung</string>
+    <string name="my_note">Meine Notiz</string>
+    <string name="tap_to_add_note">Tippen, um eine Notiz hinzuzufügen…</string>
+    <string name="edit_exercise_title">Übung bearbeiten</string>
+    <string name="exercise_name">Übungsname</string>
+    <string name="total_sets">Sätze gesamt</string>
+    <string name="max_level">Max. Stufe</string>
+    <string name="max_weight">Max. Gewicht</string>
+    <string name="no_history_yet">Noch kein Verlauf</string>
+    <string name="no_history_yet_hint">Schließe ein Workout ab, um hier deinen Verlauf zu sehen</string>
+    <plurals name="set_count">
+        <item quantity="one">%d Satz</item>
+        <item quantity="other">%d Sätze</item>
+    </plurals>
+    <plurals name="times_reps">
+        <item quantity="one">× %d Wdh.</item>
+        <item quantity="other">× %d Wdh.</item>
+    </plurals>
+    <string name="rpe_value">RPE %1$s</string>
+    <string name="estimated_one_rep_max">Geschätztes One-Rep Max</string>
+    <string name="formula_change_in_settings">Formel: %1$s — in den Einstellungen ändern.</string>
+    <string name="formula_both_short">Epley + Brzycki (Ø)</string>
+    <string name="weight_with_unit">Gewicht (%1$s)</string>
+    <string name="one_rm_enter_hint">Gib Gewicht und Wiederholungen ein, um dein geschätztes 1RM zu sehen.</string>
+    <string name="estimated_1rm">Geschätztes 1RM</string>
+    <string name="epley_brzycki_values">Epley: %1$s  •  Brzycki: %2$s</string>
+    <string name="weight_you_can_do_for">Gewicht, das du schaffst für…</string>
+    <string name="rep_max_table_hint">Geschätztes Maximalgewicht pro Wiederholungszahl, basierend auf deinem 1RM.</string>
+    <plurals name="rep_count">
+        <item quantity="one">%d Wdh.</item>
+        <item quantity="other">%d Wdh.</item>
+    </plurals>
+    <string name="warm_up_sets">Aufwärmsätze</string>
+    <string name="warm_up_explanation">Absolviere alle Aufwärmsätze der Reihe nach vor deinem Arbeitssatz — jeder baut auf dem vorherigen auf. Pausiere 30–60 Sekunden zwischen den Aufwärmsätzen und nimm danach deine normale Pause vor dem Arbeitssatz. Die Wiederholungen sinken mit steigendem Gewicht, da schwerere Aufwärmsätze der Aktivierung dienen und nicht ermüden sollen.</string>
+    <string name="working_with_unit">Arbeitssatz (%1$s)</string>
+    <string name="number_of_warm_up_sets">Anzahl der Aufwärmsätze</string>
+    <string name="warm_up_too_light">Dieses Gewicht ist zu leicht zum Aufwärmen — starte direkt mit deinem Arbeitssatz.</string>
+    <string name="warm_up_only_one">Dieses Gewicht unterstützt nur 1 Aufwärmsatz.</string>
+    <plurals name="warm_up_set_count">
+        <item quantity="one">%d Aufwärmsatz</item>
+        <item quantity="other">%d Aufwärmsätze</item>
+    </plurals>
+    <string name="warm_up_lighter_hint">Leichtere Arbeitsgewichte lassen weniger Spielraum zum Steigern.</string>
+    <string name="warm_up_enter_hint">Gib dein Arbeitsgewicht und deine Wiederholungen ein, um Aufwärmvorschläge zu sehen.</string>
+    <string name="working_set">Arbeitssatz</string>
+    <string name="warm_up_n">Aufwärmsatz %1$d</string>
+
+    <!-- Progress -->
+    <string name="view_body_measurements">Körpermaße anzeigen →</string>
+    <string name="nothing_in_range">nichts in diesem Zeitraum</string>
+    <string name="focus_a_muscle">Muskel fokussieren</string>
+    <string name="focused_muscle_value">%1$s  ·  %2$s — erneut tippen zum Zurücksetzen</string>
+    <string name="muscle_balance">Muskelbalance</string>
+    <string name="muscle_heatmap">Muskel-Heatmap</string>
+    <string name="personal_records">Persönliche Rekorde</string>
+    <string name="no_prs_yet">Schließe Workouts ab, um deine persönlichen Rekorde zu sehen</string>
+    <string name="no_prs_match">Keine Rekorde entsprechen den ausgewählten Filtern</string>
+    <string name="volume_per_day">Volumen pro Tag</string>
+    <string name="sets_per_day">Sätze pro Tag</string>
+    <string name="workouts_per_day">Workouts pro Tag</string>
+    <string name="prs_per_day">PRs pro Tag</string>
+    <string name="volume_by_muscle_group">Volumen nach Muskelgruppe</string>
+    <string name="sets_by_muscle_group">Sätze nach Muskelgruppe</string>
+    <string name="workouts_by_muscle_group">Workouts nach Muskelgruppe</string>
+    <string name="prs_by_muscle_group">PRs nach Muskelgruppe</string>
+    <string name="muscle_info_shared">Muskelbalance und Muskel-Heatmap verwenden dieselben Zahlen. Aufwärmsätze und Cardio werden nicht mitgezählt.</string>
+    <string name="muscle_info_sets">Jede Übung hat einen Hauptmuskel und kann zusätzlich weitere Muskeln beanspruchen. Ein Satz zählt als 1 Satz für den Hauptmuskel und als %1$s Satz für jeden weiteren beteiligten Muskel.\n\nBeispielsweise zählt 1 Satz Barbell Flat Bench Press als 1 Satz für Brust und als jeweils %1$s Satz für Trizeps und Schultern. Deshalb können halbe Werte wie 7,5 Sätze angezeigt werden.</string>
+    <string name="muscle_info_volume">Volumen ist Gewicht × Wiederholungen. Der Hauptmuskel einer Übung erhält 100 %% davon und jeder weitere beteiligte Muskel %1$d %%.\n\nBeispielsweise bringen 100 %2$s × 10 bei Barbell Flat Bench Press 1000 %2$s für Brust und jeweils %3$d %2$s für Trizeps und Schultern.</string>
+    <string name="muscle_info_workouts">Die Anzahl der Workouts, in denen ein Muskel trainiert wurde — entweder als Hauptmuskel oder als mittrainierter Muskel. Ein Workout zählt pro Muskel einmal, unabhängig davon, wie viele Übungen ihn beanspruchen.</string>
+    <string name="muscle_info_prs">PRs werden nur für den Hauptmuskel der Übung gezählt. Ein Gesamtvolumen-PR eines Workouts gehört zu keinem einzelnen Muskel und erscheint daher nur unter „PRs pro Tag“.\n\nMuskelbalance und Muskel-Heatmap verwenden dieselben Zahlen. Cardio wird nicht mitgezählt.</string>
+    <string name="how_this_is_counted">So wird gezählt</string>
+    <string name="ready_to_train">Bereit fürs Training</string>
+    <string name="none_ready">Noch kein Muskel vollständig erholt.</string>
+    <plurals name="muscle_rested_days">
+        <item quantity="one">%1$s · %2$d Tag</item>
+        <item quantity="other">%1$s · %2$d Tage</item>
+    </plurals>
+    <string name="recovering_muscles">In Erholung</string>
+    <string name="hours_left">noch %1$d Std.</string>
+    <string name="no_cardio_in_range">Kein Cardio in diesem Zeitraum</string>
+    <string name="total_time">Gesamtzeit</string>
+    <string name="sessions">Einheiten</string>
+    <plurals name="session_count">
+        <item quantity="one">%d Einheit</item>
+        <item quantity="other">%d Einheiten</item>
+    </plurals>
+    <string name="max_level_value">Max. Stufe %1$s</string>
+    <string name="last_done">zuletzt %1$s</string>
+    <string name="custom_range">Eigener Zeitraum</string>
+    <string name="custom_range_no_data">Schließe ein Workout ab, um einen Zeitraum aus deinen Daten zu wählen.</string>
+    <string name="from">Von</string>
+    <string name="to">Bis</string>
+    <string name="all_workouts_today">Alle deine Workouts sind von heute.</string>
+    <plurals name="day_count">
+        <item quantity="one">%d Tag</item>
+        <item quantity="other">%d Tage</item>
+    </plurals>
+    <string name="apply">Anwenden</string>
+    <string name="routine_never_done">Noch nicht absolviert</string>
+    <string name="routine_last_done_today">Zuletzt heute absolviert</string>
+    <string name="routine_last_done_yesterday">Zuletzt gestern absolviert</string>
+    <plurals name="routine_last_done_days_ago">
+        <item quantity="one">Zuletzt vor %d Tag absolviert</item>
+        <item quantity="other">Zuletzt vor %d Tagen absolviert</item>
+    </plurals>
+    <string name="volume_with_unit">Volumen (%1$s)</string>
+    <plurals name="set_count_value">
+        <item quantity="one">%s Satz</item>
+        <item quantity="other">%s Sätze</item>
+    </plurals>
+    <plurals name="workout_count_value">
+        <item quantity="one">%s Workout</item>
+        <item quantity="other">%s Workouts</item>
+    </plurals>
+    <plurals name="pr_count_value">
+        <item quantity="one">%s PR</item>
+        <item quantity="other">%s PRs</item>
+    </plurals>
+    <string name="no_data_in_range">Keine Daten in diesem Zeitraum</string>
+
+    <!-- Active workout -->
+    <string name="notification_permission_title">Benachrichtigungsberechtigung</string>
+    <string name="notification_permission_message">Strongest nutzt die Benachrichtigungsleiste, um deinen aktiven Workout-Fortschritt, den Pausentimer und Schnellsteuerungen anzuzeigen. Erlaube Benachrichtigungen, um diese Infos auch im Hintergrund zu sehen.</string>
+    <string name="allow">Erlauben</string>
+    <string name="not_now">Nicht jetzt</string>
+    <string name="cancel_workout">Workout abbrechen</string>
+    <string name="cancel_workout_message">Möchtest du dieses Workout wirklich abbrechen? Der gesamte Fortschritt geht verloren.</string>
+    <string name="continue_workout">Workout fortsetzen</string>
+    <string name="finish_workout">Workout abschließen</string>
+    <plurals name="uncompleted_sets_message">
+        <item quantity="one">Du hast %d unvollständigen Satz. Was möchtest du tun?</item>
+        <item quantity="other">Du hast %d unvollständige Sätze. Was möchtest du tun?</item>
+    </plurals>
+    <string name="mark_all_completed">Alle als erledigt markieren</string>
+    <string name="discard_unfinished">Unvollständige verwerfen</string>
+    <string name="active_workout_found">Aktives Workout gefunden</string>
+    <string name="active_workout_found_message">Du hast bereits ein aktives Workout. Möchtest du es fortsetzen oder abbrechen und ein neues starten?</string>
+    <string name="resume">Fortsetzen</string>
+    <string name="cancel_and_start_new">Abbrechen &amp; neu starten</string>
+    <string name="save_routine_changes">Änderungen am Trainingsplan speichern?</string>
+    <string name="save_as_routine">Als Trainingsplan speichern?</string>
+    <string name="update_sets_only">Nur Sätze/Wdh./Gewicht aktualisieren</string>
+    <string name="update_full_routine">Gesamten Trainingsplan aktualisieren</string>
+    <string name="save_as_new_routine">Als neuen Trainingsplan speichern</string>
+    <string name="just_finish">Einfach abschließen</string>
+    <string name="discard_changes_title">Änderungen verwerfen?</string>
+    <string name="discard_changes_message">Deine Änderungen an diesem Workout werden nicht gespeichert.</string>
+    <string name="discard">Verwerfen</string>
+    <string name="keep_editing">Weiter bearbeiten</string>
+    <string name="edit_workout">Workout bearbeiten</string>
+    <string name="workout_details">Workout-Details</string>
+    <string name="active_workout">Aktives Workout</string>
+    <string name="edit">Bearbeiten</string>
+    <string name="finish">Abschließen</string>
+    <string name="workout_name">Workout-Name</string>
+    <string name="col_rpe">RPE</string>
+    <string name="rest_countdown">Pause: %1$s</string>
+    <string name="skip">Überspringen</string>
+    <string name="delete_completed_set_title">Abgeschlossenen Satz löschen</string>
+    <string name="delete_completed_set_message">Dieser Satz ist bereits abgeschlossen. Möchtest du ihn wirklich löschen?</string>
+    <string name="completed">Abgeschlossen</string>
+    <string name="log_set">Satz loggen</string>
+    <string name="workout_complete">Workout abgeschlossen!</string>
+    <string name="workout_complete_message">Starke Leistung! Bleib dran.</string>
+    <string name="back_to_workouts">Zurück zu den Workouts</string>
+    <string name="pick_start_time">Startzeit wählen</string>
+    <string name="started_label">Gestartet:</string>
+    <plurals name="personal_record_count">
+        <item quantity="one">%d Persönlicher Rekord</item>
+        <item quantity="other">%d Persönliche Rekorde</item>
+    </plurals>
+
+    <!-- Personal record lines. %1$s is the exercise name; weights include their unit. -->
+    <string name="pr_heaviest_set">%1$s — schwerster Satz %2$s × %3$d</string>
+    <string name="pr_estimated_1rm">%1$s — geschätztes 1RM %2$s</string>
+    <string name="pr_reps_at_weight">%1$s — meiste Wdh. bei %2$s: %3$d</string>
+    <string name="pr_max_reps">%1$s — meiste Wdh.: %2$d</string>
+    <string name="pr_set_volume">%1$s — bester Satz %2$s × %3$d (%4$s)</string>
+    <string name="pr_exercise_volume">%1$s — höchstes Volumen %2$s</string>
+    <string name="pr_longest_session">%1$s — längste Einheit %2$s</string>
+    <string name="pr_highest_level">%1$s — höchste Stufe %2$s (%3$s)</string>
+    <string name="pr_workout_volume">Workout-Volumen-PR %1$s</string>
+
+    <!-- RPE scale -->
+    <string name="rpe_10">Maximale Anstrengung — keine Wdh. mehr möglich</string>
+    <string name="rpe_9">Sehr schwer — 1 Wdh. in Reserve</string>
+    <string name="rpe_8">Schwer — 2 Wdh. in Reserve</string>
+    <string name="rpe_7">Mäßig schwer — 3 Wdh. in Reserve</string>
+    <string name="rpe_6">Moderat — 4 Wdh. in Reserve</string>
+    <string name="rpe_5">Etwas leicht — 5+ Wdh. in Reserve</string>
+    <string name="rpe_4">Leichte Anstrengung</string>
+    <string name="rpe_3">Leicht</string>
+    <string name="rpe_2">Sehr leicht</string>
+    <string name="rpe_1">Kaum bis keine Anstrengung</string>
+    <string name="rate_this_set">Satz bewerten (RPE)</string>
+    <string name="how_hard_did_it_feel">Wie anstrengend hat sich dieser Satz angefühlt?</string>
+    <string name="clear">Zurücksetzen</string>
+
+    <!-- Auto-generated workout names (saved with the workout) -->
+    <string name="workout_default_name">Workout</string>
+    <string name="workout_name_morning">Morgen-Workout</string>
+    <string name="workout_name_afternoon">Nachmittags-Workout</string>
+    <string name="workout_name_evening">Abend-Workout</string>
+    <string name="routine_workout_name_morning">Morgen: %1$s</string>
+    <string name="routine_workout_name_afternoon">Nachmittag: %1$s</string>
+    <string name="routine_workout_name_evening">Abend: %1$s</string>
+    <string name="unknown_exercise">Unbekannt</string>
+    <string name="share_routine_subject">Strongest-Trainingsplan: %1$s</string>
+
+    <!-- Workout history spreadsheet export -->
+    <string name="xlsx_date">Datum</string>
+    <string name="xlsx_workout_name">Workout-Name</string>
+    <string name="xlsx_routine">Trainingsplan</string>
+    <string name="xlsx_routine_group">Trainingsplan-Gruppe</string>
+    <string name="xlsx_duration_min">Dauer (Min.)</string>
+    <string name="xlsx_exercise">Übung</string>
+    <string name="xlsx_set_number">Satz-Nr.</string>
+    <string name="xlsx_set_type">Satztyp</string>
+    <string name="xlsx_completed_at">Abgeschlossen um</string>
+    <string name="xlsx_sheet_name">Workout-Verlauf</string>
+    <string name="share_history_subject">Strongest-Workout-Verlauf</string>
+    <string name="share_history">Workout-Verlauf teilen</string>
+
+    <!-- Workout notification (weights include their unit) -->
+    <string name="notification_channel_desc">Dauerhafte Benachrichtigung während eines aktiven Workouts</string>
+    <string name="notification_starting">Wird gestartet…</string>
+    <string name="notification_tap_to_add">Tippen, um Übungen hinzuzufügen</string>
+    <string name="notification_set_ready">%1$s • Satz %2$d/%3$d • %4$s × %5$d</string>
+    <plurals name="notification_set_ready_long">
+        <item quantity="one">%1$s\nSatz %2$d von %3$d • %4$s × %5$d Wdh.</item>
+        <item quantity="other">%1$s\nSatz %2$d von %3$d • %4$s × %5$d Wdh.</item>
+    </plurals>
+    <string name="notification_set_ready_cardio">%1$s • Satz %2$d/%3$d • %4$s</string>
+    <string name="notification_set_ready_long_cardio">%1$s\nSatz %2$d von %3$d • %4$s</string>
+    <string name="notification_next_cardio">Als Nächstes: %1$s • Satz %2$d • %3$s</string>
+    <string name="start_set">Satz starten</string>
+    <string name="start_set_hint">Satz starten. Gedrückt halten, um ihn ohne Timer einzutragen</string>
+    <string name="pause">Pause</string>
+    <string name="finish_set">Satz beenden</string>
+    <string name="notification_cardio_detail">%1$s • Satz %2$d • Stufe %3$s</string>
+    <string name="cardio_paused">Pausiert • %1$s</string>
+    <string name="cardio_time_left">Noch %1$s</string>
+    <string name="notification_complete_set">Satz abschließen</string>
+    <string name="notification_rest">Pause • %1$s</string>
+    <string name="notification_next">Als Nächstes: %1$s • Satz %2$d • %3$s × %4$d</string>
+    <string name="notification_all_done">Alle Sätze erledigt — zum Speichern abschließen</string>
+    <string name="notification_complete_workout">Workout abschließen</string>
+    <string name="notification_rate_set">Satz %1$d bewerten (RPE)</string>
+    <plurals name="notification_rate_set_detail">
+        <item quantity="one">%1$s • %2$s × %3$d Wdh.</item>
+        <item quantity="other">%1$s • %2$s × %3$d Wdh.</item>
+    </plurals>
+
+    <!-- Progression suggestions -->
+    <string name="progression_load">%1$s × %2$d</string>
+    <plurals name="progression_reps_only">
+        <item quantity="one">%d Wdh.</item>
+        <item quantity="other">%d Wdh.</item>
+    </plurals>
+    <string name="progression_increase">Gewicht erhöhen · %1$s</string>
+    <string name="progression_add_reps">Mehr Wdh. · %1$s</string>
+    <string name="progression_repeat">Wiederholen · %1$s</string>
+    <string name="progression_decrease">Leichter · %1$s</string>
+    <string name="progression_deload">Deload · %1$s</string>
+    <string name="progression_long_break">Sanft einsteigen · %1$s</string>
+    <plurals name="progression_basis">
+        <item quantity="one">Letzte: %1$s, %2$d Satz</item>
+        <item quantity="other">Letzte: %1$s, %2$d Sätze</item>
+    </plurals>
+    <plurals name="progression_basis_rpe">
+        <item quantity="one">Letzte: %1$s, %2$d Satz @ RPE %3$s</item>
+        <item quantity="other">Letzte: %1$s, %2$d Sätze @ RPE %3$s</item>
+    </plurals>
+    <plurals name="progression_basis_stalled">
+        <item quantity="one">Gleiches Gewicht %d Einheit ohne Fortschritt</item>
+        <item quantity="other">Gleiches Gewicht %d Einheiten in Folge ohne Fortschritt</item>
+    </plurals>
+    <plurals name="progression_basis_break">
+        <item quantity="one">%d Tag seit deinem letzten Mal</item>
+        <item quantity="other">%d Tage seit deinem letzten Mal</item>
+    </plurals>
+    <string name="progression_tap_to_apply">Tippen zum Übernehmen · gedrückt halten für Optionen</string>
+    <string name="progression_apply">Vorschlag übernehmen</string>
+    <string name="progression_feedback_wrong">Vorschlag wirkt falsch? Sag es uns</string>
+    <string name="progression_menu">Progression</string>
+    <string name="progression_dialog_title">Progression · %1$s</string>
+    <string name="progression_this_routine">In diesem Trainingsplan</string>
+    <string name="progression_rep_range">Wiederholungsbereich</string>
+    <string name="progression_rep_min">Von</string>
+    <string name="progression_rep_max">Bis</string>
+    <string name="progression_target_rpe">Ziel-RPE</string>
+    <string name="progression_use_defaults">Standardwerte verwenden (%1$s)</string>
+    <string name="progression_this_exercise">Diese Übung (alle Trainingspläne)</string>
+    <string name="progression_method">Methode</string>
+    <string name="progression_method_double">Doppelte Progression</string>
+    <string name="progression_method_double_desc">Arbeite dich durch den Wiederholungsbereich hoch und erhöhe dann das Gewicht</string>
+    <string name="progression_method_linear">Linear</string>
+    <string name="progression_method_linear_desc">Jedes Mal gleiche Wiederholungen; Gewicht erhöhen, sobald alle geschafft sind</string>
+    <string name="progression_method_off">Aus</string>
+    <string name="progression_method_off_desc">Keine Vorschläge für diese Übung</string>
+    <string name="progression_weight_step">Gewichtsschritt (%1$s)</string>
+    <string name="progression_weight_step_auto">Leer lassen für %1$s (je nach Equipment)</string>
+    <string name="progression_weight_step_reps_only">Leer lassen, um nur über Wiederholungen zu steigern</string>
+    <string name="progression_range_summary">%1$d–%2$d Wdh. · RPE %3$d</string>
+    <string name="progression_range_invalid">„Von“ muss zwischen 1 und 50 liegen und darf nicht größer als „Bis“ sein</string>
+
+    <!-- Settings → Progression -->
+    <string name="settings_progression">Progression</string>
+    <string name="settings_beta_badge">Beta</string>
+    <string name="settings_progression_enabled">Progressionsvorschläge</string>
+    <string name="settings_progression_enabled_desc">Schlägt dein nächstes Gewicht und deine Wiederholungen basierend auf deiner letzten Einheit vor</string>
+    <string name="settings_progression_use_rpe">RPE in Vorschlägen nutzen</string>
+    <string name="settings_progression_use_rpe_desc">Leichte Sätze steigern Wiederholungen schneller; Sätze am Limit werden vor einer Gewichtserhöhung wiederholt</string>
+    <string name="settings_progression_rep_range">Standard-Wiederholungsbereich</string>
+    <string name="settings_progression_rep_range_desc">Für Übungen, für die im Trainingsplan kein Bereich festgelegt ist</string>
+    <string name="settings_progression_target_rpe">Standard-Ziel-RPE</string>
+    <string name="settings_progression_long_break">Lange Pause nach</string>
+    <string name="settings_progression_long_break_desc">Keine Steigerung nach so langer Pause bei einer Übung; stattdessen etwas leichter starten</string>
+    <string name="settings_progression_fail_drop">Reduzierung nach fehlgeschlagener Einheit</string>
+    <string name="settings_progression_fail_drop_desc">Unterhalb des Wiederholungsbereichs bei maximaler Anstrengung</string>
+    <string name="settings_progression_plateau">Plateau-Erkennung nach</string>
+    <string name="settings_progression_plateau_desc">Gleiches Gewicht über so viele Einheiten ohne Fortschritt → Deload vorschlagen</string>
+    <string name="settings_progression_deload">Deload-Umfang</string>
+    <string name="settings_progression_across_routines">Übungen routinenübergreifend verfolgen</string>
+    <string name="settings_progression_across_routines_desc">An: Auf der letzten Einheit einer Übung aus jeder Routine aufbauen. Aus: Nur auf Einheiten derselben Routine</string>
+    <string name="settings_progression_auto_fill">Vorschläge automatisch ausfüllen</string>
+    <string name="settings_progression_auto_fill_desc">Aus: Nur den Vorschlag anzeigen und die Werte der letzten Einheit beibehalten</string>
+    <string name="settings_progression_reset">Auf Standardwerte zurücksetzen</string>
+    <string name="settings_progression_feedback">Feedback zu Vorschlägen senden</string>
+    <string name="settings_progression_feedback_desc">Öffnet ein Feedback-Formular auf GitHub</string>
+    <plurals name="days_count">
+        <item quantity="one">%d Tag</item>
+        <item quantity="other">%d Tage</item>
+    </plurals>
+    <plurals name="sessions_count">
+        <item quantity="one">%d Einheit</item>
+        <item quantity="other">%d Einheiten</item>
+    </plurals>
+    <string name="percent_value">%1$d%%</string>
+    <string name="off">Aus</string>
+    <string name="rep_range_value">%1$d–%2$d</string>
+
+    <!-- What's new -->
+    <string name="whats_new_progression_title">Neu: Progressionsvorschläge</string>
+    <string name="whats_new_progression_body">Strongest schlägt dir jetzt dein nächstes Gewicht und deine Wiederholungen basierend auf deiner letzten Einheit und deinem RPE vor. Jede Übung wird separat verfolgt und jeder Trainingsplan behält seinen eigenen Verlauf.\n\nDu kannst die Regeln unter Einstellungen → Progression anpassen.</string>
+    <string name="whats_new_turn_on">Aktivieren</string>
+    <string name="whats_new_support_title">Gefällt dir Strongest?</string>
+    <string name="whats_new_support_body">Die App ist kostenlos und werbefrei. Eine Bewertung hilft anderen Kraftsportlern, sie zu finden.</string>
+    <string name="whats_new_rate">Im Play Store bewerten</string>
+    <string name="whats_new_feedback_body">Einen Fehler gefunden oder eine Idee?</string>
+    <string name="whats_new_feedback">Feedback auf GitHub geben</string>
+    <string name="done">Fertig</string>
+    <string name="whats_new_dont_show_again">Nicht mehr anzeigen</string>
+    <string name="whats_new_page">Seite %1$d von %2$d</string>
+</resources>

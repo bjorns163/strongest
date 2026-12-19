@@ -6,6 +6,7 @@ import android.media.RingtoneManager
 import android.net.Uri
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.activity.compose.LocalActivity
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -72,6 +73,8 @@ import androidx.core.net.toUri
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.strongest.app.R
 import com.strongest.app.ThemeMode
+import com.strongest.app.utils.AppLanguage
+import com.strongest.app.utils.AppLanguageManager
 import com.strongest.app.data.model.MuscleGroup
 import com.strongest.app.data.repository.CaliperMode
 import com.strongest.app.data.repository.OneRmFormula
@@ -223,6 +226,7 @@ fun SettingsScreen(
                         },
                         onSelect = { viewModel.setThemeMode(it) }
                     )
+                    LanguageRow()
                     SettingsChoiceRow(
                         title = stringResource(R.string.settings_weight_unit),
                         description = stringResource(R.string.settings_weight_unit_desc),
@@ -861,6 +865,35 @@ private fun <T> SettingsChoiceRow(
     )
 }
 
+/**
+ * App language. Each language is named in itself, so it can be found from any language the app is
+ * in. Picking one recreates the screen in it.
+ */
+@Composable
+private fun LanguageRow() {
+    val activity = LocalActivity.current ?: return
+    val current = remember { AppLanguageManager.current(activity) }
+    SettingsChoiceRow(
+        title = stringResource(R.string.settings_language),
+        selected = current,
+        options = AppLanguage.entries,
+        optionLabel = { language ->
+            stringResource(
+                when (language) {
+                    AppLanguage.SYSTEM -> R.string.language_system
+                    AppLanguage.ENGLISH -> R.string.language_english
+                    AppLanguage.DUTCH -> R.string.language_dutch
+                    AppLanguage.GERMAN -> R.string.language_german
+                    AppLanguage.FRENCH -> R.string.language_french
+                    AppLanguage.SPANISH -> R.string.language_spanish
+                    AppLanguage.PORTUGUESE -> R.string.language_portuguese
+                }
+            )
+        },
+        onSelect = { AppLanguageManager.set(activity, it) }
+    )
+}
+
 /** A row that folds a long list of settings open and shut. */
 @Composable
 private fun SettingsExpanderRow(
@@ -1070,6 +1103,12 @@ private fun ProgressionSettingsGroup(
                     onSelect = { v -> onChange { it.copy(deloadPercent = v) } }
                 )
             }
+            SettingsSwitchRow(
+                title = stringResource(R.string.settings_progression_across_routines),
+                description = stringResource(R.string.settings_progression_across_routines_desc),
+                checked = config.acrossRoutines,
+                onCheckedChange = { on -> onChange { it.copy(acrossRoutines = on) } }
+            )
             SettingsSwitchRow(
                 title = stringResource(R.string.settings_progression_auto_fill),
                 description = stringResource(R.string.settings_progression_auto_fill_desc),

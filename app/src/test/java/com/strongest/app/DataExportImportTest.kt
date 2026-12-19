@@ -318,7 +318,8 @@ class DataExportImportTest {
                 progression = com.strongest.app.utils.ProgressionConfig(
                     enabled = false, useRpe = false, defaultRepMin = 6, defaultRepMax = 10,
                     defaultTargetRpe = 9, longBreakDays = 14, failDropPercent = 10,
-                    plateauSessions = 0, deloadPercent = 15, autoFill = false
+                    plateauSessions = 0, deloadPercent = 15, autoFill = false,
+                    acrossRoutines = true
                 )
             )
         )

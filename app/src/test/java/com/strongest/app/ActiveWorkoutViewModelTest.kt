@@ -1,6 +1,11 @@
 package com.strongest.app
 
 import android.content.Context
+import kotlinx.coroutines.test.runCurrent
+import kotlinx.coroutines.test.advanceTimeBy
+import com.strongest.app.utils.RestTimer
+import com.strongest.app.utils.CardioTimer
+import android.os.SystemClock
 import androidx.test.core.app.ApplicationProvider
 import com.strongest.app.data.db.RoutineWithExercisesAndSets
 import com.strongest.app.data.model.Equipment
@@ -26,6 +31,8 @@ import com.strongest.app.utils.ProgressionConfig
 import com.strongest.app.utils.ProgressionSession
 import com.strongest.app.utils.ProgressionSet
 import com.strongest.app.utils.SuggestionKind
+import com.strongest.app.utils.WorkoutNotificationBus
+import com.strongest.app.utils.WorkoutNotificationState
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -105,7 +112,7 @@ class ActiveWorkoutViewModelTest {
         assertEquals(listOf(1, 2, 3), vm.state.value.workoutExercises.single().sets.map { it.setNumber })
 
         // Drop the middle set.
-        vm.deleteSet(workoutExerciseId = 10L, setIndex = 1)
+        vm.deleteSet(workoutExerciseId = 10L, setUiKey = vm.state.value.workoutExercises.single().sets[1].uiKey)
         advanceUntilIdle()
 
         val sets = vm.state.value.workoutExercises.single().sets
@@ -129,6 +136,54 @@ class ActiveWorkoutViewModelTest {
                 completedAt = 0L
             )
         )
+    }
+
+    /**
+     * Regression (Play crash, 1.0.9): a swipe-delete that landed after its set was already gone
+     * carried a stale position, and deleteSet crashed with IndexOutOfBoundsException (or, with
+     * more sets left, deleted the wrong one). Deleting the same set twice now only deletes it once.
+     */
+    @Test
+    fun `deleting a set that is already gone changes nothing`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+
+        seedWorkoutWithThreeSets(vm)
+        advanceUntilIdle()
+        val lastKey = vm.state.value.workoutExercises.single().sets.last().uiKey
+
+        // Two swipe-deletes of the last set, the second before the first has finished.
+        vm.deleteSet(workoutExerciseId = 10L, setUiKey = lastKey)
+        vm.deleteSet(workoutExerciseId = 10L, setUiKey = lastKey)
+        advanceUntilIdle()
+        // And one after it has.
+        vm.deleteSet(workoutExerciseId = 10L, setUiKey = lastKey)
+        advanceUntilIdle()
+
+        val sets = vm.state.value.workoutExercises.single().sets
+        assertEquals(listOf(1000L, 1001L), sets.map { it.setId })
+        assertEquals(listOf(1, 2), sets.map { it.setNumber })
+    }
+
+    /** Two different sets deleted in quick succession: both go, neither comes back. */
+    @Test
+    fun `deleting two sets in quick succession removes both`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+
+        seedWorkoutWithThreeSets(vm)
+        advanceUntilIdle()
+        val keys = vm.state.value.workoutExercises.single().sets.map { it.uiKey }
+
+        vm.deleteSet(workoutExerciseId = 10L, setUiKey = keys[0])
+        vm.deleteSet(workoutExerciseId = 10L, setUiKey = keys[2])
+        advanceUntilIdle()
+
+        val sets = vm.state.value.workoutExercises.single().sets
+        assertEquals(listOf(1001L), sets.map { it.setId })
+        assertEquals(listOf(1), sets.map { it.setNumber })
     }
 
     /** Stubs one ongoing exercise carrying three sets, so a middle delete has a tail to renumber. */
@@ -370,6 +425,130 @@ class ActiveWorkoutViewModelTest {
         assertEquals("", replaced.noteText)
     }
 
+    /** Loads workout 5 with one cardio exercise (workoutExercise 10): one set, level 5 for 20:00. */
+    private suspend fun seedCardioWorkout(vm: ActiveWorkoutViewModel, restSeconds: Int = 0) {
+        val workout = Workout(id = 5L, workoutName = "Workout", startTime = 1000L, isOngoing = true)
+        `when`(repository.getWorkoutById(5L)).thenReturn(workout)
+        `when`(repository.getWorkoutWithDetails(5L)).thenReturn(
+            WorkoutWithDetails(
+                workout = workout,
+                exercises = listOf(
+                    WorkoutExerciseWithSets(
+                        workoutExercise = WorkoutExercise(id = 10L, workoutId = 5L, exerciseId = 1L, orderIndex = 0),
+                        sets = listOf(SetLog(1000L, 10L, 1, 5f, 1200, null, SetType.NORMAL, restSeconds, 0L))
+                    )
+                )
+            )
+        )
+        `when`(repository.getExerciseById(1L)).thenReturn(
+            exercise(1L, "Bike").copy(muscleGroup = MuscleGroup.CARDIO)
+        )
+        `when`(repository.getPreviousSessionSets(1L)).thenReturn(emptyList())
+        `when`(repository.getNote(1L)).thenReturn(null)
+        vm.loadWorkout(5L)
+    }
+
+    /** Regression (#97): a cardio set showed in the notification as "5 kg × 1200". */
+    @Test
+    fun `a cardio set reaches the notification as cardio`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+        seedCardioWorkout(vm)
+        advanceUntilIdle()
+
+        val state = WorkoutNotificationBus.state.value as WorkoutNotificationState.SetReady
+        assertTrue(state.isCardio)
+        assertEquals(5f, state.weightKg)
+        assertEquals(1200, state.reps)
+        WorkoutNotificationBus.clear()
+    }
+
+    @Test
+    fun `a timed cardio set is logged with the time it actually ran`() = runTest(dispatcher) {
+        CardioTimer.now = { dispatcher.scheduler.currentTime }
+        try {
+            val context = ApplicationProvider.getApplicationContext<Context>()
+            val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+            advanceUntilIdle()
+            seedCardioWorkout(vm, restSeconds = 0)
+            advanceUntilIdle()
+
+            vm.startCardioSet(10L, 0)
+            // The timer ticks forever, so step the clock rather than running until idle.
+            advanceTimeBy(600_000); runCurrent()
+            assertEquals(1000L, vm.state.value.cardioTimer?.setId)
+            assertTrue(WorkoutNotificationBus.state.value is WorkoutNotificationState.CardioRunning)
+
+            vm.finishCardioSet()
+            advanceUntilIdle()
+
+            val set = vm.state.value.workoutExercises.single().sets.single()
+            assertTrue(set.isCompleted)
+            assertEquals(600, set.reps)
+            assertNull(CardioTimer.state.value)
+            // No rest is set, so none starts.
+            assertNull(RestTimer.state.value)
+        } finally {
+            CardioTimer.cancel()
+            CardioTimer.now = SystemClock::elapsedRealtime
+            WorkoutNotificationBus.clear()
+        }
+    }
+
+    @Test
+    fun `new cardio sets get no rest`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+        seedCardioWorkout(vm, restSeconds = 0)
+        advanceUntilIdle()
+        // Rest 0: only stubbed for the rest cardio should get, so anything else fails the test.
+        `when`(repository.logSet(10L, 2, 5f, 1200, null, SetType.NORMAL, 0, 0L)).thenReturn(1001L)
+
+        vm.addSet(10L)
+        advanceUntilIdle()
+
+        assertEquals(listOf(0, 0), vm.state.value.workoutExercises.single().sets.map { it.restSeconds })
+    }
+
+    /**
+     * Regression: saving an empty workout as a new routine created the routine but left the
+     * workout unlinked, so history kept the generic name and the routine said it was never done.
+     */
+    @Test
+    fun `saving an empty workout as a new routine links the workout to it`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+        seedWorkoutWithThreeSets(vm)
+        advanceUntilIdle()
+        `when`(repository.saveRoutine(anyString(), anyString(), anyList(), anyMap(), eq(null)))
+            .thenReturn(42L)
+
+        vm.saveAsNewRoutineAndFinish("  Push Day ")
+        advanceUntilIdle()
+
+        verify(repository).linkWorkoutToRoutine(5L, 42L, "Push Day")
+        verify(repository).finishWorkout(5L, "Push Day")
+    }
+
+    @Test
+    fun `saving a routine workout as a new routine keeps it on its own routine`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+        seedWorkout(vm, routineId = 7L, pairs = listOf(1L to 10L))
+        advanceUntilIdle()
+        `when`(repository.saveRoutine(anyString(), anyString(), anyList(), anyMap(), eq(null)))
+            .thenReturn(42L)
+
+        vm.saveAsNewRoutineAndFinish("Push Day")
+        advanceUntilIdle()
+
+        verify(repository, never()).linkWorkoutToRoutine(anyLong(), anyLong(), anyString())
+    }
+
     @Test
     fun `update routine sets only when the workout still matches the routine order`() = runTest(dispatcher) {
         val context = ApplicationProvider.getApplicationContext<Context>()
@@ -572,13 +751,15 @@ class ActiveWorkoutViewModelTest {
     }
 
     @Test
-    fun `reordered workout falls back to a full routine rebuild instead of position writes`() = runTest(dispatcher) {
+    fun `update sets only after a reorder matches exercises by identity`() = runTest(dispatcher) {
         val context = ApplicationProvider.getApplicationContext<Context>()
         val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
         advanceUntilIdle()
 
         // The workout order (2, 1) differs from the routine order (1, 2).
         seedWorkout(vm, routineId = 7L, pairs = listOf(2L to 11L, 1L to 10L))
+        advanceUntilIdle()
+        vm.updateSet(11L, 0, 50f, 8)
         advanceUntilIdle()
 
         `when`(repository.getRoutineWithExercisesAndSets(7L)).thenReturn(
@@ -595,8 +776,48 @@ class ActiveWorkoutViewModelTest {
         vm.updateRoutineSetsOnlyAndFinish()
         advanceUntilIdle()
 
-        verify(repository, never()).updateRoutineSetsOnly(anyLong(), anyList())
-        verify(repository).saveRoutineExercises(eq(7L), anyList(), anyMap())
+        verify(repository).updateRoutineSetsOnly(
+            7L,
+            listOf(
+                listOf(RoutineSet(routineExerciseId = 0, setNumber = 1, weight = 80f, reps = 8, restSeconds = 90)),
+                listOf(RoutineSet(routineExerciseId = 0, setNumber = 1, weight = 50f, reps = 8, restSeconds = 90))
+            )
+        )
+        verify(repository, never()).saveRoutineExercises(anyLong(), anyList(), anyMap())
+    }
+
+    @Test
+    fun `update sets only leaves added exercises out and skipped ones untouched`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+
+        // Exercise 2 was skipped and exercise 3 added.
+        seedWorkout(vm, routineId = 7L, pairs = listOf(1L to 10L, 3L to 12L))
+        advanceUntilIdle()
+
+        `when`(repository.getRoutineWithExercisesAndSets(7L)).thenReturn(
+            RoutineWithExercisesAndSets(
+                routine = Routine(id = 7L, name = "Routine 7"),
+                exercises = listOf(
+                    RoutineExercise(id = 70L, routineId = 7L, exerciseId = 1L, orderIndex = 0),
+                    RoutineExercise(id = 71L, routineId = 7L, exerciseId = 2L, orderIndex = 1)
+                ),
+                sets = emptyMap()
+            )
+        )
+
+        vm.updateRoutineSetsOnlyAndFinish()
+        advanceUntilIdle()
+
+        verify(repository).updateRoutineSetsOnly(
+            7L,
+            listOf(
+                listOf(RoutineSet(routineExerciseId = 0, setNumber = 1, weight = 80f, reps = 8, restSeconds = 90)),
+                null
+            )
+        )
+        verify(repository, never()).saveRoutineExercises(anyLong(), anyList(), anyMap())
     }
 
     @Test

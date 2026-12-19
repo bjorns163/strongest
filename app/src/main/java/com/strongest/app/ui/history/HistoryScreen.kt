@@ -49,6 +49,7 @@ import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.strongest.app.R
 import com.strongest.app.data.model.Workout
 import com.strongest.app.data.repository.WeightUnit
+import com.strongest.app.ui.components.DateRangePicker
 import com.strongest.app.utils.formatDuration
 import com.strongest.app.utils.formatWeightForDisplay
 import com.strongest.app.utils.kgToDisplay
@@ -69,6 +70,10 @@ fun HistoryScreen(
     val selectionMode by viewModel.selectionMode.collectAsState()
     val selectedIds by viewModel.selectedIds.collectAsState()
     val completedWorkouts = workouts.filter { it.isOngoing == false }
+    val shownWorkouts by viewModel.filteredWorkouts.collectAsState()
+    val range by viewModel.range.collectAsState()
+    val rangeDays by viewModel.rangeDays.collectAsState()
+    val firstDataDay by viewModel.firstDataDay.collectAsState()
     val context = LocalContext.current
     val weightUnit by rememberWeightUnit()
 
@@ -144,7 +149,7 @@ fun HistoryScreen(
                                 style = MaterialTheme.typography.titleMedium
                             )
                         }
-                        val allSelected = selectedIds.size == completedWorkouts.size && completedWorkouts.isNotEmpty()
+                        val allSelected = shownWorkouts.isNotEmpty() && selectedIds.containsAll(shownWorkouts.map { it.id })
                         TextButton(
                             onClick = {
                                 if (allSelected) viewModel.clearSelection() else viewModel.selectAll()
@@ -156,8 +161,30 @@ fun HistoryScreen(
                 }
 
                 LazyColumn(modifier = Modifier.fillMaxSize()) {
-                    items(completedWorkouts.size) { index ->
-                        val workout = completedWorkouts[index]
+                    item {
+                        DateRangePicker(
+                            current = range,
+                            startDay = rangeDays.first,
+                            endDay = rangeDays.second,
+                            firstDataDay = firstDataDay,
+                            onSelect = { viewModel.setRange(it) },
+                            onSelectCustom = { start, end -> viewModel.setCustomRange(start, end) },
+                            modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp),
+                            showAll = true
+                        )
+                    }
+                    if (shownWorkouts.isEmpty()) {
+                        item {
+                            Text(
+                                text = stringResource(R.string.no_workouts_in_range),
+                                style = MaterialTheme.typography.bodyLarge,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant,
+                                modifier = Modifier.padding(horizontal = 16.dp, vertical = 24.dp)
+                            )
+                        }
+                    }
+                    items(shownWorkouts.size) { index ->
+                        val workout = shownWorkouts[index]
                         WorkoutHistoryCard(
                             workout = workout,
                             summary = summaries[workout.id],

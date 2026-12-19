@@ -371,35 +371,13 @@ fun ExercisePickerCard(
                         text = exercise.name,
                         style = MaterialTheme.typography.bodyLarge
                     )
-                    Row(
-                        horizontalArrangement = Arrangement.spacedBy(8.dp)
-                    ) {
-                        Text(
-                            text = exercise.muscleGroup.label(),
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                        Text(
-                            text = "\u2022",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                        Text(
-                            text = exercise.equipment.label(),
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                        Text(
-                            text = "\u2022",
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                        Text(
-                            text = exercise.type.label(),
-                            style = MaterialTheme.typography.bodySmall,
-                            color = MaterialTheme.colorScheme.onSurfaceVariant
-                        )
-                    }
+                    // One text, so a long label wraps by word instead of being squeezed
+                    // letter by letter (Dutch "Eigen lichaamsgewicht • Isometrisch").
+                    Text(
+                        text = "${exercise.muscleGroup.label()} \u2022 ${exercise.equipment.label()} \u2022 ${exercise.type.label()}",
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
                 }
                 if (usageCount > 0) {
                     Text(

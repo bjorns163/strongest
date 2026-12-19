@@ -1,10 +1,20 @@
 package com.strongest.app.ui.workout
 
+import com.strongest.app.utils.CardioTimerState
+import androidx.compose.material3.LocalContentColor
+import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.semantics.Role
 import androidx.compose.animation.AnimatedVisibility
+import androidx.compose.foundation.text.input.setTextAndPlaceCursorAtEnd
+import androidx.compose.foundation.text.input.rememberTextFieldState
+import androidx.compose.foundation.text.input.TextFieldDecorator
+import androidx.compose.foundation.text.input.InputTransformation
+import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.animation.expandVertically
 import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
+import androidx.compose.foundation.combinedClickable
 import androidx.compose.foundation.gestures.Orientation
 import androidx.compose.foundation.gestures.draggable
 import androidx.compose.foundation.gestures.rememberDraggableState
@@ -23,7 +33,6 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
 import androidx.compose.foundation.text.BasicTextField
-import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.TrendingUp
@@ -32,7 +41,6 @@ import androidx.compose.material.icons.filled.ArrowDownward
 import androidx.compose.material.icons.filled.ArrowUpward
 import androidx.compose.material.icons.filled.Check
 import androidx.compose.material.icons.filled.Delete
-import androidx.compose.material.icons.filled.AccessTime
 import androidx.compose.material.icons.filled.Edit
 import androidx.compose.material.icons.filled.EmojiEvents
 import androidx.compose.material.icons.filled.FitnessCenter
@@ -40,6 +48,9 @@ import androidx.compose.material.icons.filled.LocalFireDepartment
 import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.SwapHoriz
 import androidx.compose.material.icons.filled.SkipNext
+import androidx.compose.material.icons.filled.Stop
+import androidx.compose.material.icons.filled.Pause
+import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
@@ -64,27 +75,21 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.DisposableEffect
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.collectAsState
-import androidx.compose.runtime.getValue
 import androidx.compose.runtime.key
 import androidx.compose.runtime.mutableFloatStateOf
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.getValue
 import androidx.compose.runtime.remember
-import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.rememberCoroutineScope
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.focus.FocusRequester
-import androidx.compose.ui.focus.focusRequester
 import androidx.compose.ui.focus.onFocusChanged
 import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalView
-import androidx.compose.ui.text.TextRange
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.font.FontWeight
-import androidx.compose.ui.text.input.KeyboardType
-import androidx.compose.ui.text.input.TextFieldValue
 import androidx.compose.ui.text.style.TextAlign
-import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.strongest.app.data.model.Equipment
@@ -96,15 +101,13 @@ import com.strongest.app.ui.components.AdaptiveTopBar
 import com.strongest.app.ui.components.TopBarCancelAction
 import com.strongest.app.ui.components.TopBarConfirmAction
 import com.strongest.app.ui.components.DurationTextField
-import com.strongest.app.ui.components.reopenKeyboardOnTap
+import com.strongest.app.ui.components.NumberTextField
 import com.strongest.app.ui.exercise.ExercisePickerResultHolder
 import com.strongest.app.ui.theme.LocalSuccessColor
-import com.strongest.app.utils.formatDecimal
 import com.strongest.app.utils.displayToKg
 import com.strongest.app.utils.formatDuration
 import com.strongest.app.utils.formatWeightForDisplay
 import com.strongest.app.utils.kgToDisplay
-import com.strongest.app.utils.parseDecimalInput
 import com.strongest.app.utils.rememberWeightUnit
 import com.strongest.app.utils.weightUnitLabel
 import dagger.hilt.EntryPoint
@@ -360,14 +363,13 @@ fun ActiveWorkoutScreen(
             text = {
                 Column {
                     if (fromRoutine) {
-                        if (!state.hasStructuralChanges) {
-                            TextButton(
-                                onClick = { viewModel.updateRoutineSetsOnlyAndFinish() },
-                                modifier = Modifier.fillMaxWidth()
-                            ) {
-                                Text(stringResource(R.string.update_sets_only), modifier = Modifier.fillMaxWidth())
-                            }
-                        } else {
+                        TextButton(
+                            onClick = { viewModel.updateRoutineSetsOnlyAndFinish() },
+                            modifier = Modifier.fillMaxWidth()
+                        ) {
+                            Text(stringResource(R.string.update_sets_only), modifier = Modifier.fillMaxWidth())
+                        }
+                        if (state.hasStructuralChanges) {
                             TextButton(
                                 onClick = { viewModel.updateRoutineFullAndFinish() },
                                 modifier = Modifier.fillMaxWidth()
@@ -582,9 +584,14 @@ fun ActiveWorkoutScreen(
                         onLogSet = { setIndex ->
                             viewModel.logSet(exercise.workoutExerciseId, setIndex)
                         },
+                        timedCardioSetId = state.cardioTimer?.setId,
+                        onStartCardio = { setIndex ->
+                            viewModel.startCardioSet(exercise.workoutExerciseId, setIndex)
+                        },
+                        onFinishCardio = { viewModel.finishCardioSet() },
                         onAddSet = { viewModel.addSet(exercise.workoutExerciseId) },
-                        onDeleteSet = { setIndex ->
-                            viewModel.deleteSet(exercise.workoutExerciseId, setIndex)
+                        onDeleteSet = { setUiKey ->
+                            viewModel.deleteSet(exercise.workoutExerciseId, setUiKey)
                         },
                         onRemoveExercise = { viewModel.removeExercise(exercise.workoutExerciseId) },
                         onApplySuggestion = { viewModel.applySuggestion(exercise.workoutExerciseId) },
@@ -629,8 +636,38 @@ fun ActiveWorkoutScreen(
                 }
             }
 
+            val cardio = state.cardioTimer
+            // The bar keeps its last time through the exit animation, when the timer is already gone.
+            var lastCardio by remember { mutableStateOf<CardioTimerState?>(null) }
+            LaunchedEffect(cardio) { if (cardio != null) lastCardio = cardio }
             AnimatedVisibility(
-                visible = state.isTimerRunning,
+                visible = cardio != null,
+                enter = expandVertically(),
+                exit = shrinkVertically()
+            ) {
+                (cardio ?: lastCardio)?.let { timer ->
+                    val timed = state.workoutExercises.firstNotNullOfOrNull { ex ->
+                        ex.sets.firstOrNull { it.setId == timer.setId }?.let { ex to it }
+                    }
+                    CardioTimerBar(
+                        timer = timer,
+                        title = timed?.let { (ex, set) ->
+                            stringResource(
+                                R.string.notification_cardio_detail,
+                                ex.exerciseName,
+                                set.setNumber,
+                                formatWeightForDisplay(set.weight, weightUnit)
+                            )
+                        } ?: "",
+                        onPause = { viewModel.pauseCardioSet() },
+                        onResume = { viewModel.resumeCardioSet() },
+                        onFinish = { viewModel.finishCardioSet() }
+                    )
+                }
+            }
+
+            AnimatedVisibility(
+                visible = state.isTimerRunning && cardio == null,
                 enter = expandVertically(),
                 exit = shrinkVertically()
             ) {
@@ -654,27 +691,23 @@ fun SelectableTextField(
     modifier: Modifier = Modifier,
     textStyle: androidx.compose.ui.text.TextStyle = MaterialTheme.typography.bodyMedium
 ) {
-    val focusRequester = remember { FocusRequester() }
     var isFocused by remember { mutableStateOf(false) }
-    var textState by remember { mutableStateOf(TextFieldValue(text = value)) }
+    val state = rememberTextFieldState(value)
+    val currentOnValueChange by rememberUpdatedState(onValueChange)
 
     LaunchedEffect(value) {
-        if (!isFocused) {
-            textState = TextFieldValue(text = value)
-        }
+        if (!isFocused && state.text.toString() != value) state.setTextAndPlaceCursorAtEnd(value)
+    }
+
+    // Reports the user's edits only, not the sync from [value] above.
+    val reportEdits = remember {
+        InputTransformation { currentOnValueChange(asCharSequence().toString()) }
     }
 
     BasicTextField(
-        value = textState,
-        onValueChange = { newValue ->
-            textState = newValue
-            onValueChange(newValue.text)
-        },
-        modifier = modifier
-            .focusRequester(focusRequester)
-            .onFocusChanged {
-                isFocused = it.isFocused
-            },
+        state = state,
+        modifier = modifier.onFocusChanged { isFocused = it.isFocused },
+        inputTransformation = reportEdits,
         textStyle = textStyle.copy(
             color = if (isFocused || value.isNotEmpty()) {
                 textStyle.color
@@ -682,7 +715,7 @@ fun SelectableTextField(
                 textStyle.color.copy(alpha = 0.5f)
             }
         ),
-        decorationBox = { innerTextField ->
+        decorator = TextFieldDecorator { innerTextField ->
             Box(modifier = Modifier.padding(horizontal = 4.dp, vertical = 2.dp)) {
                 if (value.isEmpty()) {
                     Text(
@@ -709,8 +742,12 @@ fun ExerciseBlock(
     onUpdateSetRpe: (Int, Float?) -> Unit = { _, _ -> },
     onToggleWarmUp: (Int) -> Unit,
     onLogSet: (Int) -> Unit,
+    /** The set id of the cardio set being timed, in any exercise. */
+    timedCardioSetId: Long? = null,
+    onStartCardio: (Int) -> Unit = {},
+    onFinishCardio: () -> Unit = {},
     onAddSet: () -> Unit,
-    onDeleteSet: (Int) -> Unit,
+    onDeleteSet: (setUiKey: Long) -> Unit,
     onRemoveExercise: () -> Unit,
     onReplaceExercise: (Long) -> Unit = {},
     onMoveUp: () -> Unit = {},
@@ -984,6 +1021,9 @@ fun ExerciseBlock(
                         onUpdateRpe = { rpe -> onUpdateSetRpe(setIndex, rpe) },
                         onToggleWarmUp = { onToggleWarmUp(setIndex) },
                         onLogSet = onLogSet,
+                        timedCardioSetId = timedCardioSetId,
+                        onStartCardio = onStartCardio,
+                        onFinishCardio = onFinishCardio,
                         onDeleteSet = onDeleteSet,
                         isViewMode = isViewMode
                     )
@@ -1053,6 +1093,78 @@ fun RestTimerBar(
     }
 }
 
+/** The timed cardio set: time left (or past the target), pause and finish. */
+@Composable
+fun CardioTimerBar(
+    timer: CardioTimerState,
+    title: String,
+    onPause: () -> Unit,
+    onResume: () -> Unit,
+    onFinish: () -> Unit
+) {
+    val clock = when {
+        timer.targetSeconds <= 0 -> formatDuration(timer.elapsedSeconds)
+        timer.remainingSeconds >= 0 -> formatDuration(timer.remainingSeconds)
+        else -> "+" + formatDuration(-timer.remainingSeconds)
+    }
+    val label = when {
+        timer.isPaused -> stringResource(R.string.cardio_paused, clock)
+        timer.targetSeconds > 0 && timer.remainingSeconds >= 0 -> stringResource(R.string.cardio_time_left, clock)
+        else -> clock
+    }
+    Column(
+        modifier = Modifier
+            .fillMaxWidth()
+            .background(MaterialTheme.colorScheme.primaryContainer)
+            .padding(horizontal = 16.dp, vertical = 8.dp)
+    ) {
+        Row(
+            modifier = Modifier.fillMaxWidth(),
+            verticalAlignment = Alignment.CenterVertically
+        ) {
+            Column(modifier = Modifier.weight(1f)) {
+                Text(
+                    text = label,
+                    style = MaterialTheme.typography.titleMedium,
+                    fontWeight = FontWeight.Bold,
+                    color = MaterialTheme.colorScheme.onPrimaryContainer
+                )
+                if (title.isNotEmpty()) {
+                    Text(
+                        text = title,
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onPrimaryContainer,
+                        maxLines = 1,
+                        overflow = TextOverflow.Ellipsis
+                    )
+                }
+            }
+            if (timer.isPaused) {
+                TextButton(onClick = onResume) {
+                    Icon(Icons.Default.PlayArrow, null, Modifier.padding(end = 4.dp))
+                    Text(stringResource(R.string.resume))
+                }
+            } else {
+                TextButton(onClick = onPause) {
+                    Icon(Icons.Default.Pause, null, Modifier.padding(end = 4.dp))
+                    Text(stringResource(R.string.pause))
+                }
+            }
+            TextButton(onClick = onFinish) {
+                Icon(Icons.Default.Stop, null, Modifier.padding(end = 4.dp))
+                Text(stringResource(R.string.finish_set))
+            }
+        }
+        if (timer.targetSeconds > 0) {
+            Spacer(modifier = Modifier.height(4.dp))
+            LinearProgressIndicator(
+                progress = { (timer.elapsedSeconds.toFloat() / timer.targetSeconds).coerceAtMost(1f) },
+                modifier = Modifier.fillMaxWidth()
+            )
+        }
+    }
+}
+
 @Composable
 fun SwipeableSetRow(
     set: SetUi,
@@ -1065,10 +1177,14 @@ fun SwipeableSetRow(
     onUpdateRpe: (Float?) -> Unit = {},
     onToggleWarmUp: () -> Unit,
     onLogSet: (Int) -> Unit,
-    onDeleteSet: (Int) -> Unit,
+    timedCardioSetId: Long? = null,
+    onStartCardio: (Int) -> Unit = {},
+    onFinishCardio: () -> Unit = {},
+    onDeleteSet: (setUiKey: Long) -> Unit,
     isViewMode: Boolean = false
 ) {
     var offsetX by remember { mutableFloatStateOf(0f) }
+    val focusManager = LocalFocusManager.current
     var showDeleteConfirm by remember { mutableStateOf(false) }
     var showRpePicker by remember { mutableStateOf(false) }
 
@@ -1108,7 +1224,7 @@ fun SwipeableSetRow(
                 TextButton(
                     onClick = {
                         showDeleteConfirm = false
-                        onDeleteSet(index)
+                        onDeleteSet(set.uiKey)
                     }
                 ) {
                     Text(stringResource(R.string.delete), color = MaterialTheme.colorScheme.error)
@@ -1136,7 +1252,7 @@ fun SwipeableSetRow(
                         if (offsetX <= -deleteThreshold && !isViewMode && !set.isCompleted) {
                             // The row is about to be removed: moving it back now would queue a
                             // re-placement for a node that is being detached.
-                            onDeleteSet(index)
+                            onDeleteSet(set.uiKey)
                         } else {
                             if (offsetX <= -deleteThreshold && !isViewMode) showDeleteConfirm = true
                             offsetX = 0f
@@ -1198,7 +1314,7 @@ fun SwipeableSetRow(
                 textAlign = TextAlign.Center
             )
 
-            SetTextField(
+            NumberTextField(
                 value = kgToDisplay(set.weight, weightUnit),
                 onValueChange = { w -> onUpdateSet(index, displayToKg(w, weightUnit), set.reps) },
                 modifier = Modifier.weight(1f)
@@ -1211,7 +1327,7 @@ fun SwipeableSetRow(
                     modifier = Modifier.weight(1f)
                 )
             } else {
-                SetTextField(
+                NumberTextField(
                     value = set.reps.toFloat(),
                     onValueChange = { r -> onUpdateSet(index, set.weight, r.toInt()) },
                     modifier = Modifier.weight(1f),
@@ -1249,6 +1365,45 @@ fun SwipeableSetRow(
                     tint = MaterialTheme.colorScheme.primary,
                     modifier = Modifier.weight(0.3f)
                 )
+            } else if (isCardio && set.setId != null && set.setId == timedCardioSetId) {
+                IconButton(
+                    onClick = {
+                        focusManager.clearFocus()
+                        onFinishCardio()
+                    },
+                    modifier = Modifier.weight(0.3f)
+                ) {
+                    Icon(Icons.Default.Stop, stringResource(R.string.finish_set), tint = MaterialTheme.colorScheme.primary)
+                }
+            } else if (isCardio) {
+                // Cardio is timed: tap starts the countdown, a long press logs the typed time.
+                // Focus is cleared first: a still-focused duration field ignores the time logged.
+                val canStart = timedCardioSetId == null
+                Box(
+                    modifier = Modifier
+                        .weight(0.3f)
+                        .size(48.dp)
+                        .combinedClickable(
+                            onClick = {
+                                focusManager.clearFocus()
+                                if (canStart) onStartCardio(index)
+                            },
+                            onLongClick = {
+                                focusManager.clearFocus()
+                                onLogSet(index)
+                            },
+                            onClickLabel = stringResource(R.string.start_set),
+                            onLongClickLabel = stringResource(R.string.log_set),
+                            role = Role.Button
+                        ),
+                    contentAlignment = Alignment.Center
+                ) {
+                    Icon(
+                        Icons.Default.PlayArrow,
+                        stringResource(R.string.start_set_hint),
+                        tint = if (canStart) LocalContentColor.current else LocalContentColor.current.copy(alpha = 0.38f)
+                    )
+                }
             } else {
                 IconButton(
                     onClick = {
@@ -1264,102 +1419,6 @@ fun SwipeableSetRow(
             }
         }
     }
-}
-
-@Composable
-fun SetTextField(
-    value: Float,
-    onValueChange: (Float) -> Unit,
-    modifier: Modifier = Modifier,
-    isInteger: Boolean = false
-) {
-    val focusRequester = remember { FocusRequester() }
-    var isFocused by remember { mutableStateOf(false) }
-    var textState by remember { mutableStateOf(TextFieldValue("")) }
-
-    LaunchedEffect(value) {
-        if (!isFocused) {
-            val current = if (value == 0f) "" else {
-                if (isInteger) value.toInt().toString() else formatDecimal(value)
-            }
-            textState = TextFieldValue(text = current)
-        }
-    }
-
-    BasicTextField(
-        value = textState,
-        onValueChange = { newText ->
-            textState = newText
-            if (isInteger) {
-                val filtered = newText.text.filter { c -> c.isDigit() || c == '-' }
-                textState = textState.copy(text = filtered, selection = TextRange(filtered.length))
-                if (filtered.isEmpty()) {
-                    onValueChange(0f)
-                } else {
-                    filtered.toIntOrNull()?.let { onValueChange(it.toFloat()) }
-                }
-            } else {
-                if (newText.text.isEmpty()) {
-                    onValueChange(0f)
-                } else {
-                    parseDecimalInput(newText.text)?.let { onValueChange(it) }
-                }
-            }
-        },
-        modifier = modifier
-            .focusRequester(focusRequester)
-            .reopenKeyboardOnTap { isFocused }
-            .onFocusChanged {
-                val lostFocus = isFocused && !it.isFocused
-                isFocused = it.isFocused
-                if (lostFocus) {
-                    // Anything that failed to parse never reached `value`, so snap the text back
-                    // to it: what is on screen always matches what will be logged.
-                    textState = TextFieldValue(
-                        text = if (value == 0f) "" else {
-                            if (isInteger) value.toInt().toString() else formatDecimal(value)
-                        }
-                    )
-                }
-            },
-        textStyle = MaterialTheme.typography.bodyMedium.copy(
-            textAlign = TextAlign.Center,
-            color = if (isFocused || textState.text.isNotEmpty()) {
-                MaterialTheme.colorScheme.onSurface
-            } else {
-                MaterialTheme.colorScheme.onSurface.copy(alpha = 0.5f)
-            }
-        ),
-        keyboardOptions = KeyboardOptions(keyboardType = if (isInteger) KeyboardType.Number else KeyboardType.Decimal),
-        decorationBox = { innerTextField ->
-            Box(
-                modifier = Modifier
-                    .padding(horizontal = 2.dp, vertical = 4.dp)
-                    .clickable {
-                        if (!isFocused) {
-                            focusRequester.requestFocus()
-                            val current = textState.text
-                            textState = TextFieldValue(
-                                text = current,
-                                selection = TextRange(0, current.length)
-                            )
-                        }
-                    },
-                contentAlignment = Alignment.Center
-            ) {
-                if (textState.text.isEmpty() && !isFocused) {
-                    Text(
-                        text = "0",
-                        style = MaterialTheme.typography.bodyMedium,
-                        color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.5f),
-                        textAlign = TextAlign.Center,
-                        modifier = Modifier.fillMaxWidth()
-                    )
-                }
-                innerTextField()
-            }
-        }
-    )
 }
 
 @Composable

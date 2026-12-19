@@ -2,6 +2,7 @@ package com.strongest.app.data.db
 
 import androidx.room.Dao
 import androidx.room.Delete
+import androidx.room.Embedded
 import androidx.room.Insert
 import androidx.room.OnConflictStrategy
 import androidx.room.Query
@@ -115,8 +116,25 @@ data class ExerciseUsageCount(
     val workoutCount: Int
 )
 
+/** A finished workout whose copy of its routine's name is out of date, with the current name. */
+data class StaleRoutineName(
+    @Embedded val workout: Workout,
+    val currentRoutineName: String
+)
+
 @Dao
 interface WorkoutDao {
+    @Query("""
+        SELECT w.*, r.name AS currentRoutineName
+        FROM workouts w
+        JOIN routines r ON r.id = w.routineId
+        WHERE w.isOngoing = 0 AND w.routineName IS NOT r.name
+    """)
+    suspend fun getWorkoutsWithStaleRoutineName(): List<StaleRoutineName>
+
+    @Update
+    suspend fun updateWorkouts(workouts: List<Workout>)
+
     @Query("SELECT * FROM workouts ORDER BY startTime DESC")
     fun getAllWorkouts(): Flow<List<Workout>>
 

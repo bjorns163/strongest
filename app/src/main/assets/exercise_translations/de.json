@@ -1,0 +1,2090 @@
+{
+  "1": {
+    "description": "Klassisches Flachbankdrücken für die gesamte Entwicklung der Brustmuskulatur.",
+    "instructions": "Lege dich flach auf die Bank und stelle die Füße fest auf den Boden. Greife die Stange etwas breiter als schulterbreit. Senke die Stange kontrolliert bis zur Mitte deiner Brust ab. Drücke sie anschließend wieder nach oben, bis die Arme vollständig gestreckt sind."
+  },
+  "2": {
+    "description": "Schrägbankdrücken mit Fokus auf die oberen Brustmuskelfasern.",
+    "instructions": "Stelle die Bank auf einen Winkel von 30 bis 45 Grad ein. Greife die Stange etwas breiter als schulterbreit. Senke sie kontrolliert bis zur oberen Brust ab. Drücke die Stange wieder nach oben, bis deine Arme vollständig gestreckt sind."
+  },
+  "3": {
+    "description": "Negativ-Bankdrücken mit Schwerpunkt auf der unteren Brustmuskulatur.",
+    "instructions": "Fixiere deine Füße am oberen Ende der Negativbank. Hebe die Stange aus der Ablage und halte sie über deiner Brust. Senke sie kontrolliert zur unteren Brust ab. Drücke die Stange wieder bis zur vollständigen Streckung nach oben."
+  },
+  "4": {
+    "description": "Enges Bankdrücken für die innere Brustmuskulatur und den Trizeps.",
+    "instructions": "Lege dich flach hin und greife die Stange etwa schulterbreit. Senke die Stange zur unteren Brust ab und halte dabei die Ellbogen eng am Körper. Drücke die Stange durch Strecken der Arme wieder nach oben. Halte während der gesamten Bewegung ein kontrolliertes Tempo."
+  },
+  "5": {
+    "description": "Flachbankdrücken mit Kurzhanteln für einen größeren Bewegungsumfang.",
+    "instructions": "Lege dich flach auf die Bank und halte in jeder Hand eine Kurzhantel auf Brusthöhe. Stelle die Füße fest auf und spanne die Körpermitte an. Drücke die Kurzhanteln nach oben, bis deine Arme gestreckt sind. Senke sie kontrolliert wieder auf Brusthöhe ab."
+  },
+  "6": {
+    "description": "Schrägbankdrücken mit Kurzhanteln für die Entwicklung der oberen Brustmuskulatur.",
+    "instructions": "Stelle die Bank auf einen Winkel von 30 bis 45 Grad ein. Halte in jeder Hand eine Kurzhantel auf Höhe der oberen Brust. Drücke die Kurzhanteln nach oben, bis deine Arme gestreckt sind. Senke sie kontrolliert wieder ab."
+  },
+  "7": {
+    "description": "Negativ-Bankdrücken mit Kurzhanteln für die untere Brustmuskulatur.",
+    "instructions": "Fixiere deine Beine auf der Negativbank und halte in jeder Hand eine Kurzhantel. Positioniere die Kurzhanteln über deiner unteren Brust. Drücke sie nach oben, bis deine Arme gestreckt sind. Senke sie kontrolliert wieder ab."
+  },
+  "8": {
+    "description": "Fliegende auf der Flachbank zur Isolation und Dehnung der Brustmuskulatur.",
+    "instructions": "Lege dich flach auf die Bank und halte in jeder Hand eine Kurzhantel über deiner Brust. Halte die Ellbogen leicht gebeugt. Öffne die Arme weit zur Seite, bis du eine Dehnung in der Brust spürst. Führe die Kurzhanteln über deiner Brust wieder zusammen."
+  },
+  "9": {
+    "description": "Fliegende auf der Schrägbank mit Fokus auf die oberen Brustmuskelfasern.",
+    "instructions": "Stelle die Bank schräg ein und halte in jeder Hand eine Kurzhantel über deiner Brust. Halte die Ellbogen leicht gebeugt. Senke die Arme weit zur Seite ab, bis du eine Dehnung spürst. Drücke die Kurzhanteln über deiner Brust wieder zusammen."
+  },
+  "10": {
+    "description": "Fliegende auf der Negativbank mit Schwerpunkt auf der unteren Brustmuskulatur.",
+    "instructions": "Fixiere deine Beine auf der Negativbank und halte in jeder Hand eine Kurzhantel. Halte die Ellbogen leicht gebeugt. Öffne die Arme weit, um die untere Brust zu dehnen. Führe die Kurzhanteln über deiner Brust wieder zusammen."
+  },
+  "11": {
+    "description": "Überzüge mit der Kurzhantel zur Weitung des Brustkorbs und Aktivierung des Sägemuskels.",
+    "instructions": "Lege dich quer über die Bank, sodass nur dein oberer Rücken aufliegt. Halte eine Kurzhantel mit beiden Händen über deiner Brust. Senke sie mit leicht gebeugten Ellbogen hinter deinen Kopf ab. Ziehe sie kontrolliert wieder über deine Brust zurück."
+  },
+  "12": {
+    "description": "Kabelzug-Crossover von oben nach unten für die untere Brustmuskulatur.",
+    "instructions": "Stelle beide Kabelzüge auf eine hohe Position ein und greife in jede Hand einen Griff. Mache einen Schritt nach vorn und lehne den Oberkörper leicht vor. Ziehe die Griffe bogenförmig nach unten zusammen. Spanne die Brust unten fest an und kehre langsam zurück."
+  },
+  "13": {
+    "description": "Kabelzug-Crossover von unten nach oben für die obere Brustmuskulatur.",
+    "instructions": "Stelle beide Kabelzüge auf eine niedrige Position ein und greife in jede Hand einen Griff. Mache einen Schritt nach vorn, um Spannung aufzubauen. Ziehe die Griffe bogenförmig nach oben zusammen. Spanne die obere Brust oben an und kehre langsam zurück."
+  },
+  "14": {
+    "description": "Kabelzug-Crossover auf mittlerer Höhe für die gesamte Brustmuskulatur.",
+    "instructions": "Stelle beide Kabelzüge auf Brusthöhe ein und greife in jede Hand einen Griff. Mache mit weit geöffneten Armen einen Schritt nach vorn. Ziehe die Griffe bogenförmig vor deiner Brust zusammen. Spanne die Brust an und kehre langsam und kontrolliert zurück."
+  },
+  "15": {
+    "description": "Butterfly-Maschine für eine isolierte Brustübung.",
+    "instructions": "Setze dich mit flach am Polster anliegendem Rücken hin. Lege die Unterarme an oder greife die Griffe. Führe die Arme vor deiner Brust zusammen. Spanne die Brust an und kehre langsam in die Ausgangsposition zurück."
+  },
+  "16": {
+    "description": "Sitzende Brustpresse an der Maschine für eine geführte Drückbewegung.",
+    "instructions": "Setze dich mit flach am Polster anliegendem Rücken hin und greife die Griffe. Stelle die Füße fest auf den Boden. Drücke die Griffe nach vorn, bis deine Arme gestreckt sind. Führe sie kontrolliert in die Ausgangsposition zurück."
+  },
+  "17": {
+    "description": "Schrägbank-Brustpresse an der Maschine für die obere Brustmuskulatur.",
+    "instructions": "Stelle den Sitz so ein, dass sich die Griffe auf Höhe deiner oberen Brust befinden. Greife die Griffe und drücke den Rücken fest gegen das Polster. Drücke die Griffe schräg nach oben und vorn, bis deine Arme gestreckt sind. Kehre langsam zum Ausgangspunkt zurück."
+  },
+  "18": {
+    "description": "Negativ-Brustpresse an der Maschine mit Fokus auf die untere Brustmuskulatur.",
+    "instructions": "Stelle den Sitz so ein, dass sich die Griffe auf Höhe deiner unteren Brust befinden. Greife die Griffe und halte den Rücken am Polster. Drücke die Griffe nach unten und vorn, bis deine Arme gestreckt sind. Kehre langsam und kontrolliert zurück."
+  },
+  "19": {
+    "description": "Scheibenbestückte Schrägbank-Brustpresse für die oberen Brustmuskeln.",
+    "instructions": "Setze dich mit abgestütztem Rücken hin und greife die Griffe. Stelle den Sitz so ein, dass die Griffe auf Höhe der oberen Brust liegen. Drücke die Griffe entlang der geführten Bahn nach vorn und oben. Führe sie kontrolliert zum Ausgangspunkt zurück."
+  },
+  "20": {
+    "description": "Hebelbasierte Schrägbank-Brustpresse mit Fokus auf die obere Brustmuskulatur.",
+    "instructions": "Stelle den Sitz ein und setze dich mit abgestütztem Oberkörper hin. Greife die Griffe fest. Drücke die Stange entlang der geführten Bahn nach vorn und oben. Kehre langsam in die Ausgangsposition zurück."
+  },
+  "21": {
+    "description": "Klassischer Liegestütz für Brust, Schultern und Trizeps.",
+    "instructions": "Beginne in der Plank-Position mit den Händen unter den Schultern. Halte deinen Körper in einer geraden Linie. Senke deine Brust durch Beugen der Ellbogen zum Boden ab. Drücke dich wieder nach oben bis zur vollständigen Streckung der Arme."
+  },
+  "22": {
+    "description": "Liegestütz mit weiter Handstellung für eine stärkere Betonung der Brust.",
+    "instructions": "Beginne in der Plank-Position mit den Händen breiter als schulterbreit aufgesetzt. Halte deinen Körper in einer geraden Linie. Senke deine Brust zum Boden ab. Drücke dich wieder nach oben bis zur vollständigen Armstreckung."
+  },
+  "23": {
+    "description": "Enger Liegestütz für die innere Brustmuskulatur und den Trizeps.",
+    "instructions": "Beginne in der Plank-Position und lege die Hände so zusammen, dass sie eine Raute bilden. Halte den Körper gerade und die Körpermitte angespannt. Senke deine Brust zu den Händen ab. Drücke dich wieder bis zur vollständigen Armstreckung nach oben."
+  },
+  "24": {
+    "description": "Liegestütz mit erhöhten Füßen für die obere Brustmuskulatur.",
+    "instructions": "Stelle deine Füße auf eine erhöhte Fläche wie eine Bank. Setze die Hände unter deinen Schultern auf den Boden. Senke deine Brust mit nach unten geneigtem Körper zum Boden ab. Drücke dich wieder bis zur vollständigen Armstreckung nach oben."
+  },
+  "25": {
+    "description": "Liegestütz mit erhöhten Händen für Einsteiger oder die untere Brust.",
+    "instructions": "Setze deine Hände auf eine erhöhte Fläche wie eine Bank. Halte deinen Körper in einer geraden Linie. Senke deine Brust zur Kante der Unterlage ab. Drücke dich wieder bis zur vollständigen Armstreckung nach oben."
+  },
+  "26": {
+    "description": "Explosiver Liegestütz mit Klatschen am höchsten Punkt für Schnellkraft.",
+    "instructions": "Beginne in einer geraden Plank-Position. Senke deine Brust kontrolliert zum Boden ab. Drücke dich explosiv nach oben ab und klatsche in die Hände. Lande weich und federe den Schwung direkt in die nächste Wiederholung ab."
+  },
+  "27": {
+    "description": "Vorgebeugter Dip am Barren mit Schwerpunkt auf der Brustmuskulatur.",
+    "instructions": "Greife die Barrenholme und stütze dich mit gestreckten Armen ab. Lehne deinen Oberkörper nach vorn. Senke deinen Körper durch Beugen der Ellbogen ab, bis du eine Dehnung in der Brust spürst. Drücke dich wieder in die Ausgangsposition hoch."
+  },
+  "28": {
+    "description": "Dip an Turnringen für erhöhte Stabilitätsanforderungen.",
+    "instructions": "Greife die Ringe und stütze dich mit gestreckten Armen ab. Halte die Ringe stabil und nah am Körper. Senke dich kontrolliert durch Beugen der Ellbogen ab. Drücke dich wieder nach oben, während du die Ringe stabilisierst."
+  },
+  "29": {
+    "description": "Dip mit Abstützen auf einer Bank als Brust- und Trizepsvariante.",
+    "instructions": "Lege deine Hände hinter dir auf die Kante einer Bank. Strecke die Beine nach vorn aus. Senke deinen Körper durch Beugen der Ellbogen ab. Drücke dich wieder bis zur vollständigen Armstreckung nach oben."
+  },
+  "30": {
+    "description": "Geführtes Langhantel-Bankdrücken an der Multipresse.",
+    "instructions": "Stelle die Stange auf Brusthöhe ein und lege dich flach auf die Bank. Entriegele die Stange durch Drehen der Handgelenke. Senke sie kontrolliert bis zur Mitte deiner Brust ab. Drücke sie entlang der geführten Bahn wieder nach oben."
+  },
+  "31": {
+    "description": "Schrägbankdrücken an der Multipresse.",
+    "instructions": "Stelle eine Schrägbank unter die Stange der Multipresse. Entriegele die Stange und halte sie über deiner oberen Brust. Senke sie kontrolliert zur oberen Brust ab. Drücke sie entlang der geführten Bahn wieder nach oben."
+  },
+  "32": {
+    "description": "Negativ-Bankdrücken an der Multipresse.",
+    "instructions": "Stelle eine Negativbank unter die Stange der Multipresse. Entriegele die Stange und halte sie über deiner unteren Brust. Senke sie kontrolliert zur unteren Brust ab. Drücke sie entlang der geführten Bahn wieder nach oben."
+  },
+  "33": {
+    "description": "Einarmiges Landmine-Drücken für einseitiges Brusttraining.",
+    "instructions": "Stecke ein Ende der Langhantel in eine Landmine-Halterung. Halte das freie Ende mit einer Hand auf Schulterhöhe. Drücke die Stange nach vorn und oben, bis dein Arm gestreckt ist. Senke sie kontrolliert zurück zur Schulter ab."
+  },
+  "34": {
+    "description": "Beidarmiges Landmine-Drücken für die Brustmuskulatur.",
+    "instructions": "Stecke ein Ende der Langhantel in eine Landmine-Halterung. Halte das freie Ende mit beiden Händen auf Brusthöhe. Drücke die Stange nach vorn und oben, bis deine Arme gestreckt sind. Senke sie kontrolliert zurück zur Brust ab."
+  },
+  "35": {
+    "description": "Bankdrücken auf dem Boden mit begrenztem Bewegungsumfang.",
+    "instructions": "Lege dich auf den Boden und halte die Langhantel über deiner Brust. Winkle die Knie für mehr Stabilität an. Senke die Stange ab, bis deine Trizeps den Boden berühren. Drücke sie wieder bis zur vollständigen Armstreckung nach oben."
+  },
+  "36": {
+    "description": "Stehendes Brustdrücken am Kabelzug für funktionelle Brustkraft.",
+    "instructions": "Stelle beide Kabelzüge auf Brusthöhe ein und greife in jede Hand einen Griff. Stelle dich mit einem Fuß vorn zwischen die Kabelzüge. Drücke die Griffe nach vorn, bis deine Arme gestreckt sind. Führe sie kontrolliert zum Ausgangspunkt zurück."
+  },
+  "37": {
+    "description": "Stehende Fliegende am Kabelzug zur Brustisolation.",
+    "instructions": "Stelle beide Kabelzüge auf Brusthöhe ein und greife in jede Hand einen Griff. Stelle dich mit weit geöffneten Armen zwischen die Kabelzüge. Führe die Griffe bogenförmig vor deiner Brust zusammen. Spanne die Brust an und kehre langsam zurück."
+  },
+  "38": {
+    "description": "Fortgeschrittener einarmiger Liegestütz für maximale Brustaktivierung.",
+    "instructions": "Setze eine Hand auf den Boden und lege die andere hinter deinen Rücken. Stelle die Füße für das Gleichgewicht breit auseinander. Senke deine Brust auf dem arbeitenden Arm zum Boden ab. Drücke dich wieder bis zur vollständigen Armstreckung nach oben."
+  },
+  "39": {
+    "description": "Klassischer Klimmzug im Obergriff für die Entwicklung des Latissimus.",
+    "instructions": "Hänge dich im Obergriff etwas breiter als schulterbreit an die Stange. Aktiviere deinen Rücken und ziehe dein Kinn über die Stange. Ziehe die Schulterblätter oben fest zusammen. Lasse dich kontrolliert wieder in den vollen Hang herab."
+  },
+  "40": {
+    "description": "Klimmzug im Untergriff für Latissimus und Bizeps.",
+    "instructions": "Hänge dich im Untergriff etwa schulterbreit an die Stange. Ziehe dein Kinn über die Stange, indem du die Ellbogen nach unten führst. Spanne die Muskulatur am höchsten Punkt kurz an. Lasse dich kontrolliert wieder in den vollen Hang herab."
+  },
+  "41": {
+    "description": "Klimmzug im Neutralgriff mit parallelen Griffen.",
+    "instructions": "Greife die parallelen Griffe so, dass die Handflächen zueinander zeigen. Hänge mit vollständig gestreckten Armen. Ziehe dein Kinn über die Griffe, indem du die Ellbogen nach unten führst. Lasse dich kontrolliert wieder in den vollen Hang herab."
+  },
+  "42": {
+    "description": "Explosiver Klimmzug mit Übergang in einen Dip über der Stange.",
+    "instructions": "Hänge dich mit einem festen Obergriff an die Stange. Ziehe dich explosiv hoch und lehne dich dabei leicht zur Stange. Führe die Handgelenke beim Hochziehen über die Stange. Drücke dich hoch, bis deine Arme über der Stange gestreckt sind."
+  },
+  "43": {
+    "description": "Klimmzug mit Zusatzgewicht zur Kraftsteigerung.",
+    "instructions": "Befestige einen Gewichtsgürtel oder halte eine Kurzhantel zwischen den Füßen. Hänge dich im Obergriff an die Stange. Ziehe dein Kinn kontrolliert über die Stange. Lasse dich langsam wieder in den vollen Hang herab."
+  },
+  "44": {
+    "description": "Maschinenunterstützter Klimmzug, der Einsteigern hilft, Zugkraft aufzubauen.",
+    "instructions": "Stelle das Unterstützungsgewicht passend für dich ein. Lege deine Knie oder stelle deine Füße auf das Polster. Greife die Griffe im Obergriff. Ziehe dein Kinn über die Stange und spanne dabei den Latissimus an. Lasse dich kontrolliert wieder in den vollen Hang herab."
+  },
+  "45": {
+    "description": "Klimmzug mit Widerstandsband für progressives Körpergewichtstraining.",
+    "instructions": "Schlinge ein Widerstandsband um die Stange und ziehe es durch sich selbst. Stelle einen Fuß oder ein Knie in die untere Schlaufe des Bandes. Greife die Stange im Obergriff. Ziehe dein Kinn mit Unterstützung des Bandes über die Stange. Lasse dich kontrolliert wieder in den vollen Hang herab."
+  },
+  "46": {
+    "description": "Klassisches Kreuzheben für die Entwicklung der gesamten hinteren Kette.",
+    "instructions": "Stelle dich hüftbreit hin, sodass die Stange über deiner Fußmitte liegt. Beuge dich aus der Hüfte und greife die Stange knapp außerhalb der Knie. Spanne die Körpermitte an und halte den Rücken gerade. Drücke dich über die Fersen nach oben und strecke die Hüfte durch. Senke die Stange kontrolliert wieder auf den Boden ab."
+  },
+  "47": {
+    "description": "Rumänisches Kreuzheben für die hintere Oberschenkelmuskulatur und den unteren Rücken.",
+    "instructions": "Halte die Langhantel im Obergriff auf Hüfthöhe. Behalte während der gesamten Bewegung eine leichte Beugung in den Knien. Schiebe die Hüfte nach hinten, während die Stange an deinen Beinen entlang nach unten wandert. Senke sie ab, bis du eine Dehnung in der hinteren Oberschenkelmuskulatur spürst. Schiebe die Hüfte nach vorn, um wieder aufrecht zu stehen."
+  },
+  "48": {
+    "description": "Sumo-Kreuzheben mit breitem Stand, das den unteren Rücken entlastet.",
+    "instructions": "Stelle dich breit hin und drehe die Zehen nach außen. Greife die Stange mit den Händen innerhalb deiner Knie. Spanne die Körpermitte an und halte die Brust aufrecht. Drücke dich über die Fersen nach oben und schiebe die Knie dabei leicht nach außen. Strecke oben die Hüfte durch und senke die Stange kontrolliert ab."
+  },
+  "49": {
+    "description": "Kreuzheben mit der Trap-Bar für eine aufrechtere Oberkörperhaltung.",
+    "instructions": "Steige hüftbreit in die Mitte der Trap-Bar. Beuge dich nach unten und greife die seitlichen Griffe. Spanne die Körpermitte an und halte die Brust aufrecht. Drücke dich über die Fersen in den aufrechten Stand. Senke die Stange kontrolliert auf den Boden ab."
+  },
+  "50": {
+    "description": "Rumänisches Kreuzheben mit Kurzhanteln für Oberschenkelrückseite und Rücken.",
+    "instructions": "Halte in jeder Hand eine Kurzhantel vor deinen Oberschenkeln. Behalte eine leichte Beugung in den Knien. Beuge dich aus der Hüfte und führe die Gewichte nah an deinen Beinen nach unten. Stoppe, sobald du eine Dehnung in der hinteren Oberschenkelmuskulatur spürst. Schiebe die Hüfte nach vorn, um wieder aufrecht zu stehen."
+  },
+  "51": {
+    "description": "Kreuzheben mit einer Kettlebell zum Üben der Hüftbeugung.",
+    "instructions": "Stelle dich hüftbreit über die Kettlebell. Beuge dich aus der Hüfte und greife den Griff mit beiden Händen. Spanne die Körpermitte an und halte den Rücken gerade. Drücke dich über die Fersen in den aufrechten Stand. Senke die Kettlebell kontrolliert auf den Boden ab."
+  },
+  "52": {
+    "description": "Vorgebeugtes Langhantelrudern für mehr Dicke im oberen Rücken.",
+    "instructions": "Beuge dich aus der Hüfte nach vorn, bis dein Oberkörper fast parallel zum Boden ist. Lasse die Stange im Obergriff hängen. Ziehe die Langhantel in Richtung deiner unteren Brust. Ziehe oben die Schulterblätter fest zusammen. Senke die Stange kontrolliert bis zur vollständigen Streckung ab."
+  },
+  "53": {
+    "description": "Explosives Rudern mit vollständigem Ablegen auf dem Boden nach jeder Wiederholung.",
+    "instructions": "Beuge dich vor, bis dein Oberkörper parallel zum Boden ist. Greife die Stange im Obergriff knapp außerhalb deiner Knie. Ziehe die Stange explosiv zur unteren Brust. Lege die Stange nach jeder Wiederholung wieder auf dem Boden ab. Richte deine Position vor dem nächsten Zug neu aus."
+  },
+  "54": {
+    "description": "Brustgestütztes Langhantelrudern, das den unteren Rücken vollständig entlastet.",
+    "instructions": "Lege dich bäuchlings auf eine erhöhte Bank, sodass die Langhantel unter dir liegt. Greife nach unten und fasse die Stange im Obergriff. Ziehe die Stange nach oben bis zur Bank. Ziehe oben die Schulterblätter zusammen. Senke die Stange kontrolliert in die volle Dehnung ab."
+  },
+  "55": {
+    "description": "Brustgestütztes Kurzhantelrudern, das den unteren Rücken entlastet.",
+    "instructions": "Lege dich bäuchlings auf eine erhöhte Bank, sodass die Kurzhanteln unter dir liegen. Greife in jeder Hand eine Kurzhantel im Neutralgriff. Ziehe die Kurzhanteln nach oben bis zur Bank. Ziehe oben die Schulterblätter zusammen. Senke die Gewichte kontrolliert in die volle Dehnung ab."
+  },
+  "56": {
+    "description": "Einarmiges Kurzhantelrudern für einseitiges Latissimus-Training.",
+    "instructions": "Stütze ein Knie und eine Hand auf einer Bank ab. Halte in der anderen Hand eine Kurzhantel im Neutralgriff. Ziehe die Kurzhantel zur Hüfte und halte den Ellbogen eng am Körper. Spanne oben den Latissimus an. Senke das Gewicht kontrolliert in die volle Dehnung ab."
+  },
+  "57": {
+    "description": "Brustgestütztes Rudern auf der Schrägbank, das Schwung und Abfälschen verhindert.",
+    "instructions": "Lege dich bäuchlings auf eine mäßig geneigte Schrägbank. Halte in jeder Hand eine Kurzhantel und lasse sie nach unten hängen. Ziehe die Kurzhanteln nach oben zu deinen Hüften. Ziehe oben die Schulterblätter zusammen. Senke die Gewichte kontrolliert in die volle Dehnung ab."
+  },
+  "58": {
+    "description": "Rudern aus der Liegestützposition für Rumpf- und Rückenstabilität.",
+    "instructions": "Starte in der Liegestützposition und halte in jeder Hand eine Kurzhantel. Halte die Hüften waagerecht und die Körpermitte angespannt. Rudere eine Kurzhantel nach oben zu deiner Hüfte. Senke sie kontrolliert ab und wiederhole auf der anderen Seite. Vermeide dabei eine Drehung des Oberkörpers."
+  },
+  "59": {
+    "description": "Sitzendes Kabelrudern für die Entwicklung des mittleren Rückens.",
+    "instructions": "Setze dich hin und stemme die Füße gegen die Fußplatte. Greife den Griff bei leicht gebeugten Knien. Ziehe den Griff zum Bauch heran. Ziehe oben die Schulterblätter zusammen. Strecke die Arme kontrolliert in die volle Dehnung aus."
+  },
+  "60": {
+    "description": "Sitzendes Kabelrudern mit weitem Griff mit Schwerpunkt auf dem oberen Rücken.",
+    "instructions": "Setze dich hin und greife eine breite Stange im Obergriff. Stemme die Füße gegen die Fußplatte. Ziehe die Stange zur oberen Brust. Ziehe oben die Schulterblätter zusammen. Strecke die Arme kontrolliert in die volle Dehnung aus."
+  },
+  "61": {
+    "description": "Latziehen mit gestreckten Armen zur Isolation des Latissimus.",
+    "instructions": "Stelle dich mit Blick zum Kabelzug bei hoch eingestellter Stange hin. Greife die Stange mit gestreckten Armen und lehne dich leicht vor. Ziehe die Stange mit gestreckten Armen bis zu den Oberschenkeln nach unten. Spanne unten den Latissimus an. Führe die Stange kontrolliert in die Ausgangsposition zurück."
+  },
+  "62": {
+    "description": "Latzug mit weitem Griff für mehr Rückenbreite.",
+    "instructions": "Greife die Stange breiter als schulterbreit. Fixiere deine Oberschenkel unter den Polstern. Ziehe die Stange zur oberen Brust und spanne dabei den Latissimus an. Halte die Brust aufrecht und lehne dich nicht übermäßig zurück. Führe die Stange kontrolliert in die volle Dehnung zurück."
+  },
+  "63": {
+    "description": "Latzug mit engem Griff mit Betonung des mittleren Rückens.",
+    "instructions": "Befestige einen engen Griff und fixiere die Oberschenkel unter den Polstern. Greife die Griffe im Neutralgriff. Ziehe den Griff zur Brust und halte die Ellbogen eng am Körper. Spanne unten den Rücken an. Führe den Griff kontrolliert in die volle Dehnung zurück."
+  },
+  "64": {
+    "description": "Latzug im Untergriff mit Schwerpunkt auf unterem Latissimus und Bizeps.",
+    "instructions": "Greife die Stange im Untergriff etwa schulterbreit. Fixiere deine Oberschenkel unter den Polstern. Ziehe die Stange zur oberen Brust. Spanne unten den Latissimus an. Führe die Stange kontrolliert in die volle Dehnung zurück."
+  },
+  "65": {
+    "description": "Latzug im Neutralgriff mit parallelen Griffen.",
+    "instructions": "Befestige einen Parallelgriff und fixiere die Oberschenkel unter den Polstern. Greife die Griffe so, dass die Handflächen zueinander zeigen. Ziehe den Griff nach unten zur Brust. Spanne unten den Latissimus an. Führe den Griff kontrolliert in die volle Dehnung zurück."
+  },
+  "66": {
+    "description": "Einseitiger Latzug für eine ausgewogene Rückenentwicklung.",
+    "instructions": "Setze dich oder knie dich mit Blick zum hoch eingestellten Einzelgriff. Greife den Griff mit einer Hand. Ziehe den Griff nach unten zur Schulter. Spanne unten den Latissimus an. Führe den Griff kontrolliert in die volle Dehnung zurück."
+  },
+  "67": {
+    "description": "Liegendes, brustgestütztes T-Bar-Rudern im Untergriff.",
+    "instructions": "Lege dich bäuchlings auf das geneigte Brustpolster. Greife die Griffe im umgekehrten Untergriff. Ziehe die Griffe zur unteren Brust. Ziehe oben die Schulterblätter zusammen. Senke das Gewicht kontrolliert in die volle Dehnung ab."
+  },
+  "68": {
+    "description": "Brustgestütztes T-Bar-Rudern in Bauchlage für den mittleren Rücken.",
+    "instructions": "Lege dich bäuchlings auf das geneigte Brustpolster. Greife die Griffe im Obergriff. Ziehe die Griffe zur oberen Brust. Ziehe oben die Schulterblätter zusammen. Senke das Gewicht kontrolliert in die volle Dehnung ab."
+  },
+  "69": {
+    "description": "Face Pull für die hinteren Deltamuskeln und die Gesundheit des oberen Rückens.",
+    "instructions": "Stelle einen Seilgriff etwa auf Kopfhöhe ein. Greife die Seilenden so, dass die Daumen nach hinten zeigen. Ziehe das Seil zum Gesicht und stelle die Ellbogen nach außen. Drehe die Hände am Endpunkt nach außen. Führe das Seil kontrolliert in die Ausgangsposition zurück."
+  },
+  "70": {
+    "description": "Kabelrudern für die hinteren Deltamuskeln und den oberen Rücken.",
+    "instructions": "Stelle die Kabelzüge auf Brusthöhe ein und greife die Griffe überkreuzt. Gehe einen Schritt zurück, um Spannung aufzubauen. Ziehe die Griffe nach hinten und halte die Arme seitlich vom Körper. Spanne oben die hinteren Deltamuskeln an. Führe die Griffe kontrolliert in die Ausgangsposition zurück."
+  },
+  "71": {
+    "description": "Sitzendes Maschinenrudern für geführtes Rückentraining.",
+    "instructions": "Setze dich mit der Brust gegen das Polster. Greife die Griffe in einer angenehmen Position. Ziehe die Griffe nach hinten zum Oberkörper. Ziehe oben die Schulterblätter zusammen. Führe die Griffe kontrolliert in die volle Dehnung zurück."
+  },
+  "72": {
+    "description": "Maschinen-Latzug mit geführter Bewegung.",
+    "instructions": "Setze dich hin und fixiere die Oberschenkel unter den Polstern. Greife die Griffe über Kopf. Ziehe die Griffe nach unten zur Brust. Spanne unten den Latissimus an. Führe die Griffe kontrolliert in die volle Dehnung zurück."
+  },
+  "73": {
+    "description": "Hohe Rudermaschine für die Entwicklung des oberen Rückens.",
+    "instructions": "Setze dich mit der Brust gegen das Polster. Greife die Griffe in der hohen Ausgangsposition. Ziehe die Griffe nach unten und hinten zum Oberkörper. Ziehe unten die Schulterblätter zusammen. Führe die Griffe kontrolliert in die volle Dehnung zurück."
+  },
+  "74": {
+    "description": "Maschinenrudern im Untergriff.",
+    "instructions": "Setze dich mit der Brust gegen das Polster. Greife die Griffe im umgekehrten Untergriff. Ziehe die Griffe nach hinten zur Taille. Ziehe oben die Schulterblätter zusammen. Führe die Griffe kontrolliert in die volle Dehnung zurück."
+  },
+  "75": {
+    "description": "Körpergewichtsrudern unter einer fixierten Stange für den Rücken.",
+    "instructions": "Stelle eine Stange etwa auf Hüfthöhe ein und hänge dich darunter. Greife die Stange im Obergriff und halte den Körper gerade. Ziehe deine Brust zur Stange hoch. Ziehe oben die Schulterblätter zusammen. Lasse dich kontrolliert in den vollen Hang herab."
+  },
+  "76": {
+    "description": "Invertiertes Rudern mit erhöhten Füßen für einen höheren Schwierigkeitsgrad.",
+    "instructions": "Stelle eine Stange auf Hüfthöhe ein und lege die Füße auf eine Bank. Greife die Stange im Obergriff und halte den Körper waagerecht. Ziehe deine Brust zur Stange hoch. Ziehe oben die Schulterblätter zusammen. Lasse dich kontrolliert in den vollen Hang herab."
+  },
+  "77": {
+    "description": "Körpergewichtsrudern an Turnringen.",
+    "instructions": "Greife die Ringe und lehne dich mit geradem Körper zurück. Halte die Körpermitte durchgehend angespannt. Ziehe deine Brust zu den Griffen hoch und kontrolliere dabei die Ringe. Ziehe oben die Schulterblätter zusammen. Lasse dich kontrolliert in den vollen Hang herab."
+  },
+  "78": {
+    "description": "Körpergewichtsrudern an Ringen mit erhöhten Füßen für zusätzliche Intensität.",
+    "instructions": "Lege die Füße auf eine erhöhte Fläche und greife die Ringe. Halte den Körper waagerecht und die Körpermitte angespannt. Ziehe deine Brust zu den Griffen hoch und kontrolliere die Ringe. Ziehe oben die Schulterblätter zusammen. Lasse dich kontrolliert in den vollen Hang herab."
+  },
+  "79": {
+    "description": "Vorgebeugtes Rudern an der Multipresse.",
+    "instructions": "Beuge dich aus der Hüfte, bis dein Oberkörper fast parallel zum Boden ist. Greife die Stange im Obergriff. Ziehe die Stange entlang der geführten Bahn zum Bauch. Ziehe oben die Schulterblätter zusammen. Senke die Stange kontrolliert in die volle Dehnung ab."
+  },
+  "80": {
+    "description": "Einarmiges Kabelrudern für einseitiges Rückentraining.",
+    "instructions": "Setze oder stelle dich mit Blick zum Kabelzug und befestigtem Einzelgriff. Greife den Griff mit einer Hand. Ziehe den Griff seitlich zum Oberkörper. Spanne oben den Latissimus an. Strecke den Arm kontrolliert in die volle Dehnung aus."
+  },
+  "81": {
+    "description": "Sitzendes Rudern mit einem Widerstandsband.",
+    "instructions": "Setze dich mit ausgestreckten Beinen hin und schlinge das Band um die Füße. Greife die Bandenden mit beiden Händen. Ziehe die Griffe zum Bauch heran. Ziehe oben die Schulterblätter zusammen. Führe das Band kontrolliert in die volle Dehnung zurück."
+  },
+  "82": {
+    "description": "Latzug mit einem Widerstandsband.",
+    "instructions": "Befestige ein Widerstandsband sicher über Kopf. Greife das Band mit beiden Händen und knie oder sitze darunter. Ziehe das Band nach unten zur Brust. Spanne unten den Latissimus an. Führe das Band kontrolliert in die volle Dehnung zurück."
+  },
+  "83": {
+    "description": "Face Pull mit einem Widerstandsband.",
+    "instructions": "Befestige ein Widerstandsband etwa auf Gesichtshöhe. Greife das Band mit beiden Händen und gehe für Spannung zurück. Ziehe das Band zum Gesicht und stelle die Ellbogen nach außen. Drehe oben die Hände nach außen. Führe das Band kontrolliert in die Ausgangsposition zurück."
+  },
+  "84": {
+    "description": "Einarmiges Kettlebell-Rudern für einseitiges Rückentraining.",
+    "instructions": "Beuge dich mit geradem Rücken aus der Hüfte und stütze eine Hand am Oberschenkel oder einer Bank ab. Greife die Kettlebell mit der anderen Hand. Ziehe die Kettlebell zur Hüfte und halte den Ellbogen nah am Körper. Spanne oben den Latissimus an. Senke die Kettlebell kontrolliert in die volle Dehnung ab."
+  },
+  "85": {
+    "description": "Langsamer exzentrischer Klimmzug zum Aufbau von Zugkraft.",
+    "instructions": "Springe oder steige in die obere Position, sodass dein Kinn über der Stange ist. Greife die Stange im Obergriff. Lasse dich so langsam wie möglich ab. Behalte während des gesamten Absenkens die Kontrolle. Kehre oben in die Startposition zurück und wiederhole."
+  },
+  "86": {
+    "description": "Überzüge am Kabelzug mit gestreckten Armen für starke Dehnung und Kontraktion des Latissimus.",
+    "instructions": "Stelle dich mit Blick zum Kabelzug bei hoch eingestellter Stange hin. Greife die Stange mit gestreckten Armen. Ziehe die Stange in einem Bogen von über Kopf bis zu den Oberschenkeln. Spanne unten den Latissimus an. Führe die Stange kontrolliert in die volle Dehnung zurück."
+  },
+  "87": {
+    "description": "Überzugsmaschine, die den Latissimus über einen weiten Bogen isoliert.",
+    "instructions": "Setze dich mit der Brust gegen das Polster und greife die Griffe über Kopf. Spanne die Körpermitte an und halte den Oberkörper aufrecht. Ziehe die Griffe in einem flüssigen Bogen nach unten und vorn. Spanne unten den Latissimus an und kehre kontrolliert zurück."
+  },
+  "88": {
+    "description": "Stehendes Langhanteldrücken für die gesamte Schulterentwicklung.",
+    "instructions": "Stelle dich schulterbreit hin und halte die Stange auf Schulterhöhe. Spanne die Körpermitte und die Gesäßmuskulatur an. Drücke die Stange gerade über Kopf bis zur vollständigen Streckung. Senke sie kontrolliert zurück auf die Schultern ab."
+  },
+  "89": {
+    "description": "Sitzendes Überkopfdrücken mit der Langhantel bei geringerer Beteiligung des Unterkörpers.",
+    "instructions": "Setze dich auf eine Bank mit Rückenlehne und halte die Stange auf Schulterhöhe. Spanne die Körpermitte an und halte den Rücken am Polster. Drücke die Stange gerade über Kopf bis zur Streckung. Senke sie kontrolliert zurück auf die Schultern ab."
+  },
+  "90": {
+    "description": "Überkopfdrücken mit Beinschwung zum Bewegen schwererer Gewichte.",
+    "instructions": "Stelle dich hin und halte die Stange auf Schulterhöhe. Gehe durch Beugen der Knie leicht in die Kniebeuge. Stoße dich explosiv aus den Beinen ab und drücke die Stange über Kopf. Senke sie kontrolliert zurück auf die Schultern ab."
+  },
+  "91": {
+    "description": "Sitzendes Kurzhanteldrücken für eine ausgewogene Schulterentwicklung.",
+    "instructions": "Setze dich auf eine Bank mit Rückenlehne und halte die Kurzhanteln auf Schulterhöhe. Spanne die Körpermitte an und halte die Handgelenke stabil über den Ellbogen. Drücke die Kurzhanteln über Kopf, bis deine Arme gestreckt sind. Senke sie kontrolliert zurück auf Schulterhöhe ab."
+  },
+  "92": {
+    "description": "Rotierendes Kurzhanteldrücken, das alle drei Köpfe des Deltamuskels anspricht.",
+    "instructions": "Setze dich hin und halte die Kurzhanteln vor den Schultern, Handflächen zu dir zeigend. Drehe die Handflächen beim Überkopfdrücken nach außen. Strecke die Arme oben vollständig aus. Kehre die Drehung beim Absenken in die Ausgangsposition um."
+  },
+  "93": {
+    "description": "Seitheben mit Kurzhanteln für den seitlichen Deltamuskel.",
+    "instructions": "Stelle dich aufrecht hin und halte in jeder Hand eine Kurzhantel seitlich am Körper. Halte die Ellbogen leicht gebeugt. Hebe die Kurzhanteln seitlich bis auf Schulterhöhe an. Senke sie langsam wieder ab."
+  },
+  "94": {
+    "description": "Frontheben mit Kurzhanteln für den vorderen Deltamuskel.",
+    "instructions": "Stelle dich hin und halte die Kurzhanteln vor deinen Oberschenkeln. Halte die Ellbogen leicht gebeugt. Hebe die Kurzhanteln nach vorn bis auf Schulterhöhe an. Senke sie kontrolliert wieder ab."
+  },
+  "95": {
+    "description": "Vorgebeugtes Seitheben zur Isolation der hinteren Deltamuskeln.",
+    "instructions": "Beuge dich aus der Hüfte nach vorn, sodass die Kurzhanteln unter der Brust hängen. Halte die Ellbogen leicht gebeugt und den Rücken gerade. Hebe die Kurzhanteln seitlich an und spanne die hinteren Deltamuskeln an. Senke sie langsam wieder ab."
+  },
+  "96": {
+    "description": "Seitheben am Kabelzug für konstante Spannung auf dem seitlichen Deltamuskel.",
+    "instructions": "Stelle dich seitlich zu einem tief eingestellten Kabelzug und greife den Griff vor dem Körper. Halte den Ellbogen leicht gebeugt. Hebe den Griff seitlich bis auf Schulterhöhe an. Senke ihn kontrolliert wieder ab."
+  },
+  "97": {
+    "description": "Frontheben am Kabelzug für den vorderen Deltamuskel.",
+    "instructions": "Stelle dich mit dem Rücken zu einem tiefen Kabelzug und halte den Griff zwischen den Beinen. Halte den Ellbogen leicht gebeugt. Hebe den Griff nach vorn bis auf Schulterhöhe an. Senke ihn kontrolliert wieder ab."
+  },
+  "98": {
+    "description": "Reverse Fly am Kabelzug zur Isolation der hinteren Deltamuskeln.",
+    "instructions": "Stelle zwei Kabelzüge auf Schulterhöhe ein und greife jeweils den gegenüberliegenden Griff, sodass sich die Kabel kreuzen. Halte die Arme leicht gebeugt. Ziehe die Griffe nach außen und hinten und spanne die hinteren Deltamuskeln an. Kehre kontrolliert in die Ausgangsposition zurück."
+  },
+  "99": {
+    "description": "Aufrechtes Rudern am Kabelzug für seitliche Deltamuskeln und Trapezmuskel.",
+    "instructions": "Stelle dich vor einen tiefen Kabelzug und halte eine gerade Stange. Ziehe die Stange am Körper entlang nach oben, wobei die Ellbogen führen. Führe sie bis auf Brusthöhe und halte die Ellbogen über den Handgelenken. Senke sie kontrolliert wieder ab."
+  },
+  "100": {
+    "description": "Face Pull am Kabelzug für hintere Deltamuskeln und Rotatorenmanschette.",
+    "instructions": "Befestige ein Seil auf Höhe der oberen Brust und greife beide Enden. Ziehe das Seil zum Gesicht und stelle die Ellbogen nach außen. Drehe am Ende des Zugs die Hände nach außen. Kehre kontrolliert in die Ausgangsposition zurück."
+  },
+  "101": {
+    "description": "Sitzendes Schulterdrücken an der Maschine entlang einer geführten Bahn.",
+    "instructions": "Setze dich mit dem Rücken gegen das Polster und greife die Griffe. Spanne die Körpermitte an und stelle die Füße fest auf. Drücke die Griffe über Kopf, bis deine Arme gestreckt sind. Senke sie kontrolliert zurück auf Schulterhöhe ab."
+  },
+  "102": {
+    "description": "Seitheben an der Maschine zur Isolation der seitlichen Deltamuskeln.",
+    "instructions": "Setze dich hin und lege die Oberarme gegen die Polster. Halte den Oberkörper aufrecht und ruhig. Hebe die Arme seitlich gegen den Widerstand an. Senke sie langsam wieder ab."
+  },
+  "103": {
+    "description": "Reverse Fly an der Maschine zur Isolation der hinteren Deltamuskeln.",
+    "instructions": "Setze dich mit Blick zum Polster hin und greife die Griffe auf Schulterhöhe. Halte die Arme leicht gebeugt. Drücke die Griffe nach hinten und außen und spanne die hinteren Deltamuskeln an. Kehre kontrolliert in die Ausgangsposition zurück."
+  },
+  "104": {
+    "description": "Schulterdrücken an der Multipresse für zusätzliche Stabilität.",
+    "instructions": "Setze dich auf eine Bank unter die Stange der Multipresse. Greife die Stange auf Schulterhöhe etwas breiter als schulterbreit. Drücke die Stange entlang der geführten Bahn gerade nach oben bis zur Streckung. Senke sie kontrolliert zurück auf die Schultern ab."
+  },
+  "105": {
+    "description": "Überkopfdrücken mit der Kettlebell für Schulterkraft und Stabilität.",
+    "instructions": "Halte eine Kettlebell in der Rack-Position an deiner Schulter. Spanne die Körpermitte an und halte das Handgelenk gerade. Drücke die Kettlebell über Kopf, bis dein Arm gestreckt ist. Senke sie kontrolliert zurück in die Rack-Position ab."
+  },
+  "106": {
+    "description": "Bandziehen zur Seite für hintere Deltamuskeln und oberen Rücken.",
+    "instructions": "Halte ein Widerstandsband mit beiden Händen vor dir auf Schulterhöhe. Halte die Arme gestreckt. Ziehe das Band auseinander und ziehe dabei die Schulterblätter zusammen. Kehre langsam in die Ausgangsposition zurück."
+  },
+  "107": {
+    "description": "Pike-Liegestütz, der die Schultern mit dem eigenen Körpergewicht belastet.",
+    "instructions": "Starte in der herabschauenden Hundeposition mit hochgehobener Hüfte in einem umgekehrten V. Halte die Arme gestreckt und den Kopf zwischen den Armen. Beuge die Ellbogen, um den Kopf zum Boden zu senken. Drücke dich wieder in die Ausgangsposition hoch."
+  },
+  "108": {
+    "description": "Fortgeschrittenes Überkopfdrücken mit vollem Körpergewicht an der Wand.",
+    "instructions": "Schwinge dich in den Handstand, sodass die Fersen an der Wand anliegen. Spanne die Körpermitte an und halte den Körper gerade. Beuge die Ellbogen, um den Kopf zum Boden zu senken. Drücke dich wieder bis zur vollständigen Armstreckung nach oben."
+  },
+  "109": {
+    "description": "Y-Heben für unteren Trapezmuskel und hintere Deltamuskeln.",
+    "instructions": "Beuge dich aus der Hüfte nach vorn und lasse die Kurzhanteln nach unten hängen. Halte die Arme weitgehend gestreckt. Hebe die Kurzhanteln diagonal nach oben und außen in eine Y-Form. Senke sie kontrolliert wieder ab."
+  },
+  "110": {
+    "description": "Außenrotation am Kabelzug für die Gesundheit der Rotatorenmanschette.",
+    "instructions": "Stelle dich seitlich zum Kabelzug und halte den Ellbogen eng am Körper. Winkle den Ellbogen auf 90 Grad an und halte den Griff vor dem Körper. Drehe den Unterarm gegen den Widerstand nach außen vom Körper weg. Kehre langsam in die Ausgangsposition zurück."
+  },
+  "111": {
+    "description": "Innenrotation am Kabelzug zur Kräftigung der Rotatorenmanschette.",
+    "instructions": "Stelle dich seitlich zum Kabelzug und halte den Ellbogen eng am Körper. Winkle den Ellbogen auf 90 Grad an und halte den Griff seitlich vom Körper. Drehe den Unterarm gegen den Widerstand nach innen vor den Körper. Kehre kontrolliert in die Ausgangsposition zurück."
+  },
+  "112": {
+    "description": "Einarmiges Landmine-Drücken für die Schultern in einem schrägen Winkel.",
+    "instructions": "Halte das Ende einer in einer Landmine fixierten Stange mit einer Hand auf Schulterhöhe. Spanne die Körpermitte an und stelle die Füße versetzt auf. Drücke die Stange nach oben und vorn, bis dein Arm gestreckt ist. Senke sie kontrolliert zurück zur Schulter ab."
+  },
+  "113": {
+    "description": "Sitzendes Überkopfdrücken auf dem Boden mit hohen Anforderungen an Rumpf und Schultern.",
+    "instructions": "Setze dich mit gestreckten Beinen vor dir auf den Boden. Halte die Stange auf Schulterhöhe und spanne die Körpermitte fest an. Drücke die Stange gerade über Kopf bis zur Streckung. Senke sie kontrolliert zurück auf die Schultern ab."
+  },
+  "114": {
+    "description": "Armheben in der Schulterblattebene für die Schultergesundheit.",
+    "instructions": "Stelle dich hin und halte die Kurzhanteln vor den Oberschenkeln, Handflächen zueinander. Halte die Ellbogen leicht gebeugt. Hebe die Kurzhanteln in einem Winkel von etwa 30 Grad nach vorn-seitlich bis auf Schulterhöhe. Senke sie langsam wieder ab."
+  },
+  "115": {
+    "description": "Kombinierte Hebeübung für hintere Schulter und oberen Rücken.",
+    "instructions": "Lege dich bäuchlings auf eine Schrägbank oder den Boden und halte leichte Kurzhanteln. Hebe die Arme über Kopf in eine Y-Form. Senke sie ab und hebe sie dann seitlich in eine T-Form. Ziehe die Ellbogen abschließend in eine W-Form nach hinten, bevor du sie senkst."
+  },
+  "116": {
+    "description": "Cuban Press aus Rotation und Drücken für die Schultergesundheit.",
+    "instructions": "Halte die Kurzhanteln im Neutralgriff mit gebeugten Ellbogen seitlich am Körper. Rotiere die Unterarme nach außen und oben bis auf Schulterhöhe. Drücke die Kurzhanteln über Kopf, bis die Arme gestreckt sind. Führe die Bewegung beim Absenken in umgekehrter Reihenfolge aus."
+  },
+  "117": {
+    "description": "Einarmiges Überkopfdrücken mit der Kettlebell für einseitige Kraft.",
+    "instructions": "Halte eine Kettlebell in der Rack-Position an einer Schulter. Spanne die Körpermitte an, um ein Seitneigen zu verhindern. Drücke die Kettlebell über Kopf, bis dein Arm gestreckt ist. Senke sie kontrolliert in die Rack-Position ab und wechsle die Arme."
+  },
+  "118": {
+    "description": "Klassischer stehender Langhantel-Curl für Bizepsmasse.",
+    "instructions": "Stelle dich hin und halte die Langhantel im Untergriff auf Hüft-/Taillenhöhe. Halte die Ellbogen eng an den Seiten. Rolle die Stange nach oben und spanne dabei den Bizeps an. Senke sie kontrolliert wieder ab."
+  },
+  "119": {
+    "description": "SZ-Stangen-Curl für eine angenehmere Handgelenksposition.",
+    "instructions": "Stelle dich hin und greife die SZ-Stange an den abgewinkelten inneren Griffen. Halte die Ellbogen fest an den Seiten. Rolle die Stange nach oben und spanne den Bizeps an. Senke sie langsam wieder ab."
+  },
+  "120": {
+    "description": "Klassischer Kurzhantel-Curl für die Bizepsentwicklung.",
+    "instructions": "Stelle dich hin und halte in jeder Hand eine Kurzhantel seitlich am Körper, Handflächen nach vorn. Halte die Ellbogen eng am Körper. Rolle die Kurzhanteln nach oben und spanne den Bizeps an. Senke sie kontrolliert wieder ab."
+  },
+  "121": {
+    "description": "Hammer-Curl für den Armbeuger (Brachialis) und die Unterarme.",
+    "instructions": "Stelle dich hin und halte die Kurzhanteln seitlich im Neutralgriff. Die Handflächen zeigen während der gesamten Bewegung zueinander. Rolle die Kurzhanteln nach oben und halte die Ellbogen eng. Senke sie langsam wieder ab."
+  },
+  "122": {
+    "description": "Schrägbank-Curl, der den langen Bizepskopf dehnt.",
+    "instructions": "Lehne dich auf einer Schrägbank zurück und halte in jeder Hand eine Kurzhantel. Lasse die Arme hinter dem Oberkörper gerade nach unten hängen. Rolle die Kurzhanteln aus dieser gedehnten Position nach oben und spanne den Bizeps an. Senke sie kontrolliert wieder ab."
+  },
+  "123": {
+    "description": "Scott-Curl mit einer Kurzhantel für strikte Bizepsisolation.",
+    "instructions": "Lege deinen Oberarm mit einer Kurzhantel in der Hand auf das Scott-Pult. Lasse den Arm entlang des Polsters gestreckt nach unten. Rolle die Kurzhantel nach oben und spanne den Bizeps an. Senke sie langsam wieder in die gedehnte Position ab."
+  },
+  "124": {
+    "description": "Konzentrations-Curl für eine isolierte Spitzenkontraktion des Bizeps.",
+    "instructions": "Setze dich auf eine Bank und stütze den arbeitenden Ellbogen an der Innenseite des Oberschenkels ab. Lasse die Kurzhantel gestreckt nach unten hängen. Rolle sie nach oben und spanne den Bizeps an. Senke sie kontrolliert wieder ab."
+  },
+  "125": {
+    "description": "Zottman-Curl mit proniertem Absenken für die Unterarme.",
+    "instructions": "Stelle dich hin und halte die Kurzhanteln seitlich mit den Handflächen nach vorn. Rolle die Kurzhanteln im Supinationsgriff nach oben. Drehe oben die Handflächen nach unten. Senke die Kurzhanteln im Obergriff ab und drehe sie unten wieder zurück."
+  },
+  "126": {
+    "description": "Bizeps-Curl am Kabelzug für konstante Spannung über den gesamten Bewegungsradius.",
+    "instructions": "Stelle dich vor einen tiefen Kabelzug und greife die Stange oder den Griff. Halte die Ellbogen eng an den Seiten. Rolle den Griff nach oben und spanne den Bizeps an. Senke ihn langsam wieder ab."
+  },
+  "127": {
+    "description": "Hammer-Curl mit dem Seil am Kabelzug für den Brachialis.",
+    "instructions": "Stelle dich vor einen tiefen Kabelzug und greife ein Seil im Neutralgriff. Die Handflächen zeigen zueinander und die Ellbogen bleiben eng. Rolle das Seil nach oben und spanne den Bizeps an. Senke es kontrolliert wieder ab."
+  },
+  "128": {
+    "description": "Scott-Curl am Kabelzug für konstante Spannung.",
+    "instructions": "Lege die Oberarme auf das Scott-Pult und greife den Kabelgriff. Lasse die Arme entlang des Polsters nach unten gleiten. Rolle den Griff nach oben und spanne den Bizeps an. Senke ihn kontrolliert wieder in die gedehnte Position ab."
+  },
+  "129": {
+    "description": "Bizeps-Curl an der Maschine für eine geführte Isolationsbewegung.",
+    "instructions": "Setze dich hin, lege die Oberarme auf das Polster und greife die Griffe. Halte den Oberkörper aufrecht. Rolle die Griffe nach oben und spanne den Bizeps an. Senke sie entlang der Maschinenbahn wieder ab."
+  },
+  "130": {
+    "description": "Scott-Curl-Maschine mit Armauflage für isoliertes Bizepstraining.",
+    "instructions": "Setze dich hin und lege die Rückseiten der Oberarme flach auf das Polster. Greife die Griffe mit den Handflächen nach oben. Rolle die Griffe durch Anspannen des Bizeps nach oben. Senke sie kontrolliert in die gedehnte Position ab."
+  },
+  "131": {
+    "description": "Klimmzug im Untergriff mit Schwerpunkt auf Bizeps und Rücken.",
+    "instructions": "Greife die Stange schulterbreit so, dass die Handflächen zu dir zeigen. Hänge mit gestreckten Armen und angespannter Körpermitte. Ziehe dein Kinn über die Stange, indem du die Ellbogen nach unten führst. Lasse dich kontrolliert in den vollen Hang herab."
+  },
+  "132": {
+    "description": "Langhantel-Curl im Obergriff für Brachialis und Unterarmstrecker.",
+    "instructions": "Halte die Langhantel schulterbreit im Obergriff. Halte die Ellbogen eng an den Seiten. Rolle die Stange nach oben und halte die Handgelenke fest. Senke die Stange langsam in die Ausgangsposition ab."
+  },
+  "133": {
+    "description": "Bizeps-Curl mit einer Kettlebell.",
+    "instructions": "Halte die Kettlebell am Griff mit der Handfläche nach oben. Halte den Ellbogen fest an der Seite. Rolle die Kettlebell durch Anspannen des Bizeps nach oben. Senke sie langsam bis zur vollständigen Streckung ab."
+  },
+  "134": {
+    "description": "Scott-Curl mit der SZ-Stange für mehr Handgelenkskomfort.",
+    "instructions": "Lege die Rückseiten der Oberarme auf das Scott-Pult. Greife die SZ-Stange an den abgewinkelten Bereichen. Rolle die Stange nach oben und spanne den Bizeps an. Senke sie kontrolliert in die volle Dehnung ab."
+  },
+  "135": {
+    "description": "Trizepsdrücken am Kabelzug mit gerader Stange für die Trizepsentwicklung.",
+    "instructions": "Stelle dich mit Blick zum Kabelzug bei Stange auf Brusthöhe hin. Greife die Stange mit den Handflächen nach unten und engen Ellbogen. Drücke die Stange nach unten, bis die Arme gestreckt sind. Spanne den Trizeps an und führe die Stange kontrolliert zurück."
+  },
+  "136": {
+    "description": "Trizepsdrücken am Kabelzug mit dem Seil für starke Spitzenkontraktion.",
+    "instructions": "Stelle dich mit Blick zum Kabelzug und greife das Seil mit beiden Händen. Halte die Ellbogen eng am Körper. Drücke nach unten und ziehe die Seilenden unten auseinander. Spanne den Trizeps an und führe das Seil langsam zurück."
+  },
+  "137": {
+    "description": "Einarmiges Trizepsdrücken am Kabelzug für einseitiges Trizepstraining.",
+    "instructions": "Stelle dich mit Blick zum Kabelzug und greife den Griff mit einer Hand. Halte den Ellbogen eng an der Seite. Drücke den Griff nach unten, bis der Arm gestreckt ist. Spanne den Trizeps an und führe den Griff kontrolliert zurück."
+  },
+  "138": {
+    "description": "Überkopf-Trizepsstrecken am Kabelzug mit Fokus auf den langen Trizepskopf.",
+    "instructions": "Stelle dich mit dem Rücken zum tief eingestellten Seilzug. Halte das Seil über Kopf bei gebeugten Ellbogen. Strecke die Arme nach vorn und oben durch. Spanne den Trizeps an und senke das Seil kontrolliert ab."
+  },
+  "139": {
+    "description": "Liegendes Trizepsstrecken mit der Langhantel (Skull Crusher) für Trizepsmasse.",
+    "instructions": "Lege dich flach auf eine Bank und halte die Langhantel über deiner Brust. Halte die Oberarme senkrecht und fixiert. Beuge die Ellbogen, um die Stange zur Stirn abzusenken. Strecke die Arme, um die Stange wieder nach oben zu drücken."
+  },
+  "140": {
+    "description": "Skull Crusher mit der SZ-Stange für handgelenkschonendes Trizepstraining.",
+    "instructions": "Lege dich flach auf eine Bank und halte die SZ-Stange über deiner Brust. Halte die Oberarme ruhig und nach oben gerichtet. Senke die Stange durch Beugen der Ellbogen zur Stirn ab. Strecke die Arme wieder in die Ausgangsposition."
+  },
+  "141": {
+    "description": "Liegendes Trizepsstrecken mit Kurzhanteln für unabhängiges Armtraining.",
+    "instructions": "Lege dich flach auf eine Bank und halte in jeder Hand eine Kurzhantel über deiner Brust. Halte die Oberarme fixiert und senkrecht. Senke die Kurzhanteln seitlich neben den Kopf ab. Strecke die Arme wieder nach oben durch."
+  },
+  "142": {
+    "description": "Sitzendes Überkopf-Trizepsstrecken mit einer Kurzhantel für den langen Trizepskopf.",
+    "instructions": "Setze dich aufrecht hin und halte eine Kurzhantel mit beiden Händen über Kopf. Halte die Ellbogen nah am Kopf. Senke die Kurzhantel durch Beugen der Ellbogen hinter den Kopf ab. Strecke die Arme, um sie wieder nach oben zu drücken."
+  },
+  "143": {
+    "description": "Vorgebeugtes Kurzhantel-Kickback zur Isolation des Trizeps.",
+    "instructions": "Beuge dich mit geradem Rücken aus der Hüfte nach vorn. Halte eine Kurzhantel, wobei der Oberarm parallel zum Oberkörper bleibt. Strecke den Arm gerade nach hinten bis zur vollständigen Streckung. Spanne den Trizeps an und kehre kontrolliert zurück."
+  },
+  "144": {
+    "description": "Enges Bankdrücken zum Aufbau von Trizepsmasse.",
+    "instructions": "Lege dich flach auf die Bank und greife die Stange schulterbreit. Senke die Stange zur unteren Brust ab und halte die Ellbogen eng am Körper. Drücke die Stange wieder bis zur vollständigen Streckung nach oben. Halte die Handgelenke während der gesamten Bewegung gerade."
+  },
+  "145": {
+    "description": "Enger Liegestütz mit Fokus auf den Trizeps.",
+    "instructions": "Lege deine Hände unter der Brust so zusammen, dass sie eine Raute bilden. Halte deinen Körper von Kopf bis Ferse in einer geraden Linie. Senke deine Brust durch Beugen der Ellbogen zu den Händen ab. Drücke dich wieder nach oben und konzentriere dich dabei auf den Trizeps."
+  },
+  "146": {
+    "description": "Aufrechter Dip am Barren für die Trizepsentwicklung.",
+    "instructions": "Greife die Barrenholme und stütze dich mit gestreckten Armen ab. Halte den Oberkörper aufrecht, um den Trizeps stärker zu belasten. Senke deinen Körper durch Beugen der Ellbogen ab. Drücke dich wieder bis zur vollständigen Streckung nach oben."
+  },
+  "147": {
+    "description": "Bank-Dip zur Trizepsisolation mit dem eigenen Körpergewicht.",
+    "instructions": "Lege deine Hände hinter dir auf die Kante einer Bank. Strecke die Beine nach vorn aus, sodass die Fersen auf dem Boden stehen. Senke deinen Körper durch Beugen der Ellbogen ab. Drücke dich wieder nach oben, bis deine Arme gestreckt sind."
+  },
+  "148": {
+    "description": "Trizepsstrecken an Turnringen.",
+    "instructions": "Greife die Ringe und lehne dich mit gestreckten Armen nach vorn. Halte den Körper gerade und die Körpermitte angespannt. Beuge die Ellbogen, um den Körper nach vorn abzusenken. Strecke die Arme, um dich in die Ausgangsposition zurückzudrücken."
+  },
+  "149": {
+    "description": "Trizepsstrecken an der Maschine mit geführter Bewegungsbahn.",
+    "instructions": "Setze dich hin und lege die Arme auf das Polster. Greife die Griffe mit gebeugten Ellbogen. Drücke die Griffe durch Strecken der Arme nach unten. Spanne den Trizeps an und kehre entlang der Maschinenbahn zurück."
+  },
+  "150": {
+    "description": "Trizepsdrücken mit einem Widerstandsband.",
+    "instructions": "Befestige das Band sicher über Kopf. Greife die Enden und halte die Ellbogen eng an den Seiten. Drücke die Hände nach unten, bis die Arme vollständig gestreckt sind. Spanne den Trizeps an und kehre langsam gegen den Bandwiderstand zurück."
+  },
+  "151": {
+    "description": "Überkopf-Trizepsstrecken mit einem Widerstandsband.",
+    "instructions": "Stelle dich auf das Band und halte die Enden hinter dem Kopf. Halte die Ellbogen nach vorn gerichtet und nah am Kopf. Strecke die Arme gegen den Widerstand des Bandes über Kopf. Senke sie kontrolliert in die Ausgangsposition ab."
+  },
+  "152": {
+    "description": "Überkopf-Trizepsstrecken mit einer Kettlebell.",
+    "instructions": "Halte die Kettlebell mit beiden Händen über Kopf. Halte die Ellbogen nah am Kopf. Senke die Kettlebell durch Beugen der Ellbogen hinter den Kopf ab. Strecke die Arme, um sie wieder nach oben zu drücken."
+  },
+  "153": {
+    "description": "Stehendes Überkopf-Trizepsstrecken mit einer SZ-Stange.",
+    "instructions": "Stelle oder setze dich aufrecht hin und halte die SZ-Stange über Kopf. Halte die Ellbogen nach vorn gerichtet und eng zusammen. Senke die Stange durch Beugen der Ellbogen hinter den Kopf ab. Strecke die Arme, um die Stange wieder nach oben zu drücken."
+  },
+  "154": {
+    "description": "Einarmiges liegendes Trizepsstrecken mit Kurzhantel für einseitiges Trizepstraining.",
+    "instructions": "Lege dich flach auf eine Bank und halte eine Kurzhantel über deiner Schulter. Halte den Oberarm fixiert und senkrecht. Senke die Kurzhantel durch Beugen des Ellbogens neben deinen Kopf ab. Strecke den Arm, um sie wieder nach oben zu drücken."
+  },
+  "155": {
+    "description": "Klassischer Crunch für die oberen Bauchmuskeln.",
+    "instructions": "Lege dich auf den Rücken, winkle die Knie an und stelle die Füße flach auf. Lege die Hände hinter den Kopf oder gekreuzt auf die Brust. Rolle die Schultern durch Anspannen der Bauchmuskeln vom Boden ab. Senke den Oberkörper kontrolliert wieder ab."
+  },
+  "156": {
+    "description": "Crunch mit Zusatzgewicht für progressive Bauchmuskelbelastung.",
+    "instructions": "Lege dich auf den Rücken, winkle die Knie an und stelle die Füße flach auf. Halte eine Hantelscheibe vor deiner Brust. Rolle die Schultern gegen den zusätzlichen Widerstand vom Boden ab. Senke den Oberkörper kontrolliert wieder ab."
+  },
+  "157": {
+    "description": "Umgekehrter Crunch für die unteren Bauchmuskeln.",
+    "instructions": "Lege dich auf den Rücken und lege die Hände seitlich neben den Körper. Winkle die Knie an und bringe sie über die Hüfte. Rolle die Hüfte vom Boden ab, indem du die Knie zur Brust ziehst. Senke sie kontrolliert wieder ab."
+  },
+  "158": {
+    "description": "Bicycle Crunch für die geraden und schrägen Bauchmuskeln.",
+    "instructions": "Lege dich auf den Rücken und lege die Hände hinter den Kopf. Hebe Schultern und Beine vom Boden ab. Führe einen Ellbogen zum gegenüberliegenden Knie, während du das andere Bein streckst. Wechsle die Seiten in einer flüssigen Tretbewegung."
+  },
+  "159": {
+    "description": "Seitlicher Crunch für die schrägen Bauchmuskeln.",
+    "instructions": "Lege dich auf den Rücken, winkle die Knie an und lege sie zu einer Seite ab. Lege die Hände hinter den Kopf. Ziehe die Schulter nach oben in Richtung Hüfte, um die schrägen Bauchmuskeln zu treffen. Senke dich ab, wiederhole die Bewegung und wechsle anschließend die Seite."
+  },
+  "160": {
+    "description": "Kniender Kabelzug-Crunch für Bauchmuskeltraining mit Zusatzgewicht.",
+    "instructions": "Knie dich vor den Kabelzug und halte das Seil seitlich neben dem Kopf. Halte die Hüfte ruhig in Position. Rolle den Oberkörper nach unten ein und führe die Ellbogen zu den Oberschenkeln. Spanne die Bauchmuskeln an und kehre kontrolliert zurück."
+  },
+  "161": {
+    "description": "Holzhacker am Kabelzug für Rotationskraft in der Körpermitte.",
+    "instructions": "Stelle den Kabelzug hoch ein und greife den Griff mit beiden Händen. Stelle dich seitlich in schulterbreitem Stand hin. Ziehe das Kabel diagonal von oben nach unten vor dem Körper entlang. Rotiere aus der Körpermitte und kehre kontrolliert zurück."
+  },
+  "162": {
+    "description": "Hängendes Beinheben für die unteren Bauchmuskeln.",
+    "instructions": "Hänge dich mit vollständig gestreckten Armen an eine Stange. Halte die Beine gestreckt und die Körpermitte angespannt. Hebe die Beine durch Einrollen des Beckens mindestens bis in die Waagerechte. Senke sie langsam und ohne Schwung wieder ab."
+  },
+  "163": {
+    "description": "Hängendes Knieheben für die unteren Bauchmuskeln.",
+    "instructions": "Hänge dich mit vollständig gestreckten Armen an eine Stange. Halte die Körpermitte angespannt und vermeide Schwung. Ziehe die Knie durch Einrollen des Beckens zur Brust. Senke sie langsam in den Hang zurück."
+  },
+  "164": {
+    "description": "Hängender Scheibenwischer für die schrägen Bauchmuskeln.",
+    "instructions": "Hänge dich an eine Stange und hebe die Beine senkrecht nach oben. Halte die Beine geschlossen und die Körpermitte fest angespannt. Führe die Beine wie einen Scheibenwischer kontrolliert von einer Seite zur anderen. Bewege dich ruhig über den gesamten Bewegungsradius."
+  },
+  "165": {
+    "description": "Liegendes Beinheben für die unteren Bauchmuskeln.",
+    "instructions": "Lege dich flach auf den Rücken und lege die Hände seitlich neben den Körper. Halte die Beine gestreckt und geschlossen. Hebe die Beine auf 90 Grad an, während der untere Rücken am Boden bleibt. Senke sie langsam ab, ohne den Boden zu berühren."
+  },
+  "166": {
+    "description": "Klappmesser (V-Up) für die gesamte Bauchmuskulatur.",
+    "instructions": "Lege dich flach auf den Rücken und strecke die Arme über Kopf aus. Spanne die Körpermitte an. Hebe gleichzeitig Beine und Oberkörper an, um mit den Händen zu den Zehen zu greifen. Senke beides kontrolliert in die Ausgangsposition ab."
+  },
+  "167": {
+    "description": "Klassischer Unterarmstütz für Rumpfstabilität.",
+    "instructions": "Stütze dich auf die Unterarme, wobei die Ellbogen unter den Schultern liegen. Strecke die Beine nach hinten aus und stelle die Zehen auf. Halte deinen Körper von Kopf bis Ferse in einer geraden Linie. Spanne die Körpermitte an und halte die Position."
+  },
+  "168": {
+    "description": "Seitstütz für die schrägen Bauchmuskeln und seitliche Rumpfstabilität.",
+    "instructions": "Lege dich auf die Seite und stütze dich auf einem Unterarm ab. Lege die Füße übereinander und hebe die Hüfte vom Boden ab. Halte deinen Körper von Kopf bis Fuß in einer geraden Linie. Spanne die Körpermitte an, halte die Position und wechsle dann die Seite."
+  },
+  "169": {
+    "description": "Unterarmstütz mit Zusatzgewicht für eine höhere Rumpfbelastung.",
+    "instructions": "Gehe in den Unterarmstütz mit gerader Körperlinie. Lasse dir von einem Trainingspartner eine Hantelscheibe auf den oberen Rücken legen. Spanne die Körpermitte an und halte die Hüfte waagerecht. Halte die Position für die gewünschte Dauer."
+  },
+  "170": {
+    "description": "Hoher Stütz auf den Händen für Rumpfstabilität.",
+    "instructions": "Setze die Hände mit gestreckten Armen unter den Schultern auf. Strecke die Beine nach hinten aus und stelle die Zehen auf. Halte deinen Körper von Kopf bis Ferse in einer geraden Linie. Spanne die Körpermitte an und halte die Position."
+  },
+  "171": {
+    "description": "Kniendes Ausrollen mit dem Bauchroller für Rumpfkraft.",
+    "instructions": "Knie dich auf den Boden und greife den Bauchroller unter deinen Schultern. Spanne die Körpermitte an und kippe das Becken leicht ein. Rolle das Rad so weit nach vorn, wie du es kontrollieren kannst. Ziehe das Rad mithilfe der Bauchmuskeln wieder zurück."
+  },
+  "172": {
+    "description": "Stehendes Ausrollen mit dem Bauchroller für fortgeschrittene Rumpfkraft.",
+    "instructions": "Stelle dich hin und beuge dich nach unten, um den Bauchroller auf dem Boden zu greifen. Spanne die Körpermitte fest an, bevor du startest. Rolle das Rad nach vorn, bis dein Körper fast in der Plank-Position ist. Ziehe das Rad mithilfe der Bauchmuskeln zurück in den Stand."
+  },
+  "173": {
+    "description": "Rotationsübung für die schrägen Bauchmuskeln.",
+    "instructions": "Setze dich auf den Boden, winkle die Knie an und hebe die Füße leicht vom Boden ab. Lehne dich zurück, um die Körpermitte zu aktivieren, und halte die Wirbelsäule lang. Drehe den Oberkörper zu einer Seite und tippe neben der Hüfte auf den Boden. Drehe dich zur anderen Seite und wechsle kontrolliert ab."
+  },
+  "174": {
+    "description": "Rotationsübung mit Medizinball für die schrägen Bauchmuskeln.",
+    "instructions": "Setze dich auf den Boden, winkle die Knie an und hebe die Füße vom Boden ab. Halte einen Medizinball mit beiden Händen nah vor der Brust. Lehne dich leicht zurück und drehe den Oberkörper, um den Ball neben einer Hüfte abzutippen. Drehe dich zur anderen Seite und fahre kontrolliert im Wechsel fort."
+  },
+  "175": {
+    "description": "Dynamische Rumpf- und Ausdauerübung aus der Stützposition.",
+    "instructions": "Starte im hohen Stütz mit den Händen unter den Schultern. Spanne die Körpermitte an und halte die Hüfte waagerecht. Ziehe ein Knie zur Brust und wechsle dann schnell die Beine. Fahre in zügigem Tempo fort und halte dabei den Rücken gerade."
+  },
+  "176": {
+    "description": "Diagonaler Mountain Climber mit Schwerpunkt auf den schrägen Bauchmuskeln.",
+    "instructions": "Beginne im hohen Stütz mit den Händen unter den Schultern. Halte die Hüfte tief und die Körpermitte angespannt. Ziehe ein Knie diagonal unter dem Körper zum gegenüberliegenden Ellbogen. Kehre zurück und wiederhole die Bewegung schnell im Wechsel auf der anderen Seite."
+  },
+  "177": {
+    "description": "Rumpfstabilitätsübung zur Kontrolle gegen Hohlkreuz-Bildung.",
+    "instructions": "Lege dich auf den Rücken, strecke die Arme zur Decke und winkle die Knie über der Hüfte an. Drücke den unteren Rücken fest in den Boden, um die Körpermitte zu spannen. Strecke langsam einen Arm über Kopf und das gegenüberliegende Bein zum Boden aus. Kehre zurück und wiederhole kontrolliert im Wechsel auf der anderen Seite."
+  },
+  "178": {
+    "description": "Dead Bug mit Zusatzgewicht für eine erhöhte Rumpfstabilitäts-Herausforderung.",
+    "instructions": "Lege dich auf den Rücken und halte einen Medizinball mit gestreckten Armen über der Brust. Winkle die Knie über der Hüfte an und drücke den unteren Rücken in den Boden. Senke langsam ein Bein zum Boden ab, während der Ball ruhig über der Brust bleibt. Kehre zurück und wechsle kontrolliert die Beine."
+  },
+  "179": {
+    "description": "Isometrische Halteübung für Rumpfausdauer und Körperspannung.",
+    "instructions": "Lege dich flach auf den Rücken und strecke die Arme über Kopf aus. Drücke den unteren Rücken in den Boden und spanne die Bauchmuskeln an. Hebe Schultern und Beine leicht vom Boden ab, sodass der Körper eine flache Bananenform bildet. Halte die Position und atme ruhig weiter."
+  },
+  "180": {
+    "description": "Crunch-Variante für die oberen Bauchmuskeln.",
+    "instructions": "Lege dich auf den Rücken und strecke die Beine gerade zur Decke. Greife mit beiden Händen nach oben in Richtung Zehen. Hebe den oberen Rücken durch Anspannen der Bauchmuskeln vom Boden ab. Senke ihn kontrolliert wieder ab und wiederhole."
+  },
+  "181": {
+    "description": "Klassischer Sit-Up für die gesamte Bauchmuskulatur.",
+    "instructions": "Lege dich auf den Rücken, winkle die Knie an und stelle die Füße flach auf den Boden. Lege die Hände gekreuzt auf die Brust oder hinter den Kopf. Rolle den Oberkörper auf, bis sich die Brust zu den Knien bewegt. Senke dich kontrolliert wieder ab und wiederhole."
+  },
+  "182": {
+    "description": "Sit-Up mit Zusatzgewicht für progressive Bauchmuskelbelastung.",
+    "instructions": "Lege dich auf den Rücken, winkle die Knie an und stelle die Füße flach auf den Boden. Halte eine Hantelscheibe mit beiden Händen an deiner Brust. Rolle den Oberkörper zu den Knien auf und halte die Scheibe sicher fest. Senke dich kontrolliert wieder ab und wiederhole."
+  },
+  "183": {
+    "description": "Fortgeschrittene Rumpfübung für maximale Ganzkörperspannung.",
+    "instructions": "Lege dich auf eine Bank und greife hinter deinem Kopf zur Stabilisierung an die Bankkante. Spanne die Körpermitte an und hebe deinen gesamten Körper in einer geraden Linie nach oben. Halte den Körper steif, während du ihn langsam zur Bank absenkst. Stoppe kurz vor dem Aufsetzen und wiederhole."
+  },
+  "184": {
+    "description": "Isometrische Halteübung für Rumpf- und Hüftbeugerkraft.",
+    "instructions": "Stütze dein Körpergewicht auf deinen Händen oder einem Barren ab. Drücke dich kräftig nach unten heraus und hebe die Hüfte an. Strecke die Beine gerade nach vorn aus, sodass dein Körper ein L bildet. Halte die Position mit fest angespannter Körpermitte."
+  },
+  "185": {
+    "description": "Knieanziehen mit Seitdrehung für die schrägen Bauchmuskeln.",
+    "instructions": "Setze oder lehne dich zurück, sodass dein Oberkörper leicht von den Knien weg geneigt ist. Spanne die Körpermitte an, um die Wirbelsäule zu stützen. Ziehe die Knie zur Brust und drehe dabei den Oberkörper zu einer Seite. Senke die Beine ab und wiederhole die Drehung abwechselnd zu beiden Seiten."
+  },
+  "186": {
+    "description": "Beinheben am Dip-Ständer (Captain's Chair) für die unteren Bauchmuskeln.",
+    "instructions": "Lege die Unterarme auf die Polster und greife die Griffe des Captain's Chair. Lasse die Beine gerade nach unten hängen und drücke den Rücken ans Polster. Ziehe die Knie durch Anspannen der unteren Bauchmuskeln zur Brust. Senke die Beine langsam in die Ausgangsposition ab und wiederhole."
+  },
+  "187": {
+    "description": "Anti-Rotations-Drücken am Kabelzug für die Körpermitte.",
+    "instructions": "Stelle dich seitlich zum Kabelzug und halte den Griff vor der Brust. Stelle die Füße schulterbreit auf und spanne die Körpermitte an. Drücke den Griff gerade nach vorn, während du jeder Drehbewegung widerstehst. Halte kurz, führe den Griff zur Brust zurück und wechsle nach dem Satz die Seite."
+  },
+  "188": {
+    "description": "Rotationsbewegung am Kabelzug für kräftige schräge Bauchmuskeln.",
+    "instructions": "Stelle dich seitlich zum Kabelzug und greife den Griff mit beiden Händen. Halte die Arme gestreckt und die Körpermitte angespannt. Drehe den Oberkörper, um den Griff vor dem Körper entlangzuziehen. Kehre kontrolliert zurück und wechsle nach dem Satz die Seite."
+  },
+  "189": {
+    "description": "Kurzhantel-Überzüge auf dem Gymnastikball für Brust, Latissimus und Körpermitte.",
+    "instructions": "Setze dich auf einen Gymnastikball und laufe mit den Füßen nach vorn, bis der obere Rücken aufliegt und die Hüfte angehoben ist. Halte eine Kurzhantel mit beiden Händen und gestreckten Armen direkt über der Brust. Senke die Kurzhantel mit leicht gebeugten Ellbogen bogenförmig hinter den Kopf ab. Ziehe sie unter Rumpfspannung und Anspannung des Latissimus wieder über die Brust zurück."
+  },
+  "190": {
+    "description": "Crunch auf dem Gymnastikball für einen erweiterten Bewegungsradius.",
+    "instructions": "Setze dich auf einen Gymnastikball und laufe nach vorn, bis der untere Rücken auf dem Ball liegt. Lege die Hände hinter den Kopf oder gekreuzt auf die Brust. Strecke dich über den Ball nach hinten und rolle den Oberkörper dann durch Anspannen der Bauchmuskeln auf. Senke dich kontrolliert zurück und wiederhole."
+  },
+  "191": {
+    "description": "Stehendes Seitbeugen mit einer Kurzhantel für die schrägen Bauchmuskeln.",
+    "instructions": "Stelle dich aufrecht hin und halte eine Kurzhantel in einer Hand seitlich am Körper. Stelle die Füße schulterbreit auf und spanne die Körpermitte an. Neige dich seitlich zur beschwerten Seite und führe die Kurzhantel am Bein entlang nach unten. Richte dich durch Anspannen der schrägen Bauchmuskeln wieder auf und wechsle nach dem Satz die Seite."
+  },
+  "192": {
+    "description": "Stehendes Seitbeugen am Kabelzug für die schrägen Bauchmuskeln.",
+    "instructions": "Stelle dich seitlich zu einem tiefen Kabelzug und greife den Griff mit der nahen Hand. Stelle die Füße schulterbreit auf und spanne die Körpermitte an. Neige dich seitlich gegen den Widerstand vom Gerät weg. Richte dich durch Anspannen der schrägen Bauchmuskeln wieder auf und wechsle nach dem Satz die Seite."
+  },
+  "193": {
+    "description": "Kniendes Ausrollen mit einer beladenen Langhantel für die Körpermitte.",
+    "instructions": "Knie dich auf den Boden und greife eine beladene Langhantel mit beiden Händen. Spanne die Körpermitte an und halte den Rücken gerade. Rolle die Stange nach vorn und strecke deinen Körper in eine gerade Linie. Ziehe die Stange durch Anspannen der Bauchmuskeln zu den Knien zurück."
+  },
+  "194": {
+    "description": "Klassische Kniebeuge mit der Langhantel für Kraft im gesamten Unterkörper.",
+    "instructions": "Lege die Stange auf deinen oberen Rücken und trete aus der Ablage. Stelle die Füße schulterbreit auf, Zehen leicht nach außen gedreht. Gehe in die Kniebeuge, bis deine Oberschenkel mindestens parallel zum Boden sind. Drücke dich über die Fersen zurück in den aufrechten Stand."
+  },
+  "195": {
+    "description": "Frontkniebeuge mit Schwerpunkt auf Quadrizeps und oberem Rücken.",
+    "instructions": "Lege die Stange auf die vorderen Schultern und richte die Ellbogen nach vorn. Trete zurück und stelle die Füße schulterbreit auf. Gehe in die Kniebeuge und halte den Oberkörper aufrecht sowie die Brust gehoben. Drücke dich über die Fersen zurück in den Stand."
+  },
+  "196": {
+    "description": "Überkopfkniebeuge für Beweglichkeit und Rumpfstabilität.",
+    "instructions": "Halte die Langhantel mit weitem Griff und gestreckten Armen über Kopf. Stelle die Füße schulterbreit auf und spanne die Körpermitte an. Gehe in die Kniebeuge und halte die Stange dabei genau über dem Kopf ausbalanciert. Drücke dich über die Fersen zurück in den Stand."
+  },
+  "197": {
+    "description": "Goblet Squat mit einer Kurzhantel vor der Brust.",
+    "instructions": "Halte eine Kurzhantel senkrecht mit beiden Händen vor deiner Brust. Stelle die Füße schulterbreit auf, Zehen leicht nach außen. Gehe in die Kniebeuge, halte den Oberkörper aufrecht und die Ellbogen innerhalb der Knie. Drücke dich über die Fersen zurück in den Stand."
+  },
+  "198": {
+    "description": "Stationäre Ausfallschritt-Kniebeuge für einseitiges Quadrizepstraining.",
+    "instructions": "Stelle dich in Schrittstellung hin und halte in jeder Hand eine Kurzhantel. Halte den vorderen Fuß flach und den Oberkörper aufrecht. Senke das hintere Knie durch Beugen beider Beine zum Boden ab. Drücke dich über die vordere Ferse nach oben und wechsle nach dem Satz die Beine."
+  },
+  "199": {
+    "description": "Einbeinige Kniebeuge mit erhöhtem hinterem Fuß (Bulgarian Split Squat).",
+    "instructions": "Halte in jeder Hand eine Kurzhantel und lege den hinteren Fuß auf einer Bank ab. Stelle den vorderen Fuß weit genug nach vorn für einen stabilen Stand. Senke das hintere Knie zum Boden ab und halte den Oberkörper aufrecht. Drücke dich über die vordere Ferse nach oben und wechsle nach dem Satz die Beine."
+  },
+  "200": {
+    "description": "Bulgarian Split Squat mit der Langhantel auf dem Rücken.",
+    "instructions": "Lege die Stange auf den oberen Rücken und platziere den hinteren Fuß auf einer Bank. Stelle den vorderen Fuß für einen sicheren Stand nach vorn. Senke das hintere Knie zum Boden ab und halte die Brust aufrecht. Drücke dich über die vordere Ferse nach oben und wechsle nach dem Satz die Beine."
+  },
+  "201": {
+    "description": "Aufsteigen auf eine Box mit Kurzhanteln.",
+    "instructions": "Halte in jeder Hand eine Kurzhantel und stelle dich vor eine stabile Box. Setze einen Fuß flach oben auf die Box. Drücke dich über diese Ferse nach oben, bis das Bein vollständig gestreckt ist. Steige kontrolliert wieder ab und wiederhole im Wechsel der Beine."
+  },
+  "202": {
+    "description": "Aufsteigen auf eine Box mit der Langhantel auf dem Rücken.",
+    "instructions": "Lege die Stange auf den oberen Rücken und stelle dich vor eine stabile Box. Setze einen Fuß flach oben auf die Box. Drücke dich über diese Ferse nach oben, bis das Bein vollständig gestreckt ist. Steige kontrolliert wieder ab und wiederhole im Wechsel der Beine."
+  },
+  "203": {
+    "description": "Beinpresse an der Maschine zum Kraftaufbau im Unterkörper.",
+    "instructions": "Setze dich in die Beinpresse und stelle die Füße schulterbreit auf die Plattform. Löse die Sicherheitshebel und greife die Haltegriffe. Senke die Plattform durch Beugen der Knie zur Brust ab. Drücke sie über die Fersen wieder nach oben, ohne die Knie komplett durchzudrücken."
+  },
+  "204": {
+    "description": "Einbeinige Beinpresse für ausgewogene einseitige Beinkraft.",
+    "instructions": "Setze dich in die Beinpresse und stelle einen Fuß mittig auf die Plattform. Löse die Sicherheitshebel und greife die Haltegriffe. Senke die Plattform durch Beugen dieses Knies zur Brust ab. Drücke sie über die Ferse nach oben und wechsle nach dem Satz das Bein."
+  },
+  "205": {
+    "description": "Beinstrecker an der Maschine zur Isolation des Quadrizeps.",
+    "instructions": "Setze dich in das Gerät, sodass deine Schienbeine hinter der Polsterrolle liegen. Stelle das Polster so ein, dass es knapp über den Fußgelenken sitzt. Strecke die Beine durch und spanne oben den Quadrizeps an. Senke das Gewicht langsam zurück und wiederhole."
+  },
+  "206": {
+    "description": "Einbeiniges Beinstrecken für isoliertes einseitiges Quadrizepstraining.",
+    "instructions": "Setze dich in das Gerät und lege ein Schienbein hinter die Polsterrolle. Stelle das Polster so ein, dass es knapp über dem Fußgelenk liegt. Strecke dieses Bein durch und spanne oben den Quadrizeps an. Senke es langsam zurück und wechsle nach dem Satz das Bein."
+  },
+  "207": {
+    "description": "Hackenschmidt-Kniebeuge an der Maschine mit Fokus auf den Quadrizeps.",
+    "instructions": "Stelle dich in die Hackenschmidt-Maschine mit den Schultern unter den Polstern. Stelle die Füße schulterbreit auf die Plattform. Senke dich durch Beugen der Knie ab, bis die Oberschenkel parallel zur Plattform sind. Drücke dich über die Fersen zurück in die Ausgangsposition."
+  },
+  "208": {
+    "description": "Geführte Kniebeuge an der Multipresse für zusätzliche Stabilität.",
+    "instructions": "Lege die Stange auf den oberen Rücken und entriegele sie durch Drehen der Haken. Stelle die Füße schulterbreit und leicht vor deinen Körper. Gehe entlang der geführten Bahn in die Kniebeuge, bis die Oberschenkel parallel zum Boden sind. Drücke dich über die Fersen zurück in den Stand."
+  },
+  "209": {
+    "description": "Ausfallschritt nach vorn mit einer einzelnen Kurzhantel in einer Hand.",
+    "instructions": "Stelle dich aufrecht hin und halte eine Kurzhantel in einer Hand seitlich am Körper. Mache mit dem gegenüberliegenden Bein einen Ausfallschritt nach vorn. Senke das hintere Knie zum Boden ab und halte den Oberkörper aufrecht. Drücke dich über die vordere Ferse zurück und wechsle nach dem Satz die Seite."
+  },
+  "210": {
+    "description": "Tiefer Ausfallschritt mit Kurzhanteln zur intensiven Dehnung der Hüftbeuger.",
+    "instructions": "Stelle dich hin und halte in jeder Hand eine Kurzhantel seitlich am Körper. Mache mit einem Fuß einen weiten Schritt nach vorn in einen tiefen Ausfallschritt. Senke die Hüfte ab und halte die unterste Position kurz für eine tiefe Dehnung. Drücke dich über die vordere Ferse zurück und wiederhole auf der anderen Seite."
+  },
+  "211": {
+    "description": "Seitlicher Ausfallschritt kombiniert mit abwechselnden Wellen am Battle Rope.",
+    "instructions": "Halte in jeder Hand ein Ende des Battle Ropes und stelle die Füße breiter als schulterbreit auf. Mache einen seitlichen Ausfallschritt auf ein Bein. Erzeuge während des Ausfallschritts durch Auf- und Abpeitschen der Seile abwechselnde Wellen. Kehre zur Mitte zurück und wiederhole zur anderen Seite, während die Seile in Bewegung bleiben."
+  },
+  "212": {
+    "description": "Überkreuzter Ausfallschritt nach hinten (Curtsy Lunge) mit Schlingentrainer zur Stabilisierung.",
+    "instructions": "Halte in jeder Hand einen Griff des Schlingentrainers zur Unterstützung. Stelle dich aufrecht auf ein Bein als Standbein. Führe das andere Bein hinter dem Standbein vorbei schräg nach hinten und senke die Hüfte ab. Drücke dich zurück in den Stand und wechsle nach dem Satz die Seite."
+  },
+  "213": {
+    "description": "Kombinationsübung aus Ausfallschritt nach vorn und Überkopfdrücken.",
+    "instructions": "Halte eine Kettlebell in der Rack-Position auf Schulterhöhe. Mache einen Ausfallschritt nach vorn und senke das hintere Knie zum Boden ab. Drücke die Kettlebell beim Aufstehen aus dem Ausfallschritt über Kopf. Senke das Gewicht zurück zur Schulter und wechsle nach dem Satz die Seite."
+  },
+  "214": {
+    "description": "Stationärer Ausfallschritt mit Kurzhanteln für einseitige Beinkraft.",
+    "instructions": "Halte in jeder Hand eine Kurzhantel seitlich am Körper. Mache mit einem Bein einen Ausfallschritt nach vorn oder hinten. Senke das hintere Knie zum Boden ab und halte den Oberkörper aufrecht. Drücke dich über die vordere Ferse zurück und wiederhole im Wechsel der Beine."
+  },
+  "215": {
+    "description": "Gehender Ausfallschritt mit Kurzhanteln.",
+    "instructions": "Halte in jeder Hand eine Kurzhantel seitlich am Körper. Mache einen Ausfallschritt nach vorn und senke das hintere Knie zum Boden ab. Drücke dich über die vordere Ferse ab und führe das hintere Bein direkt nach vorn in den nächsten Ausfallschritt. Gehe so im Wechsel der Beine weiter nach vorn."
+  },
+  "216": {
+    "description": "Sissy Squat zur Isolation des Quadrizeps.",
+    "instructions": "Stelle dich aufrecht hin und gehe auf die Fußballen. Lehne den Oberkörper nach hinten, während du die Knie nach vorn schiebst. Senke deinen Körper ab, bis du eine tiefe Dehnung im Quadrizeps spürst. Drücke dich über die Zehen zurück in die Ausgangsposition."
+  },
+  "217": {
+    "description": "Einbeinige Kniebeuge für einseitige Beinkraft.",
+    "instructions": "Stelle dich auf ein Bein und strecke das andere Bein gerade nach vorn aus. Senke dich langsam in eine tiefe Kniebeuge auf dem Standbein ab. Halte die Brust aufrecht und die Arme für das Gleichgewicht nach vorn. Drücke dich über die Ferse wieder nach oben."
+  },
+  "218": {
+    "description": "Isometrischer Wandsitz für Kraftausdauer im Quadrizeps.",
+    "instructions": "Lehne dich mit flachem Rücken an eine Wand. Rutsche nach unten, bis deine Oberschenkel parallel zum Boden sind. Halte die Knie direkt über den Fußgelenken. Halte die Position für die vorgegebene Zeit."
+  },
+  "219": {
+    "description": "Kniebeuge mit einer Kettlebell vor der Brust.",
+    "instructions": "Halte eine Kettlebell mit beiden Händen nah vor deiner Brust. Stelle die Füße schulterbreit auf. Gehe in die Kniebeuge, halte den Oberkörper aufrecht und die Ellbogen innerhalb der Knie. Drücke dich über die Fersen wieder nach oben."
+  },
+  "220": {
+    "description": "Kniebeuge mit Gewichtsgürtel zur Belastung der Beine ohne Belastung der Wirbelsäule.",
+    "instructions": "Lege den Gewichtsgürtel um deine Hüfte und stelle dich auf die Plattform. Spanne die Körpermitte an und greife die Haltegriffe. Gehe in die Kniebeuge, bis deine Oberschenkel parallel sind. Drücke dich über die Fersen zurück in den Stand."
+  },
+  "221": {
+    "description": "Kniebeuge mit dem Ende einer Landmine-Stange vor der Brust.",
+    "instructions": "Halte das Ende der Landmine-Stange mit beiden Händen an deiner Brust. Stelle die Füße schulterbreit auf. Gehe in die Kniebeuge und halte den Oberkörper aufrecht. Drücke dich über die Fersen wieder nach oben."
+  },
+  "222": {
+    "description": "Kniebeuge in der Trap-Bar für eine aufrechte Oberkörperhaltung.",
+    "instructions": "Steige in die Trap-Bar und greife die seitlichen Griffe. Stelle die Füße schulterbreit auf und spanne die Körpermitte an. Gehe in die Kniebeuge und drücke dich anschließend über die Fersen nach oben. Halte die Brust während der gesamten Ausführung aufrecht."
+  },
+  "223": {
+    "description": "Fortgeschrittene einbeinige Kniebeuge mit hinten gehaltenem Fuß.",
+    "instructions": "Stelle dich auf ein Bein und halte den anderen Fuß hinter deinem Körper fest. Senke dich ab, bis das hintere Knie fast den Boden berührt. Halte die Brust aufrecht und bewahre das Gleichgewicht. Drücke dich über die Standferse wieder nach oben."
+  },
+  "224": {
+    "description": "Explosiver Sprung auf eine erhöhte Box.",
+    "instructions": "Stelle dich schulterbreit vor eine stabile Box. Gehe in eine Viertelkniebeuge und schwinge die Arme nach hinten. Springe explosiv nach oben und lande weich mit gebeugten Knien auf der Box. Steige wieder herunter und wiederhole."
+  },
+  "225": {
+    "description": "Explosive Kniebeuge mit Sprung am höchsten Punkt.",
+    "instructions": "Stelle dich schulterbreit hin. Gehe mit aufrechter Brust in die Kniebeuge. Stoße dich explosiv nach oben ab und springe vom Boden weg. Lande weich mit gebeugten Knien und gehe direkt in die nächste Wiederholung über."
+  },
+  "226": {
+    "description": "Explosiver Ausfallschritt mit Beinwechsel in der Luft.",
+    "instructions": "Beginne in Schrittstellung mit einem Fuß vorn und einem hinten. Senke dich in einen Ausfallschritt ab, bis beide Knie gebeugt sind. Springe explosiv nach oben und wechsle in der Luft die Beinposition. Lande weich im entgegengesetzten Ausfallschritt und wiederhole."
+  },
+  "227": {
+    "description": "Hüftdominante Kreuzhebevariante für die hintere Oberschenkelmuskulatur.",
+    "instructions": "Halte die Langhantel im Obergriff auf Hüfthöhe. Behalte eine leichte Beugung in den Knien und spanne die Körpermitte an. Schiebe das Gesäß nach hinten und senke die Stange eng an den Beinen ab. Spüre die Dehnung in der Oberschenkelrückseite und schiebe die Hüfte dann wieder nach vorn."
+  },
+  "228": {
+    "description": "Kurzhantel-Variante des rumänischen Kreuzhebens für die hintere Oberschenkelmuskulatur.",
+    "instructions": "Halte in jeder Hand eine Kurzhantel vor deinen Oberschenkeln. Behalte eine leichte Beugung in den Knien und einen geraden Rücken. Beuge dich aus der Hüfte und führe die Gewichte nah an den Beinen nach unten. Schiebe die Hüfte nach vorn, um wieder aufrecht zu stehen."
+  },
+  "229": {
+    "description": "Kreuzheben mit fast gestreckten Beinen für starke Betonung der hinteren Oberschenkelmuskulatur.",
+    "instructions": "Halte die Langhantel im Obergriff und lasse die Beine fast gestreckt. Spanne die Körpermitte an und halte den Rücken gerade. Beuge dich aus der Hüfte und senke die Stange zum Boden ab. Spanne hintere Oberschenkel und Gesäß an, um wieder aufrecht zu stehen."
+  },
+  "230": {
+    "description": "Einbeiniges rumänisches Kreuzheben für einseitiges Training der hinteren Oberschenkelmuskulatur.",
+    "instructions": "Stelle dich auf ein Bein und halte eine Kurzhantel in der gegenüberliegenden Hand. Beuge dich aus der Hüfte nach vorn und strecke das freie Bein nach hinten aus. Senke die Kurzhantel mit geradem Rücken zum Boden ab. Drücke dich über die Standferse zurück in den aufrechten Stand."
+  },
+  "231": {
+    "description": "Liegendes Beinbeugen an der Maschine zur Isolation der hinteren Oberschenkelmuskulatur.",
+    "instructions": "Lege dich bäuchlings auf das Gerät, sodass das Polster an den unteren Waden anliegt. Greife die Haltegriffe und drücke die Hüfte fest auf die Bank. Beuge die Beine nach oben und spanne die hintere Oberschenkelmuskulatur an. Senke das Gewicht kontrolliert wieder ab."
+  },
+  "232": {
+    "description": "Einbeiniges liegendes Beinbeugen für einseitiges Training der hinteren Oberschenkelmuskulatur.",
+    "instructions": "Lege dich bäuchlings auf das Gerät, sodass ein Fußgelenk hinter dem Polster liegt. Drücke die Hüfte fest auf die Bank. Beuge ein Bein nach oben und spanne die hintere Oberschenkelmuskulatur an. Senke es kontrolliert ab und wechsle nach dem Satz das Bein."
+  },
+  "233": {
+    "description": "Einbeiniges sitzendes Beinbeugen für die hintere Oberschenkelmuskulatur.",
+    "instructions": "Setze dich in das Gerät, lege ein Bein über das Polster und fixiere die Oberschenkelstütze. Halte den Rücken am Sitzpolster. Beuge das Bein nach unten und spanne die hintere Oberschenkelmuskulatur an. Kehre langsam zurück und wechsle nach dem Satz das Bein."
+  },
+  "234": {
+    "description": "Sitzendes Beinbeugen an der Maschine für die hintere Oberschenkelmuskulatur.",
+    "instructions": "Setze dich in das Gerät, lege beide Beine über das Polster und fixiere die Oberschenkelstütze. Halte den Rücken am Sitzpolster. Beuge die Beine nach unten und spanne die hintere Oberschenkelmuskulatur an. Kehre langsam und kontrolliert in die Ausgangsposition zurück."
+  },
+  "235": {
+    "description": "Exzentrisches Beinbeugen mit dem eigenen Körpergewicht für hohe Kraft in der Oberschenkelrückseite.",
+    "instructions": "Knie dich aufrecht hin und fixiere die Fußgelenke unter einem Polster oder lasse sie von einem Partner halten. Halte die Hüfte gestreckt und den Körper in einer geraden Linie. Senke den Oberkörper so langsam und kontrolliert wie möglich nach vorn ab. Fange dich mit den Händen ab und drücke dich in die Ausgangsposition zurück."
+  },
+  "236": {
+    "description": "Übung für die hintere Muskelkette am Glute-Ham-Developer.",
+    "instructions": "Positioniere dich im Gerät mit fixierten Füßen und den Knien auf dem Polster. Senke den Oberkörper mit geradem Körper nach vorn ab. Ziehe dich mithilfe der hinteren Oberschenkel- und Gesäßmuskulatur wieder nach oben. Kontrolliere die Bewegung über den gesamten Radius."
+  },
+  "237": {
+    "description": "Hüftbeugung mit der Langhantel für hintere Oberschenkelmuskulatur und unteren Rücken.",
+    "instructions": "Lege die Langhantel auf deinen oberen Rücken und stelle die Füße schulterbreit auf. Behalte eine leichte Beugung in den Knien und spanne die Körpermitte an. Beuge dich aus der Hüfte und senke den Oberkörper fast bis in die Waagerechte. Schiebe die Hüfte nach vorn, um wieder aufrecht zu stehen."
+  },
+  "238": {
+    "description": "Rückenstrecken auf der 45-Grad-Bank mit Oberkörperdrehung.",
+    "instructions": "Lege deine Hüfte auf das Polster und fixiere die Fußgelenke. Senke den Oberkörper kontrolliert zum Boden ab. Richte dich durch Anspannen des unteren Rückens wieder auf. Drehe den Oberkörper am höchsten Punkt zu einer Seite."
+  },
+  "239": {
+    "description": "Beinbeugen am Kabelzug zur Isolation der hinteren Oberschenkelmuskulatur.",
+    "instructions": "Befestige eine Fußschlaufe an einem tiefen Kabelzug und lege sie um dein Fußgelenk. Stelle dich mit Blick zum Gerät hin und halte dich für das Gleichgewicht fest. Beuge das Bein nach hinten und spanne die hintere Oberschenkelmuskulatur an. Kehre langsam und kontrolliert zurück und wiederhole."
+  },
+  "240": {
+    "description": "Kabelzug-Hüftstreckung (Pull-Through) für die hintere Muskelkette.",
+    "instructions": "Stelle dich mit dem Rücken zu einem tiefen Kabelzug und halte das Seil zwischen den Beinen. Schiebe die Hüfte nach hinten, sodass das Kabel deine Hände zwischen die Beine zieht. Halte den Rücken gerade und die Knie leicht gebeugt. Schiebe die Hüfte kraftvoll nach vorn in den aufrechten Stand und spanne das Gesäß an."
+  },
+  "241": {
+    "description": "Bankgestütztes Hüftheben mit der Langhantel für die Gesäßmuskulatur.",
+    "instructions": "Setze dich mit dem oberen Rücken an eine Bank und rolle die Langhantel über deine Hüfte. Stelle die Füße flach und schulterbreit auf. Drücke dich über die Fersen nach oben, bis dein Oberkörper parallel zum Boden ist. Spanne oben das Gesäß fest an und senke die Hüfte kontrolliert ab."
+  },
+  "242": {
+    "description": "Glute Bridge auf dem Boden mit der Langhantel für die Gesäßmuskulatur.",
+    "instructions": "Lege dich auf den Rücken, sodass die Langhantel auf deiner Hüfte liegt. Stelle die Füße flach und nah am Gesäß auf. Drücke dich über die Fersen nach oben und schiebe die Hüfte zur Decke. Spanne oben das Gesäß an und senke die Hüfte kontrolliert ab."
+  },
+  "243": {
+    "description": "Bankgestütztes Hüftheben mit einer Kurzhantel für die Gesäßmuskulatur.",
+    "instructions": "Setze dich mit dem oberen Rücken an eine Bank und halte eine Kurzhantel auf deiner Hüfte. Stelle die Füße flach und schulterbreit auf. Drücke dich über die Fersen nach oben und hebe die Hüfte an. Spanne oben das Gesäß an und senke die Hüfte kontrolliert ab."
+  },
+  "244": {
+    "description": "Einbeiniges bankgestütztes Hüftheben für einseitiges Gesäßtraining.",
+    "instructions": "Lege den oberen Rücken auf einer Bank ab und stelle einen Fuß flach auf den Boden. Strecke das andere Bein gerade aus. Drücke dich über die Standferse nach oben und hebe die Hüfte an. Spanne oben das Gesäß an und senke die Hüfte kontrolliert ab."
+  },
+  "245": {
+    "description": "Schulterheben an der Multipresse für den Trapezmuskel.",
+    "instructions": "Stelle dich in die Multipresse und greife die Stange auf Hüfthöhe. Entriegele die Stange und lasse sie mit gestreckten Armen hängen. Ziehe die Schultern gerade nach oben zu den Ohren. Senke sie langsam und kontrolliert wieder ab."
+  },
+  "246": {
+    "description": "Kickback am Kabelzug zur Isolation der Gesäßmuskulatur.",
+    "instructions": "Befestige eine Fußschlaufe an einem tiefen Kabelzug und lege sie um dein Fußgelenk. Stelle dich mit Blick zum Gerät hin und halte dich zur Stabilisierung fest. Strecke das Bein gerade nach hinten aus und spanne das Gesäß an. Kehre langsam und kontrolliert zurück und wiederhole."
+  },
+  "247": {
+    "description": "Sitzende Abduktion an der Maschine für den mittleren Gesäßmuskel.",
+    "instructions": "Setze dich in das Gerät, sodass die äußeren Polster an den Oberschenkeln anliegen. Halte den Rücken an der Rückenlehne. Drücke die Beine gegen den Widerstand nach außen. Kehre langsam und kontrolliert in die Ausgangsposition zurück."
+  },
+  "248": {
+    "description": "Sitzende Adduktion an der Maschine für die Oberschenkelinnenseiten.",
+    "instructions": "Setze dich in das Gerät, sodass die Polster an den Innenseiten der Oberschenkel anliegen. Halte den Rücken an der Rückenlehne. Drücke die Beine gegen den Widerstand zusammen. Kehre langsam und kontrolliert in die geöffnete Position zurück."
+  },
+  "249": {
+    "description": "Clamshell mit Widerstandsband zur Aktivierung der Gesäßmuskulatur.",
+    "instructions": "Lege dich auf die Seite, platziere ein Band oberhalb der Knie und winkle die Knie an. Lege die Hüften übereinander und halte die Füße zusammen. Öffne das obere Knie wie eine Muschel zur Decke hin. Senke es kontrolliert wieder ab und wiederhole."
+  },
+  "250": {
+    "description": "Seitliches Gehen mit Widerstandsband zur Aktivierung der Gesäßmuskulatur.",
+    "instructions": "Lege ein Band oberhalb der Knie an und gehe in eine Viertelkniebeuge. Halte das Band während der gesamten Übung auf Spannung. Mache mit einem Fuß einen Schritt zur Seite und ziehe den anderen nach. Gehe einige Schritte in eine Richtung und wechsle dann."
+  },
+  "251": {
+    "description": "Überkreuzter Ausfallschritt mit Schwerpunkt auf der Gesäßmuskulatur.",
+    "instructions": "Stelle dich aufrecht und hüftbreit hin. Mache mit einem Bein einen Schritt schräg hinter das andere Bein. Senke dich in einen Ausfallschritt ab, bis beide Knie gebeugt sind. Drücke dich über die vordere Ferse zurück in den Stand."
+  },
+  "252": {
+    "description": "Frog Pump zur Aktivierung der Gesäßmuskulatur.",
+    "instructions": "Lege dich auf den Rücken, lege die Fußsohlen aneinander und lasse die Knie weit nach außen fallen. Ziehe die Fersen nah an deinen Körper heran. Drücke die Hüfte nach oben und spanne oben das Gesäß an. Senke die Hüfte kontrolliert ab und wiederhole."
+  },
+  "253": {
+    "description": "Reverse Hyper für Gesäßmuskulatur und unteren Rücken.",
+    "instructions": "Lege dich bäuchlings auf das Gerät, sodass deine Hüfte an der Polsterkante liegt. Greife die Griffe und lasse die Beine nach unten hängen. Hebe die Beine hinter dir an, bis sie auf einer Linie mit dem Oberkörper sind. Senke sie kontrolliert ab und halte dabei das Gesäß angespannt."
+  },
+  "254": {
+    "description": "Breite Kniebeuge mit Kurzhantel für die Gesäßmuskulatur.",
+    "instructions": "Stelle dich breit hin und drehe die Zehen nach außen. Halte eine Kurzhantel senkrecht zwischen den Beinen. Gehe in die Kniebeuge, halte die Brust aufrecht und führe die Knie über die Zehen. Drücke dich über die Fersen nach oben und spanne das Gesäß an."
+  },
+  "255": {
+    "description": "Hip Thrust an der Multipresse für die Gesäßmuskulatur entlang einer geführten vertikalen Bahn.",
+    "instructions": "Stelle eine Bank hinter dich und platziere die Stange der Multipresse mit einem Polster über deiner Hüfte. Stelle die Füße flach und schulterbreit auf den Boden. Entriegele die Stange und drücke dich über die Fersen nach oben, bis die Hüfte gestreckt ist, und spanne oben das Gesäß an. Senke die Hüfte kontrolliert fast bis zum Boden ab, bevor du die nächste Wiederholung startest."
+  },
+  "256": {
+    "description": "Ausfallschritt nach hinten mit Kurzhanteln.",
+    "instructions": "Halte in jeder Hand eine Kurzhantel seitlich am Körper. Mache mit einem Fuß einen Schritt zurück und senke dich in einen Ausfallschritt ab, bis beide Knie gebeugt sind. Halte das vordere Schienbein senkrecht und den Oberkörper aufrecht. Drücke dich über die vordere Ferse zurück in den Stand."
+  },
+  "257": {
+    "description": "Kickback an der Maschine zur Isolation der Gesäßmuskulatur.",
+    "instructions": "Positioniere dich im Gerät und stelle einen Fuß gegen das Hebelpolster. Greife die Griffe und stütze den Oberkörper ab. Strecke das Bein nach hinten und spanne das Gesäß an. Kehre langsam und kontrolliert zurück und wiederhole vor dem Beinwechsel."
+  },
+  "258": {
+    "description": "Stehendes Wadenheben an der Maschine für den Zwillingswadenmuskel.",
+    "instructions": "Stelle dich mit den Schultern unter den Polstern und den Fußballen auf die Kante der Plattform. Lasse die Fersen für eine volle Dehnung absinken. Drücke dich so hoch wie möglich auf die Zehenspitzen. Senke die Fersen langsam und kontrolliert wieder ab."
+  },
+  "259": {
+    "description": "Stehendes Wadenheben mit einer Langhantel auf dem oberen Rücken.",
+    "instructions": "Lege eine Langhantel auf deinen oberen Rücken und stelle dich mit den Fußballen auf eine Erhöhung. Halte die Beine gestreckt und den Oberkörper aufrecht. Drücke dich so hoch wie möglich auf die Zehenspitzen. Senke die Fersen für eine volle Dehnung unter die Erhöhung ab und wiederhole."
+  },
+  "260": {
+    "description": "Stehendes Wadenheben mit Kurzhanteln seitlich am Körper.",
+    "instructions": "Halte in jeder Hand eine Kurzhantel mit gestreckten Armen seitlich am Körper. Stelle dich mit den Fußballen auf eine Erhöhung. Drücke dich so hoch wie möglich auf die Zehenspitzen. Senke die Fersen kontrolliert in die volle Dehnung ab und wiederhole."
+  },
+  "261": {
+    "description": "Einbeiniges stehendes Wadenheben für jeweils eine Wade.",
+    "instructions": "Stelle dich mit dem Ballen eines Fußes auf die Plattform und winkle das andere Bein dahinter an. Halte dich für das Gleichgewicht fest. Drücke dich auf die Zehenspitzen und spanne die Wade oben an. Senke die Ferse langsam in die volle Dehnung ab und wiederhole vor dem Beinwechsel."
+  },
+  "262": {
+    "description": "Sitzendes Wadenheben mit Schwerpunkt auf dem Schollenmuskel.",
+    "instructions": "Setze dich an das Gerät und stelle die Fußballen auf die Plattform. Positioniere das Polster fest über den Knien. Drücke dich auf die Zehenspitzen und spanne oben die Waden an. Senke die Fersen für eine tiefe Dehnung ab und wiederhole."
+  },
+  "263": {
+    "description": "Donkey-Wadenheben zur intensiven Dehnung des Zwillingswadenmuskels.",
+    "instructions": "Stelle die Fußballen auf die Plattform und beuge dich aus der Hüfte nach vorn. Positioniere das Gewichtspolster über deinem unteren Rücken. Drücke dich so hoch wie möglich auf die Zehenspitzen. Senke die Fersen für eine volle Dehnung unter die Plattform ab und wiederhole."
+  },
+  "264": {
+    "description": "Wadenheben an der Beinpresse.",
+    "instructions": "Setze dich in die Beinpresse und stelle die Fußballen auf die untere Kante der Plattform. Halte die Beine fast gestreckt. Drücke die Plattform durch Strecken der Fußgelenke weg. Senke die Fersen für eine volle Dehnung zurück und wiederhole."
+  },
+  "265": {
+    "description": "Stehendes Wadenheben mit dem eigenen Körpergewicht auf einer Stufe.",
+    "instructions": "Stelle dich mit den Fußballen auf die Kante einer Stufe. Halte dich für das Gleichgewicht an einer Wand oder einem Geländer fest. Drücke dich so hoch wie möglich auf die Zehenspitzen. Senke die Fersen für eine volle Dehnung unter die Stufe ab und wiederhole."
+  },
+  "266": {
+    "description": "Einbeiniges Wadenheben mit dem eigenen Körpergewicht auf einer Stufe.",
+    "instructions": "Stelle dich auf ein Bein, wobei der Fußballen auf der Kante einer Stufe steht. Halte dich für das Gleichgewicht fest. Drücke dich auf die Zehenspitzen und spanne die Wade an. Senke die Ferse für eine volle Dehnung unter die Stufe ab und wiederhole vor dem Beinwechsel."
+  },
+  "267": {
+    "description": "Seilspringen für Wadenausdauer und Kondition.",
+    "instructions": "Halte die Seilgriffe und stelle dich aufrecht mit leicht gebeugten Knien hin. Federe leicht auf den Fußballen, während du das Seil schwingst. Halte die Sprünge flach und kontinuierlich, um die Waden zu beanspruchen. Halte einen gleichmäßigen Rhythmus für die gewünschte Dauer."
+  },
+  "268": {
+    "description": "Explosive Sprungkniebeuge mit der Trap-Bar für Schnellkraft im Unterkörper.",
+    "instructions": "Steige in die Trap-Bar und greife die Griffe mit aufrechtem Oberkörper. Gehe mit aufrechter Brust in eine Viertelkniebeuge. Stoße dich kräftig aus den Beinen ab und springe explosiv nach oben. Lande weich und federe den Aufprall vor der nächsten Wiederholung ab."
+  },
+  "269": {
+    "description": "Handgelenk-Curl für die Unterarmbeuger.",
+    "instructions": "Setze dich hin und lege die Unterarme mit den Handflächen nach oben auf eine Bank. Lasse die Langhantel zu den Fingerspitzen rollen. Rolle die Stange nur mithilfe der Handgelenke nach oben. Senke sie kontrolliert ab und wiederhole."
+  },
+  "270": {
+    "description": "Umgekehrter Handgelenk-Curl für die Unterarmstrecker.",
+    "instructions": "Setze dich hin und lege die Unterarme mit den Handflächen nach unten auf eine Bank. Lasse die Handgelenke zum Boden absinken. Ziehe die Stange nur mithilfe der Handgelenke nach oben. Senke sie langsam ab und wiederhole."
+  },
+  "271": {
+    "description": "Curl im Neutralgriff mit Betonung des Oberarmspeichenmuskels.",
+    "instructions": "Halte in jeder Hand eine Kurzhantel, wobei die Handflächen zueinander zeigen. Halte die Ellbogen eng an den Seiten. Rolle die Kurzhanteln im Neutralgriff nach oben. Senke sie kontrolliert ab und wiederhole."
+  },
+  "272": {
+    "description": "Langhantel-Curl im Obergriff für die Unterarme.",
+    "instructions": "Greife die Langhantel schulterbreit mit den Handflächen nach unten. Halte die Ellbogen nah an den Seiten. Rolle die Stange nach oben zu den Schultern. Senke sie langsam in die Ausgangsposition ab und wiederhole."
+  },
+  "273": {
+    "description": "Gehen mit schweren Gewichten für Griff- und Unterarmkraft.",
+    "instructions": "Nimm in jede Hand eine schwere Kurzhantel und stelle dich aufrecht hin. Spanne die Körpermitte an und ziehe die Schultern zurück. Gehe mit kontrollierten Schritten vorwärts und halte die Gewichte fest. Gehe die gewünschte Strecke und setze die Gewichte sicher ab."
+  },
+  "274": {
+    "description": "Klemmgriff-Halten zur Kräftigung von Fingern und Unterarmen.",
+    "instructions": "Klemme eine oder mehrere Hantelscheiben zwischen Fingern und Daumen zusammen. Stelle dich aufrecht hin und lasse den Arm seitlich hängen. Halte die Scheiben fest, ohne dass sie wegrutschen. Halte die Position oder gehe für die gewünschte Zeit."
+  },
+  "275": {
+    "description": "Handtrainer-Übung für maximale Quetschgriffkraft.",
+    "instructions": "Lege den Handtrainer so in die Handfläche, dass die Griffe über den Fingern liegen. Drücke die Griffe vollständig zusammen. Halte die geschlossene Position kurz. Öffne die Hand langsam und kontrolliert und wiederhole."
+  },
+  "276": {
+    "description": "Handgelenkroller-Übung für Unterarmausdauer.",
+    "instructions": "Halte den Handgelenkroller mit einem am Seil befestigten Gewicht vor dir. Strecke die Arme auf Schulterhöhe aus. Rolle das Gewicht durch abwechselnde Drehungen der Handgelenke nach oben. Lasse es kontrolliert wieder ab und wiederhole."
+  },
+  "277": {
+    "description": "Passives Hängen an einer Stange für Griffkraftausdauer.",
+    "instructions": "Greife eine Klimmzugstange mit beiden Händen. Hänge mit vollständig gestreckten Armen und vom Boden abgehobenen Füßen. Halte die Schultern aktiv und entspanne den Unterkörper. Hänge so lange wie möglich und steige sicher ab."
+  },
+  "278": {
+    "description": "Umgekehrtes Rückenstrecken für unteren Rücken und Gesäßmuskulatur.",
+    "instructions": "Lege dich bäuchlings auf das Polster, sodass deine Hüfte an der Kante liegt und die Beine nach unten hängen. Greife die Griffe zur Stabilisierung. Hebe die Beine hinter dir an, bis sie auf einer Höhe mit dem Oberkörper sind. Spanne Gesäß und unteren Rücken an, senke sie kontrolliert ab und wiederhole."
+  },
+  "279": {
+    "description": "Rückenstrecken für unteren Rücken und Gesäßmuskulatur.",
+    "instructions": "Lege deine Hüfte auf das Polster und fixiere die Füße unter den Stützen. Verschränke die Arme vor der Brust oder lege die Hände hinter den Kopf. Senke den Oberkörper durch Beugen in der Hüfte ab. Richte dich unter Anspannung der Gesäßmuskulatur in die neutrale Position auf und wiederhole."
+  },
+  "280": {
+    "description": "Rückenstrecken mit Zusatzgewicht für unteren Rücken und Gesäßmuskulatur.",
+    "instructions": "Lege deine Hüfte auf das Polster und halte eine Hantelscheibe vor der Brust. Fixiere die Füße unter den Stützen. Senke den Oberkörper durch Beugen in der Hüfte ab. Richte dich unter Anspannung der Gesäßmuskulatur in die neutrale Position auf und wiederhole."
+  },
+  "281": {
+    "description": "Eine sitzende Maschinenübung, die den Trizeps durch eine vertikale Drückbewegung nach unten trainiert.",
+    "instructions": "Stelle die Sitzhöhe so ein, dass sich die Griffe etwa auf Brusthöhe befinden. Setze dich aufrecht auf die Bank, ohne dich zurückzulehnen, und greife die Griffe. Halte die Ellbogen eng an den Seiten und drücke die Griffe gerade nach unten, bis die Arme gestreckt sind. Spanne unten den Trizeps an und führe die Hände langsam und kontrolliert zurück."
+  },
+  "282": {
+    "description": "Hüftbeugung mit Langhantel für hintere Oberschenkelmuskulatur und unteren Rücken.",
+    "instructions": "Lege eine Langhantel auf deinen oberen Rücken und stelle dich hüftbreit hin. Behalte eine leichte Beugung in den Knien und einen geraden Rücken. Beuge dich aus der Hüfte nach vorn, bis dein Oberkörper fast parallel zum Boden ist. Schiebe die Hüfte nach vorn, um wieder aufrecht zu stehen, und wiederhole."
+  },
+  "283": {
+    "description": "Halteübung in Bauchlage für Kraftausdauer im unteren Rücken.",
+    "instructions": "Lege dich bäuchlings auf den Boden und strecke die Arme über Kopf aus. Hebe gleichzeitig Arme, Brust und Beine vom Boden ab. Spanne oben den unteren Rücken und das Gesäß an. Halte kurz, senke kontrolliert ab und wiederhole."
+  },
+  "284": {
+    "description": "Rumpf- und Rückenstabilitätsübung im Vierfüßlerstand.",
+    "instructions": "Starte im Vierfüßlerstand mit den Händen unter den Schultern und den Knien unter den Hüften. Strecke gleichzeitig einen Arm nach vorn und das gegenüberliegende Bein nach hinten aus. Halte die Hüfte waagerecht und die Körpermitte angespannt. Halte kurz, kehre zurück und wechsle die Seiten."
+  },
+  "285": {
+    "description": "Teilkreuzheben aus der Ablage für unteren und oberen Rücken.",
+    "instructions": "Stelle die Sicherheitsablagen knapp unter Kniehöhe ein und belade die Langhantel. Greife die Stange außerhalb der Knie und spanne den Rücken an. Drücke dich aus den Beinen ab und strecke die Hüfte, um die Stange anzuheben. Senke sie kontrolliert auf die Ablagen zurück und wiederhole."
+  },
+  "286": {
+    "description": "Halteübung in Bauchlage zur Kräftigung des unteren Rückens und Verbesserung der Haltung.",
+    "instructions": "Lege dich bäuchlings hin, lege die Arme seitlich an den Körper und drehe die Handflächen nach unten. Hebe die Brust unter Anspannung des unteren Rückens vom Boden ab. Drehe die Daumen nach außen und ziehe die Schulterblätter zusammen. Halte die Position, senke kontrolliert ab und wiederhole."
+  },
+  "287": {
+    "description": "Schulterheben mit der Langhantel für die Entwicklung des Trapezmuskels.",
+    "instructions": "Halte eine Langhantel im Obergriff vor deinen Oberschenkeln. Stelle dich aufrecht mit gestreckten Armen hin. Ziehe die Schultern gerade nach oben zu den Ohren. Spanne oben an, senke sie langsam ab und wiederhole."
+  },
+  "288": {
+    "description": "Schulterheben mit Kurzhanteln zur Isolation des Trapezmuskels.",
+    "instructions": "Halte in jeder Hand eine Kurzhantel mit gestreckten Armen seitlich am Körper. Stelle dich aufrecht mit gehobener Brust hin. Ziehe die Schultern gerade nach oben zu den Ohren. Halte oben kurz, senke sie kontrolliert ab und wiederhole."
+  },
+  "289": {
+    "description": "Explosiver Zug für Trapezmuskel und oberen Rücken.",
+    "instructions": "Halte eine Langhantel mit gestreckten Armen vor deinen Oberschenkeln. Gehe leicht in die Knie und strecke die Hüfte explosiv. Ziehe die Stange bis auf Brusthöhe nach oben, wobei die Ellbogen führen. Senke sie kontrolliert ab und richte dich für die nächste Wiederholung aus."
+  },
+  "290": {
+    "description": "Aufrechtes Rudern für Trapezmuskel und seitliche Deltamuskeln.",
+    "instructions": "Halte eine Langhantel schulterbreit vor deinen Oberschenkeln. Führe die Stange beim Hochziehen nah am Körper. Hebe sie bis auf Brusthöhe an, wobei die Ellbogen führen. Senke sie langsam in die Ausgangsposition ab und wiederhole."
+  },
+  "291": {
+    "description": "Aufrechtes Rudern mit Kurzhanteln für Trapezmuskel und Deltamuskeln.",
+    "instructions": "Halte in jeder Hand eine Kurzhantel vor deinen Oberschenkeln. Führe die Kurzhanteln nah am Körper. Ziehe sie am Oberkörper entlang nach oben, wobei die Ellbogen führen. Senke sie kontrolliert ab und wiederhole."
+  },
+  "292": {
+    "description": "Aufrechtes Rudern am Kabelzug für konstante Spannung.",
+    "instructions": "Befestige eine gerade Stange an einem tiefen Kabelzug und greife sie schulterbreit. Stelle dich aufrecht mit nach unten gestreckten Armen hin. Ziehe die Stange zur Brust nach oben, wobei die Ellbogen führen. Senke sie langsam ab, um die Spannung zu halten, und wiederhole."
+  },
+  "293": {
+    "description": "Face Pull am Kabelzug für hintere Deltamuskeln und oberen Trapezmuskel.",
+    "instructions": "Befestige ein Seil an einem hohen Kabelzug und greife beide Enden mit zueinander zeigenden Handflächen. Gehe einen Schritt zurück und halte die Arme gestreckt. Ziehe das Seil zum Gesicht und drehe dabei die Hände nach außen. Ziehe die Schulterblätter zusammen, kehre kontrolliert zurück und wiederhole."
+  },
+  "294": {
+    "description": "Schulterheben mit einer Trap-Bar für den Trapezmuskel.",
+    "instructions": "Steige in die Trap-Bar und greife die seitlichen Griffe. Stelle dich aufrecht mit gestreckten Armen hin. Ziehe die Schultern gerade nach oben zu den Ohren. Spanne oben an, senke sie langsam ab und wiederhole."
+  },
+  "295": {
+    "description": "Ganzkörper-Konditionsübung aus Kniebeuge, Plank und Sprung.",
+    "instructions": "Starte im Stand, gehe dann in die Hocke und setze die Hände auf den Boden. Springe mit den Füßen nach hinten in eine Liegestützposition. Springe mit den Füßen wieder nach vorn zu den Händen. Springe explosiv nach oben und lande weich vor der nächsten Wiederholung."
+  },
+  "296": {
+    "description": "Langhantel-Thruster aus Frontkniebeuge und Überkopfdrücken.",
+    "instructions": "Halte die Langhantel auf den vorderen Schultern mit nach vorn gerichteten Ellbogen. Gehe in eine tiefe Frontkniebeuge. Drücke dich explosiv aus den Beinen aus der Kniebeuge nach oben. Nutze diesen Schwung, um die Stange über Kopf zu drücken, senke sie zurück auf die Schultern und wiederhole."
+  },
+  "297": {
+    "description": "Ganzkörper-Hebebewegung vom Boden bis über den Kopf.",
+    "instructions": "Greife die Langhantel auf dem Boden knapp außerhalb der Knie. Strecke die Hüfte explosiv, um die Stange auf die Schultern umzusetzen. Drücke die Stange über Kopf bis zur vollständigen Streckung. Senke sie kontrolliert zurück auf den Boden und wiederhole."
+  },
+  "298": {
+    "description": "Olympischer Zweikampf aus Umsetzen und explosivem Ausstoßen.",
+    "instructions": "Ziehe die Langhantel vom Boden und fange sie im Umsetzen auf den Schultern auf. Stelle dich vollständig auf und gehe leicht in die Knie. Stoße die Stange nach oben aus, während du die Beine im Ausfallschritt teilst, um sie über Kopf zu fangen. Kehre in den geschlossenen Stand zurück, senke die Stange ab und wiederhole."
+  },
+  "299": {
+    "description": "Olympisches Reißen der Langhantel vom Boden in einer Bewegung über Kopf.",
+    "instructions": "Greife die Langhantel breit und bringe den Rücken gerade über die Stange. Strecke die Hüfte explosiv und ziehe die Stange nach oben. Tauche unter die Stange und fange sie in der Kniebeuge über Kopf auf. Stehe bis zur vollständigen Streckung auf, senke die Stange ab und wiederhole."
+  },
+  "300": {
+    "description": "Explosives Umsetzen der Langhantel vom Boden auf die Schultern.",
+    "instructions": "Positioniere dich mit geradem Rücken und den Händen knapp außerhalb der Knie über der Langhantel. Strecke die Hüfte explosiv und ziehe die Schultern hoch, um die Stange nach oben zu beschleunigen. Ziehe dich unter die Stange und fange sie in einer Viertelkniebeuge auf den Schultern auf. Stehe aufrecht, senke die Stange ab und wiederhole."
+  },
+  "301": {
+    "description": "Ballistischer Hüftschwung für Schnellkraft und Kondition.",
+    "instructions": "Stelle dich schulterbreit hin und greife die Kettlebell mit beiden Händen. Beuge dich aus der Hüfte und schwinge die Kugel zwischen den Beinen nach hinten. Schiebe die Hüfte explosiv nach vorn, um die Kugel auf Brusthöhe zu schwingen. Lasse sie wieder nach unten schwingen und wiederhole in einem flüssigen Rhythmus."
+  },
+  "302": {
+    "description": "Turkish Get-Up für Ganzkörperstabilität und Bewegungskontrolle.",
+    "instructions": "Lege dich auf den Rücken und drücke die Kettlebell mit einem Arm gerade nach oben. Rolle dich auf den Ellbogen und dann auf die Hand hoch. Führe das Bein nach hinten und richte dich in einen Ausfallschritt auf. Stehe vollständig auf, während der Arm über Kopf gestreckt bleibt. Kehre jeden Schritt umgekehrt auf den Boden zurück."
+  },
+  "303": {
+    "description": "Explosiver Strecksprung mit hohem Anziehen der Knie zur Brust.",
+    "instructions": "Starte in einer Viertelkniebeuge mit bereiten Armen. Springe mit maximaler Kraft senkrecht nach oben. Ziehe am höchsten Punkt beide Knie zur Brust hoch. Lande weich mit gebeugten Knien und bereite dich auf die nächste Wiederholung vor."
+  },
+  "304": {
+    "description": "Burpee kombiniert mit Kurzhantel-Reißen für explosive Kraft.",
+    "instructions": "Lege zwei Kurzhanteln auf den Boden und gehe in einen Burpee. Senke deine Brust zwischen den Kurzhanteln zum Boden ab. Drücke dich hoch und schwinge die Kurzhanteln in einer Bewegung vom Boden über Kopf. Strecke die Arme über dem Kopf durch und kehre in die Ausgangsposition zurück."
+  },
+  "305": {
+    "description": "Einarmiges Kurzhantel-Reißen vom Boden über Kopf für Schnellkraft.",
+    "instructions": "Stelle dich mit der Kurzhantel zwischen deinen Füßen auf den Boden. Beuge dich aus der Hüfte nach unten und greife sie mit einer Hand. Strecke die Hüfte explosiv und ziehe die Kurzhantel nach oben. Stoße die Hand nach oben durch, um das Gewicht in einer Bewegung über Kopf zu fixieren."
+  },
+  "306": {
+    "description": "Battle Ropes für Ganzkörperkondition und Ausdauer.",
+    "instructions": "Halte in jeder Hand ein Seilende in einer leichten Kniebeuge. Spanne die Körpermitte an und halte den Rücken gerade. Bewege die Arme auf und ab, um abwechselnde Wellen zu erzeugen. Halte ein schnelles, gleichmäßiges Tempo über das gesamte Intervall."
+  },
+  "307": {
+    "description": "Explosives Werfen des Medizinballs zu Boden aus der Körpermitte.",
+    "instructions": "Stelle dich hin und halte den Medizinball mit beiden Händen. Hebe ihn unter voller Körperstreckung ganz über den Kopf. Schmettere ihn mithilfe der Körpermitte mit maximaler Kraft zu Boden. Fange den Ball auf oder hebe ihn auf und wiederhole."
+  },
+  "308": {
+    "description": "Frontkniebeuge direkt in ein Überkopfdrücken in einer flüssigen Bewegung.",
+    "instructions": "Halte auf jeder Schulter eine Kurzhantel und stelle dich aufrecht hin. Gehe in die Kniebeuge, bis deine Oberschenkel parallel zum Boden sind. Drücke dich explosiv über die Fersen nach oben. Nutze den Schwung, um beide Kurzhanteln über Kopf zu drücken. Senke sie zurück auf die Schultern und wiederhole."
+  },
+  "309": {
+    "description": "Dauerlauf in gleichmäßigem Tempo für kardiovaskuläre Ausdauer.",
+    "instructions": "Beginne mit einem lockeren Aufwärmen, um die Herzfrequenz zu erhöhen. Laufe in einem gleichmäßigen, gut durchhaltbaren Tempo. Halte deine Atmung ruhig und gleichmäßig. Bewahre während des gesamten Laufs eine aufrechte Haltung und einen flüssigen Schritt."
+  },
+  "310": {
+    "description": "Sprints mit maximalem Einsatz für anaerobe Schnellkraft.",
+    "instructions": "Wärme dich vor dem Sprinten gründlich auf. Beschleunige über eine kurze Distanz auf maximale Geschwindigkeit. Setze die Arme kraftvoll ein und ziehe die Knie energisch hoch. Erhole dich zwischen den Sprints vollständig und wiederhole."
+  },
+  "311": {
+    "description": "Radfahren in gleichmäßigem Tempo für kardiovaskuläre Ausdauer.",
+    "instructions": "Stelle den Sattel so ein, dass deine Beine am tiefsten Punkt fast gestreckt sind. Beginne mit lockerem Treten zum Aufwärmen. Finde eine gleichmäßige, konstante Trittfrequenz. Halte während der gesamten Fahrt runde, gleichmäßige Pedalbewegungen bei."
+  },
+  "312": {
+    "description": "Rudergerät für Ganzkörper-Ausdauertraining.",
+    "instructions": "Schnalle die Füße fest und greife den Griff mit gestreckten Armen. Stoße dich zuerst kraftvoll über die Beine ab. Lehne dich leicht zurück und ziehe den Griff zur Brust. Kehre kontrolliert zurück, indem du zuerst die Arme streckst und dann die Knie beugst."
+  },
+  "313": {
+    "description": "Seilspringen für Ausdauer und Koordination.",
+    "instructions": "Halte die Griffe mit dem Seil hinter dir. Schwinge das Seil aus den Handgelenken über den Kopf. Federe leicht auf den Fußballen, wenn das Seil unten durchläuft. Halte während der gesamten Übung einen gleichmäßigen Rhythmus."
+  },
+  "314": {
+    "description": "Air Bike für hochintensives Ganzkörper-Ausdauertraining.",
+    "instructions": "Setze dich auf das Rad und greife die beweglichen Griffe. Drücke und ziehe die Griffe während des Tretens. Arbeite in hochintensiven Intervallen mit maximalem Einsatz. Erhole dich zwischen den Belastungsphasen in lockerem Tempo."
+  },
+  "315": {
+    "description": "Gelenkschonendes Radfahren in zurückgelehnter Sitzposition.",
+    "instructions": "Setze dich mit abgestütztem Rücken in den Liegesitz. Stelle die Füße auf die Pedale und wähle einen angenehmen Widerstand. Trete gleichmäßig in einer ruhigen Frequenz. Halte die Anstrengung über die gesamte Dauer der Einheit konstant."
+  },
+  "316": {
+    "description": "Treppensteigen für Ausdauer und Beinkraftausdauer.",
+    "instructions": "Beginne am Fuß der Treppe mit aufrechter Haltung. Steige in einem gleichmäßigen, kontrollierten Tempo hinauf. Setze auf jeder Stufe den ganzen Fuß auf und drücke dich ab. Halte einen konstanten Rhythmus und eine ruhige Atmung bei."
+  },
+  "317": {
+    "description": "Crosstrainer für gelenkschonendes Ausdauertraining.",
+    "instructions": "Steige auf die Pedale und greife die beweglichen Griffe. Beginne mit einer flüssigen elliptischen Schrittbewegung. Halte ein gleichmäßiges Tempo und einen konstanten Widerstand. Bewahre eine aufrechte Haltung und spanne die Körpermitte an."
+  },
+  "318": {
+    "description": "Stehende Vorbeuge zur Dehnung der hinteren Oberschenkelmuskulatur.",
+    "instructions": "Stelle dich aufrecht und hüftbreit hin. Beuge dich mit langer Wirbelsäule aus der Hüfte nach vorn. Greife mit den Händen in Richtung Zehen oder Boden. Entspanne den Nacken, halte die Dehnung und atme tief."
+  },
+  "319": {
+    "description": "Einarmiges Landmine-Rudern für Latissimus und mittleren Rücken.",
+    "instructions": "Stecke ein Ende der Langhantel in eine Landmine-Halterung oder Zimmerecke. Stelle dich seitlich neben das beladene Ende und beuge dich aus der Hüfte nach vorn. Greife die Hülse nahe den Scheiben mit einer Hand. Ziehe die Stange zur Hüfte hoch und spanne den Rücken an. Senke sie kontrolliert ab und wiederhole."
+  },
+  "320": {
+    "description": "Entspannungshaltung zur Dehnung von Rücken und Hüfte.",
+    "instructions": "Knie dich auf den Boden und setze dich nach hinten auf die Fersen. Lege den Oberkörper nach vorn über die Oberschenkel. Strecke die Arme vorn auf dem Boden aus. Entspanne dich und halte die Position bei ruhiger Atmung."
+  },
+  "321": {
+    "description": "Hüftöffnende Dehnung für die Gesäßmuskulatur.",
+    "instructions": "Bringe aus dem Vierfüßlerstand ein Knie nach vorn hinter dein Handgelenk. Strecke das andere Bein gerade nach hinten aus. Senke die Hüfte zum Boden ab. Lege den Oberkörper nach vorn über das vordere Bein und halte die Dehnung."
+  },
+  "322": {
+    "description": "Sitzende Dehnung für Oberschenkelinnenseiten und Hüfte.",
+    "instructions": "Setze dich aufrecht hin und lege die Fußsohlen aneinander. Halte deine Fußgelenke mit beiden Händen fest. Drücke die Knie sanft zum Boden hinunter. Halte die Dehnung und lasse dabei den Rücken gerade."
+  },
+  "323": {
+    "description": "Kniende Dehnung für die Vorderseite der Hüfte.",
+    "instructions": "Knie dich auf ein Knie und stelle den anderen Fuß vorn auf. Halte den Oberkörper aufrecht und spanne die Körpermitte an. Schiebe die Hüfte nach vorn, bis du eine Dehnung an der Vorderseite der Hüfte spürst. Halte die Dehnung und wechsle dann die Seite."
+  },
+  "324": {
+    "description": "Stehende Dehnung für den Quadrizeps.",
+    "instructions": "Stelle dich aufrecht hin und halte dich bei Bedarf fest. Beuge ein Knie und greife hinter dir dein Fußgelenk. Ziehe die Ferse zum Gesäß. Halte die Knie zusammen und halte die Dehnung vor dem Seitenwechsel."
+  },
+  "325": {
+    "description": "Liegende Dehnung für die hintere Oberschenkelmuskulatur.",
+    "instructions": "Lege dich mit ausgestreckten Beinen auf den Rücken. Hebe ein Bein an und greife hinter deinen Oberschenkel. Ziehe das Bein sanft zur Brust, während es weitgehend gestreckt bleibt. Halte die Dehnung und wechsle dann das Bein."
+  },
+  "326": {
+    "description": "Wandgestützte Dehnung für die Wadenmuskulatur.",
+    "instructions": "Lege beide Hände auf Brusthöhe an eine Wand. Mache mit einem Fuß einen Schritt zurück und halte dieses Bein gestreckt. Drücke die hintere Ferse fest auf den Boden. Halte die Dehnung und wechsle dann das Bein."
+  },
+  "327": {
+    "description": "Türrahmen-Dehnung für Brust und vordere Schultern.",
+    "instructions": "Stelle dich in einen Türrahmen und lege den Unterarm an den Rahmen. Winkle den Ellbogen auf etwa 90 Grad an. Mache einen Schritt nach vorn und lehne dein Gewicht in den Türrahmen. Spüre die Dehnung in der Brust und halte sie."
+  },
+  "328": {
+    "description": "Quer vor dem Körper geführte Dehnung für die hintere Schulter.",
+    "instructions": "Führe einen Arm gestreckt quer vor deinen Körper. Greife mit der anderen Hand knapp oberhalb des Ellbogens. Ziehe den Arm sanft näher an die Brust. Halte die Dehnung und wechsle dann die Arme."
+  },
+  "329": {
+    "description": "Knie-zur-Brust-Dehnung für den unteren Rücken.",
+    "instructions": "Lege dich flach auf den Rücken auf den Boden. Ziehe beide Knie zur Brust heran. Umfasse die Schienbeine mit den Armen und halte sie sanft. Entspanne den unteren Rücken und atme tief in die Dehnung."
+  },
+  "330": {
+    "description": "Liegender Wirbelsäulen-Twist für die Beweglichkeit der Wirbelsäule.",
+    "instructions": "Lege dich auf den Rücken und breite die Arme zu den Seiten aus. Winkle die Knie an und ziehe sie zur Brust. Lasse beide Knie zu einer Seite sinken, während die Schultern am Boden bleiben. Drehe den Kopf in die entgegengesetzte Richtung, halte die Position und wechsle dann die Seite."
+  },
+  "331": {
+    "description": "Faszienrollen des oberen Rückens zur myofaszialen Entspannung.",
+    "instructions": "Lege dich rücklings hin und platziere die Faszienrolle unter deinem oberen Rücken. Stütze den Kopf mit den Händen. Rolle langsam entlang des oberen Rückens auf und ab. Verweile auf verspannten Stellen und atme ruhig."
+  },
+  "332": {
+    "description": "Faszienrollen des IT-Bands zur Lockerung der Oberschenkelaußenseite.",
+    "instructions": "Lege dich seitlich hin und platziere die Faszienrolle unter der Außenseite deines Oberschenkels. Stütze dich mit dem Unterarm und dem oberen Fuß ab. Rolle langsam von der Hüfte bis zum Knie entlang der Oberschenkelaußenseite. Verweile auf empfindlichen Stellen und atme ruhig weiter."
+  },
+  "333": {
+    "description": "Dynamisches Beinschwingen für die Hüftbeweglichkeit.",
+    "instructions": "Stelle dich aufrecht hin und halte dich an einer Wand oder einem Geländer fest. Schwinge ein Bein kontrolliert bogenförmig vor und zurück. Halte den Oberkörper aufrecht und die Körpermitte angespannt. Führe mehrere Schwünge aus und wechsle dann das Bein."
+  },
+  "334": {
+    "description": "Mehrstufige Dehnung für umfassende Ganzkörperbeweglichkeit.",
+    "instructions": "Mache mit einem Fuß einen tiefen Ausfallschritt nach vorn. Setze beide Hände innen neben dem vorderen Fuß auf den Boden. Drehe den Oberkörper auf und strecke einen Arm zur Decke. Setze die Hand wieder ab und strecke das vordere Bein zur Dehnung der Oberschenkelrückseite. Wiederhole auf der anderen Seite."
+  },
+  "335": {
+    "description": "Sitzende 90-90-Dehnung für die Hüftrotation.",
+    "instructions": "Setze dich auf den Boden, wobei ein Bein vorn im 90-Grad-Winkel gebeugt ist. Positioniere das andere Bein seitlich ebenfalls im 90-Grad-Winkel gebeugt. Halte den Rücken lang und lehne dich nach vorn über das vordere Schienbein. Halte die Dehnung und wechsle dann die Seite."
+  },
+  "336": {
+    "description": "Einseitige Klimmzugvariante für Rückenkraft.",
+    "instructions": "Hänge dich im Obergriff breit an eine Stange. Ziehe deinen Körper nach oben zu einer Hand hin. Halte den anderen Arm dabei gerade entlang der Stange gestreckt. Lasse dich kontrolliert ab und wechsle bei jeder Wiederholung die Seite."
+  },
+  "337": {
+    "description": "Maschinenunterstützter Klimmzug im Untergriff für Rücken und Bizeps.",
+    "instructions": "Stelle das Unterstützungsgewicht ein und knie dich auf das Polster der Maschine. Greife die Griffe schulterbreit im Untergriff. Ziehe deine Brust hoch zur Stange. Lasse dich kontrolliert ab, bis deine Arme gestreckt sind."
+  },
+  "338": {
+    "description": "Maschinenunterstützter Dip für Trizeps und Brust.",
+    "instructions": "Stelle das Unterstützungsgewicht ein und knie oder stelle dich auf das Polster. Greife die parallelen Holme und stütze dein Gewicht ab. Senke deinen Körper ab, bis die Oberarme parallel zum Boden sind. Drücke dich wieder bis zur vollständigen Streckung nach oben."
+  },
+  "339": {
+    "description": "Überzüge mit gerader Stange auf der Negativbank für die untere Brustmuskulatur und den Latissimus.",
+    "instructions": "Lege dich mit fixierten Füßen auf eine Negativbank und halte die Stange mit leicht gebeugten Ellbogen über der Brust. Senke die Stange bogenförmig hinter den Kopf ab, bis du eine tiefe Dehnung in Brust und Latissimus spürst. Ziehe die Stange mithilfe der unteren Brust und des Latissimus zurück in die Ausgangsposition."
+  },
+  "340": {
+    "description": "Box-Kniebeuge mit der Langhantel für Quadrizepskraft und Tiefenkontrolle.",
+    "instructions": "Stelle eine Box hinter dich und lege die Langhantel auf deinen oberen Rücken. Setze dich nach hinten und unten ab, bis du die Box leicht berührst. Pausiere kurz, ohne die Spannung zu verlieren. Drücke dich kraftvoll über die Fersen zurück in den Stand."
+  },
+  "341": {
+    "description": "Frontheben mit der Langhantel für den vorderen Deltamuskel.",
+    "instructions": "Stelle dich hin und halte die Langhantel im Obergriff vor deinen Oberschenkeln. Halte die Arme fast gestreckt. Hebe die Stange nach vorn bis auf Schulterhöhe an. Senke sie kontrolliert wieder ab."
+  },
+  "342": {
+    "description": "Bankdrücken für die obere Brust mit Absenken der Stange Richtung Hals.",
+    "instructions": "Lege dich mit weitem Griff an der Stange auf eine Flachbank. Senke die Langhantel langsam zur oberen Brust nahe dem Hals ab. Halte die Ellbogen nach außen gerichtet. Drücke die Stange wieder bis zur vollständigen Streckung nach oben."
+  },
+  "343": {
+    "description": "Brustgestütztes Rudern auf der Schrägbank für Dicke im oberen Rücken.",
+    "instructions": "Lege dich mit der Brust nach unten auf eine Schrägbank und halte eine Langhantel. Lasse die Arme gerade zum Boden hängen. Rudere die Stange zur Brust hoch und ziehe dabei die Schulterblätter zusammen. Senke sie kontrolliert wieder ab."
+  },
+  "344": {
+    "description": "Bankdrücken mit angehobenen Beinen ohne Beinantrieb.",
+    "instructions": "Lege dich flach auf eine Bank und hebe die Füße vom Boden ab. Greife die Langhantel etwas breiter als schulterbreit. Senke die Stange kontrolliert bis zur Brustmitte ab. Drücke sie bei fest angespannter Körpermitte wieder bis zur Streckung nach oben."
+  },
+  "345": {
+    "description": "Klassische Langhantel-Überzüge für Brust und Latissimus.",
+    "instructions": "Lege dich quer über eine Flachbank, sodass nur dein oberer Rücken aufliegt. Halte die Langhantel mit leicht gebeugten Armen über deiner Brust. Senke die Stange bogenförmig hinter den Kopf ab, bis du eine Dehnung spürst. Ziehe sie unter Anspannung von Brust und Latissimus wieder über die Brust zurück."
+  },
+  "346": {
+    "description": "Gehender Ausfallschritt mit der Langhantel für die Beinentwicklung.",
+    "instructions": "Lege die Langhantel auf deinen oberen Rücken und stelle dich aufrecht hin. Mache einen Ausfallschritt nach vorn, bis beide Knie etwa 90 Grad gebeugt sind. Drücke dich über die vordere Ferse ab, um den hinteren Fuß nach vorn zu bringen. Gehe so im Wechsel der Beine weiter nach vorn."
+  },
+  "347": {
+    "description": "Überkopfdrücken mit der Langhantel aus dem Nacken.",
+    "instructions": "Setze dich aufrecht hin, wobei die Langhantel hinter dem Nacken auf dem Trapezmuskel liegt. Greife die Stange breiter als schulterbreit. Drücke die Stange gerade über Kopf, bis die Arme gestreckt sind. Senke sie kontrolliert wieder hinter den Nacken ab."
+  },
+  "348": {
+    "description": "Glute Bridge mit dem eigenen Körpergewicht zur Aktivierung der Gesäßmuskulatur.",
+    "instructions": "Lege dich auf den Rücken, winkle die Knie an und stelle die Füße flach auf den Boden. Drücke die Hüfte durch Anspannen der Gesäßmuskulatur nach oben. Bilde am höchsten Punkt eine gerade Linie von den Knien bis zu den Schultern. Senke die Hüfte langsam zurück auf den Boden."
+  },
+  "349": {
+    "description": "Rumänisches Kreuzheben am Kabelzug für eine Dehnung von Oberschenkelrückseite und Gesäß.",
+    "instructions": "Stelle dich mit Blick zu einem tiefen Kabelzug hin und halte den Griff mit beiden Händen. Beuge dich aus der Hüfte, schiebe das Gesäß nach hinten und halte den Rücken gerade. Senke den Oberkörper ab, bis du eine Dehnung in der hinteren Oberschenkelmuskulatur spürst. Schiebe die Hüfte nach vorn, um wieder aufrecht zu stehen."
+  },
+  "350": {
+    "description": "Einarmiger Kabel-Curl für die Bizepsspitze.",
+    "instructions": "Setze oder stelle dich mit einem Arm neben einen tiefen Kabelzug. Stütze den Ellbogen an der Innenseite des Oberschenkels ab oder halte ihn fest an der Seite. Rolle den Griff nach oben zur Schulter. Spanne oben den Bizeps an und senke langsam ab."
+  },
+  "351": {
+    "description": "Schulterheben am Kabelzug für konstante Spannung im Trapezmuskel.",
+    "instructions": "Halte die Kabelgriffe mit gestreckten Armen seitlich am Körper. Halte zu Beginn die Brust aufrecht und die Schultern entspannt. Ziehe die Schultern gerade nach oben zu den Ohren. Halte oben kurz und senke sie kontrolliert ab."
+  },
+  "352": {
+    "description": "Handgelenkstrecken am Kabelzug für die Unterarmstrecker.",
+    "instructions": "Halte einen tiefen Kabelzug im Obergriff hinter deinem Rücken. Halte den Arm gestreckt und ruhig. Strecke das Handgelenk gegen den Widerstand nach oben. Senke es langsam in die Ausgangsposition zurück."
+  },
+  "353": {
+    "description": "Aufsteigen mit Kabelzugwiderstand für einbeiniges Quadrizepstraining.",
+    "instructions": "Befestige ein Kabel an deinem Fußgelenk und stelle dich neben eine stabile Box. Stelle das belastete Bein oben auf die Box. Drücke dich über diese Ferse auf die Box hinauf. Steige kontrolliert ab und wiederhole vor dem Beinwechsel."
+  },
+  "354": {
+    "description": "Handgelenk-Curl am Kabelzug für die Unterarmbeuger.",
+    "instructions": "Setze dich hin, lege den Unterarm auf das Knie und halte einen tiefen Kabelzug. Drehe die Handfläche nach oben. Rolle das Handgelenk gegen den Widerstand nach oben. Lasse den Griff langsam ab, um den Unterarm zu dehnen."
+  },
+  "355": {
+    "description": "Drücken für die innere Brust mit aneinandergepressten Kurzhanteln.",
+    "instructions": "Lege dich auf eine Flachbank und halte zwei Kurzhanteln fest aneinandergedrückt. Halte sie über der Brust in Kontakt. Senke sie zur Brust ab und halte den Druck aufrecht. Drücke sie wieder nach oben, während du die Kurzhanteln weiter zusammendrückst."
+  },
+  "356": {
+    "description": "Kurzhanteldrücken mit erhöhten Füßen mit Betonung der Brust.",
+    "instructions": "Lege dich auf eine Flachbank und hebe die Füße vom Boden ab. Halte in jeder Hand eine Kurzhantel über deiner Brust. Senke die Kurzhanteln kontrolliert auf Brusthöhe ab. Drücke sie wieder bis zur vollständigen Streckung nach oben, ohne aus den Beinen mitzuschieben."
+  },
+  "357": {
+    "description": "Stehendes Handgelenkstrecken mit Kurzhantel für die Unterarmstrecker.",
+    "instructions": "Stelle dich hin und halte eine Kurzhantel im Obergriff hinter deinem Rücken. Halte den Arm durchgehend gestreckt. Strecke das Handgelenk gegen die Schwerkraft nach oben. Senke es langsam wieder ab."
+  },
+  "358": {
+    "description": "Sitzendes Handgelenkstrecken über dem Knie für die Unterarmstrecker.",
+    "instructions": "Setze dich hin und lege den Unterarm mit der Handfläche nach unten auf dein Knie. Halte eine Kurzhantel im Obergriff. Strecke das Handgelenk so weit wie möglich nach oben. Senke es langsam ab, um die Unterarmstrecker zu dehnen."
+  },
+  "359": {
+    "description": "Überzüge mit der SZ-Stange zur Dehnung von Brust und Latissimus.",
+    "instructions": "Lege dich auf eine Flachbank und halte die SZ-Stange über deiner Brust. Halte die Arme leicht gebeugt. Senke die Stange bogenförmig hinter den Kopf ab, bis du eine Dehnung spürst. Ziehe sie kontrolliert wieder über deine Brust zurück."
+  },
+  "360": {
+    "description": "Trizepsstrecken am Kabelzug mit diagonalem Zugbogen.",
+    "instructions": "Halte einen Kabelgriff mit einem Arm seitlich neben dem Kopf. Halte den Oberarm stabil. Strecke den Arm in einem diagonalen Bogen nach unten, als würdest du ein Schwert ziehen. Kehre langsam in die Ausgangsposition zurück und wiederhole."
+  },
+  "361": {
+    "description": "Umgekehrter Handgelenk-Curl am Kabelzug für die Unterarmstrecker.",
+    "instructions": "Setze dich hin, lege den Unterarm auf das Knie und halte einen tiefen Kabelzug im Obergriff. Lasse das Handgelenk zum Boden absinken. Ziehe das Handgelenk gegen den Widerstand nach oben. Senke es langsam wieder ab."
+  },
+  "362": {
+    "description": "Bankdrücken im Untergriff mit Betonung der oberen Brust.",
+    "instructions": "Lege dich auf eine Flachbank und greife die Stange im Untergriff. Hebe die Stange aus der Ablage und halte sie über deiner Brust. Senke sie kontrolliert zur unteren Brust ab. Drücke sie wieder bis zur vollständigen Streckung nach oben."
+  },
+  "363": {
+    "description": "Umgekehrter Stütz für Kraftausdauer im unteren Rücken und Gesäß.",
+    "instructions": "Setze dich mit nach vorn ausgestreckten Beinen auf den Boden. Setze die Hände hinter der Hüfte auf, sodass die Finger nach vorn zeigen. Hebe die Hüfte an, bis dein Körper eine gerade Linie bildet. Halte die Position und spanne dabei das Gesäß an."
+  },
+  "364": {
+    "description": "SkiErg-Maschine für Ganzkörper-Ausdauertraining.",
+    "instructions": "Stelle dich vor das Gerät und greife die Griffe über Kopf. Beuge dich aus der Hüfte, während du die Griffe nach unten ziehst. Ziehe sie im Doppelstock-Skischwung an den Hüften vorbei. Kehre nach oben zurück und wiederhole in einem gleichmäßigen Rhythmus."
+  },
+  "365": {
+    "description": "Brustgestütztes Schrägbankrudern für Dicke im mittleren Rücken.",
+    "instructions": "Lege dich mit der Brust nach unten auf eine im 45-Grad-Winkel eingestellte Bank. Lasse die Kurzhanteln mit gestreckten Armen gerade nach unten hängen. Rudere sie zu den Hüften hoch und ziehe dabei die Schulterblätter zusammen. Senke sie langsam wieder in die Dehnung ab."
+  },
+  "366": {
+    "description": "Koordinations- und Schnelligkeitsübung mit fünf Bodenpunkten.",
+    "instructions": "Markiere fünf Punkte in einer X-Form auf dem Boden. Springe so schnell wie möglich in der vorgegebenen Reihenfolge zwischen den Punkten. Lande leicht auf den Fußballen. Halte die Knie weich und bewahre einen schnellen Rhythmus."
+  },
+  "367": {
+    "description": "Armkreisen zum Aufwärmen und Mobilisieren der Schultern.",
+    "instructions": "Stelle dich aufrecht hin und strecke die Arme gerade zu den Seiten aus. Beginne mit kleinen Kreisen nach vorn. Vergrößere die Kreise nach und nach. Wechsle die Richtung und kreise rückwärts."
+  },
+  "368": {
+    "description": "Überkreuztes Armschwingen für Schulter- und Brustbeweglichkeit.",
+    "instructions": "Stelle dich aufrecht hin und strecke die Arme zu den Seiten aus. Schwinge sie vor dem Körper überkreuz zusammen. Öffne sie wieder weit zu den Seiten. Wiederhole und wechsle dabei ab, welcher Arm oben kreuzt."
+  },
+  "369": {
+    "description": "JM-Press-Hybridübung für Trizepsmasse.",
+    "instructions": "Lege dich auf eine Flachbank und halte die Langhantel über deiner Brust. Senke die Stange in Richtung Hals ab und halte die Ellbogen nach vorn gerichtet. Stoppe, wenn sich deine Unterarme den Oberarmen nähern. Drücke die Stange mithilfe des Trizeps wieder nach oben."
+  },
+  "370": {
+    "description": "Sitzendes Wadenheben mit einer Langhantel auf den Knien.",
+    "instructions": "Setze dich auf eine Bank und stelle die Fußballen auf eine Erhöhung. Lege eine Langhantel über deine unteren Oberschenkel. Hebe die Fersen an, indem du dich auf die Zehenspitzen drückst. Spanne oben die Waden an und senke sie langsam ab."
+  },
+  "371": {
+    "description": "Bärengang für Ganzkörperkondition und Rumpfstabilität.",
+    "instructions": "Starte auf Händen und Füßen, sodass die Knie knapp über dem Boden schweben. Halte den Rücken gerade und die Körpermitte angespannt. Krabbele vorwärts, indem du jeweils gegenüberliegende Hand und Fuß gleichzeitig bewegst. Halte dabei die Hüfte tief und stabil."
+  },
+  "372": {
+    "description": "Schulterheben mit der Langhantel hinter dem Körper für den Trapezmuskel.",
+    "instructions": "Stelle dich hin und halte eine Langhantel im Obergriff hinter deiner Hüfte. Halte die Arme gestreckt und die Brust aufrecht. Ziehe die Schultern gerade nach oben zu den Ohren. Halte oben kurz und senke die Stange kontrolliert ab."
+  },
+  "373": {
+    "description": "Beidarmiges vorgebeugtes Rudern mit Kurzhanteln für Rückendicke.",
+    "instructions": "Beuge dich mit geradem Rücken aus der Hüfte und halte in jeder Hand eine Kurzhantel. Lasse die Kurzhanteln gerade nach unten hängen. Ziehe beide Kurzhanteln seitlich zum Oberkörper hoch. Ziehe die Schulterblätter zusammen und senke sie kontrolliert ab."
+  },
+  "374": {
+    "description": "Dynamischer Unterarmstütz für Rumpfkraft gegen Hohlkreuz-Bildung.",
+    "instructions": "Gehe in den Unterarmstütz mit den Füßen auf Sliders oder einer glatten Oberfläche. Spanne die Körpermitte an und halte die Hüfte waagerecht. Schiebe deinen Körper mithilfe der Schultern vor und zurück. Halte die Bewegung kontrolliert und die Wirbelsäule neutral."
+  },
+  "375": {
+    "description": "Breite Plié-Kniebeuge für Oberschenkelinnenseiten und Quadrizeps.",
+    "instructions": "Stelle dich breit hin und drehe die Zehen nach außen. Halte die Brust aufrecht und die Körpermitte angespannt. Gehe gerade nach unten in die Kniebeuge und führe die Knie über die Zehen. Drücke dich über die Fersen zurück in den Stand."
+  },
+  "376": {
+    "description": "Zügiges Gehen für gelenkschonendes Herz-Kreislauf-Training.",
+    "instructions": "Gehe in einem schnellen, zielstrebigen Tempo. Bewahre eine aufrechte Haltung mit gehobener Brust. Schwinge die Arme natürlich im Takt deiner Schritte. Halte während der gesamten Einheit eine gleichmäßige Atmung bei."
+  },
+  "377": {
+    "description": "Burpee mit Weitsprung nach vorn für explosives Konditionstraining.",
+    "instructions": "Gehe in die Hocke und springe mit den Füßen nach hinten in eine Plank. Springe mit den Füßen wieder nach vorn zu den Händen. Springe explosiv in einem Weitsprung nach vorn. Lande weich mit gebeugten Knien und bereite dich auf die nächste Wiederholung vor."
+  },
+  "378": {
+    "description": "Burpee inklusive vollem Liegestütz für zusätzliche Oberkörperbelastung.",
+    "instructions": "Gehe nach unten und springe mit den Füßen in eine Liegestützposition. Führe einen vollständigen Liegestütz bis zum Boden aus. Springe mit den Füßen wieder nach vorn zu den Händen. Springe explosiv nach oben und richte dich für die nächste Wiederholung aus."
+  },
+  "379": {
+    "description": "Latzug in den Nacken für die Breite des oberen Latissimus.",
+    "instructions": "Setze dich an den Latzug und greife die Stange breiter als schulterbreit. Halte den Oberkörper aufrecht. Ziehe die Stange hinter dem Kopf bis auf Nackenhöhe nach unten. Führe sie kontrolliert wieder nach oben."
+  },
+  "380": {
+    "description": "Einseitiger Kabel-Curl im Neutralgriff für den Armbeuger (Brachialis).",
+    "instructions": "Stelle dich seitlich zu einem tiefen Kabelzug und halte den Griff im Neutralgriff. Halte den Ellbogen fest an deiner Seite. Rolle den Griff nach oben zur Schulter. Senke ihn langsam in die Ausgangsposition ab."
+  },
+  "381": {
+    "description": "Stehendes Wadenheben mit einem Widerstandsband.",
+    "instructions": "Stelle dich auf die Mitte des Bandes und halte die Griffe an den Schultern. Halte die Beine gestreckt und die Körpermitte angespannt. Drücke dich so hoch wie möglich auf die Zehenspitzen. Spanne die Waden an und senke sie langsam ab."
+  },
+  "382": {
+    "description": "Plyometrischer Tiefsprung mit anschließendem Hürdensprung für Reaktivkraft.",
+    "instructions": "Steige von einer Box herab und lande weich auf beiden Füßen. Springe sofort explosiv nach oben über die Hürde. Halte die Bodenkontaktzeit zwischen Landung und Absprung so kurz wie möglich. Richte dich neu aus und wiederhole nach vollständiger Erholung."
+  },
+  "383": {
+    "description": "Seitliche Kniebeuge mit einer Kurzhantel für Beweglichkeit und Beinkraft.",
+    "instructions": "Stelle dich breit hin und halte eine Kurzhantel vor deiner Brust. Verlagere dein Gewicht auf eine Seite und gehe tief in die Kniebeuge. Halte das andere Bein gestreckt und ziehe die Zehen nach oben. Drücke dich zurück zur Mitte und wiederhole auf der anderen Seite."
+  },
+  "384": {
+    "description": "Klassisches Kreuzheben mit Kurzhanteln.",
+    "instructions": "Stelle dich mit je einer Kurzhantel seitlich neben deinen Füßen hin. Schiebe die Hüfte nach hinten und beuge dich nach unten, um die Griffe zu fassen. Halte den Rücken gerade, während du dich über die Fersen nach oben drückst. Stelle dich vollständig auf und senke die Kurzhanteln kontrolliert wieder ab."
+  },
+  "385": {
+    "description": "Schulterheben auf der Negativbank für die unteren Trapezmuskelfasern.",
+    "instructions": "Lege dich bäuchlings auf eine Negativbank und halte in jeder Hand eine Kurzhantel. Lasse die Arme gerade nach unten hängen. Ziehe die Schultern nach oben und hinten. Halte oben kurz und senke sie kontrolliert ab."
+  },
+  "386": {
+    "description": "Good Morning mit einer Kurzhantel vor der Brust für die hintere Oberschenkelmuskulatur.",
+    "instructions": "Halte eine Kurzhantel mit beiden Händen vor deiner Brust. Behalte eine leichte Beugung in den Knien und einen geraden Rücken. Beuge dich aus der Hüfte nach vorn, bis du eine Dehnung in der hinteren Oberschenkelmuskulatur spürst. Schiebe die Hüfte nach vorn, um wieder aufrecht zu stehen."
+  },
+  "387": {
+    "description": "Schulterheben auf der Schrägbank mit Schwerpunkt auf dem oberen Trapezmuskel.",
+    "instructions": "Lege dich bäuchlings auf eine Schrägbank und halte in jeder Hand eine Kurzhantel. Lasse die Arme gerade zum Boden hängen. Ziehe die Schultern nach oben zu den Ohren. Halte oben kurz und senke sie langsam ab."
+  },
+  "388": {
+    "description": "Belastete Wirbelsäulen-Rollbewegung zur Dehnung der hinteren Oberschenkelmuskulatur und hinteren Kette.",
+    "instructions": "Stelle dich aufrecht auf eine Erhöhung und halte eine Kurzhantel vor dir. Nimm das Kinn zur Brust und rolle die Wirbelsäule Wirbel für Wirbel langsam nach unten ab. Lasse die Kurzhantel hängen, während du die Dehnung in der hinteren Oberschenkelmuskulatur spürst. Kehre die Bewegung um und richte die Wirbelsäule wieder auf."
+  },
+  "389": {
+    "description": "Überkopfdrücken mit Beinantrieb, um schwerere Kurzhanteln zu bewegen.",
+    "instructions": "Halte an jeder Schulter eine Kurzhantel und stelle die Füße hüftbreit auf. Gehe durch Beugen der Knie leicht in die Kniebeuge. Stoße dich explosiv aus den Beinen ab und drücke die Kurzhanteln über Kopf. Senke sie kontrolliert zurück auf die Schultern ab."
+  },
+  "390": {
+    "description": "Sitzendes diagonales Schulterheben für den oberen Trapezmuskel.",
+    "instructions": "Setze dich auf eine Bank und halte in jeder Hand eine Kurzhantel. Hebe die Schultern in einer flüssigen Kreisbewegung nach vorn und oben. Spanne oben den Trapezmuskel an. Senke sie kontrolliert wieder ab und wiederhole."
+  },
+  "391": {
+    "description": "Sitzender Handgelenk-Curl im Neutralgriff für die Unterarmbeuger.",
+    "instructions": "Setze dich hin, lege den Unterarm auf den Oberschenkel und halte die Kurzhantel im Neutralgriff. Lasse das Handgelenk zum Boden absinken. Rolle das Handgelenk nach oben und spanne den Unterarm an. Senke es langsam wieder ab und wiederhole."
+  },
+  "392": {
+    "description": "Breites Kreuzheben mit einer Kurzhantel zwischen den Beinen.",
+    "instructions": "Stelle dich breit hin und drehe die Zehen nach außen. Greife eine Kurzhantel mit beiden Händen zwischen den Beinen. Beuge dich aus der Hüfte und beuge die Knie, um sie abzusenken. Schiebe die Hüfte nach vorn, um aufrecht zu stehen und durchzustrecken."
+  },
+  "393": {
+    "description": "Klassischer Handgelenk-Curl mit einer Kurzhantel für die Unterarmbeuger.",
+    "instructions": "Lege den Unterarm mit der Handfläche nach oben auf eine Bank. Halte eine Kurzhantel und lasse das Handgelenk nach unten strecken. Rolle das Handgelenk nach oben und spanne den Unterarm an. Senke es kontrolliert in die Ausgangsposition ab."
+  },
+  "394": {
+    "description": "Fortgeschrittene isometrische Halteübung, bei der der Körper waagerecht und parallel zum Boden gehalten wird.",
+    "instructions": "Setze die Hände mit gespreizten Fingern für mehr Stabilität auf den Boden. Lehne dein Gewicht über die Hände nach vorn. Hebe die Füße an und strecke die Beine gerade nach hinten aus. Halte eine steife, waagerechte Körperlinie für die gewünschte Zeit."
+  },
+  "395": {
+    "description": "Einbeiniges Wadenheben an der Hackenschmidt-Maschine.",
+    "instructions": "Stelle den Ballen eines Fußes auf die Kante der Hackenschmidt-Plattform. Lasse die Ferse absinken, um die Wade zu dehnen. Drücke dich so hoch wie möglich auf die Zehenspitzen. Senke kontrolliert ab und wiederhole vor dem Beinwechsel."
+  },
+  "396": {
+    "description": "Wadenheben an der Hackenschmidt-Maschine.",
+    "instructions": "Stelle die Fußballen auf die untere Kante der Hackenschmidt-Plattform. Lasse die Fersen absinken, um die Waden zu dehnen. Drücke dich so hoch wie möglich auf die Zehenspitzen. Senke langsam ab und wiederhole."
+  },
+  "397": {
+    "description": "Goblet Squat mit erhöhten Fersen für eine stärkere Quadrizepsaktivierung.",
+    "instructions": "Halte eine Kurzhantel senkrecht vor deiner Brust. Stelle die Fersen auf eine Hantelscheibe oder einen Keil. Gehe in die Kniebeuge und halte den Oberkörper aufrecht. Drücke dich über die Füße wieder nach oben."
+  },
+  "398": {
+    "description": "Muscle-Up mit Widerstandsband-Unterstützung als Aufbauschritt.",
+    "instructions": "Schlinge ein Widerstandsband um die Stange und stelle Füße oder Knie hinein. Greife die Stange und ziehe dich explosiv zur Brust. Führe die Handgelenke beim Hochziehen über die Stange. Drücke dich bis zur vollständigen Streckung über die Stange."
+  },
+  "399": {
+    "description": "Butterfly-/Fly-Maschine in Schrägstellung zur Isolation der oberen Brust.",
+    "instructions": "Stelle die Maschine auf Schrägstellung ein und setze dich mit dem Rücken ans Polster. Greife die Griffe mit leicht gebeugten Ellbogen. Führe die Arme in einem weiten Bogen vor dir zusammen. Kehre langsam zurück, um die Dehnung in der oberen Brust zu spüren."
+  },
+  "400": {
+    "description": "Schulterheben an der Hebelmaschine für den Trapezmuskel.",
+    "instructions": "Stelle oder setze dich an die Hebelmaschine und greife die Griffe. Halte die Arme gestreckt und die Haltung aufrecht. Ziehe die Schultern gerade nach oben zu den Ohren. Senke kontrolliert ab und wiederhole."
+  },
+  "401": {
+    "description": "Seitliches Nackenbeugen mit Zusatzgewicht für die Nackenkraft.",
+    "instructions": "Lege dich seitlich auf eine Bank, sodass dein Kopf über die Kante hinausragt. Halte ein kleines Gewicht an der Kopfseite nahe der Schläfe. Senke den Kopf kontrolliert zum Boden ab. Hebe ihn seitlich wieder an und wiederhole."
+  },
+  "402": {
+    "description": "Explosiver Rotationswurf mit dem Medizinball für Rumpfkraft.",
+    "instructions": "Stelle dich seitlich zu einer Wand und halte einen Medizinball auf Rumpfhöhe. Drehe Hüfte und Oberkörper von der Wand weg, um Spannung aufzubauen. Drehe explosiv zurück und wirf den Ball gegen die Wand. Fange den Abpraller und bereite die nächste Wiederholung vor."
+  },
+  "403": {
+    "description": "Einarmiges Trizepsdrücken am Kabelzug im Untergriff.",
+    "instructions": "Stelle dich vor den Kabelzug und greife den Griff mit einer Hand im Untergriff. Halte den Ellbogen eng an deiner Seite. Drücke den Griff nach unten, bis der Arm vollständig gestreckt ist. Spanne den Trizeps an und führe ihn kontrolliert zurück."
+  },
+  "404": {
+    "description": "Fortgeschrittener Bank-Dip im Einarm- und Einbeinstütz.",
+    "instructions": "Setze eine Hand hinter dir auf die Kante einer Bank. Strecke ein Bein gerade vor dir aus. Senke deinen Körper durch Beugen des stützenden Ellbogens ab. Drücke dich bis zur vollständigen Streckung nach oben und wiederhole."
+  },
+  "405": {
+    "description": "Schulterheben mit über Kopf gehaltener Langhantel für den oberen Trapezmuskel.",
+    "instructions": "Drücke eine Langhantel über Kopf und halte sie mit gestreckten Armen. Halte die Körpermitte angespannt und die Haltung aufrecht. Ziehe die Schultern nach oben zu den Ohren. Senke kontrolliert ab und wiederhole."
+  },
+  "406": {
+    "description": "Fließender Ausfallschritt im Wechsel nach vorn und hinten ohne Zwischenstopp.",
+    "instructions": "Mache einen Ausfallschritt nach vorn und senke dich ab, bis beide Knie gebeugt sind. Drücke dich vom vorderen Fuß ab und schwinge dieses Bein in einen Ausfallschritt nach hinten. Fließe ohne Unterbrechung zwischen Vorwärts- und Rückwärtsausfallschritt. Halte den Oberkörper während der Pendelbewegung aufrecht."
+  },
+  "407": {
+    "description": "Schieben einer Hantelscheibe über den Boden für Ganzkörperkondition.",
+    "instructions": "Lege eine Hantelscheibe auf einen glatten Boden. Gehe in eine tiefe athletische Position mit tiefer Hüfte. Drücke dich über die Beine ab, um die Scheibe nach vorn zu schieben. Bewege dich für die vorgegebene Strecke oder Zeit weiter."
+  },
+  "408": {
+    "description": "Explosiver Sprung-Ausfallschritt für Beinkraft.",
+    "instructions": "Senke dich in einen Ausfallschritt ab, bis der vordere Oberschenkel fast parallel zum Boden ist. Stoße dich explosiv vom vorderen Fuß ab, um nach oben zu springen. Wechsle die Beine oder lande wie gewünscht auf demselben Bein. Fange die Landung weich ab und wiederhole."
+  },
+  "409": {
+    "description": "Hüftbeuge-Übung mit einem PVC-Stab zur Schulung der sauberen Technik.",
+    "instructions": "Halte einen PVC-Stab senkrecht entlang der Wirbelsäule mit Kontakt an Kopf, oberem Rücken und Steißbein. Schiebe die Hüfte nach hinten und behalte alle drei Kontaktpunkte. Beuge dich aus der Hüfte, bis du eine Dehnung in der hinteren Oberschenkelmuskulatur spürst. Schiebe die Hüfte nach vorn, um wieder aufrecht zu stehen."
+  },
+  "410": {
+    "description": "Sanfte Kopfdrehung zur Mobilisierung der Halswirbelsäule.",
+    "instructions": "Sitze oder stehe aufrecht mit entspannten Schultern. Drehe den Kopf langsam zu einer Seite, bis du eine sanfte Dehnung spürst. Halte kurz und kehre zur Mitte zurück. Wiederhole die Drehung zur anderen Seite."
+  },
+  "411": {
+    "description": "Sitzendes Rückenstrecken an der Maschine für den unteren Rücken.",
+    "instructions": "Setze dich in das Gerät, sodass der obere Rücken am Polster anliegt. Stelle die Einstellungen so ein, dass du bequem sitzt. Strecke den Oberkörper gegen den Widerstand nach hinten. Kehre kontrolliert in die Ausgangsposition zurück und wiederhole."
+  },
+  "412": {
+    "description": "Finger-Curl mit der Langhantel für Griff- und Unterarmkraft.",
+    "instructions": "Setze dich hin, lege die Unterarme auf die Oberschenkel und halte die Langhantel in den Fingerspitzen. Lasse die Stange zu den Fingern rollen. Rolle die Finger ein, um die Stange in die Handflächen zu ziehen. Rolle sie zurück in die Fingerspitzen und wiederhole."
+  },
+  "413": {
+    "description": "Schattenboxen für Ausdauer und Koordination.",
+    "instructions": "Stelle dich in eine Boxstellung mit gehobenen Händen. Schlage Schlagkombinationen gegen einen imaginären Gegner. Ergänze Meidbewegungen, Beinarbeit und Kopfbewegungen zwischen den Schlägen. Halte ein gleichmäßiges Tempo, um die Herzfrequenz oben zu halten."
+  },
+  "414": {
+    "description": "Seitliche Nackendehnung für die Beweglichkeit der Halswirbelsäule.",
+    "instructions": "Sitze oder stehe aufrecht mit entspannten Schultern. Neige den Kopf zu einer Schulter, bis du eine Dehnung spürst. Halte die Position für mehrere Atemzüge. Kehre zur Mitte zurück und wiederhole auf der anderen Seite."
+  },
+  "415": {
+    "description": "Seitstütz mit Beinanziehen für Oberschenkelinnenseite und mittleren Gesäßmuskel.",
+    "instructions": "Stütze dich auf einem Unterarm ab und lege den oberen Fuß auf einer Bank ab. Hebe die Hüfte an, sodass dein Körper eine gerade Linie bildet. Hebe das untere Bein nach oben zur Bank an. Halte oder federe leicht und wechsle dann die Seiten."
+  },
+  "416": {
+    "description": "Unterstützte seitliche Nackendehnung für eine tiefere Entlastung der Halswirbelsäule.",
+    "instructions": "Sitze oder stehe aufrecht und neige den Kopf zu einer Seite. Lege die Hand derselben Seite über die Oberseite des Kopfes. Führe den Kopf sanft tiefer in die Dehnung. Halte kurz, löse die Hand und wiederhole auf der anderen Seite."
+  },
+  "417": {
+    "description": "Einbeiniger Seitstütz mit Zusatzgewicht für schräge Bauchmuskeln und Rumpfstabilität.",
+    "instructions": "Gehe in den Seitstütz auf dem Unterarm mit gerader Körperlinie. Hebe den oberen Fuß vom unteren ab, um auf einem Bein zu balancieren. Lege eine Kurzhantel für zusätzlichen Widerstand auf die obere Hüfte. Halte die Position und wechsle dann die Seiten."
+  },
+  "418": {
+    "description": "Überkopfdrücken aus dem Nacken an der Multipresse.",
+    "instructions": "Setze dich unter die Stange der Multipresse, sodass sie hinter deinem Nacken liegt. Greife die Stange breiter als schulterbreit. Drücke sie gerade nach oben bis zur vollständigen Streckung. Senke sie kontrolliert zurück an den Nackenansatz ab."
+  },
+  "419": {
+    "description": "Stehender Konzentrations-Curl mit Langhantel für die Bizepsspitze.",
+    "instructions": "Stehe aus der Hüfte gebeugt und halte eine Langhantel mit einer oder beiden Händen. Stütze den Ellbogen am inneren Oberschenkel oder Oberkörper ab. Rolle die Stange nach oben und spanne den Bizeps an. Senke sie langsam bis zur Streckung ab und wiederhole."
+  },
+  "420": {
+    "description": "Isometrische Rumpfübung für den queren Bauchmuskel.",
+    "instructions": "Stehe oder knie aufrecht und atme die gesamte Luft aus. Ziehe den Bauchnabel so weit wie möglich nach innen zur Wirbelsäule. Halte die Anspannung für mehrere Sekunden bei flacher Atmung. Löse die Spannung und wiederhole."
+  },
+  "421": {
+    "description": "Rotationswurf mit Ausgleichsschritt nach hinten für Explosivkraft.",
+    "instructions": "Stelle dich seitlich zu einer Wand und halte einen Medizinball. Setze einen Fuß hinter den anderen, um die Hüfte vorzuspannen. Drehe explosiv ein und wirf den Ball gegen die Wand. Fange den Abpraller und bereite den nächsten Wurf vor."
+  },
+  "422": {
+    "description": "Teil-Klimmzug im oberen Bewegungsbereich.",
+    "instructions": "Ziehe dich hoch, bis dein Kinn über der Stange ist. Lasse dich nur halb nach unten ab. Ziehe dich wieder in den oberen Bereich hoch. Bleibe mit den Wiederholungen in der oberen Hälfte der Bewegung."
+  },
+  "423": {
+    "description": "Einarmige Latissimus-Dehnung an einer Wand.",
+    "instructions": "Stelle dich leicht schräg vor eine Wand. Strecke einen Arm über Kopf und lege die Hand an die Wand. Schiebe die Hüfte von der Wand weg, um die Dehnung zu vertiefen. Halte die Position und wechsle dann die Seite."
+  },
+  "424": {
+    "description": "Bizeps-Curl mit flach gehaltener Hantelscheibe wie auf einem Tablett.",
+    "instructions": "Halte eine Hantelscheibe mit gespreizten Fingern flach in beiden Handflächen. Halte die Ellbogen vor dem Körper. Rolle die Scheibe nach oben zu den Schultern. Senke sie langsam ab und konzentriere dich auf die Bizepsspannung."
+  },
+  "425": {
+    "description": "Gehen für die allgemeine Herz-Kreislauf-Gesundheit.",
+    "instructions": "Stehe aufrecht mit gerader Haltung. Gehe in einem angenehmen, gleichmäßigen Tempo. Lasse die Arme natürlich an den Seiten mitschwingen. Behalte den Rhythmus für die gewünschte Dauer bei."
+  },
+  "426": {
+    "description": "Nackenstrecken mit Zusatzgewicht für die hintere Nackenmuskulatur.",
+    "instructions": "Lege dich bäuchlings auf eine Bank, sodass dein Kopf über die Kante hinausragt. Halte ein kleines Gewicht gegen den Hinterkopf. Senke den Kopf kontrolliert zum Boden ab. Strecke den Nacken, um den Kopf wieder anzuheben."
+  },
+  "427": {
+    "description": "Nackenbeugen mit Zusatzgewicht für die vordere Nackenmuskulatur.",
+    "instructions": "Lege dich rücklings auf eine Bank, sodass dein Kopf über die Kante hinausragt. Halte ein kleines Gewicht gegen die Stirn. Senke den Kopf kontrolliert nach hinten ab. Beuge den Nacken, um das Kinn zur Brust zu rollen."
+  },
+  "428": {
+    "description": "Muscle-Up mit Zusatzgewicht als fortgeschrittene Steigerung.",
+    "instructions": "Trage einen Gewichtsgürtel oder eine Gewichtsweste und hänge an der Stange. Ziehe dich explosiv zur Brust. Führe die Handgelenke beim Hochziehen über die Stange. Drücke dich über der Stange bis zur vollständigen Streckung."
+  },
+  "429": {
+    "description": "Handgelenkkreisen für die Handgelenkbeweglichkeit.",
+    "instructions": "Strecke die Arme gerade vor dir aus. Mache große Kreise mit den Handgelenken. Kreise für mehrere Wiederholungen in eine Richtung. Wechsle die Richtung und kreise entgegengesetzt."
+  },
+  "430": {
+    "description": "Handgelenkdrehungen zum Aufwärmen von Unterarmen und Handgelenken.",
+    "instructions": "Halte die Arme vor dir ausgestreckt. Drehe die Handgelenke über ihren vollen Bewegungsradius. Drehe sie für mehrere Wiederholungen im Uhrzeigersinn. Drehe sie anschließend gegen den Uhrzeigersinn."
+  },
+  "431": {
+    "description": "Sitzendes Brustdrücken am Kabelzug für konstante Spannung.",
+    "instructions": "Setze dich mit abgestütztem Rücken zwischen die Kabelzüge. Greife in jeder Hand einen Griff auf Brusthöhe. Drücke die Griffe nach vorn, bis die Arme fast gestreckt sind. Führe sie bogenförmig zusammen und spanne die Brust an. Kehre kontrolliert in die Ausgangsposition zurück."
+  },
+  "432": {
+    "description": "Scheibenbestücktes Rudern für unabhängige einseitige Rückenentwicklung.",
+    "instructions": "Setze dich mit der Brust ans Polster und stelle die Füße fest auf. Greife die Griffe fest. Ziehe nach hinten, während du die Ellbogen nach unten und hinten führst. Ziehe am Ende die Schulterblätter zusammen. Kehre langsam in die volle Dehnung zurück."
+  },
+  "433": {
+    "description": "Sitzende Rudermaschine für die Entwicklung des mittleren Rückens.",
+    "instructions": "Setze dich mit der Brust gegen das Polster an das Gerät. Greife die Griffe mit beiden Händen. Ziehe zum Oberkörper und ziehe dabei die Schulterblätter zusammen. Kehre kontrolliert in die volle Dehnung zurück."
+  },
+  "434": {
+    "description": "Einarmiges Maschinenrudern für isolierte Latissimus- und Mittelrückenentwicklung.",
+    "instructions": "Setze dich mit abgestützter Brust an das Gerät. Greife einen Griff im Neutralgriff. Ziehe zum Oberkörper, um jeweils eine Seite zu trainieren. Spanne am höchsten Punkt den Rücken an. Senke das Gewicht langsam ab und wiederhole auf der anderen Seite."
+  },
+  "435": {
+    "description": "Stehendes T-Bar-Rudern mit Schwerpunkt auf Dicke im mittleren Rücken.",
+    "instructions": "Stelle dich grätschend mit leicht gebeugten Knien über die Maschinenplattform. Beuge dich aus der Hüfte vor und greife die Griffe sicher. Ziehe das Gewicht zum Oberkörper. Ziehe oben die Schulterblätter zusammen. Senke kontrolliert in die volle Dehnung ab."
+  },
+  "436": {
+    "description": "T-Bar-Rudern im Untergriff mit Schwerpunkt auf dem unteren Latissimus.",
+    "instructions": "Stelle dich grätschend mit leicht gebeugten Knien über die Maschinenplattform. Greife die Griffe im umgekehrten Untergriff. Ziehe das Gewicht zur Taille. Ziehe oben die Schulterblätter zusammen. Senke langsam in die volle Dehnung ab."
+  },
+  "437": {
+    "description": "Schrägbank-Brustdrücken am Kabelzug für die obere Brust.",
+    "instructions": "Stelle eine Bank zwischen die Kabelzüge und richte sie auf Schrägstellung ein. Lehne dich zurück und greife in jeder Hand einen Griff. Drücke die Griffe nach vorn und oben, bis sie in der Mitte zusammentreffen. Spanne oben die obere Brust an. Kehre kontrolliert in die Ausgangsposition zurück."
+  },
+  "438": {
+    "description": "Sitzendes einarmiges Brustdrücken zur Isolation der Brustmuskulatur.",
+    "instructions": "Setze dich seitlich in das Gerät, sodass der Oberkörper zum Griff ausgerichtet ist. Greife den Griff fest mit einer Hand. Drücke quer vor dem Körper, bis der Arm fast gestreckt ist. Spanne am Ende des Drückens die Brust an. Kehre langsam zurück und wechsle die Seite."
+  },
+  "439": {
+    "description": "Einarmige Fliegende auf dem Boden mit Landmine-Aufsatz.",
+    "instructions": "Lege dich flach auf den Boden neben die beladene Langhantel. Halte die Hülse mit einer Hand und leicht gebeugtem Ellbogen. Führe das Gewicht bogenförmig nach innen über die Brust. Spanne oben den Brustmuskel an. Senke kontrolliert zur Seite ab."
+  },
+  "440": {
+    "description": "Sitzende Fliegende auf der Bank am Kabelzug.",
+    "instructions": "Setze dich auf eine Bank zwischen den Kabelzügen. Greife in jeder Hand einen Griff mit leicht gebeugtem Ellbogen. Führe die Hände in einem weiten Bogen vor der Brust zusammen. Spanne am höchsten Punkt die Brust an. Kehre langsam in die volle Dehnung zurück."
+  },
+  "441": {
+    "description": "Brustgestützte Kabelzug-Fliegende ohne Schwung für strikte Isolation.",
+    "instructions": "Lehne die Brust mit Blick weg von den Kabelzügen gegen ein Schrägbankpolster. Halte in jeder Hand einen Kabelgriff. Schwinge die Arme in einem weiten Bogen nach vorn, bis sie sich treffen. Spanne oben die Brust an. Kehre kontrolliert in die Dehnung zurück."
+  },
+  "442": {
+    "description": "Einarmige Negativ-Fliegende auf der Bank am Kabelzug.",
+    "instructions": "Lege dich auf eine Negativbank neben der Umlenkrolle. Greife den Griff mit einer Hand und halte den Ellbogen leicht gebeugt. Führe den Arm nach innen und quer über die Brust. Spanne oben den Brustmuskel an. Senke langsam ab und wechsle die Seite."
+  },
+  "443": {
+    "description": "Einarmige Kurzhantel-Fliegende auf dem Gymnastikball.",
+    "instructions": "Lege dich mit dem oberen Rücken auf den Ball und hebe die Hüfte an. Halte eine Kurzhantel mit einer Hand über der Brust. Senke sie mit leicht gebeugtem Ellbogen in einem weiten Bogen zur Seite ab. Spanne die Brust an, während du sie wieder anhebst. Wiederhole auf der anderen Seite."
+  },
+  "444": {
+    "description": "Schulterheben mit Widerstandsband für den oberen Trapezmuskel.",
+    "instructions": "Stelle dich schulterbreit auf die Mitte des Bandes. Greife die Griffe oder Enden seitlich am Körper. Hebe die Schultern in Richtung Ohren. Halte die Anspannung kurz. Senke langsam in die Ausgangsposition ab."
+  },
+  "445": {
+    "description": "Sitzendes Langhantel-Schulterheben ohne Beinantrieb für den oberen Trapezmuskel.",
+    "instructions": "Setze dich auf eine Bank und stelle die Füße flach auf den Boden. Halte die Langhantel im Obergriff über den Oberschenkeln. Hebe die Schultern in Richtung Ohren. Pausiere oben und spanne den Trapezmuskel an. Senke die Stange kontrolliert ab."
+  },
+  "446": {
+    "description": "Schulterheben an der Multipresse mit der Stange hinter dem Rücken für den oberen Trapezmuskel.",
+    "instructions": "Stelle dich mit dem Rücken zur Stange der Multipresse. Greife die Stange im Obergriff hinter dem Gesäß. Ziehe die Schultern gerade nach oben zu den Ohren. Spanne oben den Trapezmuskel an. Senke die Stange langsam in die Ausgangsposition ab."
+  },
+  "447": {
+    "description": "Liegendes Schulterheben auf der Bank am Kabelzug zur Isolation des Trapezmuskels.",
+    "instructions": "Lege dich flach auf den Rücken mit Blick zum Kabelzug. Greife den Stangengriff mit beiden Händen und gestreckten Armen. Ziehe die Schulterblätter nach oben zu den Ohren. Halte die Spannung kurz. Kehre kontrolliert in die Dehnung zurück."
+  },
+  "448": {
+    "description": "Sitzendes horizontales Schulterheben am Kabelzug für mittleren Trapezmuskel und Rhomboiden.",
+    "instructions": "Setze dich mit Blick zum Kabelturm hin und stemme die Füße ab. Halte die Griffe mit vor dir gestreckten Armen. Ziehe die Schulterblätter gerade nach hinten. Spanne am Ende den mittleren Rücken an. Kehre langsam in die volle Dehnung zurück."
+  },
+  "449": {
+    "description": "Körpergewichts-Schulterheben am Barren zur Isolation des Schultergürtels.",
+    "instructions": "Stütze dich mit gestreckten Armen am Barren ab. Lasse die Schultern nach oben zu den Ohren sinken. Drücke dich über die Handflächen ab, um die Schultern nach unten zu ziehen. Halte die untere Position kurz. Wiederhole in einem kontrollierten Rhythmus."
+  },
+  "450": {
+    "description": "Kettlebell-Schulterheben im Neutralgriff für den oberen Trapezmuskel.",
+    "instructions": "Halte in jeder Hand eine Kettlebell seitlich am Körper. Stehe aufrecht mit angespannter Körpermitte. Hebe die Schultern in Richtung Ohren. Spanne oben den Trapezmuskel an. Senke die Kettlebells langsam in die Ausgangsposition ab."
+  },
+  "451": {
+    "description": "Schulterheben an der Polstermaschine zur Trapezentwicklung ohne Griffkraftbegrenzung.",
+    "instructions": "Lege Unterarme oder Schultern an die Polster des Geräts. Stehe aufrecht mit angespannter Körpermitte. Hebe die Schultern in Richtung Ohren. Halte die Anspannung oben. Senke das Gewicht kontrolliert ab."
+  },
+  "452": {
+    "description": "Hängendes Schulterblatt-Ziehen an der Stange für Schulterblattstabilität.",
+    "instructions": "Hänge mit gestreckten Armen an einer Klimmzugstange. Halte die Arme durchgestreckt und ziehe die Schulterblätter nach unten und hinten. Lasse die Schultern oben wieder steigen. Wiederhole die Schulterblattbewegung kontrolliert. Halte die Körpermitte die ganze Zeit angespannt."
+  },
+  "453": {
+    "description": "Körpergewichts-Schulterheben aus der Position des invertierten Ruderns.",
+    "instructions": "Gehe unter einer Stange oder Schlingen mit geradem Körper in Position. Halte die Arme gestreckt und die Fersen auf dem Boden. Ziehe die Schulterblätter zusammen, um den Oberkörper anzuheben. Halte die Anspannung kurz. Kehre kontrolliert in die Ausgangsposition zurück."
+  },
+  "454": {
+    "description": "Explosives Langhantel-Schulterheben mit Hüftantrieb für Schnellkraft.",
+    "instructions": "Halte eine Langhantel im Obergriff vor den Oberschenkeln. Beuge dich aus der Hüfte leicht vor und halte den Rücken gerade. Strecke Hüfte und Knie explosiv, während du das Gewicht nach oben ziehst. Lande weich und richte den Stand neu aus. Wiederhole mit voller Kraft bei jeder Wiederholung."
+  },
+  "455": {
+    "description": "Liegender Bauch-Crunch an der Maschine für die oberen Bauchmuskeln auf geführter Bahn.",
+    "instructions": "Lege dich rücklings auf das Polster und greife die Griffe neben den Schultern. Hake die Füße unter die Rollen und spanne die Körpermitte an. Rolle den Brustkorb zum Becken ein und hebe die Schultern vom Polster. Senke kontrolliert ab, bis die Bauchmuskeln gedehnt sind, und wiederhole."
+  },
+  "456": {
+    "description": "Vorgebeugtes Rudern mit der Hex-Bar im Neutralgriff für den mittleren Rücken.",
+    "instructions": "Stelle dich in die Trap-Bar und beuge dich mit geradem Rücken aus der Hüfte. Greife die Griffe im Neutralgriff. Ziehe die Stange zur unteren Brust. Ziehe oben die Schulterblätter zusammen. Senke kontrolliert in die volle Dehnung ab."
+  },
+  "457": {
+    "description": "Schweres Tragen mit der Trap-Bar für Griffkraft und Rumpfstabilität.",
+    "instructions": "Stelle dich in die Trap-Bar und greife die Griffe. Hebe die Stange in den aufrechten Stand. Spanne die Körpermitte an und ziehe die Schultern zurück. Gehe kurze, kontrollierte Schritte nach vorn. Setze die Stange am Ende sicher ab."
+  },
+  "458": {
+    "description": "Sitzendes Überkopf-Trizepsstrecken mit der SZ-Stange zur Trizepsisolation.",
+    "instructions": "Sitze aufrecht und halte die SZ-Stange mit beiden Händen über Kopf. Halte die Ellbogen nah am Kopf. Senke das Gewicht durch Beugen der Ellbogen hinter den Kopf ab. Strecke die Arme wieder bis zur vollen Streckung. Spanne oben den Trizeps an."
+  },
+  "459": {
+    "description": "Stehendes Handgelenkstrecken im Obergriff mit der SZ-Stange.",
+    "instructions": "Halte die SZ-Stange im Obergriff vor den Oberschenkeln. Halte Arme und Ellbogen still. Strecke die Handgelenke nach oben, um das Gewicht zu heben. Pausiere am höchsten Punkt. Senke die Stange langsam in die Ausgangsposition ab."
+  },
+  "460": {
+    "description": "Brustgestütztes Überkopfdrücken in Bauchlage auf der Schrägbank.",
+    "instructions": "Lege dich mit der Brust nach unten auf eine Schrägbank. Halte die SZ-Stange unter dir auf Schulterhöhe. Drücke sie gerade nach oben gegen die Schwerkraft. Spanne oben die Schultern an. Senke kontrolliert in die Ausgangsposition ab."
+  },
+  "461": {
+    "description": "Rumpf-Ausrollen mit einer beladenen SZ-Stange als Rolle.",
+    "instructions": "Knie dich auf den Boden und greife die SZ-Stange mit beiden Händen. Spanne die Körpermitte an und halte den Rücken gerade. Rolle die Stange so weit nach vorn, wie du es kontrollieren kannst. Ziehe sie mithilfe der Bauchmuskeln zu den Knien zurück. Kehre in die aufrechte Startposition zurück."
+  },
+  "462": {
+    "description": "Enges Negativdrücken mit Absenken Richtung Gesicht für den Trizeps.",
+    "instructions": "Lege dich mit fixierten Füßen auf eine Negativbank. Halte die SZ-Stange eng über der Brust. Senke sie durch Beugen der Ellbogen zur Stirn ab. Drücke die Stange wieder bis zur Streckung nach oben. Spanne oben den Trizeps an."
+  },
+  "463": {
+    "description": "Stehender Handgelenk-Curl mit der SZ-Stange für die Unterarmbeuger.",
+    "instructions": "Halte die SZ-Stange im Untergriff vor dir. Halte Arme und Ellbogen fixiert. Beuge die Handgelenke nach oben zum Körper. Pausiere am höchsten Punkt des Curls. Senke die Stange langsam in die volle Dehnung ab."
+  },
+  "464": {
+    "description": "Brustgestütztes Frontheben auf der Schrägbank für die vorderen Deltamuskeln.",
+    "instructions": "Lege dich mit der Brust nach unten auf eine Schrägbank und halte die SZ-Stange. Lasse die Arme gerade nach unten hängen. Hebe die Arme nach vorn, bis sie parallel zum Boden sind. Pausiere kurz oben. Senke kontrolliert in die Ausgangsposition ab."
+  },
+  "465": {
+    "description": "Sitzendes Handgelenkstrecken mit der SZ-Stange zur Isolation der Unterarmstrecker.",
+    "instructions": "Setze dich auf eine Bank und lege die Unterarme auf die Oberschenkel. Halte die Stange im Obergriff, sodass die Handgelenke über die Knie hinausragen. Strecke die Handgelenke nach oben, um das Gewicht zu heben. Pausiere oben. Senke die Stange langsam in die Dehnung ab."
+  },
+  "466": {
+    "description": "Brustgestützter Bizeps-Curl auf der Schrägbank ohne Schwung.",
+    "instructions": "Lege dich mit der Brust nach unten auf eine Schrägbank. Lasse die Arme gerade nach unten hängen und halte die SZ-Stange. Rolle das Gewicht nach oben zu den Schultern. Spanne oben den Bizeps an. Senke kontrolliert in die volle Dehnung ab."
+  },
+  "467": {
+    "description": "Sitzendes Überkopfdrücken mit engem Griff an der SZ-Stange.",
+    "instructions": "Sitze aufrecht auf einer Bank mit abgestütztem Rücken. Halte die SZ-Stange auf Schulterhöhe im engen Griff. Drücke sie gerade über Kopf bis zur Streckung. Pausiere kurz oben. Senke die Stange kontrolliert zurück zu den Schultern ab."
+  },
+  "468": {
+    "description": "Schrägbank-Skull-Crusher für eine tiefere Dehnung des langen Trizepskopfs.",
+    "instructions": "Lege dich auf eine Schrägbank und halte die SZ-Stange über Kopf. Halte die Oberarme leicht nach hinten geneigt. Beuge die Ellbogen, um die Stange hinter den Kopf abzusenken. Strecke die Arme wieder bis zur Streckung. Spanne oben den Trizeps an."
+  },
+  "469": {
+    "description": "Vorgebeugtes Rudern im Untergriff mit der SZ-Stange.",
+    "instructions": "Beuge dich mit geradem Rücken aus der Hüfte nach vorn. Halte die SZ-Stange im Untergriff. Ziehe sie zum unteren Bauchbereich. Ziehe oben die Schulterblätter zusammen. Senke kontrolliert in die volle Dehnung ab."
+  },
+  "470": {
+    "description": "Sitzender Konzentrations-Curl mit beiden Händen an der SZ-Stange zur Bizepsisolation.",
+    "instructions": "Setze dich auf eine Bank und lehne dich leicht vor. Stütze die Ellbogen an den Innenseiten der Oberschenkel ab. Halte die SZ-Stange im engen Untergriff. Rolle die Stange nach oben zu den Schultern. Senke langsam in die volle Dehnung ab."
+  },
+  "471": {
+    "description": "Stehendes Überkopf-Trizepsstrecken mit der SZ-Stange.",
+    "instructions": "Stehe aufrecht und halte die SZ-Stange mit beiden Händen über Kopf. Halte die Ellbogen nah am Kopf. Senke das Gewicht durch Beugen der Ellbogen hinter den Kopf ab. Strecke die Arme wieder bis zur vollen Streckung. Spanne oben den Trizeps an."
+  },
+  "472": {
+    "description": "Enges Bankdrücken mit der SZ-Stange zur Entlastung der Handgelenke.",
+    "instructions": "Lege dich flach auf eine Bank und stelle die Füße fest auf. Halte die SZ-Stange im engen Griff über der Brust. Senke sie kontrolliert zum Brustbein ab. Drücke die Stange wieder bis zur Streckung nach oben. Halte die Ellbogen durchgehend eng."
+  },
+  "473": {
+    "description": "Schrägbank-Skull-Crusher auf geführter Bahn für strikte Trizepsisolation.",
+    "instructions": "Stelle eine Schrägbank in die Multipresse. Lehne dich zurück und greife die Stange eng. Senke die Stange kontrolliert zur Stirn ab. Strecke die Ellbogen, um die Stange wieder nach oben zu drücken. Spanne oben den Trizeps an."
+  },
+  "474": {
+    "description": "Strikter Bizeps-Curl an der geführten Multipresse ohne Abfälschen.",
+    "instructions": "Stelle dich vor die Stange und greife sie schulterbreit im Untergriff. Halte die Ellbogen eng an den Seiten. Rolle die Stange entlang der senkrechten Führung nach oben. Spanne oben den Bizeps an und senke kontrolliert ab."
+  },
+  "475": {
+    "description": "Kabelzug-Isolationsübung für die Adduktoren der Oberschenkelinnenseite.",
+    "instructions": "Befestige eine Fußschlaufe am tiefen Kabelzug und stelle dich seitlich zum Gerät. Spanne die Körpermitte an und halte das Standbein stabil. Führe das Arbeitsbein gegen den Widerstand quer vor dem Körper entlang. Kehre langsam in die Ausgangsposition zurück."
+  },
+  "476": {
+    "description": "Kabelzug-Isolationsübung für äußere Gesäßmuskulatur und Hüftabduktoren.",
+    "instructions": "Befestige eine Fußschlaufe am tiefen Kabelzug und stelle dich seitlich zum Gerät. Halte den Oberkörper aufrecht und die Körpermitte angespannt. Führe das äußere Bein gegen den Widerstand vom Körper weg. Senke es langsam und kontrolliert ab."
+  },
+  "477": {
+    "description": "Liegender Scott-Curl mit Langhantel für andere Spannungswinkel auf den Bizeps.",
+    "instructions": "Lege dich bäuchlings auf eine Bank, sodass die Oberarme an einem Polster anliegen. Halte eine Langhantel im Untergriff. Rolle die Stange nach oben Richtung Gesicht. Senke sie langsam ab, bis die Arme fast gestreckt sind."
+  },
+  "478": {
+    "description": "Stehender Scott-Curl mit Kurzhanteln für isolierte Armentwicklung.",
+    "instructions": "Stelle dich hinter ein Scott-Pult und lege die Oberarme auf das Polster. Halte in jeder Hand eine Kurzhantel im Untergriff. Rolle die Kurzhanteln nach oben zu den Schultern. Senke sie kontrolliert in die volle Dehnung ab."
+  },
+  "479": {
+    "description": "Scott-Curl im Neutralgriff für Armbeuger (Brachialis) und Oberarmspeichenmuskel.",
+    "instructions": "Lege die Arme auf ein Scott-Pult und halte die Kurzhanteln im Neutralgriff. Die Handflächen zeigen während der gesamten Bewegung zueinander. Rolle die Kurzhanteln nach oben zu den Schultern. Senke sie langsam in die Ausgangsposition ab."
+  },
+  "480": {
+    "description": "Klassischer Langhantel-Scott-Curl für strikte Bizepsisolation ohne Schwung.",
+    "instructions": "Setze dich an ein Scott-Pult und lege die Oberarme vollständig auf das Polster. Halte eine Langhantel im Untergriff. Rolle die Stange nach oben, ohne die Ellbogen vom Polster zu heben. Senke sie langsam bis fast zur vollständigen Streckung ab."
+  },
+  "481": {
+    "description": "Einarmiger Scott-Curl mit Zottman-Drehung für Bizeps und Unterarme.",
+    "instructions": "Lege einen Arm auf das Scott-Pult und halte eine Kurzhantel im Untergriff. Rolle die Kurzhantel nach oben zur Schulter. Drehe oben das Handgelenk in den Obergriff. Senke das Gewicht langsam wieder ab."
+  },
+  "482": {
+    "description": "Kniender Scott-Curl am Kabelzug für konstante Spannung.",
+    "instructions": "Knie dich vor einen Kabelzug und lege die Ellbogen auf ein Bankpolster. Greife die Kabelstange im Untergriff. Rolle die Stange zur Stirn. Senke sie langsam ab und halte dabei die Spannung auf dem Kabel."
+  },
+  "483": {
+    "description": "Rotationsübung für die Körpermitte mit weitem Bogen an der Landmine-Langhantel.",
+    "instructions": "Stelle dich vor die Landmine und halte das Hülsenende mit beiden Händen. Strecke die Arme vor dir aus und spanne die Körpermitte an. Führe die Stange in einem flüssigen Bogen von einer Hüfte zur anderen. Kontrolliere die Bewegung und halte die Hüfte aktiv."
+  },
+  "484": {
+    "description": "Kniebeugevariante mit der Landmine-Hülse auf Brusthöhe für den Quadrizeps.",
+    "instructions": "Stelle dich vor die Stange und umfasse die Hülse mit beiden Händen vor der Brust. Halte die Brust aufrecht und die Körpermitte angespannt. Gehe gegen den schrägen Widerstand tief in die Kniebeuge. Drücke dich über die Fersen wieder nach oben."
+  },
+  "485": {
+    "description": "Einseitige Schulterisolation entlang des natürlichen Bogens einer Landmine.",
+    "instructions": "Stelle dich seitlich zur Landmine-Stange und greife das Hülsenende mit der äußeren Hand. Halte den Ellbogen leicht gebeugt. Hebe den Arm entlang des Bogens der Stange seitlich an. Senke ihn langsam wieder ab."
+  },
+  "486": {
+    "description": "Breite Kniebeuge mit Landmine-Langhantel für Quadrizeps, Adduktoren und Gesäß.",
+    "instructions": "Nimm vor der Stange einen breiten Stand ein und halte die Hülse zwischen den Beinen. Drehe die Zehen leicht nach außen. Senke die Hüfte ab und drücke die Knie dabei nach außen. Drücke dich über die Fersen wieder nach oben."
+  },
+  "487": {
+    "description": "Einarmiges Landmine-Rudern mit Bruststütze auf der Bank zur Entlastung des unteren Rückens.",
+    "instructions": "Lege dich mit der Brust nach unten auf eine Schrägbank neben der Landmine. Greife die Hülse mit einer Hand und lasse den Arm hängen. Ziehe die Stange zur Taille und ziehe dabei das Schulterblatt zusammen. Senke kontrolliert in die volle Dehnung ab."
+  },
+  "488": {
+    "description": "Dynamische Rumpf- und Hüftbeugerübung mit Kniezug gegen Landmine-Widerstand.",
+    "instructions": "Stelle dich vor die Stange und halte die Hülse mit einer Hand auf Schulterhöhe. Gehe in einen leichten Ausfallschritt und spanne die Körpermitte an. Ziehe das Knie derselben Seite nach vorn und oben in ein hohes Knie. Führe das Bein kontrolliert zurück und wiederhole."
+  },
+  "489": {
+    "description": "Ausfallschritt nach hinten mit der Landmine-Stange für eine geführte Bahn.",
+    "instructions": "Stelle dich vor die Langhantel und halte die Hülse vor der Brust. Mache mit einem Bein einen Schritt nach hinten in einen Ausfallschritt, bis das hintere Knie fast den Boden berührt. Halte den Oberkörper aufrecht und die Körpermitte angespannt. Drücke dich über die vordere Ferse zurück in die Ausgangsposition."
+  },
+  "490": {
+    "description": "Kniebeugevariante mit leichtem Zurücklehnen gegen die Landmine-Stange für den Quadrizeps.",
+    "instructions": "Stelle dich mit dem Rücken zur Landmine und lege das Hülsenende auf eine Schulter. Lehne dich bei angespannter Körpermitte leicht in die Stange. Gehe in die Kniebeuge, bis die Oberschenkel parallel zum Boden sind. Drücke dich über die Fersen in den aufrechten Stand."
+  },
+  "491": {
+    "description": "Hüftbeugung mit Landmine-Langhantel für hintere Oberschenkelmuskulatur und Gesäß.",
+    "instructions": "Stelle dich vor die Stange und halte die Hülse mit beiden Händen. Halte den Rücken gerade und die Knie weich. Beuge dich aus der Hüfte nach vorn, bis du eine Dehnung in der hinteren Oberschenkelmuskulatur spürst. Spanne das Gesäß an, um dich wieder aufzurichten."
+  },
+  "492": {
+    "description": "Einseitige Hüftstreckung mit der Landmine-Langhantel über einer Hüfte.",
+    "instructions": "Setze dich auf den Boden, sodass der obere Rücken an einer Bank anliegt. Lege die Landmine-Hülse über eine Hüfte und stelle diesen Fuß flach auf. Hebe das andere Bein an und drücke die Hüfte über die Ferse nach oben. Senke kontrolliert ab und wiederhole."
+  },
+  "493": {
+    "description": "Einbeinige Hüftbeugung im Landmine-Bogen für Gleichgewicht und hintere Oberschenkelmuskulatur.",
+    "instructions": "Stelle dich vor die Stange und halte die Hülse mit einer Hand. Balanciere auf einem Bein mit leicht gebeugtem Knie. Beuge dich aus der Hüfte, während das freie Bein gerade nach hinten streckt. Kehre durch Anspannen des Gesäßes in den Stand zurück."
+  },
+  "494": {
+    "description": "Sitzendes Beinstrecken am tiefen Kabelzug zur Quadrizepsisolation.",
+    "instructions": "Setze dich mit dem Rücken zum Kabelzug auf eine Bank und lege eine Fußschlaufe an. Sichere dich und halte dich zur Stabilisierung an der Bank fest. Strecke das Knie nach vorn, bis das Bein gerade ist. Senke langsam in die gebeugte Position zurück."
+  },
+  "495": {
+    "description": "Einarmiger Kabel-Curl mit konstanter Spannung zur Bizepsisolation.",
+    "instructions": "Stelle dich vor den tiefen Kabelzug und greife den Einzelgriff im Untergriff. Halte den Ellbogen eng an der Seite. Rolle den Griff nach oben zur Schulter. Senke ihn langsam ab und halte die Kabelspannung aufrecht."
+  },
+  "496": {
+    "description": "Sitzendes Wadenheben auf erhöhter Plattform für größeren Bewegungsradius.",
+    "instructions": "Sitze mit den Oberschenkeln unter den Polstern und den Fußballen auf der Plattform. Senke die Fersen für eine volle Dehnung ab. Drücke dich über die Zehenspitzen so hoch wie möglich nach oben. Pausiere oben und senke kontrolliert ab."
+  },
+  "497": {
+    "description": "Einbeiniges Wadenheben auf dem Boden mit der Multipresse für mehr Balance.",
+    "instructions": "Lege die Stange der Multipresse auf die Schultern und balanciere auf einem Fuß. Halte das Standbein für Stabilität leicht gebeugt. Hebe die Ferse so hoch wie möglich, um die Wade anzuspannen. Senke sie langsam zurück auf den Boden."
+  },
+  "498": {
+    "description": "Wadenstrecken im Sitzen an der Beinpresse.",
+    "instructions": "Setze dich in das Gerät und stelle die Fußballen auf die untere Kante des Schlittens. Löse die Sicherung und halte die Beine fast gestreckt. Strecke die Fußgelenke, um den Schlitten wegzudrücken. Senke die Fersen für eine tiefe Dehnung zurück."
+  },
+  "499": {
+    "description": "Sitzendes Wadenheben mit der Multipressenstange als Gewicht.",
+    "instructions": "Sitze auf einer Bank mit den Zehen auf einem Block und der gepolsterten Multipressenstange auf den unteren Oberschenkeln. Löse die Stange aus den Haken. Hebe die Fersen durch Strecken der Fußgelenke an. Senke sie langsam für eine volle Dehnung ab."
+  },
+  "500": {
+    "description": "Stehendes Wadenheben am tiefen Kabelzug für konstante Spannung.",
+    "instructions": "Stehe mit dem Rücken zum tiefen Kabelzug mit Hüftgurt oder Griffen in den Händen. Stelle die Fußballen auf einen Block. Hebe die Fersen gegen den Widerstand so hoch wie möglich an. Senke sie langsam für eine tiefe Dehnung ab."
+  },
+  "501": {
+    "description": "Wadendrücken mit den Fußgelenken entlang einer horizontalen Schlittenbahn.",
+    "instructions": "Lehne dich ins Polster zurück und strecke die Beine vollständig. Setze die Zehen auf die untere Kante der Platte. Drücke den Schlitten durch Strecken der Fußgelenke weg. Senke die Fersen langsam zurück, um die Waden zu dehnen."
+  },
+  "502": {
+    "description": "Vertikale Beinpress-Alternative gegen die Stange der Multipresse.",
+    "instructions": "Lege dich flach auf den Rücken unter die Stange und stelle die Füße sicher an die Unterseite der Langhantel. Entriegele die Stange aus den Sicherheitshaken. Senke das Gewicht durch Beugen der Knie zur Brust ab. Drücke nach oben, bis die Beine fast gestreckt sind."
+  },
+  "503": {
+    "description": "Bauch-Crunch-Maschine, die Oberkörper und Hüfte gleichzeitig bewegt.",
+    "instructions": "Sitze im Gerät, fixiere die Füße und greife die Griffe. Spanne zum Start die Bauchmuskeln an. Führe Brust und Knie in einem Crunch aufeinander zu. Kehre langsam in die gedehnte Ausgangsposition zurück."
+  },
+  "504": {
+    "description": "Rotationsmaschine zur Isolation der inneren und äußeren schrägen Bauchmuskeln.",
+    "instructions": "Sitze aufrecht und greife die Griffe oder lehne dich an das obere Polster. Halte die Hüfte nach vorn gerichtet. Drehe den Oberkörper gegen den Widerstand zu einer Seite. Kontrolliere die Rückkehr und wiederhole zur anderen Seite."
+  },
+  "505": {
+    "description": "Sitzende Bauchmaschine mit Fokus auf die obere Rumpfbeugung.",
+    "instructions": "Sitze bequem gegen das Polster gelehnt und halte die oberen Griffe. Halte die Hüfte stabil. Beuge den Oberkörper durch Anspannen der Bauchmuskeln nach vorn. Kehre langsam und kontrolliert in die aufrechte Position zurück."
+  },
+  "506": {
+    "description": "Sitzende Isolationsmaschine mit kontrolliertem Widerstand für den geraden Bauchmuskel.",
+    "instructions": "Sitze im Gerät und lege Arme oder Brust an die gepolsterten Hebel. Spanne vor der Bewegung die Körpermitte an. Spanne die Bauchmuskeln an, um die Last nach vorn zu drücken. Kehre langsam zurück, ohne dich vom Gewicht zurückziehen zu lassen."
+  },
+  "507": {
+    "description": "Klassisches Langhantel-Skull-Crusher auf der Flachbank zur Trizepsisolation.",
+    "instructions": "Lege dich auf eine Flachbank und halte die Langhantel im engen Griff über der Brust. Halte die Oberarme senkrecht und die Ellbogen fixiert. Beuge die Ellbogen, um die Stange zur Stirn abzusenken. Strecke die Arme, um die Stange wieder nach oben zu drücken."
+  },
+  "508": {
+    "description": "Skull Crusher auf dem Boden mit Kurzhanteln zur Begrenzung von Schwung und Schonung der Ellbogen.",
+    "instructions": "Lege dich flach auf den Boden und halte in jeder Hand eine Kurzhantel im Neutralgriff. Positioniere die Arme senkrecht über den Schultern. Senke die Kurzhanteln durch Beugen der Ellbogen seitlich neben die Ohren ab. Strecke die Arme, um sie wieder nach oben zu drücken."
+  },
+  "509": {
+    "description": "Schrägbank-Skull-Crusher für eine stärkere Dehnung des langen Trizepskopfs.",
+    "instructions": "Lege dich auf eine Schrägbank und halte die Langhantel im engen Griff über Kopf. Halte die Oberarme leicht nach hinten geneigt. Senke die Stange durch Beugen der Ellbogen hinter den Kopf ab. Drücke die Stange wieder bis zur vollständigen Streckung nach oben."
+  },
+  "510": {
+    "description": "Skull Crusher auf der Flachbank mit Kettlebells für ein verändertes Widerstandsprofil.",
+    "instructions": "Lege dich auf eine Bank und halte in jeder Hand eine Kettlebell an den Griffen. Positioniere die Arme senkrecht über der Brust. Senke die Kugeln kontrolliert Richtung Schultern ab. Strecke die Arme, um sie wieder über Kopf zu drücken."
+  },
+  "511": {
+    "description": "Negativbewegung aus engem Bankdrücken und Skull Crusher für den Trizeps.",
+    "instructions": "Lege dich auf eine Negativbank und halte die Langhantel im engen Griff. Senke die Stange durch Beugen der Ellbogen zur Stirn ab. Drücke sie anschließend auf einem engen Weg nach vorn und oben über die Brust. Wiederhole die kombinierte Bewegung kontrolliert."
+  },
+  "512": {
+    "description": "Schrägbank-Skull-Crusher am Kabelzug für konstante Spannung über den gesamten Bogen.",
+    "instructions": "Stelle eine Schrägbank mit dem Rücken zu einem tiefen Kabelzug auf. Halte den Stangenaufsatz über Kopf bei fixierten Oberarmen. Senke ihn durch Beugen der Ellbogen hinter den Kopf ab. Strecke die Arme, um die Stange wieder nach oben zu drücken."
+  },
+  "513": {
+    "description": "Skull Crusher im Untergriff zur Verlagerung der Belastung auf den mittleren Trizepskopf.",
+    "instructions": "Lege dich auf eine Flachbank und halte die Langhantel im umgekehrten Untergriff. Halte die Oberarme senkrecht und die Ellbogen fixiert. Senke die Stange kontrolliert zur Stirn ab. Strecke die Arme, um die Stange wieder nach oben zu drücken."
+  },
+  "514": {
+    "description": "Trizeps-Isolationsübung mit einem elastischen Band für progressiven Widerstand.",
+    "instructions": "Befestige ein Band hinter dir und halte die Enden im Liegen oder Stehen. Halte die Oberarme fixiert und die Ellbogen nach vorn gerichtet. Beuge die Ellbogen, um die Hände zum Kopf zu führen. Strecke die Arme gegen den Widerstand des Bandes vollständig durch."
+  },
+  "515": {
+    "description": "Eine komplexe Unterkörperübung, die die Beine isoliert und gleichzeitig den unteren Rücken stützt.",
+    "instructions": "Sitze fest im Gerät mit dem Rücken flach am Polster. Stelle die Füße schulterbreit auf den Schlitten. Löse die Sicherungsgriffe und senke das Gewicht kontrolliert ab, bis die Knie einen 90-Grad-Winkel bilden. Drücke die Plattform mit dem ganzen Fuß wieder nach oben und drücke die Knie nicht komplett durch."
+  },
+  "516": {
+    "description": "Trizeps-Kickback am Kabelzug zur gezielten Isolation des Trizeps.",
+    "instructions": "Stelle den Kabelzug auf eine niedrige oder halb-niedrige Position ein und befestige einen einzelnen D-Griff. Greife den Griff mit einer Hand und mache einen Schritt vom Gerät zurück. Beuge dich aus der Hüfte nach vorn, bis der Oberkörper etwa parallel zum Boden ist, und stütze dich mit der freien Hand am Knie oder am Gerät ab. Hebe den Oberarm parallel zum Boden an und fixiere ihn bei im 90-Grad-Winkel gebeugtem Ellbogen. Strecke den Unterarm durch Strecken des Ellbogens nach hinten und spanne den Trizeps in der vollen Streckung fest an. Halte die vollständig gestreckte Position für eine kurze Pause. Beuge den Ellbogen langsam, um in die Ausgangsposition zurückzukehren, ohne den Oberarm abzusenken. Führe alle Wiederholungen mit einem Arm aus, bevor du auf die andere Seite wechselst."
+  },
+  "517": {
+    "description": "Stehendes Beinstrecken nach hinten an der Maschine zur einseitigen Isolation der Gesäßmuskulatur.",
+    "instructions": "Stelle die Maschine auf deine Körpergröße ein. Die Knie sollten nach vorn zeigen und nahe dem unteren Ende des Polsters anliegen. Lege die Unterarme auf das obere Polster und greife die Griffe. Achte anschließend darauf, dass sich der Hebelarm der Maschine unter deinem Knie befindet. Spanne die Körpermitte an, halte den Körper ruhig und drücke das Bein durch Aktivierung der Gesäßmuskulatur nach hinten und oben. Drücke das Bein so weit wie möglich nach oben, ohne in der Hüfte zu rotieren, und kehre dann in die Ausgangsposition zurück. Führe zuerst alle Wiederholungen auf einer Seite aus und wechsle dann auf das andere Bein."
+  },
+  "518": {
+    "description": "Schulterdrücken über Kopf an tiefen Kabelzügen für konstante Muskelspannung.",
+    "instructions": "Befestige D-Griffe an zwei tiefen Umlenkrollen. Sitze oder stehe zwischen den Kabelzügen und ziehe die Griffe auf Schulterhöhe, wobei die Handflächen nach vorn zeigen. Drücke über Kopf, bis die Arme vollständig gestreckt sind, und senke dann langsam und kontrolliert zurück auf Schulterhöhe ab."
+  },
+  "519": {
+    "description": "Einarmiges Rudern an der Multipresse für Latissimus und oberen Rücken entlang einer geführten Bahn.",
+    "instructions": "Stelle dich seitlich oder frontal vor die Multipressenstange, beuge dich mit geradem Rücken aus der Hüfte und greife die Stange mit einer Hand. Entriegele das Gewicht und ziehe die Stange hoch zur Hüfte, wobei du oben den Rücken anspannst. Senke die Stange kontrolliert in die volle Dehnung ab."
+  },
+  "520": {
+    "description": "Sitzendes Trizepsdrücken an einer scheibenbestückten Hebelmaschine für individuell anpassbaren Widerstand.",
+    "instructions": "Sitze sicher mit dem Rücken am Polster und greife die Griffe. Spanne die Körpermitte an und drücke die Griffe mithilfe des Trizeps nach unten, bis die Arme vollständig gestreckt sind. Pausiere unten kurz und kehre dann langsam und kontrolliert in die Ausgangsposition zurück."
+  },
+  "521": {
+    "description": "Maschinenübung mit Hantelscheiben oder Steckgewichten zur gezielten Isolation und zum Muskelaufbau der Gesäßmuskulatur.",
+    "instructions": "Sitze auf dem Gerät, sodass der gepolsterte Gurt oder Hebel über den Hüften liegt und die Füße schulterbreit und flach auf der Fußplatte stehen. Drücke dich über die Fersen nach oben, um die Hüfte vollständig zur Decke zu strecken, und spanne oben das Gesäß fest an. Senke das Gewicht kontrolliert ab, bis die Hüfte in die Ausgangsposition zurückkehrt."
+  },
+  "522": {
+    "description": "Kettlebell-Variante der Hüftbeugung für die hintere Oberschenkelmuskulatur.",
+    "instructions": "Halte eine Kettlebell mit einer Hand vor den Oberschenkeln. Behalte eine leichte Beugung in den Knien und einen geraden Rücken. Beuge dich aus der Hüfte und senke die Kettlebell nah an den Beinen ab. Schiebe die Hüfte nach vorn, um wieder aufrecht zu stehen."
+  }
+}

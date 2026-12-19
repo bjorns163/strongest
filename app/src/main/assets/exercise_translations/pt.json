@@ -1,0 +1,2090 @@
+{
+  "1": {
+    "description": "Supino reto clássico com barra para o desenvolvimento geral do peitoral.",
+    "instructions": "Deite-se de costas no banco com os pés firmemente apoiados. Segure a barra um pouco mais afastada do que a largura dos ombros. Baixe a barra de forma controlada até o meio do peito. Empurre-a de volta para cima até estender totalmente os braços."
+  },
+  "2": {
+    "description": "Supino inclinado com barra voltado para as fibras superiores do peitoral.",
+    "instructions": "Ajuste o banco para uma inclinação de 30 a 45 graus. Segure a barra um pouco mais afastada do que a largura dos ombros. Baixe-a de forma controlada até a parte superior do peito. Empurre a barra para cima até que os braços estejam totalmente estendidos."
+  },
+  "3": {
+    "description": "Supino declinado com barra com ênfase na parte inferior do peitoral.",
+    "instructions": "Prenda os pés no topo do banco declinado. Tire a barra do suporte e segure-a sobre o peito. Baixe-a de forma controlada até a parte inferior do peito. Empurre-a de volta para cima até a extensão completa."
+  },
+  "4": {
+    "description": "Supino com pegada fechada voltado para a parte interna do peitoral e os tríceps.",
+    "instructions": "Deite-se de costas e segure a barra aproximadamente na largura dos ombros. Baixe a barra até a parte inferior do peito mantendo os cotovelos fechados junto ao corpo. Empurre a barra de volta para cima estendendo os braços. Mantenha um ritmo controlado durante todo o movimento."
+  },
+  "5": {
+    "description": "Supino reto com halteres que permite maior amplitude de movimento.",
+    "instructions": "Deite-se de costas no banco segurando um haltere em cada mão na altura do peito. Apoie os pés e firme o abdômen. Empurre os halteres para cima até estender os braços. Baixe-os de volta para a altura do peito de forma controlada."
+  },
+  "6": {
+    "description": "Supino inclinado com halteres para o desenvolvimento da parte superior do peitoral.",
+    "instructions": "Ajuste o banco para uma inclinação de 30 a 45 graus. Segure um haltere em cada mão na altura da parte superior do peito. Empurre os halteres para cima até estender os braços. Baixe-os de forma controlada."
+  },
+  "7": {
+    "description": "Supino declinado com halteres voltado para a parte inferior do peitoral.",
+    "instructions": "Posicione-se no banco declinado segurando um haltere em cada mão. Segure os halteres sobre a parte inferior do peito. Empurre-os para cima até estender os braços. Baixe-os com controle."
+  },
+  "8": {
+    "description": "Crucifixo reto com halteres para isolamento e alongamento do peitoral.",
+    "instructions": "Deite-se de costas no banco segurando um haltere em cada mão acima do peito. Mantenha uma leve flexão nos cotovelos. Abra os braços para os lados até sentir um alongamento no peitoral. Traga os halteres de volta para cima do peito."
+  },
+  "9": {
+    "description": "Crucifixo inclinado voltado para as fibras superiores do peitoral.",
+    "instructions": "Ajuste o banco na inclinação e segure um haltere em cada mão acima do peito. Mantenha uma leve flexão nos cotovelos. Abaixe os braços abertos até sentir um alongamento. Contraia e junte os halteres de volta acima do peito."
+  },
+  "10": {
+    "description": "Crucifixo declinado com ênfase na parte inferior do peitoral.",
+    "instructions": "Posicione-se no banco declinado segurando um haltere em cada mão. Mantenha uma leve flexão nos cotovelos. Abra os braços para alongar a parte inferior do peitoral. Traga os halteres de volta para cima do peito."
+  },
+  "11": {
+    "description": "Pullover com haltere para expansão torácica e ativação do serrátil.",
+    "instructions": "Deite-se perpendicularmente ao banco com a parte superior das costas apoiada. Segure um haltere com ambas as mãos acima do peito. Baixe-o atrás da cabeça com uma leve flexão nos cotovelos. Puxe-o de volta para cima do peito de forma controlada."
+  },
+  "12": {
+    "description": "Crossover na polia de cima para baixo voltado para a parte inferior do peitoral.",
+    "instructions": "Ajuste ambas as polias em uma posição alta e segure um puxador em cada mão. Dê um passo à frente inclinando levemente o tronco. Puxe os puxadores para baixo e para o centro em arco. Contraia o peitoral embaixo e retorne devagar."
+  },
+  "13": {
+    "description": "Crossover na polia de baixo para cima para a parte superior do peitoral.",
+    "instructions": "Ajuste ambas as polias em uma posição baixa e segure um puxador em cada mão. Dê um passo à frente para criar tensão. Puxe os puxadores para cima e para o centro em arco. Contraia a parte superior do peitoral em cima e retorne devagar."
+  },
+  "14": {
+    "description": "Crossover na polia na altura média para o desenvolvimento geral do peitoral.",
+    "instructions": "Ajuste ambas as polias na altura do peito e segure um puxador em cada mão. Dê um passo à frente com os braços abertos. Junte os puxadores em arco à frente do peito. Contraia o peitoral e retorne devagar de forma controlada."
+  },
+  "15": {
+    "description": "Aparelho pec deck para um movimento isolado de abertura do peitoral.",
+    "instructions": "Sente-se com as costas retas contra o encosto. Apoie os antebraços ou segure as alças. Junte os braços à frente do peito. Contraia o peitoral e retorne devagar à posição inicial."
+  },
+  "16": {
+    "description": "Máquina de supino sentado para um movimento de empurrar guiado.",
+    "instructions": "Sente-se com as costas retas contra o encosto e segure as alças. Apoie os pés firmemente no chão. Empurre as alças para a frente até estender os braços. Retorne de forma controlada à posição inicial."
+  },
+  "17": {
+    "description": "Máquina de supino inclinado com foco na parte superior do peitoral.",
+    "instructions": "Ajuste o assento para que as alças fiquem alinhadas com a parte superior do peito. Segure as alças e firme as costas contra o encosto. Empurre as alças para cima e para a frente até estender os braços. Retorne devagar ao início."
+  },
+  "18": {
+    "description": "Máquina de supino declinado com ênfase na parte inferior do peitoral.",
+    "instructions": "Ajuste o assento para que as alças fiquem alinhadas com a parte inferior do peito. Segure as alças e mantenha as costas contra o encosto. Empurre as alças para baixo e para a frente até estender os braços. Retorne devagar de forma controlada."
+  },
+  "19": {
+    "description": "Supino inclinado articulado com anilhas voltado para os peitorais superiores.",
+    "instructions": "Sente-se com as costas apoiadas e segure as alças. Ajuste o assento para que as alças fiquem na altura da parte superior do peito. Empurre as alças para a frente e para cima seguindo a trajetória guiada. Retorne de forma controlada ao início."
+  },
+  "20": {
+    "description": "Máquina de supino inclinado por alavanca em ângulo voltada para o peitoral superior.",
+    "instructions": "Ajuste o assento e sente-se com o peito apoiado. Segure as alças com firmeza. Empurre a barra para a frente e para cima seguindo a trajetória guiada. Retorne devagar à posição inicial."
+  },
+  "21": {
+    "description": "Flexão de braço clássica para peitoral, ombros e tríceps.",
+    "instructions": "Comece na posição de prancha com as mãos sob os ombros. Mantenha o corpo em linha reta. Baixe o peito em direção ao chão flexionando os cotovelos. Empurre de volta para cima até estender os braços por completo."
+  },
+  "22": {
+    "description": "Flexão com mãos afastadas para enfatizar o peitoral.",
+    "instructions": "Comece em prancha com as mãos posicionadas mais afastadas do que os ombros. Mantenha o corpo em linha reta. Baixe o peito em direção ao chão. Empurre de volta para cima até estender os braços por completo."
+  },
+  "23": {
+    "description": "Flexão com mãos próximas voltada para a parte interna do peitoral e os tríceps.",
+    "instructions": "Comece em prancha e junte as mãos formando um losango. Mantenha o corpo reto e o abdômen firme. Baixe o peito em direção às mãos. Empurre de volta para cima até estender os braços por completo."
+  },
+  "24": {
+    "description": "Flexão com pés elevados com foco na parte superior do peitoral.",
+    "instructions": "Coloque os pés em uma superfície elevada, como um banco. Apoie as mãos no chão sob os ombros. Baixe o peito em direção ao chão com o corpo inclinado para baixo. Empurre de volta para cima até estender os braços por completo."
+  },
+  "25": {
+    "description": "Flexão com mãos elevadas para iniciantes ou parte inferior do peitoral.",
+    "instructions": "Coloque as mãos em uma superfície elevada, como um banco. Mantenha o corpo em linha reta. Baixe o peito em direção à borda da superfície. Empurre de volta para cima até estender os braços por completo."
+  },
+  "26": {
+    "description": "Flexão explosiva com palma no alto para potência.",
+    "instructions": "Comece na posição de prancha com o corpo reto. Baixe o peito em direção ao chão de forma controlada. Projete-se explosivamente para cima e bata palma. Amorteça a queda suavemente e emende na próxima repetição."
+  },
+  "27": {
+    "description": "Mergulho nas barras paralelas com inclinação do tronco à frente para enfatizar o peitoral.",
+    "instructions": "Segure as barras paralelas e sustente o corpo com os braços estendidos. Incline o tronco para a frente. Baixe o corpo flexionando os cotovelos até sentir um alongamento no peitoral. Empurre de volta para cima até a posição inicial."
+  },
+  "28": {
+    "description": "Mergulho nas argolas de ginástica para um desafio de estabilidade.",
+    "instructions": "Segure as argolas e sustente o corpo com os braços estendidos. Mantenha as argolas estáveis e próximas ao corpo. Baixe de forma controlada flexionando os cotovelos. Empurre para cima estabilizando as argolas."
+  },
+  "29": {
+    "description": "Mergulho no banco como apoio, uma variação para peitoral e tríceps.",
+    "instructions": "Coloque as mãos na borda de um banco atrás de você. Estenda as pernas à frente. Baixe o corpo flexionando os cotovelos. Empurre de volta para cima até estender os braços por completo."
+  },
+  "30": {
+    "description": "Supino reto guiado na máquina Smith.",
+    "instructions": "Ajuste a barra na altura do peito e deite-se de costas no banco. Destrave a barra girando os punhos. Baixe-a de forma controlada até o meio do peito. Empurre-a de volta para cima seguindo a trajetória guiada."
+  },
+  "31": {
+    "description": "Supino inclinado na máquina Smith.",
+    "instructions": "Posicione um banco inclinado sob a barra da máquina Smith. Destrave a barra e segure-a sobre a parte superior do peito. Baixe-a de forma controlada até a parte superior do peito. Empurre-a de volta para cima seguindo a trajetória guiada."
+  },
+  "32": {
+    "description": "Supino declinado na máquina Smith.",
+    "instructions": "Posicione um banco declinado sob a barra da máquina Smith. Destrave a barra e segure-a sobre a parte inferior do peito. Baixe-a de forma controlada até a parte inferior do peito. Empurre-a de volta para cima seguindo a trajetória guiada."
+  },
+  "33": {
+    "description": "Press landmine unilateral para trabalho assimétrico do peitoral.",
+    "instructions": "Encaixe uma extremidade da barra em um suporte landmine. Segure a ponta livre com uma mão na altura do ombro. Empurre a barra para a frente e para cima até estender o braço. Baixe-a de volta ao ombro de forma controlada."
+  },
+  "34": {
+    "description": "Press landmine bilateral para o desenvolvimento do peitoral.",
+    "instructions": "Encaixe uma extremidade da barra em um suporte landmine. Segure a ponta livre com ambas as mãos na altura do peito. Empurre a barra para a frente e para cima até estender os braços. Baixe-a de volta ao peito de forma controlada."
+  },
+  "35": {
+    "description": "Supino no chão que limita a amplitude de movimento.",
+    "instructions": "Deite-se no chão segurando a barra sobre o peito. Flexione os joelhos para ter estabilidade. Baixe a barra até que os tríceps toquem o chão. Empurre-a de volta para cima até estender os braços por completo."
+  },
+  "36": {
+    "description": "Supino em pé na polia para força funcional do peitoral.",
+    "instructions": "Ajuste ambas as polias na altura do peito e segure um puxador em cada mão. Fique entre as polias com um pé à frente. Empurre os puxadores para a frente até estender os braços. Retorne de forma controlada ao início."
+  },
+  "37": {
+    "description": "Crucifixo em pé na polia para isolar o peitoral.",
+    "instructions": "Ajuste ambas as polias na altura do peito e segure um puxador em cada mão. Fique entre as polias com os braços abertos. Junte os puxadores em arco à frente do peito. Contraia o peitoral e retorne devagar."
+  },
+  "38": {
+    "description": "Flexão unilateral avançada para máxima ativação do peitoral.",
+    "instructions": "Apoie uma mão no chão e coloque a outra atrás das costas. Afaste os pés em uma base ampla para equilibrar. Baixe o peito em direção ao chão apoiando no braço que trabalha. Empurre de volta para cima até estender o braço por completo."
+  },
+  "39": {
+    "description": "Barra fixa clássica com pegada pronada para desenvolvimento dos dorsais.",
+    "instructions": "Pendure-se na barra com pegada pronada um pouco mais larga que os ombros. Ative as costas e puxe o queixo acima da barra. Junte as escápulas no topo. Baixe de forma controlada até estender totalmente os braços."
+  },
+  "40": {
+    "description": "Barra fixa com pegada supinada voltada para dorsais e bíceps.",
+    "instructions": "Pendure-se na barra com pegada supinada aproximadamente na largura dos ombros. Puxe o queixo acima da barra direcionando os cotovelos para baixo. Contraia no topo do movimento. Baixe de forma controlada até estender totalmente os braços."
+  },
+  "41": {
+    "description": "Barra fixa com pegada neutra usando alças paralelas.",
+    "instructions": "Segure as alças paralelas com as palmas voltadas uma para a outra. Pendure-se com os braços totalmente estendidos. Puxe o queixo acima das alças direcionando os cotovelos para baixo. Baixe de forma controlada até estender totalmente os braços."
+  },
+  "42": {
+    "description": "Puxada explosiva na barra com transição para apoio acima da barra.",
+    "instructions": "Pendure-se na barra com pegada pronada firme. Puxe explosivamente inclinando-se em direção à barra. Faça a transição dos punhos por cima da barra ao subir. Empurre para cima até deixar os braços estendidos acima da barra."
+  },
+  "43": {
+    "description": "Barra fixa com sobrecarga adicional para progressão de força.",
+    "instructions": "Coloque um cinto de lastro ou segure um haltere entre os pés. Pendure-se na barra com pegada pronada. Puxe o queixo acima da barra com controle. Baixe devagar até estender totalmente os braços."
+  },
+  "44": {
+    "description": "Barra fixa assistida na máquina que ajuda iniciantes a ganhar força de puxada.",
+    "instructions": "Ajuste o peso de assistência de acordo com sua necessidade. Apoie os joelhos ou os pés no suporte. Segure as alças com pegada pronada. Puxe o queixo acima da barra contraindo os dorsais. Baixe de forma controlada até estender totalmente os braços."
+  },
+  "45": {
+    "description": "Barra fixa assistida com faixa elástica para treino progressivo com peso corporal.",
+    "instructions": "Passe uma faixa de resistência ao redor da barra e puxe-a por dentro dela mesma. Coloque um pé ou um joelho na parte inferior da faixa. Segure a barra com pegada pronada. Puxe o queixo acima da barra usando o auxílio da faixa. Baixe de forma controlada até estender totalmente os braços."
+  },
+  "46": {
+    "description": "Levantamento terra clássico para desenvolvimento geral da cadeia posterior.",
+    "instructions": "Fique com os pés na largura dos quadris e a barra sobre o meio do pé. Faça uma dobradiça de quadril e segure a barra logo fora dos joelhos. Firme o abdômen e mantenha as costas retas. Empurre pelos calcanhares e fique ereto estendendo os quadris. Baixe a barra de forma controlada de volta ao chão."
+  },
+  "47": {
+    "description": "Levantamento terra romeno voltado para posteriores de coxa e lombar.",
+    "instructions": "Segure a barra na altura dos quadris com pegada pronada. Mantenha uma leve flexão nos joelhos durante todo o movimento. Faça uma dobradiça de quadril jogando-o para trás enquanto a barra desce pelas pernas. Baixe até sentir alongamento nos posteriores de coxa. Projete os quadris para a frente para voltar a ficar em pé."
+  },
+  "48": {
+    "description": "Levantamento terra com base ampla que reduz a sobrecarga na lombar.",
+    "instructions": "Fique com os pés bem afastados e as pontas dos pés apontando para fora. Segure a barra com as mãos por dentro dos joelhos. Firme o abdômen e mantenha o peito erguido. Empurre pelos calcanhares e projete os joelhos para fora ao subir. Estenda os quadris no topo e baixe com controle."
+  },
+  "49": {
+    "description": "Levantamento terra com barra hexagonal para manter o tronco mais ereto.",
+    "instructions": "Entre no centro da barra hexagonal com os pés na largura dos quadris. Desça em dobradiça de quadril e segure as alças nas laterais. Firme o abdômen e mantenha o peito erguido. Empurre pelos calcanhares para ficar ereto. Baixe a barra de forma controlada até o chão."
+  },
+  "50": {
+    "description": "Levantamento terra romeno com halteres para posteriores de coxa e costas.",
+    "instructions": "Segure um haltere em cada mão à frente das coxas. Mantenha uma leve flexão nos joelhos. Faça uma dobradiça de quadril e baixe os pesos rente às pernas. Pare ao sentir alongamento nos posteriores de coxa. Projete os quadris para a frente para voltar a ficar em pé."
+  },
+  "51": {
+    "description": "Levantamento terra com kettlebell para treinar o padrão de dobradiça de quadril.",
+    "instructions": "Fique sobre o kettlebell com os pés na largura dos quadris. Faça uma dobradiça de quadril e segure a alça com ambas as mãos. Firme o abdômen e mantenha as costas retas. Empurre pelos calcanhares e fique ereto. Baixe o kettlebell de forma controlada de volta ao chão."
+  },
+  "52": {
+    "description": "Remada curvada com barra para construir espessura na parte superior das costas.",
+    "instructions": "Faça uma dobradiça de quadril até o tronco ficar quase paralelo ao chão. Deixe a barra pendurada com pegada pronada. Puxe a barra em direção à parte inferior do peito. Junte as escápulas no topo. Baixe a barra de forma controlada até a extensão completa."
+  },
+  "53": {
+    "description": "Remada explosiva partindo de parada completa no chão a cada repetição.",
+    "instructions": "Incline o tronco em dobradiça de quadril até ficar paralelo ao chão. Segure a barra com pegada pronada logo fora dos joelhos. Puxe a barra explosivamente até a parte inferior do peito. Baixe a barra de volta ao chão entre cada repetição. Reposicione-se antes da próxima puxada."
+  },
+  "54": {
+    "description": "Remada com barra e apoio de peito que elimina a participação da lombar.",
+    "instructions": "Deite-se de bruços em um banco elevado com a barra abaixo de você. Alcance e segure a barra com pegada pronada. Puxe a barra para cima em direção ao banco. Junte as escápulas no topo. Baixe a barra de forma controlada até o alongamento completo."
+  },
+  "55": {
+    "description": "Remada com halteres e apoio de peito que elimina a participação da lombar.",
+    "instructions": "Deite-se de bruços em um banco elevado com os halteres abaixo de você. Segure um haltere em cada mão com pegada neutra. Puxe os halteres para cima em direção ao banco. Junte as escápulas no topo. Baixe os pesos de forma controlada até o alongamento completo."
+  },
+  "56": {
+    "description": "Remada unilateral com haltere para desenvolvimento assimétrico dos dorsais.",
+    "instructions": "Apoie um joelho e uma mão em um banco para estabilidade. Segure um haltere com a mão oposta em pegada neutra. Puxe o haltere em direção ao quadril mantendo o cotovelo próximo ao corpo. Contraia o dorsal no topo. Baixe o peso de forma controlada até o alongamento completo."
+  },
+  "57": {
+    "description": "Remada inclinada com apoio de peito que elimina impulso e compensações.",
+    "instructions": "Deite-se de bruços em um banco inclinado em ângulo moderado. Segure um haltere em cada mão pendente em direção ao chão. Puxe os halteres para cima em direção aos quadris. Junte as escápulas no topo. Baixe os pesos de forma controlada até o alongamento completo."
+  },
+  "58": {
+    "description": "Remada a partir da posição de flexão para estabilidade do core e das costas.",
+    "instructions": "Comece na posição de flexão segurando um haltere em cada mão. Mantenha os quadris alinhados e o abdômen firme. Faça uma remada com um haltere em direção ao quadril. Baixe-o de forma controlada e repita do outro lado. Evite girar o tronco durante o movimento."
+  },
+  "59": {
+    "description": "Remada sentada na polia para desenvolvimento do meio das costas.",
+    "instructions": "Sente-se com os pés apoiados na plataforma. Segure o puxador com uma leve flexão nos joelhos. Puxe o puxador em direção ao abdômen. Junte as escápulas no topo. Estenda os braços de forma controlada até o alongamento completo."
+  },
+  "60": {
+    "description": "Remada sentada na polia com pegada aberta com ênfase na parte superior das costas.",
+    "instructions": "Sente-se e segure uma barra reta larga com pegada pronada. Apoie os pés na plataforma. Puxe a barra em direção à parte superior do peito. Junte as escápulas no topo. Estenda os braços de forma controlada até o alongamento completo."
+  },
+  "61": {
+    "description": "Pulldown na polia com braços estendidos para isolar os dorsais.",
+    "instructions": "Fique de frente para a polia com a barra ajustada no alto. Segure a barra com os braços estendidos e uma leve inclinação à frente. Mantendo os braços estendidos, puxe a barra para baixo até as coxas. Contraia os dorsais embaixo. Retorne a barra de forma controlada à posição inicial."
+  },
+  "62": {
+    "description": "Puxada na barra com pegada aberta para ganhar largura nos dorsais.",
+    "instructions": "Segure a barra mais aberta do que a largura dos ombros. Trave as coxas sob as almofadas. Puxe a barra até a parte superior do peito contraindo os dorsais. Mantenha o peito erguido e evite inclinar-se excessivamente para trás. Retorne a barra de forma controlada até o alongamento completo."
+  },
+  "63": {
+    "description": "Puxada na polia com pegada fechada com ênfase no meio das costas.",
+    "instructions": "Conecte um puxador fechado e trave as coxas sob as almofadas. Segure as alças com pegada neutra. Puxe o puxador até o peito mantendo os cotovelos próximos ao corpo. Contraia as costas embaixo. Retorne o puxador de forma controlada até o alongamento completo."
+  },
+  "64": {
+    "description": "Puxada com pegada supinada com ênfase na parte inferior dos dorsais e nos bíceps.",
+    "instructions": "Segure a barra com pegada supinada na largura dos ombros. Trave as coxas sob as almofadas. Puxe a barra até a parte superior do peito. Contraia os dorsais embaixo. Retorne a barra de forma controlada até o alongamento completo."
+  },
+  "65": {
+    "description": "Puxada com pegada neutra usando alças paralelas.",
+    "instructions": "Conecte um puxador paralelo e trave as coxas sob as almofadas. Segure as alças com as palmas voltadas uma para a outra. Puxe o puxador para baixo em direção ao peito. Contraia os dorsais embaixo. Retorne o puxador de forma controlada até o alongamento completo."
+  },
+  "66": {
+    "description": "Puxada unilateral na polia para desenvolvimento equilibrado das costas.",
+    "instructions": "Sente-se ou ajoelhe-se de frente para a polia com um puxador simples no alto. Segure o puxador com uma mão. Puxe o puxador para baixo em direção ao ombro. Contraia o dorsal embaixo. Retorne o puxador de forma controlada até o alongamento completo."
+  },
+  "67": {
+    "description": "Remada cavalinho deitada com apoio de peito e pegada supinada.",
+    "instructions": "Deite-se de bruços no apoio inclinado com o peito sustentado. Segure as alças com pegada inversa supinada. Puxe as alças em direção à parte inferior do peito. Junte as escápulas no topo. Baixe o peso de forma controlada até o alongamento completo."
+  },
+  "68": {
+    "description": "Remada cavalinho deitada de bruços com apoio de peito para o meio das costas.",
+    "instructions": "Deite-se de bruços no apoio inclinado com o peito sustentado. Segure as alças com pegada pronada. Puxe as alças em direção à parte superior do peito. Junte as escápulas no topo. Baixe o peso de forma controlada até o alongamento completo."
+  },
+  "69": {
+    "description": "Face pull para deltoides posteriores e saúde da parte superior das costas.",
+    "instructions": "Ajuste um puxador de corda aproximadamente na altura da cabeça. Segure as pontas da corda com os polegares voltados para trás. Puxe a corda em direção ao rosto abrindo os cotovelos para fora. Faça rotação externa das mãos no topo. Retorne a corda de forma controlada à posição inicial."
+  },
+  "70": {
+    "description": "Remada na polia voltada para os deltoides posteriores e a parte superior das costas.",
+    "instructions": "Ajuste as polias na altura do peito e segure os puxadores cruzados. Dê um passo para trás para criar tensão. Puxe os puxadores para trás mantendo os braços abertos nas laterais. Contraia os deltoides posteriores no topo. Retorne os puxadores de forma controlada à posição inicial."
+  },
+  "71": {
+    "description": "Remada sentada na máquina para treino guiado das costas.",
+    "instructions": "Sente-se com o peito contra o apoio. Segure as alças com uma pegada confortável. Puxe as alças para trás em direção ao tronco. Junte as escápulas no topo. Retorne as alças de forma controlada até o alongamento completo."
+  },
+  "72": {
+    "description": "Puxada na máquina com movimento guiado.",
+    "instructions": "Sente-se e trave as coxas sob as almofadas. Segure as alças acima da cabeça. Puxe as alças para baixo em direção ao peito. Contraia os dorsais embaixo. Retorne as alças de forma controlada até o alongamento completo."
+  },
+  "73": {
+    "description": "Máquina de remada alta para desenvolvimento da parte superior das costas.",
+    "instructions": "Sente-se com o peito contra o apoio. Segure as alças na posição inicial alta. Puxe as alças para baixo e para trás em direção ao tronco. Junte as escápulas embaixo. Retorne as alças de forma controlada até o alongamento completo."
+  },
+  "74": {
+    "description": "Remada na máquina executada com pegada supinada.",
+    "instructions": "Sente-se com o peito contra o apoio. Segure as alças com pegada inversa supinada. Puxe as alças para trás em direção à cintura. Junte as escápulas no topo. Retorne as alças de forma controlada até o alongamento completo."
+  },
+  "75": {
+    "description": "Remada suspensa com peso corporal sob uma barra fixa para desenvolvimento das costas.",
+    "instructions": "Ajuste uma barra aproximadamente na altura da cintura e pendure-se sob ela. Segure a barra com pegada pronada e mantenha o corpo reto. Puxe o peito para cima até a barra. Junte as escápulas no topo. Baixe de forma controlada até estender totalmente os braços."
+  },
+  "76": {
+    "description": "Remada invertida com pés elevados para maior dificuldade.",
+    "instructions": "Ajuste uma barra na altura da cintura e coloque os pés sobre um banco. Segure a barra com pegada pronada e mantenha o corpo na horizontal. Puxe o peito para cima até a barra. Junte as escápulas no topo. Baixe de forma controlada até estender totalmente os braços."
+  },
+  "77": {
+    "description": "Remada com peso corporal usando argolas de ginástica.",
+    "instructions": "Segure as argolas e incline-se para trás mantendo o corpo reto. Mantenha o abdômen firme durante todo o exercício. Puxe o peito para cima até as alças controlando as argolas. Junte as escápulas no topo. Baixe de forma controlada até estender totalmente os braços."
+  },
+  "78": {
+    "description": "Remada nas argolas com peso corporal e pés elevados para maior dificuldade.",
+    "instructions": "Coloque os pés em uma superfície elevada e segure as argolas. Mantenha o corpo na horizontal e o abdômen firme. Puxe o peito para cima até as alças controlando as argolas. Junte as escápulas no topo. Baixe de forma controlada até estender totalmente os braços."
+  },
+  "79": {
+    "description": "Remada curvada executada na máquina Smith.",
+    "instructions": "Faça uma dobradiça de quadril com o tronco quase paralelo ao chão. Segure a barra com pegada pronada. Puxe a barra até o abdômen seguindo a trajetória guiada. Junte as escápulas no topo. Baixe a barra de forma controlada até o alongamento completo."
+  },
+  "80": {
+    "description": "Remada unilateral na polia para trabalho assimétrico das costas.",
+    "instructions": "Sente-se ou fique de frente para a polia com um puxador simples conectado. Segure o puxador com uma mão. Puxe o puxador em direção à lateral do tronco. Contraia o dorsal no topo. Estenda o braço de forma controlada até o alongamento completo."
+  },
+  "81": {
+    "description": "Remada sentada usando faixa elástica de resistência.",
+    "instructions": "Sente-se com as pernas estendidas e passe a faixa ao redor dos pés. Segure as pontas da faixa com ambas as mãos. Puxe as extremidades em direção ao abdômen. Junte as escápulas no topo. Retorne a faixa de forma controlada até o alongamento completo."
+  },
+  "82": {
+    "description": "Puxada para dorsais usando faixa elástica de resistência.",
+    "instructions": "Prenda uma faixa de resistência com segurança acima da cabeça. Segure a faixa com ambas as mãos e ajoelhe-se ou sente-se abaixo dela. Puxe a faixa para baixo em direção ao peito. Contraia os dorsais embaixo. Retorne a faixa de forma controlada até o alongamento completo."
+  },
+  "83": {
+    "description": "Face pull usando faixa elástica de resistência.",
+    "instructions": "Prenda uma faixa de resistência aproximadamente na altura do rosto. Segure a faixa com ambas as mãos e dê um passo para trás para criar tensão. Puxe a faixa em direção ao rosto abrindo os cotovelos. Faça rotação externa das mãos no topo. Retorne a faixa de forma controlada à posição inicial."
+  },
+  "84": {
+    "description": "Remada unilateral com kettlebell para desenvolvimento assimétrico das costas.",
+    "instructions": "Faça uma dobradiça de quadril com as costas retas e apoie uma mão na coxa ou em um banco. Segure o kettlebell com a outra mão. Puxe o kettlebell em direção ao quadril mantendo o cotovelo próximo ao corpo. Contraia o dorsal no topo. Baixe o kettlebell de forma controlada até o alongamento completo."
+  },
+  "85": {
+    "description": "Fase excêntrica lenta na barra fixa para construir força de puxada.",
+    "instructions": "Salte ou suba até a posição superior com o queixo acima da barra. Segure a barra com pegada pronada. Desça o mais devagar possível. Mantenha o controle durante toda a descida. Retorne ao topo e repita."
+  },
+  "86": {
+    "description": "Pullover na polia com braços estendidos para forte alongamento e contração dos dorsais.",
+    "instructions": "Fique de frente para a polia com a barra ajustada no alto. Segure a barra com os braços estendidos. Puxe a barra em arco de cima até as coxas. Contraia os dorsais embaixo. Retorne a barra de forma controlada até o alongamento completo."
+  },
+  "87": {
+    "description": "Pullover na máquina que isola os dorsais em um arco amplo.",
+    "instructions": "Sente-se com o peito contra a almofada e segure as alças acima da cabeça. Firme o abdômen e mantenha o tronco ereto. Puxe as alças para baixo e para a frente em um arco fluido. Contraia os dorsais embaixo e retorne de forma controlada."
+  },
+  "88": {
+    "description": "Desenvolvimento em pé com barra para o desenvolvimento geral dos ombros.",
+    "instructions": "Fique com a barra apoiada na altura dos ombros e os pés na largura dos ombros. Firme o abdômen e contraia os glúteos. Empurre a barra em linha reta acima da cabeça até estender totalmente os braços. Baixe-a de volta aos ombros de forma controlada."
+  },
+  "89": {
+    "description": "Desenvolvimento sentado com barra com menor participação das pernas.",
+    "instructions": "Sente-se em um banco com encosto e a barra na altura dos ombros. Firme o abdômen e mantenha as costas contra o encosto. Empurre a barra em linha reta acima da cabeça até estender. Baixe-a de volta aos ombros com controle."
+  },
+  "90": {
+    "description": "Desenvolvimento acima da cabeça usando impulso das pernas para mover cargas maiores.",
+    "instructions": "Fique com a barra apoiada na altura dos ombros. Faça um leve impulso flexionando os joelhos. Estenda as pernas explosivamente e empurre a barra acima da cabeça. Baixe-a de volta aos ombros de forma controlada."
+  },
+  "91": {
+    "description": "Desenvolvimento sentado com halteres para desenvolvimento equilibrado dos ombros.",
+    "instructions": "Sente-se em um banco com encosto e os halteres na altura dos ombros. Firme o abdômen e mantenha os punhos alinhados. Empurre os halteres acima da cabeça até estender os braços. Baixe-os de volta à altura dos ombros com controle."
+  },
+  "92": {
+    "description": "Desenvolvimento com halteres e rotação que trabalha as três cabeças do deltoide.",
+    "instructions": "Sente-se com os halteres à frente dos ombros e as palmas voltadas para você. Gire as palmas para fora enquanto empurra os pesos acima da cabeça. Estenda os braços por completo no topo. Inverta a rotação ao descer de volta ao início."
+  },
+  "93": {
+    "description": "Elevação lateral com halteres voltada para o deltoide medial.",
+    "instructions": "Fique com um haltere em cada mão nas laterais do corpo. Mantenha uma leve flexão nos cotovelos. Eleve os halteres para os lados até a altura dos ombros. Baixe-os devagar."
+  },
+  "94": {
+    "description": "Elevação frontal com halteres voltada para o deltoide anterior.",
+    "instructions": "Fique com os halteres repousando à frente das coxas. Mantenha uma leve flexão nos cotovelos. Eleve os halteres para a frente até a altura dos ombros. Baixe-os de forma controlada."
+  },
+  "95": {
+    "description": "Crucifixo inverso inclinado que isola os deltoides posteriores.",
+    "instructions": "Incline-se à frente pela dobradiça do quadril com os halteres pendentes abaixo do peito. Mantenha uma leve flexão nos cotovelos e as costas retas. Eleve os halteres para os lados contraindo os deltoides posteriores. Baixe-os devagar."
+  },
+  "96": {
+    "description": "Elevação lateral na polia para tensão constante nos deltoides mediais.",
+    "instructions": "Fique de lado para uma polia baixa e segure o puxador cruzando à frente do corpo. Mantenha uma leve flexão no cotovelo. Eleve o puxador para o lado até a altura dos ombros. Baixe-o com controle."
+  },
+  "97": {
+    "description": "Elevação frontal na polia voltada para o deltoide anterior.",
+    "instructions": "Fique de costas para uma polia baixa com o puxador entre as pernas. Mantenha uma leve flexão no cotovelo. Eleve o puxador para a frente até a altura dos ombros. Baixe-o de forma controlada."
+  },
+  "98": {
+    "description": "Crucifixo inverso na polia que isola os deltoides posteriores.",
+    "instructions": "Ajuste duas polias na altura dos ombros e segure os puxadores opostos de modo que os cabos se cruzem à sua frente. Mantenha os braços levemente flexionados. Puxe os puxadores para fora e para trás contraindo os deltoides posteriores. Retorne ao início de forma controlada."
+  },
+  "99": {
+    "description": "Remada alta na polia que trabalha os deltoides laterais e os trapézios.",
+    "instructions": "Fique de frente para uma polia baixa segurando uma barra reta. Puxe a barra para cima rente ao corpo conduzindo com os cotovelos. Leve-a até a altura do peito mantendo os cotovelos acima dos punhos. Baixe-a com controle."
+  },
+  "100": {
+    "description": "Face pull na polia para deltoides posteriores e saúde do manguito rotador.",
+    "instructions": "Ajuste um puxador de corda na altura da parte superior do peito e segure ambas as pontas. Puxe a corda em direção ao rosto abrindo os cotovelos para fora. Faça rotação externa das mãos no fim da puxada. Retorne ao início de forma controlada."
+  },
+  "101": {
+    "description": "Desenvolvimento de ombros sentado na máquina em trajetória guiada.",
+    "instructions": "Sente-se com as costas contra o encosto e segure as alças. Firme o abdômen e mantenha os pés apoiados. Empurre as alças acima da cabeça até estender os braços. Baixe-as de volta à altura dos ombros com controle."
+  },
+  "102": {
+    "description": "Elevação lateral na máquina que isola os deltoides mediais.",
+    "instructions": "Sente-se com a parte superior dos braços contra as almofadas. Mantenha o tronco ereto e parado. Eleve os braços para os lados contra a resistência. Baixe-os devagar."
+  },
+  "103": {
+    "description": "Crucifixo inverso na máquina que isola os deltoides posteriores.",
+    "instructions": "Sente-se de frente para o encosto e segure as alças na altura dos ombros. Mantenha os braços levemente flexionados. Empurre as alças para trás e para fora contraindo os deltoides posteriores. Retorne ao início de forma controlada."
+  },
+  "104": {
+    "description": "Desenvolvimento de ombros na máquina Smith para maior estabilidade.",
+    "instructions": "Sente-se em um banco posicionado sob a barra da máquina Smith. Segure a barra na altura dos ombros com as mãos um pouco mais afastadas que os ombros. Empurre a barra em linha reta para cima pela trajetória guiada até estender. Baixe-a de volta aos ombros de forma controlada."
+  },
+  "105": {
+    "description": "Desenvolvimento acima da cabeça com kettlebell para força e estabilidade do ombro.",
+    "instructions": "Segure um kettlebell na posição de rack junto ao ombro. Firme o abdômen e mantenha o punho firme. Empurre o kettlebell acima da cabeça até estender o braço. Baixe-o de volta ao rack com controle."
+  },
+  "106": {
+    "description": "Abertura com faixa elástica para deltoides posteriores e parte superior das costas.",
+    "instructions": "Segure uma faixa de resistência à frente do corpo na altura dos ombros com ambas as mãos. Mantenha os braços estendidos. Afaste a faixa para fora enquanto junta as escápulas. Retorne ao início devagar."
+  },
+  "107": {
+    "description": "Flexão pike que sobrecarrega os ombros com o peso corporal.",
+    "instructions": "Comece na posição de cachorro olhando para baixo com os quadris altos formando um V invertido. Mantenha os braços estendidos e a cabeça entre os braços. Flexione os cotovelos para baixar a cabeça em direção ao chão. Empurre de volta para cima até a posição inicial."
+  },
+  "108": {
+    "description": "Empurrada vertical avançada usando todo o peso corporal contra uma parede.",
+    "instructions": "Suba na parada de mãos com os calcanhares apoiados contra uma parede. Firme o abdômen e mantenha o corpo reto. Flexione os cotovelos para baixar a cabeça em direção ao chão. Empurre de volta para cima até estender os braços por completo."
+  },
+  "109": {
+    "description": "Elevação em Y voltada para trapézios inferiores e deltoides posteriores.",
+    "instructions": "Incline-se à frente pela dobradiça do quadril com os halteres pendentes. Mantenha os braços quase estendidos. Eleve os halteres na diagonal para cima e para fora formando um Y. Baixe-os com controle."
+  },
+  "110": {
+    "description": "Rotação externa na polia para saúde do manguito rotador.",
+    "instructions": "Fique de lado para a polia com o cotovelo junto à lateral do corpo. Flexione o cotovelo a noventa graus segurando o puxador à frente do corpo. Gire o antebraço para fora, afastando-o do corpo, contra a resistência. Retorne ao início devagar."
+  },
+  "111": {
+    "description": "Rotação interna na polia para fortalecer o manguito rotador.",
+    "instructions": "Fique de lado para a polia com o cotovelo junto à lateral do corpo. Flexione o cotovelo a noventa graus segurando o puxador afastado do corpo. Gire o antebraço para dentro cruzando à frente do corpo contra a resistência. Retorne ao início de forma controlada."
+  },
+  "112": {
+    "description": "Press landmine unilateral para os ombros em ângulo.",
+    "instructions": "Segure a ponta de uma barra encaixada no landmine na altura do ombro com uma mão. Firme o abdômen e posicione os pés em passada alternada. Empurre a barra para cima e para a frente até estender o braço. Baixe-a de volta ao ombro com controle."
+  },
+  "113": {
+    "description": "Desenvolvimento acima da cabeça sentado no chão que exige força de core e ombros.",
+    "instructions": "Sente-se no chão com as pernas estendidas à frente. Segure a barra na altura dos ombros e firme bem o abdômen. Empurre a barra em linha reta acima da cabeça até estender. Baixe-a de volta aos ombros de forma controlada."
+  },
+  "114": {
+    "description": "Elevação no plano escapular para saúde do ombro.",
+    "instructions": "Fique com os halteres à frente das coxas e as palmas voltadas uma para a outra. Mantenha uma leve flexão nos cotovelos. Eleve os halteres para cima e para fora em um ângulo de cerca de trinta graus até a altura dos ombros. Baixe-os devagar."
+  },
+  "115": {
+    "description": "Elevação combinada para trabalho completo da parte posterior do ombro e das costas.",
+    "instructions": "Deite-se de bruços em um banco inclinado ou no chão com halteres leves. Eleve os braços formando um Y acima da cabeça. Baixe e depois eleve para os lados formando um T. Por fim, puxe os cotovelos para trás formando um W antes de baixar."
+  },
+  "116": {
+    "description": "Press cubano que combina rotação e desenvolvimento para saúde do ombro.",
+    "instructions": "Segure os halteres em pegada neutra com os cotovelos flexionados junto ao corpo. Faça rotação externa dos antebraços para cima até a altura dos ombros. Empurre os halteres acima da cabeça até estender os braços. Inverta a sequência para retornar ao início."
+  },
+  "117": {
+    "description": "Desenvolvimento unilateral acima da cabeça com kettlebell para força assimétrica.",
+    "instructions": "Segure um kettlebell na posição de rack em um dos ombros. Firme o abdômen para evitar inclinar o tronco. Empurre o kettlebell acima da cabeça até estender o braço. Baixe-o de volta ao rack e alterne os braços."
+  },
+  "118": {
+    "description": "Rosca direta clássica em pé com barra para volume de bíceps.",
+    "instructions": "Fique ereto segurando a barra na altura da cintura com pegada supinada. Mantenha os cotovelos junto às laterais do corpo. Flexione os cotovelos subindo a barra enquanto contrai os bíceps. Baixe-a de forma controlada."
+  },
+  "119": {
+    "description": "Rosca com barra W para uma posição mais confortável dos punhos.",
+    "instructions": "Fique ereto segurando a barra W pelas pegadas internas anguladas. Mantenha os cotovelos fixos junto ao corpo. Flexione os cotovelos subindo a barra enquanto contrai os bíceps. Baixe-a devagar."
+  },
+  "120": {
+    "description": "Rosca direta padrão com halteres para desenvolvimento de bíceps.",
+    "instructions": "Fique ereto com um haltere em cada mão nas laterais do corpo e palmas voltadas para a frente. Mantenha os cotovelos junto ao corpo. Flexione os cotovelos subindo os halteres enquanto contrai os bíceps. Baixe-os de forma controlada."
+  },
+  "121": {
+    "description": "Rosca martelo para o braquial e os antebraços.",
+    "instructions": "Fique ereto com os halteres nas laterais usando pegada neutra. Mantenha as palmas voltadas uma para a outra durante todo o exercício. Flexione os cotovelos subindo os halteres enquanto mantém os cotovelos junto ao corpo. Baixe-os devagar."
+  },
+  "122": {
+    "description": "Rosca inclinada que alonga a cabeça longa do bíceps.",
+    "instructions": "Recoste-se em um banco inclinado com um haltere em cada mão. Deixe os braços penderem retos atrás do tronco. Flexione os cotovelos subindo os halteres a partir da posição alongada enquanto contrai os bíceps. Baixe-os de forma controlada."
+  },
+  "123": {
+    "description": "Rosca scott com haltere para isolamento estrito do bíceps.",
+    "instructions": "Apoie a parte superior do braço no apoio scott segurando um haltere. Deixe o braço estender ao longo do apoio. Flexione o cotovelo subindo o haltere enquanto contrai o bíceps. Baixe-o devagar até a posição alongada."
+  },
+  "124": {
+    "description": "Rosca concentrada para contração isolada do pico do bíceps.",
+    "instructions": "Sente-se em um banco e apoie o cotovelo do braço que trabalha contra a parte interna da coxa. Deixe o haltere pender com o braço estendido. Suba-o contraindo o pico do bíceps. Baixe-o de forma controlada."
+  },
+  "125": {
+    "description": "Rosca Zottman com fase de descida em pronação para os antebraços.",
+    "instructions": "Fique ereto com os halteres nas laterais e palmas voltadas para a frente. Suba os halteres com pegada supinada. Gire as palmas para baixo no topo. Baixe os halteres com pegada pronada e gire de volta para supinada embaixo."
+  },
+  "126": {
+    "description": "Rosca de bíceps na polia para tensão constante em toda a amplitude.",
+    "instructions": "Fique de frente para uma polia baixa segurando a barra ou o puxador. Mantenha os cotovelos junto às laterais do corpo. Suba o acessório contraindo os bíceps. Baixe-o devagar."
+  },
+  "127": {
+    "description": "Rosca martelo com corda na polia para o braquial.",
+    "instructions": "Fique de frente para uma polia baixa segurando uma corda em pegada neutra. Mantenha as palmas voltadas uma para a outra e os cotovelos junto ao corpo. Suba a corda contraindo os bíceps. Baixe-a de forma controlada."
+  },
+  "128": {
+    "description": "Rosca scott na polia para tensão constante.",
+    "instructions": "Apoie a parte superior dos braços no apoio scott e segure o puxador da polia. Deixe os braços estenderem ao longo do apoio. Suba o puxador contraindo os bíceps. Baixe-o de forma controlada até a posição alongada."
+  },
+  "129": {
+    "description": "Rosca de bíceps na máquina para um movimento de isolamento guiado.",
+    "instructions": "Sente-se com a parte superior dos braços apoiada na almofada e segure as alças. Mantenha o tronco ereto. Suba as alças contraindo os bíceps. Baixe-as seguindo a trajetória da máquina."
+  },
+  "130": {
+    "description": "Rosca scott na máquina com apoio de braços para trabalho isolado de bíceps.",
+    "instructions": "Sente-se e apoie a parte de trás dos braços reta contra a almofada. Segure as alças com as palmas para cima. Suba as alças contraindo os bíceps. Baixe de forma controlada até a posição alongada."
+  },
+  "131": {
+    "description": "Barra fixa com pegada supinada que enfatiza bíceps e costas.",
+    "instructions": "Segure a barra com as palmas voltadas para você aproximadamente na largura dos ombros. Pendure-se com os braços totalmente estendidos e o abdômen firme. Puxe o queixo acima da barra direcionando os cotovelos para baixo. Baixe de forma controlada até estender totalmente os braços."
+  },
+  "132": {
+    "description": "Rosca inversa com barra voltada para o braquial e extensores do antebraço.",
+    "instructions": "Segure a barra com pegada pronada na largura dos ombros. Mantenha os cotovelos junto às laterais do corpo. Suba a barra mantendo os punhos firmes. Baixe a barra devagar até a posição inicial."
+  },
+  "133": {
+    "description": "Rosca de bíceps executada com kettlebell.",
+    "instructions": "Segure o kettlebell pela alça com a palma voltada para cima. Mantenha o cotovelo junto à lateral do corpo. Suba o kettlebell contraindo o bíceps. Baixe-o devagar até a extensão completa."
+  },
+  "134": {
+    "description": "Rosca scott com barra W para maior conforto dos punhos.",
+    "instructions": "Apoie a parte de trás dos braços no apoio scott. Segure a barra W nas seções anguladas. Suba a barra contraindo os bíceps. Baixe-a de forma controlada até o alongamento completo."
+  },
+  "135": {
+    "description": "Tríceps na polia com barra reta para desenvolvimento dos tríceps.",
+    "instructions": "Fique de frente para a polia com a barra ajustada na altura do peito. Segure a barra com as palmas para baixo e os cotovelos junto ao corpo. Empurre a barra para baixo até estender os braços por completo. Contraia os tríceps e retorne com controle."
+  },
+  "136": {
+    "description": "Tríceps na polia com corda para forte contração do pico do tríceps.",
+    "instructions": "Fique de frente para a polia e segure a corda com ambas as mãos. Mantenha os cotovelos junto às laterais do corpo. Empurre para baixo e afaste as pontas da corda embaixo. Contraia os tríceps e retorne devagar."
+  },
+  "137": {
+    "description": "Tríceps na polia unilateral para trabalho assimétrico.",
+    "instructions": "Fique de frente para a polia e segure o puxador com uma mão. Mantenha esse cotovelo junto à lateral do corpo. Empurre o puxador para baixo até estender o braço por completo. Contraia o tríceps e retorne com controle."
+  },
+  "138": {
+    "description": "Extensão de tríceps acima da cabeça na polia com ênfase na cabeça longa do tríceps.",
+    "instructions": "Fique de costas para a polia com a corda ajustada embaixo. Segure a corda acima da cabeça com os cotovelos flexionados. Estenda os braços para a frente e para cima até ficarem retos. Contraia os tríceps e baixe de forma controlada."
+  },
+  "139": {
+    "description": "Tríceps testa deitado com barra para volume de tríceps.",
+    "instructions": "Deite-se de costas em um banco segurando a barra acima do peito. Mantenha a parte superior dos braços vertical e fixa. Flexione os cotovelos para baixar a barra em direção à testa. Estenda os braços para empurrar a barra de volta para cima."
+  },
+  "140": {
+    "description": "Tríceps testa com barra W para trabalhar os tríceps com conforto nos punhos.",
+    "instructions": "Deite-se de costas em um banco segurando a barra W acima do peito. Mantenha a parte superior dos braços firme e apontando para cima. Baixe a barra em direção à testa flexionando os cotovelos. Estenda os braços de volta ao início."
+  },
+  "141": {
+    "description": "Tríceps testa deitado com halteres que permite trabalho independente dos braços.",
+    "instructions": "Deite-se de costas em um banco segurando um haltere em cada mão acima do peito. Mantenha a parte superior dos braços fixa e vertical. Baixe os halteres em direção às laterais da cabeça. Estenda os braços de volta ao topo."
+  },
+  "142": {
+    "description": "Extensão de tríceps sentado acima da cabeça com haltere para a cabeça longa.",
+    "instructions": "Sente-se ereto segurando um haltere acima da cabeça com ambas as mãos. Mantenha os cotovelos próximos à cabeça. Baixe o haltere atrás da cabeça flexionando os cotovelos. Estenda os braços para empurrá-lo de volta acima da cabeça."
+  },
+  "143": {
+    "description": "Tríceps coice inclinado com haltere para isolar os tríceps.",
+    "instructions": "Incline-se à frente pela dobradiça do quadril com as costas retas. Segure um haltere com a parte superior do braço paralela ao tronco. Estenda o braço para trás em linha reta até bloquear por completo. Contraia o tríceps e retorne com controle."
+  },
+  "144": {
+    "description": "Supino com pegada fechada que constrói volume de tríceps.",
+    "instructions": "Deite-se de costas no banco e segure a barra na largura dos ombros. Baixe a barra até a parte inferior do peito mantendo os cotovelos próximos ao corpo. Empurre a barra de volta para cima até estender por completo. Mantenha os punhos retos durante todo o movimento."
+  },
+  "145": {
+    "description": "Flexão com mãos próximas que enfatiza os tríceps.",
+    "instructions": "Junte as mãos sob o peito formando um losango. Mantenha o corpo em linha reta da cabeça aos calcanhares. Baixe o peito em direção às mãos flexionando os cotovelos. Empurre para cima focando nos tríceps."
+  },
+  "146": {
+    "description": "Mergulho ereto nas barras paralelas para desenvolvimento dos tríceps.",
+    "instructions": "Segure as barras paralelas e sustente o corpo com os braços estendidos. Mantenha o tronco ereto para enfatizar os tríceps. Baixe o corpo flexionando os cotovelos. Empurre para cima até estender por completo."
+  },
+  "147": {
+    "description": "Mergulho no banco para isolar os tríceps usando o peso corporal.",
+    "instructions": "Coloque as mãos na borda de um banco atrás de você. Estenda as pernas à frente com os calcanhares no chão. Baixe o corpo flexionando os cotovelos. Empurre para cima até que os braços estejam retos."
+  },
+  "148": {
+    "description": "Extensão de tríceps nas argolas em suspensão.",
+    "instructions": "Segure as argolas e incline-se à frente com os braços estendidos. Mantenha o corpo reto e o abdômen firme. Flexione os cotovelos para baixar o corpo à frente. Estenda os braços para empurrar o corpo de volta ao início."
+  },
+  "149": {
+    "description": "Extensão de tríceps na máquina com trajetória guiada.",
+    "instructions": "Sente-se com os braços apoiados na almofada. Segure as alças com os cotovelos flexionados. Estenda as alças para baixo esticando os braços. Contraia os tríceps e retorne seguindo a trajetória da máquina."
+  },
+  "150": {
+    "description": "Extensão de tríceps para baixo usando faixa elástica de resistência.",
+    "instructions": "Prenda a faixa com segurança acima da cabeça. Segure as extremidades com os cotovelos junto às laterais do corpo. Empurre para baixo até estender os braços por completo. Contraia os tríceps e retorne devagar contra a faixa."
+  },
+  "151": {
+    "description": "Extensão de tríceps acima da cabeça usando faixa elástica de resistência.",
+    "instructions": "Pise na faixa e segure as extremidades atrás da cabeça. Mantenha os cotovelos apontando para a frente e próximos à cabeça. Estenda os braços acima da cabeça contra a resistência da faixa. Baixe de forma controlada de volta ao início."
+  },
+  "152": {
+    "description": "Extensão de tríceps acima da cabeça usando kettlebell.",
+    "instructions": "Segure o kettlebell acima da cabeça com ambas as mãos. Mantenha os cotovelos próximos à cabeça. Baixe o kettlebell atrás da cabeça flexionando os cotovelos. Estenda os braços para empurrá-lo de volta acima da cabeça."
+  },
+  "153": {
+    "description": "Extensão de tríceps em pé acima da cabeça com barra W.",
+    "instructions": "Fique ou sente-se ereto segurando a barra W acima da cabeça. Mantenha os cotovelos apontando para a frente e fechados. Baixe a barra atrás da cabeça flexionando os cotovelos. Estenda os braços para empurrar a barra de volta para cima."
+  },
+  "154": {
+    "description": "Extensão deitada com haltere unilateral para trabalho assimétrico de tríceps.",
+    "instructions": "Deite-se de costas em um banco segurando um haltere acima do ombro. Mantenha a parte superior do braço fixa e vertical. Baixe o haltere ao lado da cabeça flexionando o cotovelo. Estenda o braço para empurrá-lo de volta para cima."
+  },
+  "155": {
+    "description": "Abdominal supra básico voltado para a parte superior do abdômen.",
+    "instructions": "Deite-se de costas com os joelhos flexionados e os pés apoiados no chão. Coloque as mãos atrás da cabeça ou cruzadas sobre o peito. Tire os ombros do chão contraindo o abdômen. Baixe de forma controlada."
+  },
+  "156": {
+    "description": "Abdominal supra com carga para sobrecarga progressiva do abdômen.",
+    "instructions": "Deite-se de costas com os joelhos flexionados e os pés apoiados no chão. Segure uma anilha contra o peito. Tire os ombros do chão contra a resistência adicional. Baixe de forma controlada."
+  },
+  "157": {
+    "description": "Abdominal infra inverso voltado para a parte inferior do abdômen.",
+    "instructions": "Deite-se de costas com os braços ao lado do corpo. Flexione os joelhos e leve-os sobre os quadris. Eleve os quadris do chão trazendo os joelhos em direção ao peito. Baixe de forma controlada."
+  },
+  "158": {
+    "description": "Abdominal bicicleta voltado para o abdômen e os oblíquos.",
+    "instructions": "Deite-se de costas com as mãos atrás da cabeça. Tire os ombros e as pernas do chão. Leve um cotovelo em direção ao joelho oposto enquanto estende a outra perna. Alterne os lados em um movimento fluido de pedalada."
+  },
+  "159": {
+    "description": "Abdominal lateral voltado para os oblíquos.",
+    "instructions": "Deite-se de costas com os joelhos flexionados e tombados para um dos lados. Coloque as mãos atrás da cabeça. Eleve o ombro em direção ao quadril para atingir os oblíquos. Baixe e repita antes de trocar de lado."
+  },
+  "160": {
+    "description": "Abdominal na polia ajoelhado para contração abdominal com carga.",
+    "instructions": "Ajoelhe-se de frente para a polia e segure a corda ao lado da cabeça. Mantenha os quadris fixos no lugar. Flexione o tronco para baixo levando os cotovelos em direção às coxas. Contraia o abdômen e retorne de forma controlada."
+  },
+  "161": {
+    "description": "Lenhador na polia para força rotacional do core.",
+    "instructions": "Ajuste a polia no alto e segure o puxador com ambas as mãos. Fique de lado com os pés na largura dos ombros. Puxe o cabo na diagonal cruzando o corpo de cima para baixo. Gire pelo core e retorne com controle."
+  },
+  "162": {
+    "description": "Elevação de pernas suspenso voltada para a parte inferior do abdômen.",
+    "instructions": "Pendure-se em uma barra com os braços totalmente estendidos. Mantenha as pernas estendidas e o abdômen firme. Eleve as pernas até a linha horizontal ou acima enrolando a pelve. Baixe-as devagar sem balançar."
+  },
+  "163": {
+    "description": "Elevação de joelhos suspenso voltada para a parte inferior do abdômen.",
+    "instructions": "Pendure-se em uma barra com os braços totalmente estendidos. Mantenha o abdômen firme e evite balançar. Eleve os joelhos em direção ao peito enrolando a pelve. Baixe-os devagar até a suspensão inicial."
+  },
+  "164": {
+    "description": "Limpador de para-brisa suspenso voltado para os oblíquos.",
+    "instructions": "Pendure-se em uma barra e eleve as pernas até apontarem para cima. Mantenha as pernas unidas e o abdômen firme. Gire as pernas de um lado para o outro como um limpador de para-brisa. Mova com controle por toda a amplitude."
+  },
+  "165": {
+    "description": "Elevação de pernas deitado voltada para a parte inferior do abdômen.",
+    "instructions": "Deite-se de costas com os braços ao lado do corpo. Mantenha as pernas estendidas e juntas. Eleve as pernas até noventa graus mantendo a lombar apoiada no chão. Baixe-as devagar sem encostar no chão."
+  },
+  "166": {
+    "description": "V-up para desenvolvimento completo do abdômen.",
+    "instructions": "Deite-se de costas com os braços estendidos acima da cabeça. Firme o abdômen para iniciar. Eleve simultaneamente as pernas e o tronco para alcançar os pés. Baixe de forma controlada até o início."
+  },
+  "167": {
+    "description": "Prancha padrão nos antebraços para estabilidade do core.",
+    "instructions": "Apoie-se nos antebraços com os cotovelos sob os ombros. Estenda as pernas para trás com as pontas dos pés no chão. Mantenha o corpo em linha reta da cabeça aos calcanhares. Firme o abdômen e sustente a posição."
+  },
+  "168": {
+    "description": "Prancha lateral para estabilidade dos oblíquos e do core lateral.",
+    "instructions": "Deite-se de lado e apoie-se sobre um antebraço. Empilhe os pés e eleve os quadris do chão. Mantenha o corpo em linha reta da cabeça aos pés. Firme o abdômen, sustente a posição e depois troque de lado."
+  },
+  "169": {
+    "description": "Prancha nos antebraços com sobrecarga para maior desafio de core.",
+    "instructions": "Apoie-se nos antebraços com o corpo em linha reta. Peça para um parceiro colocar uma anilha na parte superior das suas costas. Firme o abdômen e mantenha os quadris alinhados. Sustente a posição pelo tempo desejado."
+  },
+  "170": {
+    "description": "Prancha alta nas mãos para estabilidade do core.",
+    "instructions": "Coloque as mãos sob os ombros com os braços estendidos. Estenda as pernas para trás com as pontas dos pés no chão. Mantenha o corpo em linha reta da cabeça aos calcanhares. Firme o abdômen e sustente a posição."
+  },
+  "171": {
+    "description": "Roda abdominal ajoelhado para força do core.",
+    "instructions": "Ajoelhe-se no chão segurando a roda abdominal sob os ombros. Firme o abdômen e mantenha um leve encaixe pélvico. Role a roda para a frente estendendo o corpo até onde conseguir controlar. Puxe a roda de volta usando o abdômen para retornar."
+  },
+  "172": {
+    "description": "Roda abdominal em pé para força avançada do core.",
+    "instructions": "Fique em pé e incline-se para segurar a roda abdominal no chão. Firme bem o abdômen antes de iniciar. Role a roda para a frente até próximo da posição de prancha. Puxe a roda de volta usando o abdômen para voltar a ficar em pé."
+  },
+  "173": {
+    "description": "Exercício rotacional de core voltado para os oblíquos.",
+    "instructions": "Sente-se no chão com os joelhos flexionados e os pés ligeiramente fora do chão. Incline o tronco para trás para ativar o core e mantenha a coluna alongada. Gire o tronco para um lado e toque o chão ao lado do quadril. Gire para o outro lado e repita alternando com controle."
+  },
+  "174": {
+    "description": "Rotação com carga para os oblíquos usando medicine ball.",
+    "instructions": "Sente-se no chão com os joelhos flexionados e os pés elevados do chão. Segure uma medicine ball com ambas as mãos próxima ao peito. Incline-se levemente para trás e gire o tronco para encostar a bola ao lado de um quadril. Gire para o outro lado e continue alternando de forma controlada."
+  },
+  "175": {
+    "description": "Movimento dinâmico de core e cardio executado a partir da prancha.",
+    "instructions": "Comece em prancha alta com as mãos sob os ombros. Firme o abdômen e mantenha os quadris alinhados. Leve um joelho em direção ao peito e troque rapidamente de perna. Continue alternando em ritmo acelerado mantendo as costas retas."
+  },
+  "176": {
+    "description": "Mountain climber cruzado que enfatiza os oblíquos.",
+    "instructions": "Comece em prancha alta com as mãos sob os ombros. Mantenha os quadris baixos e o abdômen firme. Leve um joelho em direção ao cotovelo oposto cruzando o corpo. Retorne e repita do outro lado alternando rapidamente."
+  },
+  "177": {
+    "description": "Exercício de estabilidade do core que treina o controle antiextensão.",
+    "instructions": "Deite-se de costas com os braços apontando para o teto e os joelhos flexionados sobre os quadris. Pressione a lombar contra o chão para firmar o abdômen. Estenda lentamente um braço acima da cabeça e a perna oposta em direção ao chão. Volte ao início e repita do outro lado alternando com controle."
+  },
+  "178": {
+    "description": "Dead bug com carga para desafio extra de estabilidade do core.",
+    "instructions": "Deite-se de costas segurando uma medicine ball com os braços estendidos sobre o peito. Flexione os joelhos sobre os quadris e pressione a lombar contra o chão. Baixe lentamente uma perna em direção ao chão mantendo a bola estável acima. Volte ao início e alterne as pernas de forma controlada."
+  },
+  "179": {
+    "description": "Sustentação isométrica que desenvolve resistência e tensão no core.",
+    "instructions": "Deite-se de costas com os braços estendidos acima da cabeça. Pressione a lombar contra o chão e firme o abdômen. Tire os ombros e as pernas do chão formando uma leve canoa. Sustente a posição respirando de forma constante."
+  },
+  "180": {
+    "description": "Variação de abdominal voltada para a parte superior do abdômen.",
+    "instructions": "Deite-se de costas com as pernas estendidas na vertical em direção ao teto. Alcance as pontas dos pés com ambas as mãos. Tire a parte superior das costas do chão contraindo o abdômen. Baixe com controle e repita."
+  },
+  "181": {
+    "description": "Abdominal completo clássico para desenvolvimento geral do abdômen.",
+    "instructions": "Deite-se de costas com os joelhos flexionados e os pés apoiados no chão. Coloque as mãos cruzadas sobre o peito ou atrás da cabeça. Eleve o tronco até o peito avançar em direção aos joelhos. Baixe com controle e repita."
+  },
+  "182": {
+    "description": "Abdominal completo com carga para sobrecarga progressiva do abdômen.",
+    "instructions": "Deite-se de costas com os joelhos flexionados e os pés apoiados no chão. Segure uma anilha contra o peito com ambas as mãos. Eleve o tronco em direção aos joelhos mantendo a anilha firme. Baixe de forma controlada e repita."
+  },
+  "183": {
+    "description": "Exercício avançado de core que treina tensão de corpo inteiro.",
+    "instructions": "Deite-se em um banco e segure sua borda atrás da cabeça para apoio. Firme o abdômen e eleve todo o corpo até apontar para cima em linha reta. Mantenha o corpo rígido enquanto o abaixa devagar em direção ao banco. Pare pouco antes de encostar e repita."
+  },
+  "184": {
+    "description": "Sustentação isométrica que desenvolve força do core e dos flexores de quadril.",
+    "instructions": "Sustente seu peso corporal nas mãos ou em um par de barras paralelas. Empurre para baixo pelas mãos e eleve os quadris. Estenda as pernas retas à frente formando um L. Sustente a posição mantendo o abdômen firme."
+  },
+  "185": {
+    "description": "Flexão de joelhos com giro lateral para ativar os oblíquos.",
+    "instructions": "Sente-se ou recline-se com o tronco levemente afastado dos joelhos. Firme o abdômen para proteger a coluna. Puxe os joelhos em direção ao peito enquanto gira o tronco para um lado. Baixe e repita alternando o giro para cada lado."
+  },
+  "186": {
+    "description": "Elevação de pernas no aparelho paralela abdominal voltada para a parte inferior do abdômen.",
+    "instructions": "Apoie os antebraços nas almofadas e segure as alças do aparelho. Deixe as pernas pendentes retas com as costas contra o encosto. Eleve os joelhos em direção ao peito contraindo a parte inferior do abdômen. Baixe as pernas devagar ao início e repita."
+  },
+  "187": {
+    "description": "Press antirrotação de core usando polia.",
+    "instructions": "Fique de lado para uma máquina de polia segurando o puxador no peito. Afaste os pés na largura dos ombros e firme o abdômen. Empurre o puxador em linha reta à sua frente resistindo a qualquer rotação. Segure brevemente, volte ao peito e repita antes de trocar de lado."
+  },
+  "188": {
+    "description": "Movimento de rotação na polia para força dos oblíquos.",
+    "instructions": "Fique de lado para uma máquina de polia e segure o puxador com ambas as mãos. Mantenha os braços estendidos e o abdômen firme. Gire o tronco para puxar o puxador cruzando à frente do corpo. Retorne ao início de forma controlada e repita antes de trocar de lado."
+  },
+  "189": {
+    "description": "Pullover com haltere na bola de estabilidade que trabalha peitoral, dorsais e core.",
+    "instructions": "Sente-se em uma bola de estabilidade e caminhe com os pés à frente até a parte superior das costas ficar apoiada e os quadris elevados em ponte. Segure um único haltere com ambas as mãos diretamente acima do peito com os braços estendidos. Baixe o haltere atrás da cabeça em arco mantendo leve flexão nos cotovelos. Puxe-o de volta sobre o peito firmando o abdômen e contraindo os dorsais."
+  },
+  "190": {
+    "description": "Abdominal na bola de estabilidade para maior amplitude de movimento.",
+    "instructions": "Sente-se em uma bola de estabilidade e caminhe com os pés à frente até a lombar apoiar na bola. Coloque as mãos atrás da cabeça ou cruzadas sobre o peito. Estenda levemente o tronco para trás sobre a bola e depois faça o abdominal subindo o tronco ao contrair o abdômen. Baixe sobre a bola com controle e repita."
+  },
+  "191": {
+    "description": "Flexão lateral em pé com haltere para os oblíquos.",
+    "instructions": "Fique ereto segurando um haltere em uma das mãos ao lado do corpo. Mantenha os pés na largura dos ombros e o abdômen ativado. Incline-se lateralmente para o lado do peso descendo o haltere ao longo da perna. Volte à posição ereta contraindo os oblíquos e repita antes de trocar de lado."
+  },
+  "192": {
+    "description": "Flexão lateral em pé na polia para os oblíquos.",
+    "instructions": "Fique de lado para uma polia baixa e segure o puxador com a mão mais próxima. Afaste os pés na largura dos ombros e firme o abdômen. Incline-se lateralmente afastando-se da máquina contra a resistência do cabo. Volte à posição ereta contraindo os oblíquos e repita antes de trocar de lado."
+  },
+  "193": {
+    "description": "Rolamento ajoelhado usando barra carregada para desafiar o core.",
+    "instructions": "Ajoelhe-se no chão e segure uma barra carregada com ambas as mãos. Firme o abdômen e mantenha as costas retas. Role a barra para a frente estendendo o corpo em linha reta. Puxe a barra de volta em direção aos joelhos contraindo o abdômen."
+  },
+  "194": {
+    "description": "Agachamento livre clássico com barra nas costas para força geral dos membros inferiores.",
+    "instructions": "Apoie a barra na parte superior das costas e saia do suporte. Afaste os pés na largura dos ombros com as pontas levemente para fora. Agache até que as coxas fiquem pelo menos paralelas ao chão. Impulsione-se pelos calcanhares para voltar a ficar em pé."
+  },
+  "195": {
+    "description": "Agachamento frontal com ênfase em quadríceps e parte superior das costas.",
+    "instructions": "Apoie a barra nos deltoides anteriores com os cotovelos apontando para a frente. Saia do suporte e afaste os pés na largura dos ombros. Agache mantendo o tronco ereto e o peito alto. Impulsione-se pelos calcanhares para voltar a ficar em pé."
+  },
+  "196": {
+    "description": "Agachamento com barra acima da cabeça que exige mobilidade e estabilidade do core.",
+    "instructions": "Segure a barra com os braços estendidos acima da cabeça em pegada ampla. Afaste os pés na largura dos ombros e firme o abdômen. Agache mantendo a barra equilibrada diretamente sobre a cabeça. Impulsione-se pelos calcanhares para voltar a ficar em pé."
+  },
+  "197": {
+    "description": "Agachamento goblet segurando um haltere no peito.",
+    "instructions": "Segure um haltere na vertical contra o peito com ambas as mãos. Afaste os pés na largura dos ombros com as pontas levemente para fora. Agache mantendo o tronco ereto e os cotovelos por dentro dos joelhos. Impulsione-se pelos calcanhares para voltar a ficar em pé."
+  },
+  "198": {
+    "description": "Agachamento búlgaro/afundo estático para desenvolvimento unilateral de quadríceps.",
+    "instructions": "Fique em base afastada antero-posterior segurando um haltere em cada mão. Mantenha o pé da frente inteiro no chão e o tronco ereto. Baixe o joelho de trás em direção ao chão flexionando ambas as pernas. Impulsione-se pelo calcanhar da frente e repita antes de trocar as pernas."
+  },
+  "199": {
+    "description": "Agachamento búlgaro com o pé de trás elevado.",
+    "instructions": "Segure um haltere em cada mão e apoie o pé de trás em um banco. Posicione o pé da frente longe o bastante para uma base confortável. Baixe o joelho de trás em direção ao chão mantendo o tronco ereto. Impulsione-se pelo calcanhar da frente e repita antes de trocar as pernas."
+  },
+  "200": {
+    "description": "Agachamento búlgaro com pé de trás elevado e barra nas costas.",
+    "instructions": "Apoie a barra na parte superior das costas e coloque o pé de trás em um banco. Posicione o pé da frente à frente para ter uma base estável. Baixe o joelho de trás em direção ao chão mantendo o peito erguido. Impulsione-se pelo calcanhar da frente e repita antes de trocar as pernas."
+  },
+  "201": {
+    "description": "Subida no caixote segurando halteres.",
+    "instructions": "Segure um haltere em cada mão e fique de frente para um caixote firme. Apoie um pé por inteiro em cima do caixote. Impulsione-se por esse calcanhar para subir até estender a perna por completo. Desça com controle e repita alternando as pernas."
+  },
+  "202": {
+    "description": "Subida no caixote com barra nas costas.",
+    "instructions": "Apoie a barra na parte superior das costas e fique de frente para um caixote firme. Apoie um pé por inteiro em cima do caixote. Impulsione-se por esse calcanhar para subir até estender a perna por completo. Desça com controle e repita alternando as pernas."
+  },
+  "203": {
+    "description": "Leg press na máquina para construir força nos membros inferiores.",
+    "instructions": "Sente-se no leg press com os pés na largura dos ombros na plataforma. Destrave as travas de segurança e segure as alças. Baixe a plataforma flexionando os joelhos em direção ao peito. Empurre de volta pelos calcanhares sem travar os joelhos."
+  },
+  "204": {
+    "description": "Leg press unilateral para desenvolvimento assimétrico equilibrado.",
+    "instructions": "Sente-se no leg press e coloque um pé centralizado na plataforma. Destrave as travas de segurança e segure as alças. Baixe a plataforma flexionando esse joelho em direção ao peito. Empurre de volta pelo calcanhar e repita antes de trocar as pernas."
+  },
+  "205": {
+    "description": "Cadeira extensora que isola os quadríceps.",
+    "instructions": "Sente-se na máquina com as canelas atrás do rolo acolchoado. Ajuste a almofada para ficar logo acima dos tornozelos. Estenda as pernas até ficarem retas contraindo os quadríceps no topo. Baixe o peso devagar até o início e repita."
+  },
+  "206": {
+    "description": "Extensão unilateral para trabalho isolado de quadríceps.",
+    "instructions": "Sente-se na máquina com uma canela atrás do rolo acolchoado. Ajuste a almofada para ficar logo acima do tornozelo. Estenda essa perna até ficar reta contraindo o quadríceps no topo. Baixe devagar até o início e repita antes de trocar as pernas."
+  },
+  "207": {
+    "description": "Agachamento hack na máquina voltado para quadríceps.",
+    "instructions": "Posicione-se na máquina hack com os ombros sob as almofadas. Coloque os pés na largura dos ombros na plataforma. Agache flexionando os joelhos até que as coxas fiquem paralelas. Empurre de volta pelos calcanhares até o início."
+  },
+  "208": {
+    "description": "Agachamento guiado na máquina Smith para maior estabilidade.",
+    "instructions": "Apoie a barra na parte superior das costas e destrave-a girando os ganchos. Coloque os pés na largura dos ombros e levemente à frente. Agache seguindo a trajetória guiada até que as coxas fiquem paralelas. Empurre pelos calcanhares para voltar a ficar em pé."
+  },
+  "209": {
+    "description": "Afundo para a frente segurando um único haltere em uma mão.",
+    "instructions": "Fique ereto segurando um haltere em uma das mãos ao lado do corpo. Dê um passo à frente com a perna oposta entrando em afundo. Baixe o joelho de trás em direção ao chão mantendo o tronco ereto. Impulsione-se pelo calcanhar da frente até o início e repita antes de trocar os lados."
+  },
+  "210": {
+    "description": "Afundo profundo segurando halteres para enfatizar o alongamento do flexor do quadril.",
+    "instructions": "Fique com um haltere em cada mão nas laterais do corpo. Dê um passo amplo à frente em um afundo profundo. Desça os quadris e segure brevemente a posição baixa para um alongamento profundo. Impulsione-se pelo calcanhar da frente até o início e repita do outro lado."
+  },
+  "211": {
+    "description": "Afundo lateral combinado com ondas alternadas de corda naval.",
+    "instructions": "Segure uma ponta da corda naval em cada mão com os pés mais afastados que a largura dos ombros. Dê um passo lateral em afundo sobre uma perna. Ao agachar, crie ondas alternadas movimentando as cordas para cima e para baixo. Volte ao centro e repita para o outro lado mantendo as cordas em movimento."
+  },
+  "212": {
+    "description": "Variação de afundo cruzado usando fitas de suspensão para equilíbrio.",
+    "instructions": "Segure uma alça da fita de suspensão em cada mão para apoio. Fique ereto sobre uma perna como perna de trabalho. Leve a outra perna para trás e por trás da perna de apoio baixando os quadris. Impulsione-se de volta para cima e repita antes de trocar os lados."
+  },
+  "213": {
+    "description": "Movimento composto que combina afundo para a frente com desenvolvimento acima da cabeça.",
+    "instructions": "Segure um kettlebell na altura do ombro na posição de rack. Dê um passo à frente em afundo baixando o joelho de trás em direção ao chão. Ao subir saindo do afundo, empurre o kettlebell acima da cabeça. Baixe o peso de volta ao ombro e repita antes de trocar os lados."
+  },
+  "214": {
+    "description": "Afundo estático com carga para trabalho unilateral de pernas.",
+    "instructions": "Segure um haltere em cada mão nas laterais do corpo. Dê um passo à frente ou para trás em afundo com uma perna. Baixe o joelho de trás em direção ao chão mantendo o tronco ereto. Impulsione-se pelo calcanhar da frente até o início e repita alternando as pernas."
+  },
+  "215": {
+    "description": "Afundo caminhando executado com halteres.",
+    "instructions": "Segure um haltere em cada mão nas laterais do corpo. Dê um passo à frente em afundo baixando o joelho de trás em direção ao chão. Impulsione-se pelo calcanhar da frente e traga a perna de trás para o próximo afundo. Continue caminhando à frente alternando as pernas a cada passo."
+  },
+  "216": {
+    "description": "Sissy squat para isolamento de quadríceps.",
+    "instructions": "Fique ereto e suba na ponta dos pés. Incline o tronco para trás enquanto projeta os joelhos para a frente. Baixe o corpo até sentir um alongamento profundo nos quadríceps. Empurre pelas pontas dos pés para voltar à posição inicial."
+  },
+  "217": {
+    "description": "Agachamento unilateral para força assimétrica de perna.",
+    "instructions": "Fique sobre uma perna com a outra estendida reta à frente. Desça devagar em um agachamento profundo na perna que trabalha. Mantenha o peito erguido e os braços à frente para equilibrar. Impulsione-se pelo calcanhar para voltar a ficar em pé."
+  },
+  "218": {
+    "description": "Cadeira na parede isométrica para resistência de quadríceps.",
+    "instructions": "Encoste as costas retas contra uma parede. Escorregue para baixo até que as coxas fiquem paralelas ao chão. Mantenha os joelhos alinhados sobre os tornozelos. Sustente a posição pelo tempo prescrito."
+  },
+  "219": {
+    "description": "Agachamento segurando um kettlebell no peito.",
+    "instructions": "Segure um kettlebell próximo ao peito com ambas as mãos. Afaste os pés na largura dos ombros. Agache mantendo o tronco ereto e os cotovelos por dentro dos joelhos. Impulsione-se pelos calcanhares para voltar a ficar em pé."
+  },
+  "220": {
+    "description": "Agachamento que sobrecarrega os quadris sem sobrecarregar a coluna.",
+    "instructions": "Coloque o cinto com peso ao redor dos quadris e suba na plataforma. Firme o abdômen e segure as alças para equilibrar. Agache até que as coxas fiquem paralelas. Empurre pelos calcanhares para voltar a ficar em pé."
+  },
+  "221": {
+    "description": "Agachamento segurando a ponta de uma barra landmine no peito.",
+    "instructions": "Segure a ponta da barra landmine contra o peito com ambas as mãos. Fique com os pés na largura dos ombros. Agache mantendo o tronco ereto. Impulsione-se pelos calcanhares para voltar a ficar em pé."
+  },
+  "222": {
+    "description": "Agachamento executado por dentro de uma barra hexagonal para manter o tronco ereto.",
+    "instructions": "Entre no centro da barra hexagonal e segure as alças nas laterais. Afaste os pés na largura dos ombros e firme o abdômen. Agache e depois impulsione-se pelos calcanhares. Mantenha o peito erguido durante todo o levantamento."
+  },
+  "223": {
+    "description": "Agachamento unilateral avançado segurando o pé de trás.",
+    "instructions": "Fique sobre uma perna e segure o pé oposto atrás de você. Desça até o joelho de trás quase tocar o chão. Mantenha o peito erguido e o equilíbrio o tempo todo. Impulsione-se pelo calcanhar de apoio para voltar ao topo."
+  },
+  "224": {
+    "description": "Salto explosivo sobre um caixote elevado.",
+    "instructions": "Fique de frente para um caixote firme com os pés na largura dos ombros. Faça um quarto de agachamento e leve os braços para trás. Projete-se explosivamente para cima e aterrisse suavemente sobre o caixote com os joelhos flexionados. Desça e repita."
+  },
+  "225": {
+    "description": "Agachamento explosivo com salto na subida.",
+    "instructions": "Fique com os pés na largura dos ombros. Agache mantendo o peito erguido. Projete-se explosivamente para cima e salte do chão. Amorteça a queda com os joelhos flexionados e emende imediatamente na próxima repetição."
+  },
+  "226": {
+    "description": "Afundo explosivo que troca as pernas no ar.",
+    "instructions": "Comece em passada dividida com um pé à frente e outro atrás. Baixe em afundo até ambos os joelhos flexionarem. Projete-se explosivamente para cima e troque a posição das pernas no ar. Amorteça suavemente no afundo oposto e repita."
+  },
+  "227": {
+    "description": "Variação de levantamento terra com dobradiça de quadril para posteriores de coxa.",
+    "instructions": "Segure a barra na altura dos quadris com pegada pronada. Mantenha uma leve flexão nos joelhos e firme o abdômen. Faça uma dobradiça de quadril jogando os glúteos para trás enquanto baixa a barra ao longo das pernas. Sinta o alongamento nos posteriores de coxa e projete os quadris para a frente para voltar."
+  },
+  "228": {
+    "description": "Variação com halteres em dobradiça de quadril para posteriores de coxa.",
+    "instructions": "Segure um haltere em cada mão à frente das coxas. Mantenha uma leve flexão nos joelhos e as costas retas. Faça uma dobradiça de quadril baixando os pesos rente às pernas. Projete os quadris para a frente para voltar a ficar em pé."
+  },
+  "229": {
+    "description": "Stiff com barra e pernas quase estendidas para ênfase nos posteriores de coxa.",
+    "instructions": "Segure a barra com pegada pronada e mantenha as pernas quase estendidas. Firme o abdômen e mantenha as costas retas. Faça uma dobradiça de quadril baixando a barra em direção ao chão. Contraia posteriores de coxa e glúteos para voltar a ficar em pé."
+  },
+  "230": {
+    "description": "Dobradiça de quadril unilateral para trabalho assimétrico de posteriores de coxa.",
+    "instructions": "Fique sobre uma perna segurando um haltere na mão oposta. Incline-se à frente pelo quadril enquanto estende a perna livre para trás. Baixe o haltere em direção ao chão mantendo as costas retas. Impulsione-se pelo calcanhar de apoio para voltar à posição ereta."
+  },
+  "231": {
+    "description": "Mesa flexora deitado para isolar os posteriores de coxa.",
+    "instructions": "Deite-se de bruços na máquina com a almofada contra a parte inferior das panturrilhas. Segure as alças e mantenha os quadris pressionados contra o banco. Flexione as pernas contraindo os posteriores de coxa. Baixe o peso de forma controlada."
+  },
+  "232": {
+    "description": "Flexora deitado unilateral para trabalho assimétrico de posteriores de coxa.",
+    "instructions": "Deite-se de bruços na máquina com um tornozelo atrás da almofada. Mantenha os quadris pressionados para baixo no banco. Flexione uma perna contraindo o posterior de coxa. Baixe com controle e repita antes de trocar as pernas."
+  },
+  "233": {
+    "description": "Cadeira flexora unilateral para desenvolvimento de posteriores de coxa.",
+    "instructions": "Sente-se na máquina com uma perna sobre a almofada e a trava de coxa fechada. Mantenha as costas contra o encosto. Flexione a perna para baixo contraindo o posterior de coxa. Retorne devagar ao início e repita antes de trocar as pernas."
+  },
+  "234": {
+    "description": "Cadeira flexora para desenvolvimento de posteriores de coxa.",
+    "instructions": "Sente-se na máquina com ambas as pernas sobre a almofada e a trava de coxa fechada. Mantenha as costas contra o encosto. Flexione as pernas para baixo contraindo os posteriores de coxa. Retorne devagar de forma controlada à posição inicial."
+  },
+  "235": {
+    "description": "Flexão nórdica com peso corporal para força excêntrica de posteriores de coxa.",
+    "instructions": "Ajoelhe-se ereto com os tornozelos presos sob uma almofada ou seguros por um parceiro. Mantenha os quadris estendidos e o corpo em linha reta. Baixe o tronco para a frente o mais devagar que conseguir controlar. Amorteça com as mãos e empurre de volta ao início."
+  },
+  "236": {
+    "description": "Elevação de cadeia posterior no aparelho glute-ham.",
+    "instructions": "Posicione-se na máquina com os pés apoiados e os joelhos na almofada. Baixe o tronco para a frente mantendo o corpo reto. Use os posteriores de coxa e os glúteos para puxar o corpo de volta para cima. Controle o movimento em toda a amplitude."
+  },
+  "237": {
+    "description": "Dobradiça de quadril com barra para posteriores de coxa e lombar.",
+    "instructions": "Apoie a barra na parte superior das costas e afaste os pés na largura dos ombros. Mantenha uma leve flexão nos joelhos e firme o abdômen. Faça uma dobradiça de quadril baixando o tronco até próximo da horizontal. Projete os quadris para a frente para voltar a ficar em pé."
+  },
+  "238": {
+    "description": "Hiperextensão no banco de 45 graus com rotação de tronco.",
+    "instructions": "Posicione os quadris sobre a almofada com os tornozelos presos. Baixe o tronco em direção ao chão de forma controlada. Estenda de volta contraindo a lombar. Gire a parte superior do corpo para um lado no topo do movimento."
+  },
+  "239": {
+    "description": "Flexora na polia para isolar os posteriores de coxa.",
+    "instructions": "Prenda uma tornozeleira em uma polia baixa e fixe-a no tornozelo. Fique de frente para a máquina e segure-se para manter o equilíbrio. Flexione a perna para trás contraindo o posterior de coxa. Retorne devagar de forma controlada e repita."
+  },
+  "240": {
+    "description": "Dobradiça de quadril na polia para a cadeia posterior.",
+    "instructions": "Fique de costas para uma polia baixa com a corda entre as pernas. Projete os quadris para trás permitindo que o cabo puxe as mãos entre as pernas. Mantenha as costas retas e os joelhos levemente flexionados. Projete os quadris para a frente para ficar ereto e contraia os glúteos."
+  },
+  "241": {
+    "description": "Elevação de quadril com barra apoiado no banco para desenvolvimento de glúteos.",
+    "instructions": "Sente-se com a parte superior das costas contra um banco e role a barra sobre os quadris. Apoie os pés inteiros no chão na largura dos ombros. Empurre pelos calcanhares elevando os quadris até o tronco ficar paralelo ao chão. Contraia os glúteos no topo e baixe de forma controlada."
+  },
+  "242": {
+    "description": "Ponte de glúteos com barra no chão para os glúteos.",
+    "instructions": "Deite-se de costas com a barra apoiada sobre os quadris. Apoie os pés inteiros no chão próximos aos glúteos. Empurre pelos calcanhares elevando os quadris em direção ao teto. Contraia os glúteos no topo e baixe de forma controlada."
+  },
+  "243": {
+    "description": "Elevação de quadril com haltere apoiado no banco para os glúteos.",
+    "instructions": "Sente-se com a parte superior das costas contra um banco e segure um haltere sobre os quadris. Apoie os pés inteiros no chão na largura dos ombros. Empurre pelos calcanhares elevando os quadris. Contraia os glúteos no topo e baixe de forma controlada."
+  },
+  "244": {
+    "description": "Elevação de quadril unilateral apoiado no banco para trabalho assimétrico de glúteos.",
+    "instructions": "Apoie a parte superior das costas em um banco com um pé firme no chão. Estenda a outra perna reta à frente. Empurre pelo calcanhar apoiado elevando os quadris. Contraia o glúteo no topo e baixe de forma controlada."
+  },
+  "245": {
+    "description": "Encolhimento de ombros na máquina Smith para desenvolvimento do trapézio.",
+    "instructions": "Fique dentro da máquina Smith e segure a barra na altura dos quadris. Destrave a barra e deixe-a pendente com os braços estendidos. Encolha os ombros em linha reta em direção às orelhas. Baixe devagar de forma controlada."
+  },
+  "246": {
+    "description": "Coice na polia para isolar os glúteos.",
+    "instructions": "Prenda uma tornozeleira em uma polia baixa e fixe-a no tornozelo. Fique de frente para a máquina e segure-se para apoio. Estenda a perna reta para trás contraindo o glúteo. Retorne devagar de forma controlada e repita."
+  },
+  "247": {
+    "description": "Cadeira abdutora sentada para o glúteo médio.",
+    "instructions": "Sente-se na máquina com as almofadas externas contra as coxas. Mantenha as costas contra o encosto. Empurre as pernas para fora contra a resistência. Retorne devagar à posição inicial de forma controlada."
+  },
+  "248": {
+    "description": "Cadeira adutora sentada para a parte interna das coxas.",
+    "instructions": "Sente-se na máquina com as almofadas contra a parte interna das coxas. Mantenha as costas contra o encosto. Feche as pernas comprimindo contra a resistência. Retorne devagar à posição aberta de forma controlada."
+  },
+  "249": {
+    "description": "Concha com faixa elástica para ativação de glúteos.",
+    "instructions": "Deite-se de lado com uma faixa colocada acima dos joelhos e os joelhos flexionados. Alinhe os quadris e mantenha os pés juntos. Abra o joelho de cima em direção ao teto como uma concha. Baixe de forma controlada e repita."
+  },
+  "250": {
+    "description": "Caminhada lateral com faixa elástica para ativação de glúteos.",
+    "instructions": "Coloque uma faixa acima dos joelhos e desça em um quarto de agachamento. Mantenha a tensão na faixa o tempo todo. Dê um passo lateral com um pé e em seguida leve o outro. Continue caminhando em uma direção e depois inverta."
+  },
+  "251": {
+    "description": "Afundo cruzado voltado para os glúteos.",
+    "instructions": "Fique ereto com os pés na largura dos quadris. Leve uma perna para trás e cruzada por trás do corpo. Baixe em afundo até ambos os joelhos flexionarem. Impulsione-se pelo calcanhar da frente para voltar a ficar em pé."
+  },
+  "252": {
+    "description": "Elevação de quadril sapo para ativação de glúteos.",
+    "instructions": "Deite-se de costas com as solas dos pés unidas e os joelhos abertos nas laterais. Deixe os calcanhares próximos ao corpo. Projete os quadris para cima contraindo os glúteos no topo. Baixe de forma controlada e repita."
+  },
+  "253": {
+    "description": "Hiperextensão inversa na máquina para glúteos e lombar.",
+    "instructions": "Deite-se de bruços na máquina com os quadris na borda da almofada. Segure as alças e deixe as pernas pendentes. Eleve as pernas atrás de você até ficarem alinhadas com o tronco. Baixe de forma controlada contraindo os glúteos o tempo todo."
+  },
+  "254": {
+    "description": "Agachamento sumô com base ampla e haltere para os glúteos.",
+    "instructions": "Fique com os pés bem afastados e as pontas dos pés apontando para fora. Segure um haltere na vertical entre as pernas. Agache mantendo o peito erguido e os joelhos acompanhando a direção dos pés. Impulsione-se pelos calcanhares para ficar em pé e contraia os glúteos."
+  },
+  "255": {
+    "description": "Elevação de quadril executada na máquina Smith para atingir os glúteos em trajetória vertical fixa.",
+    "instructions": "Coloque um banco atrás de você e posicione a barra da máquina Smith sobre os quadris, usando uma proteção acolchoada para conforto. Apoie os pés inteiros no chão na largura dos ombros. Destrave a barra e empurre pelos calcanhares para estender totalmente os quadris, contraindo os glúteos no topo. Baixe os quadris de forma controlada até próximo ao chão antes de iniciar a próxima repetição."
+  },
+  "256": {
+    "description": "Afundo para trás com carga de halteres.",
+    "instructions": "Segure um haltere em cada mão nas laterais do corpo. Leve um pé para trás e baixe em afundo até ambos os joelhos flexionarem. Mantenha a canela da frente na vertical e o tronco ereto. Impulsione-se pelo calcanhar da frente para voltar a ficar em pé."
+  },
+  "257": {
+    "description": "Coice de glúteo na máquina para isolamento de glúteos.",
+    "instructions": "Posicione-se na máquina com um pé contra a almofada da alavanca. Segure as alças e mantenha o tronco apoiado. Estenda a perna para trás contraindo o glúteo. Retorne devagar de forma controlada e repita antes de trocar as pernas."
+  },
+  "258": {
+    "description": "Panturrilha em pé na máquina para o gastrocnêmio.",
+    "instructions": "Fique na plataforma com os ombros sob as almofadas e as pontas dos pés na borda. Deixe os calcanhares descerem para um alongamento completo. Suba na ponta dos pés o mais alto possível. Desça devagar de forma controlada."
+  },
+  "259": {
+    "description": "Panturrilha em pé com barra na parte superior das costas.",
+    "instructions": "Apoie uma barra na parte superior das costas e fique com as pontas dos pés sobre um bloco elevado. Mantenha as pernas estendidas e o tronco ereto. Suba na ponta dos pés o mais alto possível. Baixe os calcanhares abaixo do bloco para um alongamento completo e repita."
+  },
+  "260": {
+    "description": "Panturrilha em pé segurando halteres nas laterais do corpo.",
+    "instructions": "Segure um haltere em cada mão com os braços pendentes nas laterais. Fique com as pontas dos pés sobre um bloco elevado. Suba na ponta dos pés o mais alto possível. Baixe os calcanhares de forma controlada para um alongamento completo e repita."
+  },
+  "261": {
+    "description": "Panturrilha unilateral para trabalhar uma perna por vez.",
+    "instructions": "Fique na plataforma com a ponta de um pé e recolha a outra perna atrás. Segure em um apoio para equilibrar. Suba na ponta do pé e contraia a panturrilha no topo. Baixe o calcanhar devagar para um alongamento completo e repita antes de trocar as pernas."
+  },
+  "262": {
+    "description": "Panturrilha sentado com ênfase no sóleo.",
+    "instructions": "Sente-se na máquina e apoie as pontas dos pés na plataforma. Ajuste a almofada firmemente sobre os joelhos. Suba na ponta dos pés e contraia as panturrilhas no topo. Baixe os calcanhares para um alongamento profundo e repita."
+  },
+  "263": {
+    "description": "Panturrilha burro que alonga o gastrocnêmio.",
+    "instructions": "Apoie as pontas dos pés na plataforma e incline o tronco à frente pelo quadril. Posicione a almofada de carga sobre a lombar. Suba na ponta dos pés o mais alto possível. Baixe os calcanhares abaixo da plataforma para um alongamento completo e repita."
+  },
+  "264": {
+    "description": "Panturrilha executada na máquina de leg press.",
+    "instructions": "Sente-se no leg press e apoie as pontas dos pés na borda inferior da plataforma. Mantenha as pernas quase estendidas. Empurre a plataforma estendendo os tornozelos e pontas dos pés. Retorne os calcanhares para um alongamento completo e repita."
+  },
+  "265": {
+    "description": "Panturrilha em pé com peso corporal em um degrau.",
+    "instructions": "Fique com as pontas dos pés na borda de um degrau. Segure em uma parede ou corrimão para equilibrar. Suba na ponta dos pés o mais alto possível. Baixe os calcanhares abaixo do degrau para um alongamento completo e repita."
+  },
+  "266": {
+    "description": "Panturrilha unilateral com peso corporal em um degrau.",
+    "instructions": "Fique sobre um pé com a ponta desse pé na borda de um degrau. Segure em um apoio para equilibrar. Suba na ponta do pé e contraia a panturrilha. Baixe o calcanhar abaixo do degrau para um alongamento completo e repita antes de trocar as pernas."
+  },
+  "267": {
+    "description": "Exercício de pular corda para resistência e condicionamento das panturrilhas.",
+    "instructions": "Segure os punhos da corda e fique ereto com uma leve flexão nos joelhos. Salte levemente sobre as pontas dos pés ao girar a corda. Mantenha os saltos baixos e contínuos para ativar as panturrilhas. Mantenha um ritmo constante pelo tempo desejado."
+  },
+  "268": {
+    "description": "Agachamento com salto explosivo usando barra hexagonal para potência dos membros inferiores.",
+    "instructions": "Entre no centro da barra hexagonal e segure as alças com o tronco ereto. Desça a um quarto de agachamento mantendo o peito erguido. Impulsione-se pelas pernas e salte explosivamente para cima. Amorteça a queda suavemente antes da próxima repetição."
+  },
+  "269": {
+    "description": "Flexão de punho com barra voltada para os flexores do antebraço.",
+    "instructions": "Sente-se e apoie os antebraços em um banco com as palmas para cima. Deixe a barra rolar em direção às pontas dos dedos. Flexione a barra para cima usando apenas os punhos. Baixe de forma controlada e repita."
+  },
+  "270": {
+    "description": "Extensão de punho com barra voltada para os extensores do antebraço.",
+    "instructions": "Sente-se e apoie os antebraços em um banco com as palmas para baixo. Deixe os punhos caírem em direção ao chão. Eleve a barra usando apenas os punhos. Baixe devagar e repita."
+  },
+  "271": {
+    "description": "Rosca com pegada neutra que enfatiza o braquiorradial.",
+    "instructions": "Segure um haltere em cada mão com as palmas voltadas uma para a outra. Mantenha os cotovelos junto às laterais do corpo. Suba os halteres mantendo a pegada neutra. Baixe de forma controlada e repita."
+  },
+  "272": {
+    "description": "Rosca direta com pegada pronada que trabalha os antebraços.",
+    "instructions": "Segure a barra com as palmas para baixo na largura dos ombros. Mantenha os cotovelos próximos às laterais do corpo. Suba a barra em direção aos ombros. Baixe devagar até o início e repita."
+  },
+  "273": {
+    "description": "Caminhada com carga que desenvolve força de pegada e antebraços.",
+    "instructions": "Levante um haltere pesado em cada mão e fique ereto. Firme o abdômen e mantenha os ombros para trás. Caminhe à frente com passos controlados mantendo uma pegada firme. Continue pela distância desejada e pousar os pesos com segurança."
+  },
+  "274": {
+    "description": "Pinça de anilhas que fortalece os dedos e os antebraços.",
+    "instructions": "Segure uma ou mais anilhas em pinça entre os dedos e o polegar. Fique ereto e deixe o braço pendente ao lado do corpo. Segure as anilhas com firmeza sem deixar escorregar. Mantenha a pegada ou caminhe pelo tempo desejado."
+  },
+  "275": {
+    "description": "Exercício com hand gripper de mola para força de preensão manual.",
+    "instructions": "Segure o hand gripper na palma da mão com as hastes abrangendo os dedos. Aperte as hastes até encostarem por completo. Segure brevemente no fechamento total. Solte devagar com controle e repita as repetições."
+  },
+  "276": {
+    "description": "Exercício com rolo de punho para resistência do antebraço.",
+    "instructions": "Segure o rolo de punho à sua frente com um peso preso à corda. Estenda os braços à frente na altura dos ombros. Enrole o peso para cima alternando rotações de punho. Baixe de forma controlada e repita."
+  },
+  "277": {
+    "description": "Suspensão passiva na barra para resistência de pegada.",
+    "instructions": "Alcance e segure uma barra fixa com ambas as mãos. Pendure-se com os braços totalmente estendidos e os pés fora do chão. Mantenha os ombros ativos e relaxe a parte inferior do corpo. Sustente pelo maior tempo possível e solte com segurança."
+  },
+  "278": {
+    "description": "Hiperextensão inversa voltada para lombar e glúteos.",
+    "instructions": "Deite-se de bruços na almofada com os quadris na borda e as pernas pendentes. Segure as alças para apoio. Eleve as pernas atrás de você até ficarem alinhadas com o tronco. Contraia glúteos e lombar, depois baixe de forma controlada e repita."
+  },
+  "279": {
+    "description": "Extensão lombar voltada para a lombar e os glúteos.",
+    "instructions": "Posicione os quadris sobre a almofada com os pés presos sob os apoios. Cruze os braços ou coloque as mãos atrás da cabeça. Baixe o tronco fazendo dobradiça nos quadris. Suba de volta à posição neutra contraindo os glúteos e repita."
+  },
+  "280": {
+    "description": "Extensão lombar com carga para lombar e glúteos.",
+    "instructions": "Posicione os quadris sobre a almofada e segure uma anilha contra o peito. Prenda os pés sob os apoios. Baixe o tronco fazendo dobradiça nos quadris. Suba de volta à posição neutra contraindo os glúteos e repita."
+  },
+  "281": {
+    "description": "Exercício sentado na máquina voltado para os tríceps com movimento vertical para baixo.",
+    "instructions": "Ajuste a altura do assento para que as alças fiquem próximas à altura do peito. Sente-se ereto no banco sem encostar para trás e segure as alças. Mantendo os cotovelos junto às laterais do corpo, empurre as alças para baixo em linha reta até estender os braços por completo. Contraia os tríceps embaixo e depois suba as mãos devagar de forma controlada."
+  },
+  "282": {
+    "description": "Movimento de dobradiça de quadril para posteriores de coxa e lombar.",
+    "instructions": "Apoie uma barra na parte superior das costas e fique com os pés na largura dos ombros. Mantenha uma leve flexão nos joelhos e as costas retas. Incline-se à frente pelo quadril até o tronco ficar quase paralelo ao chão. Projete os quadris para a frente para voltar a ficar em pé e repita."
+  },
+  "283": {
+    "description": "Sustentação em decúbito ventral que desenvolve resistência lombar.",
+    "instructions": "Deite-se de bruços no chão com os braços estendidos acima da cabeça. Eleve simultaneamente os braços, o peito e as pernas do chão. Contraia a lombar e os glúteos no topo. Segure brevemente e depois baixe de forma controlada e repita."
+  },
+  "284": {
+    "description": "Exercício de estabilidade do core e da lombar em quatro apoios.",
+    "instructions": "Comece em quatro apoios com as mãos sob os ombros e os joelhos sob os quadris. Estenda um braço à frente e a perna oposta para trás simultaneamente. Mantenha os quadris alinhados e o abdômen firme. Segure brevemente, volte ao início e troque os lados."
+  },
+  "285": {
+    "description": "Levantamento parcial nas barras de segurança para lombar e parte superior das costas.",
+    "instructions": "Ajuste as barras de segurança logo abaixo da altura dos joelhos e carregue a barra. Segure a barra com as mãos fora dos joelhos e firme as costas. Impulsione-se pelas pernas e estenda os quadris para levantar a barra. Baixe-a de volta às barras de segurança de forma controlada e repita."
+  },
+  "286": {
+    "description": "Sustentação de bruços que fortalece a lombar e a postura.",
+    "instructions": "Deite-se de bruços com os braços ao lado do corpo e as palmas para baixo. Eleve o peito do chão contraindo a lombar. Gire os polegares para fora e junte as escápulas. Sustente a posição e depois baixe de forma controlada e repita."
+  },
+  "287": {
+    "description": "Encolhimento com barra para desenvolvimento do trapézio.",
+    "instructions": "Segure uma barra à frente das coxas com pegada pronada. Fique ereto com os braços estendidos. Encolha os ombros em linha reta em direção às orelhas. Contraia no topo, depois baixe devagar e repita."
+  },
+  "288": {
+    "description": "Encolhimento com halteres para isolar o trapézio.",
+    "instructions": "Segure um haltere em cada mão nas laterais do corpo com os braços estendidos. Fique ereto com o peito erguido. Encolha os ombros em linha reta em direção às orelhas. Segure brevemente no topo e depois baixe de forma controlada e repita."
+  },
+  "289": {
+    "description": "Puxada alta explosiva para trapézios e parte superior das costas.",
+    "instructions": "Segure uma barra com os braços estendidos à frente das coxas. Faça um leve impulso e estenda os quadris explosivamente. Puxe a barra para cima até a altura do peito conduzindo com os cotovelos. Baixe-a de forma controlada e prepare-se para a próxima repetição."
+  },
+  "290": {
+    "description": "Remada alta com barra para trapézios e deltoides laterais.",
+    "instructions": "Segure uma barra à frente das coxas com pegada na largura dos ombros. Mantenha a barra próxima ao corpo ao puxar. Eleve-a até a altura do peito conduzindo com os cotovelos. Baixe-a devagar até o início e repita."
+  },
+  "291": {
+    "description": "Remada alta com halteres para trapézios e deltoides.",
+    "instructions": "Segure um haltere em cada mão à frente das coxas. Mantenha os halteres próximos ao corpo. Puxe-os para cima ao longo do tronco conduzindo com os cotovelos. Baixe-os de forma controlada e repita."
+  },
+  "292": {
+    "description": "Remada alta na polia que proporciona tensão constante.",
+    "instructions": "Conecte uma barra reta a uma polia baixa e segure-a na largura dos ombros. Fique ereto com os braços estendidos para baixo. Puxe a barra para cima em direção ao peito conduzindo com os cotovelos. Baixe-a devagar para manter a tensão e repita."
+  },
+  "293": {
+    "description": "Face pull na polia para deltoides posteriores e trapézios superiores.",
+    "instructions": "Conecte uma corda a uma polia alta e segure ambas as pontas com as palmas voltadas para dentro. Dê um passo para trás e mantenha os braços estendidos. Puxe a corda em direção ao rosto fazendo rotação externa das mãos. Junte as escápulas, depois retorne de forma controlada e repita."
+  },
+  "294": {
+    "description": "Encolhimento executado com barra hexagonal para o trapézio.",
+    "instructions": "Entre no centro da barra hexagonal e segure as alças nas laterais. Fique ereto com os braços estendidos. Encolha os ombros em linha reta em direção às orelhas. Contraia no topo, depois baixe devagar e repita."
+  },
+  "295": {
+    "description": "Movimento de condicionamento de corpo inteiro que combina agachamento, prancha e salto.",
+    "instructions": "Comece em pé, depois agache e apoie as mãos no chão. Projete os pés para trás até a posição de flexão. Traga os pés de volta em direção às mãos. Projete-se explosivamente para cima em um salto e aterrisse suavemente antes da próxima repetição."
+  },
+  "296": {
+    "description": "Thruster com barra que combina agachamento frontal e desenvolvimento acima da cabeça.",
+    "instructions": "Segure a barra na frente dos ombros com os cotovelos altos. Desça em um agachamento frontal completo. Saia do agachamento explosivamente pelas pernas. Use esse impulso para empurrar a barra acima da cabeça, depois baixe-a de volta aos ombros e repita."
+  },
+  "297": {
+    "description": "Levantamento de corpo inteiro que leva a barra do chão até acima da cabeça.",
+    "instructions": "Segure a barra no chão com as mãos logo fora dos joelhos. Estenda os quadris explosivamente para fazer o clean até os ombros. Empurre a barra acima da cabeça até estender. Baixe-a de volta ao chão de forma controlada e repita."
+  },
+  "298": {
+    "description": "Levantamento olímpico que combina clean com arremesso explosivo acima da cabeça.",
+    "instructions": "Puxe a barra do chão e receba-a sobre os ombros em um clean. Fique totalmente ereto e faça um leve impulso nos joelhos. Projete a barra para cima afastando as pernas em tesoura para recebê-la acima. Recupere a posição ereta, depois baixe a barra e repita."
+  },
+  "299": {
+    "description": "Levantamento olímpico que leva a barra do chão acima da cabeça em um único movimento.",
+    "instructions": "Segure a barra com pegada ampla e mantenha as costas retas sobre ela. Estenda os quadris explosivamente e puxe a barra para cima. Entre sob a barra e receba-a acima em agachamento. Fique em pé até estender por completo, depois baixe a barra e repita."
+  },
+  "300": {
+    "description": "Levantamento explosivo que puxa a barra do chão até os ombros.",
+    "instructions": "Posicione-se sobre a barra com as mãos logo fora dos joelhos e as costas retas. Estenda os quadris explosivamente e encolha os ombros para impulsionar a barra para cima. Entre por baixo e receba a barra nos ombros em um quarto de agachamento. Fique ereto, depois baixe a barra e repita."
+  },
+  "301": {
+    "description": "Swing balístico com dobradiça de quadril para potência e condicionamento.",
+    "instructions": "Fique com os pés na largura dos ombros e segure o kettlebell com ambas as mãos. Faça uma dobradiça de quadril e balance o kettlebell para trás entre as pernas. Projete os quadris explosivamente para a frente para levar o kettlebell até a altura do peito. Deixe-o balançar de volta para baixo e repita em ritmo fluido."
+  },
+  "302": {
+    "description": "Levantada turca para estabilidade e controle de corpo inteiro.",
+    "instructions": "Deite-se de costas e empurre o kettlebell em linha reta para cima com um braço. Apoie-se no cotovelo e depois na mão. Passe a perna para trás e suba em afundo. Fique totalmente em pé mantendo o kettlebell estendido acima. Inverta cada passo para voltar ao chão."
+  },
+  "303": {
+    "description": "Salto explosivo elevando os joelhos bem alto em direção ao peito.",
+    "instructions": "Comece em um quarto de agachamento com os braços preparados. Salte na vertical com força máxima. Puxe ambos os joelhos para cima em direção ao peito no alto. Amorteça suavemente com os joelhos flexionados e prepare-se para a próxima repetição."
+  },
+  "304": {
+    "description": "Burpee combinado com snatch de halteres para potência explosiva.",
+    "instructions": "Coloque dois halteres no chão e desça em um burpee. Baixe o peito até o chão entre os halteres. Impulsione-se e leve os halteres do chão até acima da cabeça em um único movimento. Estenda os pesos acima da cabeça e retorne ao início."
+  },
+  "305": {
+    "description": "Snatch unilateral com haltere do chão até acima da cabeça para potência.",
+    "instructions": "Fique com o haltere no chão entre os pés. Incline-se em dobradiça de quadril e segure-o com uma mão. Estenda os quadris explosivamente e puxe o haltere para cima. Projete a mão para cima para estendê-lo acima da cabeça em um único movimento."
+  },
+  "306": {
+    "description": "Corda naval para condicionamento e resistência de corpo inteiro.",
+    "instructions": "Segure uma ponta da corda em cada mão em um leve agachamento. Firme o abdômen e mantenha as costas retas. Movimente os braços para cima e para baixo para criar ondas alternadas. Mantenha um ritmo rápido e constante durante todo o intervalo."
+  },
+  "307": {
+    "description": "Arremesso explosivo no chão acima da cabeça impulsionado pelo core.",
+    "instructions": "Fique segurando a medicine ball com ambas as mãos. Eleve-a por completo acima da cabeça estendendo o corpo. Arremesse-a no chão com força máxima usando o core. Pegue ou apanhe a bola e repita."
+  },
+  "308": {
+    "description": "Agachamento frontal seguido de desenvolvimento acima da cabeça em movimento fluido.",
+    "instructions": "Segure um haltere em cada ombro e fique ereto. Agache até que as coxas fiquem paralelas ao chão. Impulsione-se explosivamente pelos calcanhares. Use esse impulso para empurrar ambos os halteres acima da cabeça. Baixe-os de volta aos ombros e repita."
+  },
+  "309": {
+    "description": "Corrida em ritmo constante para resistência cardiovascular.",
+    "instructions": "Comece com um aquecimento leve para elevar a frequência cardíaca. Corra em um ritmo constante e sustentável. Mantenha a respiração regular e relaxada. Preserve a postura ereta e uma passada fluida durante todo o percurso."
+  },
+  "310": {
+    "description": "Tiros de velocidade em esforço máximo para potência anaeróbica.",
+    "instructions": "Aqueça bem antes de fazer os tiros. Acelere até o esforço máximo em uma distância curta. Movimente os braços com força e eleve os joelhos com energia. Descanse totalmente entre os tiros e repita."
+  },
+  "311": {
+    "description": "Ciclismo em ritmo constante para resistência cardiovascular.",
+    "instructions": "Ajuste o selim para que as pernas fiquem quase totalmente estendidas embaixo. Comece a pedalar em um ritmo leve de aquecimento. Mantenha uma cadência constante e regular. Preserve pedaladas suaves e uniformes durante todo o treino."
+  },
+  "312": {
+    "description": "Remo indoor para condicionamento cardiovascular de corpo inteiro.",
+    "instructions": "Prenda os pés e segure o puxador com os braços estendidos. Impulsione-se para trás com força usando primeiro as pernas. Incline-se levemente para trás e puxe o puxador até o peito. Retorne estendendo os braços e depois flexionando os joelhos com controle."
+  },
+  "313": {
+    "description": "Pular corda para cardio e coordenação.",
+    "instructions": "Segure os punhos com a corda atrás de você. Passe a corda acima da cabeça usando os punhos. Salte levemente sobre as pontas dos pés ao passar. Mantenha um ritmo constante e regular o tempo todo."
+  },
+  "314": {
+    "description": "Bicicleta de ar para cardio de alta intensidade e corpo inteiro.",
+    "instructions": "Sente-se na bicicleta e segure as alças móveis. Empurre e puxe as alças enquanto pedala. Esforce-se ao máximo nos intervalos de alta intensidade. Recupere em ritmo leve entre os tiros."
+  },
+  "315": {
+    "description": "Ciclismo de baixo impacto executado em posição reclinada.",
+    "instructions": "Sente-se no banco reclinado com as costas apoiadas. Coloque os pés nos pedais e ajuste uma resistência confortável. Pedale suavemente em uma cadência constante. Mantenha um esforço regular durante toda a sessão."
+  },
+  "316": {
+    "description": "Subir escadas para cardio e resistência de pernas.",
+    "instructions": "Comece na base da escada com postura ereta. Suba em um ritmo constante e controlado. Impulsione-se em cada degrau apoiando o pé inteiro. Mantenha um ritmo e uma respiração constantes durante todo o exercício."
+  },
+  "317": {
+    "description": "Aparelho elíptico para cardio de baixo impacto.",
+    "instructions": "Suba nos pedais e segure as alças móveis. Comece a avançar em um movimento elíptico fluido. Mantenha um ritmo e nível de resistência constantes. Preserve a postura ereta e o abdômen ativado o tempo todo."
+  },
+  "318": {
+    "description": "Flexão do tronco à frente em pé para alongar os posteriores de coxa.",
+    "instructions": "Fique ereto com os pés na largura dos quadris. Incline-se à frente pelo quadril mantendo a coluna alongada. Leve as mãos em direção aos pés ou ao chão. Relaxe o pescoço e sustente o alongamento respirando fundo."
+  },
+  "319": {
+    "description": "Remada landmine unilateral inclinada voltada para dorsais e meio das costas.",
+    "instructions": "Encaixe uma ponta da barra em um suporte landmine ou canto. Fique ao lado da ponta carregada e incline-se à frente pelo quadril. Segure a extremidade próxima às anilhas com uma mão. Puxe a barra em direção ao quadril e contraia as costas. Baixe de forma controlada e repita."
+  },
+  "320": {
+    "description": "Postura da criança para descanso e alongamento das costas e quadris.",
+    "instructions": "Ajoelhe-se no chão e leve os quadris para trás sobre os calcanhares. Flexione o tronco à frente sobre as coxas. Estenda os braços à frente no chão. Relaxe e sustente a posição respirando devagar."
+  },
+  "321": {
+    "description": "Postura do pombo para abertura de quadril e alongamento dos glúteos.",
+    "instructions": "A partir de quatro apoios, traga um joelho à frente atrás do punho. Estenda a perna oposta reta para trás. Baixe os quadris em direção ao chão. Incline o tronco à frente sobre a perna da frente e sustente o alongamento."
+  },
+  "322": {
+    "description": "Alongamento sentado para parte interna das coxas e quadris.",
+    "instructions": "Sente-se ereto e junte as solas dos pés. Segure os tornozelos com ambas as mãos. Pressione suavemente os joelhos para baixo em direção ao chão. Sustente o alongamento mantendo as costas retas."
+  },
+  "323": {
+    "description": "Alongamento ajoelhado para a parte anterior do quadril.",
+    "instructions": "Ajoelhe-se sobre um joelho com o outro pé apoiado à frente. Mantenha o tronco ereto e o abdômen ativado. Projete os quadris para a frente até sentir um alongamento na parte anterior do quadril. Sustente e depois troque de lado."
+  },
+  "324": {
+    "description": "Alongamento em pé para os quadríceps.",
+    "instructions": "Fique ereto e segure em um apoio se precisar. Flexione um joelho e segure o tornozelo atrás. Puxe o calcanhar em direção ao glúteo. Mantenha os joelhos juntos e sustente o alongamento antes de trocar de lado."
+  },
+  "325": {
+    "description": "Alongamento deitado para os posteriores de coxa.",
+    "instructions": "Deite-se de costas com ambas as pernas estendidas. Eleve uma perna e segure por trás da coxa. Puxe suavemente a perna em direção ao peito mantendo-a bem estendida. Sustente o alongamento e depois troque de perna."
+  },
+  "326": {
+    "description": "Alongamento apoiado na parede para os músculos da panturrilha.",
+    "instructions": "Apoie ambas as mãos em uma parede na altura do peito. Dê um passo para trás com um pé e mantenha essa perna estendida. Pressione o calcanhar de trás contra o chão. Sustente o alongamento e depois troque de perna."
+  },
+  "327": {
+    "description": "Alongamento no batente da porta para peitoral e parte anterior dos ombros.",
+    "instructions": "Fique no vão de uma porta e apoie o antebraço no batente. Flexione o cotovelo a cerca de noventa graus. Dê um passo à frente e incline o peso na direção da porta. Sinta o alongamento no peitoral e sustente."
+  },
+  "328": {
+    "description": "Alongamento cruzado à frente do corpo para a parte posterior do ombro.",
+    "instructions": "Traga um braço reto cruzando à frente do corpo. Use a mão oposta para segurar logo acima do cotovelo. Puxe suavemente o braço mais perto do peito. Sustente o alongamento e depois troque de braço."
+  },
+  "329": {
+    "description": "Alongamento abraçando os joelhos ao peito para a lombar.",
+    "instructions": "Deite-se reto de costas no chão. Puxe ambos os joelhos para cima em direção ao peito. Envolva as canelas com os braços e segure suavemente. Relaxe a lombar e respire durante o alongamento."
+  },
+  "330": {
+    "description": "Torção de coluna deitado de costas para mobilidade vertebral.",
+    "instructions": "Deite-se de costas com os braços abertos nas laterais. Flexione os joelhos e traga-os em direção ao peito. Deixe ambos os joelhos tombarem para um lado mantendo os ombros no chão. Gire a cabeça para olhar na direção oposta, sustente e depois troque de lado."
+  },
+  "331": {
+    "description": "Liberação miofascial com rolo de espuma na parte superior das costas.",
+    "instructions": "Deite-se de costas com o rolo de espuma sob a parte superior das costas. Apoie a cabeça com as mãos. Role devagar para cima e para baixo ao longo da parte superior das costas. Faça pausa nos pontos tensos e respire."
+  },
+  "332": {
+    "description": "Liberação com rolo de espuma na banda iliotibial para a lateral da coxa.",
+    "instructions": "Deite-se de lado com o rolo de espuma sob a lateral da coxa. Apoie-se com o antebraço e o pé de cima. Role devagar do quadril até o joelho ao longo da lateral da coxa. Faça pausa nas áreas sensíveis e respire."
+  },
+  "333": {
+    "description": "Balanços dinâmicos de perna para mobilidade de quadril.",
+    "instructions": "Fique ereto e segure em uma parede ou corrimão para apoio. Balance uma perna para a frente e para trás em arco controlado. Mantenha o tronco ereto e o abdômen firme. Execute vários balanços e depois troque de perna."
+  },
+  "334": {
+    "description": "Alongamento multiposição para mobilidade de corpo inteiro.",
+    "instructions": "Dê um passo amplo à frente em afundo com um pé. Apoie ambas as mãos no chão por dentro do pé da frente. Gire o tronco e estenda um braço em direção ao teto. Baixe a mão e estenda a perna da frente para alongar o posterior de coxa. Repita do outro lado."
+  },
+  "335": {
+    "description": "Alongamento 90-90 sentado para rotação de quadril.",
+    "instructions": "Sente-se no chão com uma perna flexionada à frente a noventa graus. Posicione a outra perna flexionada para o lado a noventa graus. Mantenha as costas eretas e incline o tronco à frente sobre a canela da frente. Sustente o alongamento e depois troque de lado."
+  },
+  "336": {
+    "description": "Variação unilateral de barra fixa para força das costas.",
+    "instructions": "Pendure-se em uma barra larga com pegada pronada. Puxe o corpo para cima em direção a uma das mãos. Mantenha o braço oposto estendido reto ao longo da barra. Baixe de forma controlada e alterne os lados a cada repetição."
+  },
+  "337": {
+    "description": "Barra fixa supinada assistida na máquina para costas e bíceps.",
+    "instructions": "Ajuste o peso de assistência e ajoelhe-se no apoio da máquina. Segure as alças com pegada supinada na largura dos ombros. Puxe o peito para cima em direção à barra. Baixe com controle até estender os braços."
+  },
+  "338": {
+    "description": "Mergulho assistido na máquina para tríceps e peitoral.",
+    "instructions": "Ajuste o peso de assistência e ajoelhe-se ou fique em pé no apoio. Segure as alças paralelas e sustente seu peso. Baixe o corpo até a parte superior dos braços ficar paralela ao chão. Empurre para cima até estender por completo."
+  },
+  "339": {
+    "description": "Pullover com barra reta em banco declinado para atingir parte inferior do peitoral e dorsais.",
+    "instructions": "Deite-se em um banco declinado com os pés presos, segurando a barra acima do peito com leve flexão nos cotovelos. Baixe a barra em arco atrás da cabeça até sentir um alongamento profundo no peitoral e nos dorsais. Puxe a barra de volta à posição inicial usando a parte inferior do peitoral e os dorsais."
+  },
+  "340": {
+    "description": "Agachamento no caixote com barra para força de quadríceps e controle de profundidade.",
+    "instructions": "Posicione um caixote atrás de você e apoie a barra na parte superior das costas. Projete os quadris para trás e para baixo até encostar levemente no caixote. Faça uma breve pausa sem relaxar. Impulsione-se com força pelos calcanhares para ficar em pé."
+  },
+  "341": {
+    "description": "Elevação frontal com barra para o deltoide anterior.",
+    "instructions": "Fique segurando a barra contra as coxas com pegada pronada. Mantenha os braços quase estendidos. Eleve a barra para a frente até a altura dos ombros. Baixe-a de forma controlada."
+  },
+  "342": {
+    "description": "Supino para parte superior do peitoral baixando a barra em direção ao pescoço.",
+    "instructions": "Deite-se em um banco reto com pegada ampla na barra. Baixe a barra devagar em direção à parte superior do peito próxima ao pescoço. Mantenha os cotovelos abertos. Empurre a barra de volta para cima até estender."
+  },
+  "343": {
+    "description": "Remada em banco inclinado com apoio de peito para espessura da parte superior das costas.",
+    "instructions": "Deite-se de bruços em um banco inclinado segurando uma barra. Deixe os braços penderem retos em direção ao chão. Puxe a barra em remada até o peito enquanto junta as escápulas. Baixe-a de forma controlada."
+  },
+  "344": {
+    "description": "Supino com pés elevados para eliminar o impulso das pernas.",
+    "instructions": "Deite-se em um banco reto e tire os pés do chão. Segure a barra um pouco mais afastada do que a largura dos ombros. Baixe a barra de forma controlada até o meio do peito. Empurre-a de volta para cima até estender mantendo o abdômen firme."
+  },
+  "345": {
+    "description": "Pullover clássico com barra para peitoral e dorsais.",
+    "instructions": "Deite-se atravessado em um banco reto apoiando apenas a parte superior das costas. Segure a barra acima do peito com os braços levemente flexionados. Baixe a barra em arco atrás da cabeça até sentir um alongamento. Puxe-a de volta acima do peito contraindo peitoral e dorsais."
+  },
+  "346": {
+    "description": "Afundo caminhando com barra para desenvolvimento das pernas.",
+    "instructions": "Apoie a barra na parte superior das costas e fique ereto. Dê um passo à frente em afundo até ambos os joelhos flexionarem a cerca de noventa graus. Impulsione-se pelo calcanhar da frente para avançar o pé de trás. Continue alternando as pernas enquanto caminha à frente."
+  },
+  "347": {
+    "description": "Desenvolvimento com barra por trás da nuca.",
+    "instructions": "Sente-se ereto com a barra apoiada atrás do pescoço sobre os trapézios. Segure a barra mais aberta do que a largura dos ombros. Empurre a barra em linha reta acima da cabeça até estender os braços. Baixe-a de volta atrás do pescoço de forma controlada."
+  },
+  "348": {
+    "description": "Ponte de glúteos com peso corporal para ativação de glúteos.",
+    "instructions": "Deite-se de costas com os joelhos flexionados e os pés apoiados no chão. Eleve os quadris contraindo os glúteos. Forme uma linha reta dos joelhos aos ombros no topo. Baixe os quadris devagar de volta ao chão."
+  },
+  "349": {
+    "description": "Levantamento terra romeno na polia para alongar posteriores de coxa e glúteos.",
+    "instructions": "Fique de frente para uma polia baixa segurando o puxador com ambas as mãos. Faça uma dobradiça de quadril jogando-o para trás enquanto mantém as costas retas. Baixe o tronco até sentir alongamento nos posteriores de coxa. Projete os quadris para a frente para voltar a ficar em pé."
+  },
+  "350": {
+    "description": "Rosca concentrada unilateral na polia para o pico do bíceps.",
+    "instructions": "Sente-se ou fique ao lado de uma polia baixa com um braço. Apoie o cotovelo contra a parte interna da coxa ou mantenha-o junto ao corpo. Suba o puxador para cima em direção ao ombro. Contraia o bíceps no topo e depois baixe devagar."
+  },
+  "351": {
+    "description": "Encolhimento na polia para tensão constante no trapézio.",
+    "instructions": "Segure os puxadores da polia nas laterais do corpo com os braços estendidos. Mantenha o peito erguido e os ombros relaxados no início. Encolha os ombros em linha reta em direção às orelhas. Segure brevemente no topo e depois baixe de forma controlada."
+  },
+  "352": {
+    "description": "Extensão de punho na polia para extensores do antebraço.",
+    "instructions": "Segure uma polia baixa atrás das costas com pegada pronada. Mantenha o braço estendido e parado. Estenda o punho para cima contra a resistência. Baixe devagar de volta à posição inicial."
+  },
+  "353": {
+    "description": "Subida no caixote com resistência na polia para trabalho unilateral de quadríceps.",
+    "instructions": "Prenda um cabo no tornozelo e fique ao lado de um caixote firme. Coloque a perna com carga em cima do caixote. Impulsione-se por esse calcanhar para subir no caixote. Baixe de forma controlada e repita antes de trocar as pernas."
+  },
+  "354": {
+    "description": "Flexão de punho na polia para flexores do antebraço.",
+    "instructions": "Sente-se com o antebraço apoiado sobre o joelho segurando uma polia baixa. Mantenha a palma voltada para cima. Flexione o punho para cima contra a resistência. Baixe o puxador devagar para alongar o antebraço."
+  },
+  "355": {
+    "description": "Supino para parte interna do peitoral pressionando os halteres um contra o outro.",
+    "instructions": "Deite-se em um banco reto segurando dois halteres pressionados firmemente um contra o outro. Mantenha-os em contato sobre o peito. Baixe-os até o peito mantendo a compressão. Empurre para cima continuando a pressionar os halteres entre si."
+  },
+  "356": {
+    "description": "Supino com halteres e pés elevados que enfatiza o peitoral.",
+    "instructions": "Deite-se em um banco reto com os pés fora do chão. Segure um haltere em cada mão acima do peito. Baixe os halteres até a altura do peito de forma controlada. Empurre-os de volta até a extensão completa sem impulsionar com as pernas."
+  },
+  "357": {
+    "description": "Extensão de punho em pé com haltere para os extensores.",
+    "instructions": "Fique segurando um haltere atrás das costas com pegada pronada. Mantenha o braço estendido durante todo o movimento. Estenda o punho para cima contra a gravidade. Baixe-o devagar."
+  },
+  "358": {
+    "description": "Extensão de punho sentado sobre o joelho para os extensores.",
+    "instructions": "Sente-se e apoie o antebraço sobre o joelho com a palma para baixo. Segure um haltere com pegada pronada. Estenda o punho para cima o mais alto possível. Baixe-o devagar para alongar os extensores."
+  },
+  "359": {
+    "description": "Pullover com barra W para alongar peitoral e dorsais.",
+    "instructions": "Deite-se em um banco reto segurando a barra W acima do peito. Mantenha os braços levemente flexionados. Baixe a barra em arco atrás da cabeça até sentir um alongamento. Puxe-a de volta acima do peito de forma controlada."
+  },
+  "360": {
+    "description": "Extensão de tríceps na polia com arco diagonal de puxada.",
+    "instructions": "Segure um puxador da polia no alto ao lado da cabeça com um braço. Mantenha a parte superior do braço estável. Estenda o braço para baixo em arco diagonal como desembainhando uma espada. Retorne devagar ao início e repita."
+  },
+  "361": {
+    "description": "Flexão inversa de punho na polia para extensores do antebraço.",
+    "instructions": "Sente-se com o antebraço sobre o joelho segurando uma polia baixa em pronação. Deixe o punho cair em direção ao chão. Eleve o punho para cima contra a resistência. Baixe-o devagar."
+  },
+  "362": {
+    "description": "Supino com pegada inversa que enfatiza a parte superior do peitoral.",
+    "instructions": "Deite-se em um banco reto segurando a barra com pegada supinada. Destrave a barra e segure-a sobre o peito. Baixe-a de forma controlada até a parte inferior do peito. Empurre-a de volta para cima até estender por completo."
+  },
+  "363": {
+    "description": "Prancha reversa para resistência da lombar e glúteos.",
+    "instructions": "Sente-se no chão com as pernas estendidas à frente. Coloque as mãos atrás dos quadris com os dedos apontando para a frente. Eleve os quadris até o corpo formar uma linha reta. Sustente a posição contraindo os glúteos."
+  },
+  "364": {
+    "description": "Aparelho ski erg para cardio de corpo inteiro.",
+    "instructions": "Fique de frente para a máquina e segure as alças acima da cabeça. Faça uma dobradiça de quadril ao levar as alças para baixo. Puxe-as além dos quadris em movimento duplo de esqui. Retorne ao topo e repita em ritmo constante."
+  },
+  "365": {
+    "description": "Remada inclinada com apoio de peito para espessura do meio das costas.",
+    "instructions": "Deite-se de bruços em um banco ajustado a uma inclinação de quarenta e cinco graus. Deixe os halteres penderem retos para baixo com os braços estendidos. Puxe-os em remada em direção aos quadris enquanto junta as escápulas. Baixe-os devagar de volta ao alongamento."
+  },
+  "366": {
+    "description": "Exercício de agilidade em cinco pontos para coordenação e rapidez.",
+    "instructions": "Disponha cinco marcações no formato de um X no chão. Salte entre as marcações na sequência prescrita o mais rápido possível. Amorteça levemente sobre as pontas dos pés. Mantenha os joelhos flexíveis e conserve um ritmo rápido."
+  },
+  "367": {
+    "description": "Círculos com os braços para aquecimento e mobilidade de ombros.",
+    "instructions": "Fique ereto e estenda os braços retos nas laterais. Comece fazendo pequenos círculos para a frente. Aumente gradualmente o tamanho dos círculos. Inverta a direção e repita para trás."
+  },
+  "368": {
+    "description": "Balanços cruzados dos braços para mobilidade de ombros e peitoral.",
+    "instructions": "Fique ereto e estenda os braços nas laterais. Balance-os cruzando à frente do corpo de modo a sobrepor. Abra-os de volta para as laterais. Repita alternando qual braço passa por cima."
+  },
+  "369": {
+    "description": "Movimento híbrido JM press com barra para volume de tríceps.",
+    "instructions": "Deite-se em um banco reto segurando a barra acima do peito. Baixe a barra em direção ao pescoço mantendo os cotovelos fechados para a frente. Pare quando os antebraços se aproximarem dos bíceps. Empurre a barra de volta para cima impulsionando com os tríceps."
+  },
+  "370": {
+    "description": "Panturrilha sentado com barra sobre os joelhos.",
+    "instructions": "Sente-se em um banco com as pontas dos pés sobre uma plataforma elevada. Apoie uma barra na parte inferior das coxas. Eleve os calcanhares subindo na ponta dos pés. Contraia as panturrilhas no topo e depois baixe devagar."
+  },
+  "371": {
+    "description": "Deslocamento do urso para condicionamento de corpo inteiro e estabilidade do core.",
+    "instructions": "Comece nas mãos e nos pés com os joelhos suspensos fora do chão. Mantenha as costas retas e o abdômen firme. Avance movendo mão e perna opostos ao mesmo tempo. Continue mantendo os quadris baixos e estáveis."
+  },
+  "372": {
+    "description": "Encolhimento com barra segurada atrás do corpo para os trapézios.",
+    "instructions": "Fique segurando uma barra atrás dos quadris com pegada pronada. Mantenha os braços estendidos e o peito erguido. Encolha os ombros em linha reta em direção às orelhas. Segure brevemente e depois baixe a barra de forma controlada."
+  },
+  "373": {
+    "description": "Remada curvada bilateral com halteres para espessura das costas.",
+    "instructions": "Incline-se pelo quadril com as costas retas e um haltere em cada mão. Deixe os halteres penderem retos para baixo. Puxe ambos os halteres para cima em direção às laterais do tronco. Junte as escápulas e depois baixe de forma controlada."
+  },
+  "374": {
+    "description": "Prancha dinâmica para força antiextensão do core.",
+    "instructions": "Posicione-se em prancha nos antebraços com os pés sobre deslizadores ou superfície lisa. Firme o abdômen e mantenha os quadris alinhados. Deslize o corpo para a frente e para trás usando os ombros. Mantenha o movimento controlado e a coluna neutra."
+  },
+  "375": {
+    "description": "Agachamento plié com base ampla para parte interna das coxas e quadríceps.",
+    "instructions": "Fique com os pés afastados e as pontas viradas para fora. Mantenha o peito erguido e o abdômen ativado. Agache reto para baixo mantendo os joelhos acompanhando a direção dos pés. Impulsione-se pelos calcanhares para voltar a ficar em pé."
+  },
+  "376": {
+    "description": "Caminhada rápida para condicionamento cardiovascular de baixo impacto.",
+    "instructions": "Caminhe em um ritmo rápido e decidido. Mantenha uma postura ereta com o peito erguido. Balance os braços naturalmente no ritmo da passada. Mantenha a respiração constante durante toda a sessão."
+  },
+  "377": {
+    "description": "Burpee com salto em distância para condicionamento explosivo.",
+    "instructions": "Agache e leve os pés para trás em prancha. Traga os pés de volta em direção às mãos. Projete-se explosivamente para a frente em um salto em distância. Amorteça suavemente com os joelhos flexionados e prepare-se para a próxima repetição."
+  },
+  "378": {
+    "description": "Burpee incluindo uma flexão completa para maior engajamento da parte superior do corpo.",
+    "instructions": "Desça e leve os pés para trás até a posição de flexão. Execute uma flexão completa até o chão. Traga os pés de volta em direção às mãos. Projete-se explosivamente para cima em um salto e prepare-se."
+  },
+  "379": {
+    "description": "Puxada por trás da nuca para largura da parte superior dos dorsais.",
+    "instructions": "Sente-se no aparelho de puxada e segure a barra mais aberta do que a largura dos ombros. Mantenha o tronco ereto. Puxe a barra para baixo atrás da cabeça até a altura do pescoço. Retorne ao topo de forma controlada."
+  },
+  "380": {
+    "description": "Rosca unilateral na polia com pegada neutra para o braquial.",
+    "instructions": "Fique de lado para uma polia baixa segurando o puxador em pegada neutra. Mantenha o cotovelo junto à lateral do corpo. Suba o puxador em direção ao ombro. Baixe-o devagar até o início."
+  },
+  "381": {
+    "description": "Panturrilha em pé usando faixa elástica de resistência.",
+    "instructions": "Pise no meio da faixa e segure as alças na altura dos ombros. Mantenha as pernas estendidas e o abdômen ativado. Suba na ponta dos pés o mais alto possível. Contraia as panturrilhas e depois baixe devagar."
+  },
+  "382": {
+    "description": "Salto em profundidade seguido de salto sobre barreira para potência reativa.",
+    "instructions": "Desça de um caixote e aterrisse suavemente com ambos os pés. Projete-se explosivamente para cima de imediato para saltar sobre a barreira. Minimize o tempo de contato com o chão entre a queda e o salto. Prepare-se e repita com recuperação completa."
+  },
+  "383": {
+    "description": "Agachamento lateral segurando um haltere para mobilidade e força de perna.",
+    "instructions": "Fique com os pés bem afastados segurando um haltere no peito. Transfira o peso para um lado e agache profundamente. Mantenha a perna oposta estendida com a ponta do pé voltada para cima. Volte ao centro e repita do outro lado."
+  },
+  "384": {
+    "description": "Padrão de levantamento terra executado com halteres.",
+    "instructions": "Fique com um haltere em cada lado dos pés. Projete os quadris para trás e incline-se para segurar os halteres. Mantenha as costas retas ao impulsionar pelos calcanhares. Fique totalmente ereto e depois baixe os halteres de forma controlada."
+  },
+  "385": {
+    "description": "Encolhimento em banco declinado voltado para as fibras inferiores do trapézio.",
+    "instructions": "Deite-se de bruços em um banco declinado segurando um haltere em cada mão. Deixe os braços penderem retos para baixo. Encolha os ombros para cima e para trás. Segure brevemente e depois baixe de forma controlada."
+  },
+  "386": {
+    "description": "Good morning com haltere segurado no peito para posteriores de coxa.",
+    "instructions": "Segure um haltere contra o peito com ambas as mãos. Mantenha os joelhos levemente flexionados e as costas retas. Incline-se à frente pelo quadril até sentir alongamento nos posteriores de coxa. Projete os quadris para a frente para voltar a ficar em pé."
+  },
+  "387": {
+    "description": "Encolhimento em banco inclinado com ênfase no trapézio superior.",
+    "instructions": "Deite-se de bruços em um banco inclinado segurando um haltere em cada mão. Deixe os braços penderem retos em direção ao chão. Encolha os ombros em direção às orelhas. Segure brevemente e depois baixe devagar."
+  },
+  "388": {
+    "description": "Exercício com carga de flexão da coluna que alonga posteriores de coxa e cadeia posterior.",
+    "instructions": "Fique ereto sobre uma plataforma elevada segurando um haltere à frente. Abaixe o queixo e desenrole a coluna vértebra por vértebra para baixo. Deixe o haltere pender ao sentir o alongamento nos posteriores de coxa. Inverta o movimento e realinhe a coluna até ficar em pé."
+  },
+  "389": {
+    "description": "Desenvolvimento acima da cabeça impulsionado pelas pernas para mover halteres mais pesados.",
+    "instructions": "Segure um haltere em cada ombro com os pés na largura dos quadris. Faça um leve impulso flexionando os joelhos. Estenda as pernas explosivamente e empurre os halteres acima da cabeça. Baixe-os de volta aos ombros de forma controlada."
+  },
+  "390": {
+    "description": "Encolhimento diagonal sentado voltado para os trapézios superiores.",
+    "instructions": "Sente-se em um banco segurando um haltere em cada mão. Encolha os ombros para a frente e para cima em movimento circular fluido. Contraia os trapézios no topo do movimento. Baixe e repita com controle."
+  },
+  "391": {
+    "description": "Flexão de punho sentado com pegada neutra para flexores do antebraço.",
+    "instructions": "Sente-se e apoie o antebraço ao longo da coxa com pegada neutra no haltere. Deixe o punho cair em direção ao chão. Flexione o punho para cima e contraia o antebraço. Baixe devagar e repita."
+  },
+  "392": {
+    "description": "Levantamento terra com base ampla e haltere segurado entre as pernas.",
+    "instructions": "Fique com os pés bem afastados e as pontas dos pés apontando para fora. Segure um haltere com ambas as mãos entre as pernas. Faça uma dobradiça de quadril e flexione os joelhos para baixá-lo. Projete os quadris para a frente para ficar ereto e estender."
+  },
+  "393": {
+    "description": "Flexão de punho clássica com haltere para flexores do antebraço.",
+    "instructions": "Apoie o antebraço em um banco com a palma para cima. Segure um haltere e deixe o punho estender para baixo. Flexione o punho para cima contraindo o antebraço. Baixe de volta ao início de forma controlada."
+  },
+  "394": {
+    "description": "Sustentação estática avançada mantendo o corpo na horizontal e paralelo ao chão.",
+    "instructions": "Apoie as mãos no chão com os dedos afastados para estabilidade. Incline o peso à frente sobre as mãos. Eleve os pés e estenda as pernas retas atrás de você. Mantenha uma linha horizontal rígida do corpo pelo tempo desejado."
+  },
+  "395": {
+    "description": "Panturrilha unilateral executada na máquina hack.",
+    "instructions": "Posicione a ponta de um pé na borda da plataforma da máquina hack. Deixe o calcanhar descer para alongar a panturrilha. Suba na ponta do pé o mais alto possível. Baixe de forma controlada e repita antes de trocar as pernas."
+  },
+  "396": {
+    "description": "Panturrilha executada na máquina hack.",
+    "instructions": "Posicione as pontas de ambos os pés na borda inferior da plataforma da máquina hack. Deixe os calcanhares descerem para alongar as panturrilhas. Suba na ponta dos pés o mais alto possível. Baixe devagar e repita as repetições."
+  },
+  "397": {
+    "description": "Agachamento goblet com calcanhares elevados para maior ativação de quadríceps.",
+    "instructions": "Segure um haltere na vertical contra o peito. Apoie os calcanhares sobre uma anilha ou cunha para elevação. Agache mantendo o tronco ereto. Empurre pelos pés para voltar a ficar em pé."
+  },
+  "398": {
+    "description": "Muscle-up executado com assistência de faixa como progressão.",
+    "instructions": "Passe uma faixa de resistência sobre a barra e coloque os pés ou os joelhos nela. Segure a barra e puxe explosivamente em direção ao peito. Faça a transição dos punhos por cima da barra ao subir. Empurre para cima até estender por completo acima da barra."
+  },
+  "399": {
+    "description": "Crucifixo na máquina em ajuste inclinado para isolar a parte superior do peitoral.",
+    "instructions": "Ajuste a máquina na inclinação e sente-se com as costas contra o encosto. Segure as alças com leve flexão nos cotovelos. Junte os braços em arco amplo à sua frente. Retorne devagar para sentir o alongamento na parte superior do peitoral."
+  },
+  "400": {
+    "description": "Encolhimento executado em máquina de alavanca para desenvolvimento do trapézio.",
+    "instructions": "Fique ou sente-se na máquina de alavanca e segure as alças. Mantenha os braços estendidos e a postura ereta. Encolha os ombros em linha reta em direção às orelhas. Baixe de forma controlada e repita."
+  },
+  "401": {
+    "description": "Flexão lateral do pescoço com carga de um lado ao outro para força cervical.",
+    "instructions": "Deite-se de lado em um banco com a cabeça para fora da borda. Segure um peso leve contra a lateral da cabeça próximo à têmpora. Baixe a cabeça em direção ao chão de forma controlada. Eleve-a de volta lateralmente e repita."
+  },
+  "402": {
+    "description": "Arremesso rotacional explosivo com medicine ball para potência do core.",
+    "instructions": "Fique de lado para uma parede segurando uma medicine ball na altura do abdômen. Gire os quadris e o tronco afastando-se da parede para carregar o movimento. Gire explosivamente de volta e arremesse a bola contra a parede. Apanhe o rebote e prepare-se para a próxima repetição."
+  },
+  "403": {
+    "description": "Tríceps na polia unilateral com pegada supinada para os tríceps.",
+    "instructions": "Fique de frente para a polia e segure o puxador com uma mão usando pegada supinada. Mantenha o cotovelo junto à lateral do corpo. Empurre o puxador para baixo até estender o braço por completo. Contraia os tríceps e depois retorne de forma controlada."
+  },
+  "404": {
+    "description": "Mergulho avançado no banco equilibrado sobre um braço e uma perna.",
+    "instructions": "Apoie uma mão na borda de um banco atrás de você. Estenda uma perna reta à frente. Baixe o corpo flexionando o cotovelo de apoio. Empurre para cima até a extensão completa e repita."
+  },
+  "405": {
+    "description": "Encolhimento segurando a barra acima da cabeça para atingir os trapézios superiores.",
+    "instructions": "Empurre uma barra acima da cabeça e segure-a com os braços estendidos. Mantenha o abdômen firme e a postura ereta. Encolha os ombros para cima em direção às orelhas. Baixe e repita com controle."
+  },
+  "406": {
+    "description": "Afundo contínuo alternando para a frente e para trás sem parar.",
+    "instructions": "Dê um passo à frente em afundo frontal e baixe até ambos os joelhos flexionarem. Impulsione-se pelo pé da frente e leve essa perna para trás em um afundo reverso. Flua continuamente entre as posições frontal e reversa. Mantenha o tronco ereto durante todo o movimento pendular."
+  },
+  "407": {
+    "description": "Empurrar uma anilha pelo chão para condicionamento de corpo inteiro.",
+    "instructions": "Coloque uma anilha sobre uma superfície lisa do chão. Assuma uma postura atlética baixa com os quadris baixos. Impulsione-se pelas pernas para empurrar a anilha para a frente. Continue avançando pela distância ou tempo prescritos."
+  },
+  "408": {
+    "description": "Afundo pliométrico explosivo para potência de perna.",
+    "instructions": "Baixe em um afundo com a coxa da frente próxima da horizontal. Impulsione-se explosivamente pelo pé da frente para saltar para cima. Troque as pernas ou aterrisse na mesma perna conforme desejar. Amorteça a queda suavemente e repita."
+  },
+  "409": {
+    "description": "Exercício de dobradiça de quadril usando bastão de PVC para ajustar a técnica.",
+    "instructions": "Segure um bastão de PVC na vertical ao longo da coluna tocando a cabeça, a parte superior das costas e o cóccix. Projete os quadris para trás mantendo os três pontos de contato. Faça a dobradiça até sentir alongamento nos posteriores de coxa. Projete os quadris para a frente para voltar a ficar em pé."
+  },
+  "410": {
+    "description": "Alongamento suave de rotação do pescoço para mobilidade cervical.",
+    "instructions": "Sente-se ou fique ereto com os ombros relaxados. Gire devagar a cabeça para um lado até sentir um alongamento leve. Segure brevemente e depois volte ao centro. Repita a rotação para o outro lado."
+  },
+  "411": {
+    "description": "Extensão lombar sentado na máquina para força da lombar.",
+    "instructions": "Sente-se na máquina com a parte superior das costas contra o encosto. Ajuste as regulagens para ficar confortável. Estenda o tronco para trás contra a resistência. Retorne ao início de forma controlada e repita."
+  },
+  "412": {
+    "description": "Flexão de dedos com barra para força de pegada e antebraço.",
+    "instructions": "Sente-se com os antebraços sobre as coxas e a barra nas pontas dos dedos. Deixe a barra rolar até os dedos. Flexione os dedos para cima para enrolar a barra até as palmas. Baixe-a de volta às pontas dos dedos e repita."
+  },
+  "413": {
+    "description": "Sombra de boxe para condicionamento cardiovascular e coordenação.",
+    "instructions": "Fique em base de boxe com as mãos erguidas. Desfira combinações de golpes contra um adversário imaginário. Adicione esquivas, jogo de pernas e movimentação de cabeça entre os golpes. Mantenha um ritmo constante para sustentar a frequência cardíaca."
+  },
+  "414": {
+    "description": "Alongamento lateral do pescoço para flexibilidade cervical.",
+    "instructions": "Sente-se ou fique ereto com os ombros relaxados. Incline a cabeça em direção a um ombro até sentir um alongamento. Sustente a posição por várias respirações. Volte ao centro e repita do lado oposto."
+  },
+  "415": {
+    "description": "Adução em prancha lateral voltada para parte interna da coxa e glúteo médio.",
+    "instructions": "Apoie-se sobre um antebraço com o pé de cima apoiado em um banco. Eleve os quadris para que o corpo forme uma linha reta. Eleve a perna de baixo em direção ao banco. Sustente ou faça pequenas elevações, depois troque de lado."
+  },
+  "416": {
+    "description": "Alongamento lateral assistido do pescoço para liberação cervical mais profunda.",
+    "instructions": "Sente-se ou fique ereto e incline a cabeça para um lado. Coloque a mão do mesmo lado sobre o alto da cabeça. Guie suavemente a cabeça um pouco mais no alongamento. Segure brevemente, solte e repita do outro lado."
+  },
+  "417": {
+    "description": "Prancha lateral com carga em uma perna para oblíquos e estabilidade do core.",
+    "instructions": "Posicione-se em prancha lateral sobre o antebraço com o corpo em linha reta. Tire o pé de cima sobre o de baixo para equilibrar em uma perna. Apoie um haltere sobre o quadril de cima para adicionar resistência. Sustente a posição e depois troque de lado."
+  },
+  "418": {
+    "description": "Desenvolvimento por trás da nuca executado na máquina Smith.",
+    "instructions": "Sente-se sob a barra da máquina Smith apoiando-a atrás do pescoço. Segure a barra mais aberta do que a largura dos ombros. Empurre-a em linha reta para cima até a extensão completa. Baixe-a de volta à base do pescoço de forma controlada."
+  },
+  "419": {
+    "description": "Rosca concentrada em pé com barra para desenvolver o pico do bíceps.",
+    "instructions": "Fique inclinado pelo quadril segurando uma barra com uma ou ambas as mãos. Apoie o cotovelo contra a parte interna da coxa ou contra o tronco. Suba a barra contraindo o bíceps. Baixe-a devagar até a extensão completa e repita."
+  },
+  "420": {
+    "description": "Exercício isométrico de core voltado para o transverso do abdômen.",
+    "instructions": "Fique em pé ou ajoelhado ereto e solte todo o ar. Puxe o umbigo para dentro em direção à coluna o máximo possível. Sustente a contração por vários segundos respirando curto. Relaxe e repita as repetições desejadas."
+  },
+  "421": {
+    "description": "Arremesso rotacional de potência com passo cruzado atrás para explosão.",
+    "instructions": "Fique de lado para uma parede segurando uma medicine ball. Cruze um pé por trás do outro para carregar os quadris. Gire com potência e arremesse a bola contra a parede. Apanhe o rebote e prepare-se para o próximo arremesso."
+  },
+  "422": {
+    "description": "Barra fixa parcial trabalhada na metade superior da amplitude de movimento.",
+    "instructions": "Puxe-se até o queixo passar da barra. Desça apenas até a metade do percurso. Puxe de volta até o topo da amplitude. Mantenha as repetições dentro da metade superior do movimento."
+  },
+  "423": {
+    "description": "Alongamento unilateral de dorsal usando uma parede como apoio.",
+    "instructions": "Fique de frente para uma parede em leve ângulo. Estenda um braço acima da cabeça e apoie a mão contra a parede. Desloque os quadris para longe da parede para aprofundar o alongamento. Sustente e depois troque para o outro lado."
+  },
+  "424": {
+    "description": "Rosca de bíceps segurando uma anilha na horizontal como bandeja de garçom.",
+    "instructions": "Segure uma anilha na horizontal com ambas as palmas e os dedos abertos. Mantenha os cotovelos à frente do corpo. Suba a anilha em direção aos ombros. Baixe-a devagar focando na contração do bíceps."
+  },
+  "425": {
+    "description": "Caminhada para saúde cardiovascular geral.",
+    "instructions": "Fique ereto com postura alinhada. Caminhe em um ritmo confortável e constante. Deixe os braços balançarem naturalmente nas laterais. Mantenha o ritmo pelo tempo desejado."
+  },
+  "426": {
+    "description": "Extensão de pescoço deitado com carga para força posterior do pescoço.",
+    "instructions": "Deite-se de bruços em um banco com a cabeça para fora da borda. Segure um peso leve contra a parte de trás da cabeça. Baixe a cabeça em direção ao chão de forma controlada. Estenda o pescoço para elevar a cabeça de volta."
+  },
+  "427": {
+    "description": "Flexão de pescoço deitado com carga para força anterior do pescoço.",
+    "instructions": "Deite-se de costas em um banco com a cabeça para fora da borda. Segure um peso leve contra a testa. Baixe a cabeça para trás de forma controlada. Flexione o pescoço para levar o queixo em direção ao peito."
+  },
+  "428": {
+    "description": "Muscle-up com carga adicional para progressão avançada.",
+    "instructions": "Vista um cinto ou colete de lastro e pendure-se na barra. Puxe explosivamente em direção ao peito. Faça a transição dos punhos por cima da barra ao subir. Empurre para cima até a extensão completa acima da barra."
+  },
+  "429": {
+    "description": "Rotações circulares de punho para mobilidade dos punhos.",
+    "instructions": "Estenda os braços retos à sua frente. Faça círculos amplos com os punhos. Gire em uma direção por várias repetições. Inverta o sentido e gire na direção oposta."
+  },
+  "430": {
+    "description": "Exercício de rotação de punho para aquecer antebraços e punhos.",
+    "instructions": "Segure os braços estendidos à sua frente. Gire os punhos por toda a amplitude de movimento. Gire no sentido horário por várias repetições. Depois gire no sentido anti-horário para concluir."
+  },
+  "431": {
+    "description": "Supino sentado na polia para construir o peitoral com tensão constante.",
+    "instructions": "Sente-se entre as polias com as costas apoiadas. Segure um puxador em cada mão na altura do peito. Empurre os puxadores para a frente até os braços ficarem quase estendidos. Junte-os em arco e contraia o peitoral. Retorne de forma controlada ao início."
+  },
+  "432": {
+    "description": "Remada articulada com anilhas para desenvolvimento unilateral independente das costas.",
+    "instructions": "Sente-se de frente para o apoio de peito com os pés apoiados. Segure as alças com firmeza. Puxe para trás direcionando os cotovelos para baixo e para trás. Junte as escápulas no final. Retorne devagar até o alongamento completo."
+  },
+  "433": {
+    "description": "Máquina de remada sentada para desenvolvimento do meio das costas.",
+    "instructions": "Sente-se de frente para a máquina com o peito contra o encosto. Segure as alças com ambas as mãos. Puxe em direção ao tronco enquanto junta as escápulas. Retorne de forma controlada até o alongamento completo."
+  },
+  "434": {
+    "description": "Remada unilateral na máquina para desenvolvimento isolado de dorsais e meio das costas.",
+    "instructions": "Sente-se de frente para a máquina com o peito apoiado. Segure uma alça com pegada neutra. Puxe em direção ao tronco para trabalhar um lado por vez. Contraia as costas no pico. Baixe o peso devagar e repita do outro lado."
+  },
+  "435": {
+    "description": "Remada cavalinho em pé com ênfase na espessura do meio das costas.",
+    "instructions": "Posicione-se com as pernas afastadas sobre a base da máquina e joelhos levemente flexionados. Incline-se à frente e segure as alças com firmeza. Puxe a carga em direção ao tronco. Junte as escápulas no topo. Baixe de forma controlada até o alongamento completo."
+  },
+  "436": {
+    "description": "Remada cavalinho com pegada supinada para enfatizar a parte inferior dos dorsais.",
+    "instructions": "Posicione-se com as pernas afastadas sobre a base da máquina e joelhos levemente flexionados. Faça uma pegada inversa supinada nas alças. Puxe a carga em direção à cintura. Contraia as costas no topo do movimento. Baixe devagar até o alongamento completo."
+  },
+  "437": {
+    "description": "Supino inclinado na polia com ênfase na parte superior do peitoral.",
+    "instructions": "Posicione um banco entre as polias e ajuste-o na inclinação. Recoste-se e segure um puxador em cada mão. Empurre os puxadores para a frente e para cima até se encontrarem no centro. Contraia a parte superior do peitoral no topo. Baixe de forma controlada ao início."
+  },
+  "438": {
+    "description": "Supino unilateral executado sentado para isolar os peitorais.",
+    "instructions": "Sente-se de lado na máquina com o tronco alinhado à alça. Segure a alça com firmeza usando uma mão. Empurre cruzando à frente do corpo até o braço ficar quase estendido. Contraia o peitoral no fim do movimento. Retorne devagar e repita do outro lado."
+  },
+  "439": {
+    "description": "Crucifixo unilateral no chão usando acessório landmine.",
+    "instructions": "Deite-se de costas no chão ao lado da barra carregada. Segure a ponta da barra com uma mão e leve flexão no cotovelo. Leve o peso em arco para dentro cruzando o peito. Contraia o peitoral no topo. Baixe de forma controlada para a lateral."
+  },
+  "440": {
+    "description": "Crucifixo sentado no banco usando máquina de polias.",
+    "instructions": "Sente-se em um banco posicionado entre as polias. Segure um puxador em cada mão com leve flexão nos cotovelos. Junte as mãos à frente do peito em um arco amplo. Contraia o peitoral no pico. Retorne devagar até o alongamento completo."
+  },
+  "441": {
+    "description": "Crucifixo na polia com apoio de peito que elimina impulso para isolamento estrito.",
+    "instructions": "Apoie o peito contra o encosto de um banco inclinado de costas para as polias. Segure um puxador da polia em cada mão. Varra os braços à frente em um arco amplo até se encontrarem. Contraia o peitoral no topo. Retorne de forma controlada até o alongamento."
+  },
+  "442": {
+    "description": "Crucifixo declinado unilateral executado deitado no banco com polia.",
+    "instructions": "Deite-se em um banco declinado posicionado ao lado da polia. Segure o puxador com uma mão e mantenha leve flexão no cotovelo. Leve o braço para dentro cruzando o peito. Contraia o peitoral no topo. Baixe devagar e repita do outro lado."
+  },
+  "443": {
+    "description": "Crucifixo unilateral com haltere equilibrando-se na bola de exercício.",
+    "instructions": "Deite-se com a parte superior das costas apoiada na bola e os quadris elevados. Segure um haltere em uma das mãos acima do peito. Baixe-o para a lateral em um arco amplo com leve flexão no cotovelo. Contraia o peitoral ao subir de volta. Repita do outro lado."
+  },
+  "444": {
+    "description": "Encolhimento com faixa de resistência voltado para o trapézio superior.",
+    "instructions": "Pise no meio da faixa com os pés na largura dos ombros. Segure as alças ou as pontas nas laterais. Eleve os ombros em direção às orelhas. Sustente a contração brevemente. Baixe devagar até o início."
+  },
+  "445": {
+    "description": "Encolhimento sentado com barra que isola os trapézios superiores eliminando impulso das pernas.",
+    "instructions": "Sente-se em um banco com os pés inteiros no chão. Segure a barra sobre as coxas com pegada pronada. Eleve os ombros em direção às orelhas. Faça uma pausa e contraia os trapézios no topo. Baixe a barra de forma controlada."
+  },
+  "446": {
+    "description": "Encolhimento na máquina Smith com a barra atrás das costas para atingir trapézios superiores.",
+    "instructions": "Fique de costas para a barra da máquina Smith. Segure a barra atrás dos glúteos com pegada pronada. Encolha os ombros em linha reta em direção às orelhas. Contraia os trapézios no topo. Baixe a barra devagar até o início."
+  },
+  "447": {
+    "description": "Encolhimento deitado na polia executado em banco para isolar o trapézio.",
+    "instructions": "Deite-se de costas de frente para a polia. Segure o puxador de barra com ambas as mãos e os braços estendidos. Puxe as escápulas para cima em direção às orelhas. Sustente a contração brevemente. Retorne de forma controlada até o alongamento."
+  },
+  "448": {
+    "description": "Encolhimento horizontal sentado na polia voltado para trapézios médios e romboides.",
+    "instructions": "Sente-se de frente para a coluna de polias com os pés apoiados. Segure os puxadores com os braços estendidos à frente. Retraia as escápulas em linha reta para trás. Contraia o meio das costas no fim. Retorne devagar até o alongamento completo."
+  },
+  "449": {
+    "description": "Encolhimento com peso corporal nas barras de mergulho para isolar a cintura escapular.",
+    "instructions": "Suspenda-se nas barras de mergulho com os braços estendidos. Permita que os ombros subam em direção às orelhas. Empurre pelas palmas das mãos para deprimir os ombros. Segure a posição inferior brevemente. Repita em ritmo controlado."
+  },
+  "450": {
+    "description": "Encolhimento com kettlebell que desenvolve o trapézio superior com pegada neutra.",
+    "instructions": "Segure um kettlebell em cada mão nas laterais do corpo. Fique ereto com o abdômen firme. Eleve os ombros em direção às orelhas. Contraia os trapézios no topo. Baixe os kettlebells devagar até o início."
+  },
+  "451": {
+    "description": "Encolhimento na máquina usando almofadas para isolar trapézios sem fadiga de pegada.",
+    "instructions": "Posicione os antebraços ou os ombros contra as almofadas da máquina. Fique ereto com o abdômen firme. Eleve os ombros em direção às orelhas. Sustente a contração no topo. Baixe o peso de forma controlada."
+  },
+  "452": {
+    "description": "Encolhimento escapular com peso corporal suspenso na barra para estabilidade escapular.",
+    "instructions": "Pendure-se em uma barra fixa com os braços estendidos. Mantenha os braços travados e puxe as escápulas para baixo e para trás. Permita que os ombros subam novamente no alto. Repita o movimento escapular de forma controlada. Mantenha o abdômen ativado o tempo todo."
+  },
+  "453": {
+    "description": "Encolhimento com peso corporal executado a partir da posição de remada invertida.",
+    "instructions": "Posicione-se sob uma barra ou fitas com o corpo em linha reta. Mantenha os braços estendidos e os calcanhares no chão. Junte as escápulas para elevar o tronco. Sustente a contração brevemente. Baixe de forma controlada até o início."
+  },
+  "454": {
+    "description": "Encolhimento explosivo com barra e impulso de quadril para desenvolver potência.",
+    "instructions": "Segure uma barra com pegada pronada à frente das coxas. Faça uma leve dobradiça de quadril com as costas retas. Estenda quadris e joelhos explosivamente enquanto encolhe a carga para cima. Amorteça suavemente e ajuste a base. Repita com potência total em cada repetição."
+  },
+  "455": {
+    "description": "Abdominal deitado na máquina que sobrecarrega a parte superior do abdômen em trajetória guiada.",
+    "instructions": "Recoste-se sobre a almofada e segure as alças ao lado dos ombros. Prenda os pés sob os rolos e firme o abdômen. Enrole a caixa torácica em direção à pelve tirando os ombros da almofada. Baixe de forma controlada até alongar o abdômen e repita."
+  },
+  "456": {
+    "description": "Remada curvada usando barra hexagonal com pegada neutra para o meio das costas.",
+    "instructions": "Entre no centro da barra hexagonal e incline-se pelo quadril com as costas retas. Segure as alças com pegada neutra. Puxe a barra em direção à parte inferior do peito. Junte as escápulas no topo. Baixe de forma controlada até o alongamento completo."
+  },
+  "457": {
+    "description": "Caminhada pesada com barra hexagonal para construir pegada e estabilidade do core.",
+    "instructions": "Entre no centro da barra hexagonal e segure as alças. Faça um levantamento terra para ficar em pé com a barra. Firme o abdômen e mantenha os ombros para trás. Dê passos curtos e controlados à frente. Pouse a barra com segurança ao terminar."
+  },
+  "458": {
+    "description": "Extensão sentado acima da cabeça usando barra W para isolar os tríceps.",
+    "instructions": "Sente-se ereto segurando a barra W acima da cabeça com ambas as mãos. Mantenha os cotovelos fechados próximos à cabeça. Baixe o peso atrás da cabeça flexionando os cotovelos. Estenda os braços de volta até estender por completo. Contraia os tríceps no topo."
+  },
+  "459": {
+    "description": "Extensão de antebraço em pé usando pegada inversa pronada.",
+    "instructions": "Segure a barra W com pegada pronada à frente das coxas. Mantenha os braços parados e os cotovelos fixos. Estenda os punhos para cima para levantar o peso. Faça uma pausa no topo do movimento. Baixe a barra devagar até o início."
+  },
+  "460": {
+    "description": "Desenvolvimento com apoio de peito executado de bruços em banco inclinado.",
+    "instructions": "Deite-se de bruços em um banco inclinado. Segure a barra W na altura dos ombros abaixo de você. Empurre-a em linha reta para cima contra a gravidade. Contraia os ombros no topo. Baixe de forma controlada até o início."
+  },
+  "461": {
+    "description": "Rolamento de core usando barra W carregada como roda.",
+    "instructions": "Ajoelhe-se no chão segurando a barra W com ambas as mãos. Firme o abdômen e mantenha as costas retas. Role a barra para a frente até onde conseguir controlar. Puxe a barra de volta em direção aos joelhos usando o abdômen. Retorne à posição inicial ereta."
+  },
+  "462": {
+    "description": "Supino declinado com pegada fechada baixando em direção à testa para atingir os tríceps.",
+    "instructions": "Deite-se em um banco declinado com os pés presos. Segure a barra W com pegada fechada acima do peito. Baixe-a em direção à testa flexionando os cotovelos. Empurre a barra de volta para cima até estender. Contraia os tríceps no topo."
+  },
+  "463": {
+    "description": "Flexão de punho em pé com barra W para desenvolver flexores do antebraço.",
+    "instructions": "Segure a barra W com pegada supinada à sua frente. Mantenha os braços parados e os cotovelos travados. Flexione os punhos para cima em direção ao corpo. Faça uma pausa no topo da flexão. Baixe a barra devagar até o alongamento completo."
+  },
+  "464": {
+    "description": "Elevação frontal inclinada com apoio de peito voltada para os deltoides anteriores.",
+    "instructions": "Deite-se de bruços em um banco inclinado segurando a barra W. Deixe os braços penderem retos para baixo. Eleve os braços à frente até ficarem paralelos ao chão. Faça uma breve pausa no topo. Baixe de forma controlada até o início."
+  },
+  "465": {
+    "description": "Extensão de punho sentado usando barra W para isolar extensores do antebraço.",
+    "instructions": "Sente-se em um banco com os antebraços apoiados sobre as coxas. Segure a barra em pronação com os punhos além dos joelhos. Estenda os punhos para cima para levantar o peso. Faça uma pausa no topo. Baixe a barra devagar até o alongamento."
+  },
+  "466": {
+    "description": "Rosca spider com apoio de peito em banco inclinado para evitar impulso.",
+    "instructions": "Deite-se de bruços em um banco inclinado. Deixe os braços penderem retos segurando a barra W. Suba o peso em direção aos ombros. Contraia os bíceps no topo. Baixe de forma controlada até o alongamento completo."
+  },
+  "467": {
+    "description": "Desenvolvimento sentado com pegada fechada na barra W.",
+    "instructions": "Sente-se ereto em um banco com encosto. Segure a barra W na altura dos ombros com pegada fechada. Empurre-a em linha reta acima da cabeça até estender. Faça uma breve pausa no topo. Baixe a barra de forma controlada aos ombros."
+  },
+  "468": {
+    "description": "Tríceps testa inclinado que proporciona maior alongamento na cabeça longa do tríceps.",
+    "instructions": "Deite-se em um banco inclinado segurando a barra W acima da cabeça. Mantenha a parte superior dos braços levemente inclinada para trás. Flexione os cotovelos para baixar a barra além da cabeça. Estenda os braços de volta até estender. Contraia os tríceps no topo."
+  },
+  "469": {
+    "description": "Remada curvada usando pegada supinada na barra W.",
+    "instructions": "Incline-se à frente pelo quadril com as costas retas. Segure a barra W com pegada supinada. Puxe-a em direção à parte inferior do abdômen. Junte as escápulas no topo. Baixe de forma controlada até o alongamento completo."
+  },
+  "470": {
+    "description": "Rosca concentrada sentado usando ambas as mãos na barra W para isolar os bíceps.",
+    "instructions": "Sente-se em um banco e incline-se levemente à frente. Apoie os cotovelos contra a parte interna das coxas. Segure a barra W com pegada fechada supinada. Suba a barra em direção aos ombros. Baixe devagar até o alongamento completo."
+  },
+  "471": {
+    "description": "Extensão de tríceps em pé acima da cabeça usando barra W.",
+    "instructions": "Fique ereto segurando a barra W acima da cabeça com ambas as mãos. Mantenha os cotovelos fechados próximos à cabeça. Baixe o peso atrás da cabeça flexionando os cotovelos. Estenda os braços de volta até estender por completo. Contraia os tríceps no topo."
+  },
+  "472": {
+    "description": "Supino com pegada fechada usando barra W para reduzir a tensão nos punhos.",
+    "instructions": "Deite-se de costas em um banco com os pés apoiados. Segure a barra W com pegada fechada acima do peito. Baixe-a de forma controlada até o esterno. Empurre a barra de volta para cima até estender. Mantenha os cotovelos fechados durante todo o movimento."
+  },
+  "473": {
+    "description": "Tríceps testa inclinado em trajetória fixa para isolamento estrito de tríceps.",
+    "instructions": "Posicione um banco inclinado dentro da máquina Smith. Recoste-se e segure a barra com pegada fechada. Baixe a barra suavemente em direção à testa. Estenda os cotovelos para empurrar a barra de volta para cima. Contraia os tríceps no topo."
+  },
+  "474": {
+    "description": "Rosca direta estrita usando a barra guiada da máquina Smith para eliminar balanço.",
+    "instructions": "Fique de frente para a barra e segure-a com pegada supinada na largura dos ombros. Mantenha os cotovelos fechados junto às laterais do corpo. Suba a barra ao longo da trajetória vertical fixa. Contraia os bíceps no topo e depois baixe de forma controlada."
+  },
+  "475": {
+    "description": "Exercício de isolamento na polia voltado para os músculos adutores da coxa.",
+    "instructions": "Prenda uma tornozeleira na polia baixa e fique de lado para a máquina. Firme o abdômen e mantenha a perna de apoio estável. Passe a perna que trabalha à frente do corpo contra a resistência. Retorne devagar à posição inicial."
+  },
+  "476": {
+    "description": "Exercício de isolamento na polia voltado para glúteos externos e abdutores do quadril.",
+    "instructions": "Prenda uma tornozeleira na polia baixa e fique de lado para a máquina. Mantenha o tronco ereto e o abdômen firme. Afaste a perna externa do corpo contra a resistência. Baixe-a de volta devagar de forma controlada."
+  },
+  "477": {
+    "description": "Variação de rosca scott deitado com ângulos de tensão exclusivos para isolar os bíceps.",
+    "instructions": "Deite-se de bruços em um banco com a parte superior dos braços apoiada contra uma almofada. Segure uma barra com pegada supinada. Suba a barra em direção ao rosto. Baixe-a devagar até os braços ficarem quase estendidos."
+  },
+  "478": {
+    "description": "Rosca scott em pé usando halteres para desenvolvimento isolado de braços.",
+    "instructions": "Fique atrás de um banco scott e apoie a parte superior dos braços na almofada. Segure um haltere em cada mão com pegada supinada. Suba os halteres em direção aos ombros. Baixe-os de forma controlada até o alongamento completo."
+  },
+  "479": {
+    "description": "Rosca scott executada com pegada neutra para atingir braquial e braquiorradial.",
+    "instructions": "Apoie os braços em uma almofada scott segurando os halteres em pegada neutra. Mantenha as palmas voltadas uma para a outra durante todo o exercício. Suba os halteres em direção aos ombros. Baixe-os devagar de volta ao início."
+  },
+  "480": {
+    "description": "Rosca scott clássica com barra para isolamento estrito de bíceps eliminando impulso.",
+    "instructions": "Sente-se em um banco scott e apoie por completo a parte superior dos braços na almofada. Segure uma barra com pegada supinada. Suba a barra sem tirar os cotovelos da almofada. Baixe-a devagar até extensão quase completa."
+  },
+  "481": {
+    "description": "Rosca scott unilateral usando rotação Zottman para trabalhar bíceps e antebraços.",
+    "instructions": "Apoie um braço na almofada scott e segure um haltere com pegada supinada. Suba o haltere em direção ao ombro. Gire o punho para pegada pronada no topo. Baixe o peso devagar para baixo."
+  },
+  "482": {
+    "description": "Variação de rosca scott ajoelhado usando tensão da polia para resistência constante.",
+    "instructions": "Ajoelhe-se de frente para uma máquina de polia e apoie os cotovelos em uma almofada no banco. Segure a barra da polia com pegada supinada. Suba a barra em direção à testa. Baixe-a devagar mantendo a tensão no cabo."
+  },
+  "483": {
+    "description": "Movimento rotacional de core traçando um arco amplo com barra no landmine.",
+    "instructions": "Fique de frente para o landmine e segure a ponta da barra com ambas as mãos. Estenda os braços à frente e firme o abdômen. Gire a barra de um quadril ao outro em arco fluido. Controle o movimento e mantenha os quadris engajados."
+  },
+  "484": {
+    "description": "Variação de agachamento segurando a ponta da barra landmine na altura do peito para quadríceps.",
+    "instructions": "Fique de frente para a barra e apoie a ponta com ambas as mãos contra o peito. Mantenha o peito erguido e o abdômen firme. Desça em um agachamento profundo contra a resistência inclinada. Impulsione-se pelos calcanhares para voltar a ficar em pé."
+  },
+  "485": {
+    "description": "Isolamento unilateral de ombro acompanhando o arco natural de uma montagem landmine.",
+    "instructions": "Fique de lado para a barra landmine e segure a ponta com a mão externa. Mantenha uma leve flexão no cotovelo. Eleve o braço para o lado acompanhando o arco da barra. Baixe-o devagar."
+  },
+  "486": {
+    "description": "Agachamento de base ampla usando barra landmine voltado para quadríceps, adutores e glúteos.",
+    "instructions": "Assuma uma base ampla de frente para a barra e segure a ponta para baixo entre as pernas. Aponte as pontas dos pés levemente para fora. Baixe os quadris mantendo os joelhos projetados para fora. Impulsione-se para cima pelos calcanhares."
+  },
+  "487": {
+    "description": "Remada landmine unilateral com banco oferecendo apoio de peito para poupar a lombar.",
+    "instructions": "Deite-se de bruços em um banco inclinado posicionado ao lado do landmine. Segure a ponta da barra com uma mão e deixe o braço pender. Puxe a barra para cima em direção à cintura contraindo a escápula. Baixe-a de forma controlada até o alongamento completo."
+  },
+  "488": {
+    "description": "Movimento dinâmico de core e flexor de quadril elevando o joelho contra a resistência do landmine.",
+    "instructions": "Fique de frente para a barra e segure a ponta na altura do ombro com uma mão. Dê um passo para trás em leve passada e firme o abdômen. Eleve esse mesmo joelho à frente e para cima em joelho alto. Baixe a perna de forma controlada e repita."
+  },
+  "489": {
+    "description": "Afundo reverso segurando a barra landmine para trajetória fixa e estável.",
+    "instructions": "Fique de frente para a barra e segure a ponta no peito. Dê um passo para trás com uma perna em afundo até o joelho de trás se aproximar do chão. Mantenha o tronco ereto e o abdômen firme. Impulsione-se pelo calcanhar da frente até o início."
+  },
+  "490": {
+    "description": "Variação de agachamento encostando levemente para trás na barra landmine para quadríceps.",
+    "instructions": "Fique de costas para o landmine e apoie a ponta da barra sobre um dos ombros. Incline-se levemente para trás contra a barra com o abdômen firme. Agache até que as coxas fiquem paralelas. Impulsione-se pelos calcanhares para ficar ereto."
+  },
+  "491": {
+    "description": "Dobradiça de quadril usando barra landmine voltada para posteriores de coxa e glúteos.",
+    "instructions": "Fique de frente para a barra e segure a ponta com ambas as mãos. Mantenha as costas retas e os joelhos levemente flexionados. Incline-se à frente pelo quadril até sentir alongamento nos posteriores de coxa. Contraia os glúteos para voltar a ficar ereto."
+  },
+  "492": {
+    "description": "Extensão unilateral de quadril usando barra landmine posicionada sobre um dos quadris.",
+    "instructions": "Sente-se no chão com a parte superior das costas contra um banco. Apoie a ponta da barra landmine sobre um quadril e plante esse pé no chão. Eleve a outra perna e projete os quadris para cima pelo calcanhar. Baixe de forma controlada e repita."
+  },
+  "493": {
+    "description": "Dobradiça de quadril unilateral usando o arco do landmine para equilíbrio e posteriores de coxa.",
+    "instructions": "Fique de frente para a barra e segure a ponta com uma mão. Equilibre-se sobre uma perna com o joelho levemente flexionado. Faça uma dobradiça de quadril estendendo a perna livre reta para trás. Volte a ficar em pé contraindo o glúteo."
+  },
+  "494": {
+    "description": "Extensão de perna sentado usando polia baixa para isolar os quadríceps.",
+    "instructions": "Sente-se em um banco de costas para a polia com uma tornozeleira colocada. Firme a postura e segure o banco para estabilidade. Estenda o joelho à frente até a perna ficar estendida. Baixe devagar de volta à posição flexionada."
+  },
+  "495": {
+    "description": "Rosca unilateral na polia que proporciona tensão constante para isolar os bíceps.",
+    "instructions": "Fique de frente para a polia baixa e segure o puxador individual com pegada supinada. Mantenha o cotovelo fechado junto à lateral do corpo. Suba o puxador para cima em direção ao ombro. Baixe-o devagar mantendo a tensão do cabo."
+  },
+  "496": {
+    "description": "Panturrilha sentado executada em plataforma elevada para maior amplitude de movimento.",
+    "instructions": "Sente-se com as coxas presas sob as almofadas e as pontas dos pés na plataforma. Baixe os calcanhares para um alongamento completo. Empurre para cima pelas pontas dos pés o mais alto possível. Faça uma pausa no topo e depois baixe de forma controlada."
+  },
+  "497": {
+    "description": "Panturrilha unilateral executada no chão usando máquina Smith para equilíbrio.",
+    "instructions": "Apoie a barra da máquina Smith sobre os ombros e equilibre-se sobre um pé. Mantenha a perna de apoio levemente flexionada para estabilidade. Eleve o calcanhar o mais alto possível para contrair a panturrilha. Baixe-o devagar de volta ao chão."
+  },
+  "498": {
+    "description": "Extensão de panturrilha executada sentado na máquina de leg press.",
+    "instructions": "Sente-se na máquina e apoie as pontas dos dedos dos pés na borda inferior da plataforma. Destrave a trava e mantenha as pernas quase estendidas. Flexione os tornozelos para empurrar a plataforma para fora. Retorne os calcanhares para um alongamento profundo."
+  },
+  "499": {
+    "description": "Panturrilha sentado usando a barra da máquina Smith como carga.",
+    "instructions": "Sente-se em um banco com as pontas dos pés sobre um bloco e a barra Smith apoiada na parte inferior das coxas com proteção. Destrave a barra dos ganchos. Eleve os calcanhares para cima flexionando os tornozelos. Baixe-os devagar para um alongamento completo."
+  },
+  "500": {
+    "description": "Panturrilha em pé usando polia baixa para manter tensão constante.",
+    "instructions": "Fique de costas para uma polia baixa usando um cinto na cintura ou segurando alças. Apoie as pontas dos pés sobre um bloco. Eleve os calcanhares o mais alto possível contra a resistência. Baixe-os devagar para um alongamento profundo."
+  },
+  "501": {
+    "description": "Press estrito de panturrilha empurrando a plataforma com os tornozelos em trajetória horizontal.",
+    "instructions": "Sente-se bem apoiado contra o encosto e estenda as pernas por completo. Posicione as pontas dos pés na borda inferior da placa. Empurre a plataforma para fora estendendo os tornozelos. Baixe os calcanhares devagar para alongar as panturrilhas."
+  },
+  "502": {
+    "description": "Alternativa vertical de leg press empurrando para cima contra a barra da máquina Smith.",
+    "instructions": "Deite-se de costas sob a barra e apoie os pés com firmeza na parte inferior da barra. Destrave a barra dos ganchos de segurança. Baixe a carga flexionando os joelhos em direção ao peito. Empurre para cima até as pernas ficarem quase estendidas."
+  },
+  "503": {
+    "description": "Abdominal na máquina que movimenta simultaneamente o tronco superior e os quadris.",
+    "instructions": "Sente-se na máquina e prenda os pés segurando as alças. Firme o abdômen para começar. Aproxime o peito e os joelhos entre si. Retorne devagar à posição inicial alongada."
+  },
+  "504": {
+    "description": "Máquina rotatória projetada para isolar os músculos oblíquos internos e externos.",
+    "instructions": "Sente-se ereto com boa postura e segure as alças ou apoie-se contra a almofada superior. Mantenha os quadris voltados para a frente. Gire o tronco para um lado contra a resistência. Controle o retorno e repita para o outro lado."
+  },
+  "505": {
+    "description": "Máquina de core sentado com foco na flexão abdominal superior.",
+    "instructions": "Sente-se confortavelmente contra o encosto e segure as alças superiores. Mantenha os quadris estáveis. Flexione o tronco à frente contraindo o abdômen. Retorne devagar à posição ereta de forma controlada."
+  },
+  "506": {
+    "description": "Máquina de isolamento sentado que oferece resistência controlada para o reto abdominal.",
+    "instructions": "Sente-se na máquina e apoie os braços ou o peito contra as alavancas acolchoadas. Firme o abdômen antes de iniciar. Contraia o abdômen para empurrar a carga à frente. Retorne devagar ao início sem deixar o peso puxar você de volta."
+  },
+  "507": {
+    "description": "Tríceps testa clássico com barra executado em banco reto para isolar os tríceps.",
+    "instructions": "Deite-se em um banco reto segurando a barra acima do peito com pegada fechada. Mantenha a parte superior dos braços vertical e os cotovelos fixos. Flexione os cotovelos para baixar a barra em direção à testa. Estenda os braços para empurrar a barra de volta para cima."
+  },
+  "508": {
+    "description": "Tríceps testa no chão com halteres para limitar impulso e proteger os cotovelos.",
+    "instructions": "Deite-se reto no chão segurando um haltere em cada mão com pegada neutra. Posicione os braços na vertical sobre os ombros. Baixe os halteres ao lado das orelhas flexionando os cotovelos. Estenda os braços para empurrá-los de volta para cima."
+  },
+  "509": {
+    "description": "Tríceps testa em banco inclinado que aumenta o alongamento na cabeça longa dos tríceps.",
+    "instructions": "Deite-se em um banco inclinado segurando a barra acima da cabeça com pegada fechada. Mantenha a parte superior dos braços levemente inclinada para trás. Baixe a barra além do topo da cabeça flexionando os cotovelos. Empurre a barra de volta para cima até a extensão completa."
+  },
+  "510": {
+    "description": "Tríceps testa em banco reto usando kettlebells para alterar o perfil de resistência.",
+    "instructions": "Deite-se em um banco segurando um kettlebell em cada mão pelas alças. Posicione os braços na vertical acima do peito. Baixe os kettlebells de forma controlada em direção aos ombros. Estenda os braços para empurrá-los de volta acima da cabeça."
+  },
+  "511": {
+    "description": "Movimento declinado que combina supino com pegada fechada e tríceps testa para os tríceps.",
+    "instructions": "Deite-se em um banco declinado segurando a barra com pegada fechada. Baixe a barra em direção à testa flexionando os cotovelos. Em seguida, empurre-a para a frente e para cima em trajetória fechada sobre o peito. Repita o movimento combinado de forma controlada."
+  },
+  "512": {
+    "description": "Tríceps testa em banco inclinado usando polia para manter tensão constante no arco.",
+    "instructions": "Posicione um banco inclinado de costas para uma polia baixa. Segure o puxador de barra acima da cabeça com a parte superior dos braços fixa. Baixe-o atrás da cabeça flexionando os cotovelos. Estenda os braços para empurrar a barra de volta para cima."
+  },
+  "513": {
+    "description": "Tríceps testa executado com pegada supinada para deslocar o esforço para a cabeça medial.",
+    "instructions": "Deite-se em um banco reto segurando a barra com pegada inversa supinada. Mantenha a parte superior dos braços vertical e os cotovelos fixos. Baixe a barra em direção à testa de forma controlada. Estenda os braços para empurrar a barra de volta para cima."
+  },
+  "514": {
+    "description": "Exercício de isolamento de tríceps usando faixa elástica para resistência progressiva.",
+    "instructions": "Prenda uma faixa atrás de você e segure as pontas deitado reto ou em pé. Mantenha a parte superior dos braços fixa e os cotovelos apontando para a frente. Flexione os cotovelos para baixar as mãos em direção à cabeça. Estenda os braços por completo contra a resistência da faixa."
+  },
+  "515": {
+    "description": "Exercício composto dos membros inferiores que isola as pernas dando apoio à lombar.",
+    "instructions": "Sente-se com firmeza na máquina com as costas retas contra o encosto. Coloque os pés na largura dos ombros na plataforma. Destrave as alças de segurança e baixe a carga de forma controlada até os joelhos formarem um ângulo de 90 graus. Empurre a plataforma de volta usando o pé inteiro, garantindo não travar os joelhos."
+  },
+  "516": {
+    "description": "Tríceps coice na polia para isolamento de tríceps.",
+    "instructions": "Ajuste a polia em posição baixa ou médio-baixa e conecte um puxador em D simples. Segure o puxador com uma mão e dê um passo para trás afastando-se da máquina. Incline-se à frente pelo quadril até o tronco ficar aproximadamente paralelo ao chão, apoiando-se com a mão livre no joelho ou na máquina. Eleve a parte superior do braço até ficar paralela ao chão e fixe-a no lugar, com o cotovelo flexionado a 90 graus. Estenda o antebraço para trás esticando o cotovelo e contraindo forte o tríceps na extensão completa. Sustente a posição totalmente estendida por uma breve pausa. Flexione devagar o cotovelo para retornar à posição inicial sem deixar a parte superior do braço cair. Complete todas as repetições em um braço antes de trocar para o outro lado."
+  },
+  "517": {
+    "description": "Coice de glúteo em pé na máquina para isolamento de glúteos, uma perna por vez.",
+    "instructions": "Ajuste a máquina ao seu corpo. Os joelhos devem ficar voltados para a frente e apoiados perto da parte inferior da almofada. Coloque os antebraços sobre a almofada superior e segure as alças. Em seguida, certifique-se de ter a alavanca da máquina sob o joelho. Firme o abdômen, mantenha o corpo parado e comece a empurrar a perna para trás e para cima ativando o glúteo. Empurre a perna o mais alto que puder sem girar os quadris e depois retorne à posição inicial. Faça todas as repetições de um lado primeiro e depois troque para a outra perna."
+  },
+  "518": {
+    "description": "Desenvolvimento de ombros acima da cabeça executado usando polias baixas para tensão constante.",
+    "instructions": "Conecte puxadores em D a duas polias baixas. Sente-se ou fique entre as polias e puxe os puxadores até a altura dos ombros com as palmas voltadas para a frente. Empurre acima da cabeça até estender os braços por completo e depois baixe devagar até a altura dos ombros de forma controlada."
+  },
+  "519": {
+    "description": "Remada unilateral na máquina Smith voltada para dorsais e parte superior das costas em trajetória fixa.",
+    "instructions": "Fique de lado ou de frente para a barra da máquina Smith, incline-se pelo quadril com as costas retas e segure a barra com uma mão. Destrave a carga e puxe a barra para cima em direção ao quadril, contraindo as costas no topo. Baixe a barra de volta de forma controlada até o alongamento completo."
+  },
+  "520": {
+    "description": "Extensão de tríceps sentado usando máquina articulada com anilhas para resistência ajustável.",
+    "instructions": "Sente-se com firmeza com as costas contra o encosto e segure as alças. Firme o abdômen e empurre as alças para baixo usando os tríceps até estender os braços por completo. Faça uma breve pausa embaixo e depois retorne devagar à posição inicial de forma controlada."
+  },
+  "521": {
+    "description": "Movimento em máquina com anilhas ou seleção de placas para isolar e estimular a hipertrofia dos glúteos.",
+    "instructions": "Sente-se na máquina com o cinto ou alavanca acolchoada apoiada sobre os quadris e os pés inteiros na plataforma, na largura dos ombros. Empurre pelos calcanhares para estender totalmente os quadris em direção ao teto, contraindo os glúteos com força no topo. Baixe a carga de forma controlada até os quadris retornarem à posição inicial."
+  },
+  "522": {
+    "description": "Variação com kettlebell em dobradiça de quadril para posteriores de coxa.",
+    "instructions": "Segure um kettlebell em uma das mãos à frente das coxas. Mantenha uma leve flexão nos joelhos e as costas retas. Faça uma dobradiça de quadril baixando o kettlebell rente às pernas. Projete os quadris para a frente para voltar a ficar em pé."
+  }
+}

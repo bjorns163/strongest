@@ -31,6 +31,7 @@ import com.strongest.app.data.repository.WeightUnit
 import com.strongest.app.data.repository.defaultRecoveryHoursMap
 import com.strongest.app.utils.ExportData
 import com.strongest.app.utils.ProgressionConfig
+import com.strongest.app.utils.CardioTimer
 import com.strongest.app.utils.RestTimer
 import com.strongest.app.utils.WorkoutNotificationBus
 import com.strongest.app.utils.parseExportData
@@ -361,6 +362,7 @@ class SettingsViewModel @Inject constructor(
         // Every workout was just replaced, including one that may still be in progress: its rest
         // timer and notification would otherwise outlive it when no workout screen is open.
         RestTimer.cancel()
+        CardioTimer.cancel()
         WorkoutNotificationBus.clear()
 
         // Settings live in DataStore, outside the database transaction, so they are only applied

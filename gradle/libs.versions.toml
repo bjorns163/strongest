@@ -1,15 +1,17 @@
 [versions]
 accompanistPermissions = "0.37.3"
-activityCompose = "1.13.0"
+activityCompose = "1.13.1"
 coil = "3.7.0"
 composeBom = "2026.12.00"
-core-ktx = "1.19.1"
+core-ktx = "1.20.0"
 dagger = "2.61"
 datastorePreferences = "1.3.0"
 espressoCore = "3.7.0"
-errorProneAnnotations = "2.53.0"
+errorProneAnnotations = "2.54.0"
 hiltNavigationCompose = "1.4.0"
 junit = "4.13.2"
+# Keep at the Kotlin version: Hilt 2.61 bundles a kotlin-metadata-jvm that only reads up to 2.4.
+kotlinMetadataJvm = "2.5.0"
 junitVersion = "1.3.0"
 kotlinx = "1.11.0"
 lifecycle = "2.11.1"
@@ -41,6 +43,7 @@ errorprone-annotations = { group = "com.google.errorprone", name = "error_prone_
 ext-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
 hilt-android = { group = "com.google.dagger", name = "hilt-android", version.ref = "dagger" }
 hilt-compiler = { group = "com.google.dagger", name = "hilt-compiler", version.ref = "dagger" }
+kotlin-metadata-jvm = { group = "org.jetbrains.kotlin", name = "kotlin-metadata-jvm", version.ref = "kotlinMetadataJvm" }
 hilt-navigation-compose = { group = "androidx.hilt", name = "hilt-navigation-compose", version.ref = "hiltNavigationCompose" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "kotlinx" }

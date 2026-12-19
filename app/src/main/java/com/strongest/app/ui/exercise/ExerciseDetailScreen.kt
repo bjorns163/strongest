@@ -75,6 +75,7 @@ import com.strongest.app.utils.SettingsEntryPoint
 import com.strongest.app.utils.formatDuration
 import com.strongest.app.utils.formatWeightForDisplay
 import com.strongest.app.utils.kgToDisplay
+import com.strongest.app.utils.rememberExerciseTexts
 import com.strongest.app.utils.rememberWeightUnit
 import com.strongest.app.utils.weightUnitLabel
 import coil3.compose.SubcomposeAsyncImage
@@ -293,6 +294,8 @@ fun DetailsTab(
 ) {
     var showNoteDialog by remember { mutableStateOf(false) }
     var editNoteText by remember { mutableStateOf(noteText) }
+    // Description and instructions in the app's language; names stay English.
+    val texts = rememberExerciseTexts(exercise)
 
     LaunchedEffect(noteText) {
         editNoteText = noteText
@@ -358,7 +361,7 @@ fun DetailsTab(
             }
         }
 
-        if (exercise.description.isNotEmpty()) {
+        if (texts.description.isNotEmpty()) {
             item {
                 Card(
                     modifier = Modifier
@@ -377,7 +380,7 @@ fun DetailsTab(
                         )
                         Spacer(modifier = Modifier.height(4.dp))
                         Text(
-                            text = exercise.description,
+                            text = texts.description,
                             style = MaterialTheme.typography.bodyMedium
                         )
                     }
@@ -385,7 +388,7 @@ fun DetailsTab(
             }
         }
 
-        if (exercise.instructions.isNotEmpty()) {
+        if (texts.instructions.isNotEmpty()) {
             item {
                 Card(
                     modifier = Modifier
@@ -403,7 +406,7 @@ fun DetailsTab(
                             color = MaterialTheme.colorScheme.primary
                         )
                         Spacer(modifier = Modifier.height(8.dp))
-                        parseInstructionSteps(exercise.instructions).forEachIndexed { index, step ->
+                        parseInstructionSteps(texts.instructions).forEachIndexed { index, step ->
                             Row(
                                 modifier = Modifier.padding(vertical = 4.dp),
                                 horizontalArrangement = Arrangement.spacedBy(12.dp)

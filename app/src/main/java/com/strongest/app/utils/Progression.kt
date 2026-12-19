@@ -44,7 +44,9 @@ data class ProgressionConfig(
     /** How much lighter a deload is (percent). */
     val deloadPercent: Int = 10,
     /** Write the suggestion into the set fields instead of only showing it. */
-    val autoFill: Boolean = true
+    val autoFill: Boolean = true,
+    /** Follow an exercise's latest session from any routine, not only the one being started. */
+    val acrossRoutines: Boolean = false
 ) {
     companion object {
         val REP_RANGE_LIMITS = 1..50
@@ -129,17 +131,19 @@ private const val WEIGHT_EPSILON = 0.01f
 /**
  * Picks the sessions a suggestion should follow: the ones done in the same routine when there
  * are any, so a heavy day and a light day for the same lift each keep their own track.
- * Otherwise (an empty workout, or the first time in this routine) every session counts.
+ * Otherwise (an empty workout, the first time in this routine, or [acrossRoutines] on) every
+ * session counts.
  * Sessions come back most recent first and without any that had no working sets.
  */
 fun selectProgressionTrack(
     sessions: List<ProgressionSession>,
-    routineId: Long?
+    routineId: Long?,
+    acrossRoutines: Boolean = false
 ): List<ProgressionSession> {
     val usable = sessions
         .filter { s -> s.sets.any { it.isWorking() } }
         .sortedByDescending { it.startTime }
-    if (routineId == null) return usable
+    if (routineId == null || acrossRoutines) return usable
     val sameRoutine = usable.filter { it.routineId == routineId }
     return sameRoutine.ifEmpty { usable }
 }

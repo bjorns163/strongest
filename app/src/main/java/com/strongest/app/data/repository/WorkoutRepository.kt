@@ -1,5 +1,6 @@
 package com.strongest.app.data.repository
 
+import android.content.Context
 import com.strongest.app.data.db.CardioSummary
 import com.strongest.app.data.db.ExerciseDao
 import com.strongest.app.data.db.ExerciseHistoryEntry
@@ -28,6 +29,9 @@ import com.strongest.app.utils.ProgressionMethod
 import com.strongest.app.utils.ProgressionSession
 import com.strongest.app.utils.ProgressionSet
 import com.strongest.app.utils.localDayStart
+import com.strongest.app.utils.renamedWorkoutName
+import com.strongest.app.utils.routineWorkoutNameFormats
+import dagger.hilt.android.qualifiers.ApplicationContext
 import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.sync.Mutex
@@ -50,7 +54,8 @@ class WorkoutRepository @Inject constructor(
     private val exerciseDao: ExerciseDao,
     private val routineDao: RoutineDao,
     private val workoutDao: WorkoutDao,
-    private val settingsRepository: SettingsRepository
+    private val settingsRepository: SettingsRepository,
+    @param:ApplicationContext private val context: Context
 ) {
     fun getAllExercises(): Flow<List<Exercise>> = exerciseDao.getAllExercises()
 
@@ -144,7 +149,32 @@ class WorkoutRepository @Inject constructor(
         }
     }
 
-    suspend fun updateRoutine(routine: Routine) = routineDao.updateRoutine(routine)
+    suspend fun updateRoutine(routine: Routine) {
+        routineDao.updateRoutine(routine)
+        syncRoutineNamesIntoHistory()
+    }
+
+    /**
+     * Finished workouts keep a copy of their routine's name; brings those copies in line with the
+     * routine's current name, so a renamed routine shows under one name in history. Runs after a
+     * rename, when a workout finishes (it may have been renamed meanwhile) and at startup (renames
+     * from before this existed, restored backups).
+     */
+    suspend fun syncRoutineNamesIntoHistory() {
+        val stale = workoutDao.getWorkoutsWithStaleRoutineName()
+        if (stale.isEmpty()) return
+        val formats = routineWorkoutNameFormats(context)
+        workoutDao.updateWorkouts(
+            stale.map { (workout, currentName) ->
+                val oldName = workout.routineName
+                workout.copy(
+                    routineName = currentName,
+                    workoutName = if (oldName == null) workout.workoutName
+                    else renamedWorkoutName(workout.workoutName, oldName, currentName, formats)
+                )
+            }
+        )
+    }
 
     suspend fun getRoutineById(routineId: Long): Routine? = routineDao.getRoutineById(routineId)
 
@@ -176,14 +206,14 @@ class WorkoutRepository @Inject constructor(
 
     /**
      * Replaces the sets of every routine exercise in [routineId] in the order they appear.
-     * Caller must pass [setsByPosition] sized to match the existing routine exercises (i.e. only
-     * after confirming there are no structural changes); extra entries are ignored, missing
-     * positions skip the corresponding routine exercise. Position-based mapping lets the same
-     * exercise appear multiple times in a routine without one entry overwriting another.
+     * [setsByPosition] is aligned to the existing routine exercises; extra entries are ignored,
+     * and a null or missing position leaves that routine exercise's sets as they are.
+     * Position-based mapping lets the same exercise appear multiple times in a routine without
+     * one entry overwriting another.
      */
     suspend fun updateRoutineSetsOnly(
         routineId: Long,
-        setsByPosition: List<List<RoutineSet>>
+        setsByPosition: List<List<RoutineSet>?>
     ) {
         val routine = routineDao.getRoutineById(routineId) ?: return
         val existing = routineDao.getRoutineExercises(routineId)
@@ -255,7 +285,13 @@ class WorkoutRepository @Inject constructor(
                     workoutName = workoutName ?: workout.workoutName
                 )
             )
+            syncRoutineNamesIntoHistory()
         }
+    }
+
+    suspend fun linkWorkoutToRoutine(workoutId: Long, routineId: Long, routineName: String) {
+        val workout = workoutDao.getWorkoutById(workoutId) ?: return
+        workoutDao.updateWorkout(workout.copy(routineId = routineId, routineName = routineName))
     }
 
     suspend fun getOngoingWorkout(): Workout? =

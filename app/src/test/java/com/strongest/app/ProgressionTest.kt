@@ -264,6 +264,16 @@ class ProgressionTest {
     }
 
     @Test
+    fun `across routines the latest session from any routine is used`() {
+        val other = session(1, set(40f, 12), routineId = 2, id = 1)
+        val same = session(30, set(35f, 12), routineId = 1, id = 2)
+        assertEquals(
+            listOf(other, same),
+            selectProgressionTrack(listOf(same, other), routineId = 1, acrossRoutines = true)
+        )
+    }
+
+    @Test
     fun `sessions with only warm-ups are skipped`() {
         val warmOnly = session(1, set(20f, 10, type = SetType.WARM_UP), id = 1)
         val real = session(5, set(60f, 10), id = 2)

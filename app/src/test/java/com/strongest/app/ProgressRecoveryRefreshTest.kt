@@ -133,4 +133,29 @@ class ProgressRecoveryRefreshTest {
         verify(repository).getVolumeByDate(start, dayAfterEnd)
         verify(repository).getWorkoutsPerDay(start, dayAfterEnd)
     }
+
+    @Test
+    fun `ready muscles are the rested and never-trained ones`() = runTest(dispatcher) {
+        val hour = 3600_000L
+        val now = System.currentTimeMillis()
+        `when`(repository.getMuscleLastTrained()).thenReturn(
+            listOf(
+                MuscleLastTrained(MuscleGroup.CHEST.name, now - 2 * hour), // recovering
+                MuscleLastTrained(MuscleGroup.BICEPS.name, now - 100 * hour), // ready, 4 days
+                MuscleLastTrained(MuscleGroup.BACK.name, now - 200 * hour), // ready, 8 days
+                MuscleLastTrained(MuscleGroup.ABS.name, now + 5 * hour) // future: left out
+            )
+        )
+
+        val vm = ProgressViewModel(repository, settingsRepository)
+        advanceUntilIdle()
+
+        val state = vm.state.value
+        assertEquals(listOf(MuscleGroup.CHEST), state.recoveringMuscles.map { it.muscleGroup })
+        val ready = state.readyMuscles.map { it.muscleGroup }
+        assertTrue(MuscleGroup.BACK in ready && MuscleGroup.BICEPS in ready)
+        assertEquals(2, state.readyMuscles.count { it.lastTrained != null })
+        assertTrue(MuscleGroup.CHEST !in ready && MuscleGroup.ABS !in ready)
+        assertTrue(MuscleGroup.CARDIO !in ready)
+    }
 }

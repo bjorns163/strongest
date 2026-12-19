@@ -735,6 +735,8 @@
     <string name="settings_progression_plateau">Détection de plateau après</string>
     <string name="settings_progression_plateau_desc">Même poids sur ce nombre de sessions sans progrès → suggérer une décharge</string>
     <string name="settings_progression_deload">Taux de décharge</string>
+    <string name="settings_progression_across_routines">Suivre les exercices entre routines</string>
+    <string name="settings_progression_across_routines_desc">Activé : s\'appuie sur la dernière session d\'un exercice, quelle que soit la routine. Désactivé : uniquement sur ses sessions dans la même routine</string>
     <string name="settings_progression_auto_fill">Remplir les suggestions automatiquement</string>
     <string name="settings_progression_auto_fill_desc">Désactivé : affiche uniquement la suggestion et garde les chiffres de la dernière session</string>
     <string name="settings_progression_reset">Réinitialiser par défaut</string>

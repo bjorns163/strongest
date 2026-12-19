@@ -735,6 +735,8 @@
     <string name="settings_progression_plateau">Plateau-Erkennung nach</string>
     <string name="settings_progression_plateau_desc">Gleiches Gewicht über so viele Einheiten ohne Fortschritt → Deload vorschlagen</string>
     <string name="settings_progression_deload">Deload-Umfang</string>
+    <string name="settings_progression_across_routines">Übungen routinenübergreifend verfolgen</string>
+    <string name="settings_progression_across_routines_desc">An: Auf der letzten Einheit einer Übung aus jeder Routine aufbauen. Aus: Nur auf Einheiten derselben Routine</string>
     <string name="settings_progression_auto_fill">Vorschläge automatisch ausfüllen</string>
     <string name="settings_progression_auto_fill_desc">Aus: Nur den Vorschlag anzeigen und die Werte der letzten Einheit beibehalten</string>
     <string name="settings_progression_reset">Auf Standardwerte zurücksetzen</string>

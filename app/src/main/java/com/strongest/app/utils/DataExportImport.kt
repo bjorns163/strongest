@@ -351,6 +351,7 @@ private fun AppSettings.toJson(): JSONObject = JSONObject().apply {
         put("plateauSessions", progression.plateauSessions)
         put("deloadPercent", progression.deloadPercent)
         put("autoFill", progression.autoFill)
+        put("acrossRoutines", progression.acrossRoutines)
     })
 }
 
@@ -367,7 +368,8 @@ private fun JSONObject?.toProgressionConfig(): ProgressionConfig {
         failDropPercent = optInt("failDropPercent", d.failDropPercent),
         plateauSessions = optInt("plateauSessions", d.plateauSessions),
         deloadPercent = optInt("deloadPercent", d.deloadPercent),
-        autoFill = optBoolean("autoFill", d.autoFill)
+        autoFill = optBoolean("autoFill", d.autoFill),
+        acrossRoutines = optBoolean("acrossRoutines", d.acrossRoutines)
     )
 }
 

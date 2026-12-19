@@ -1779,7 +1779,8 @@ class ActiveWorkoutViewModel @Inject constructor(
 
     /**
      * Today's suggestion for [exercise], following its sessions in [routineId] when there are
-     * any. Cardio, stretches and holds are logged as time, so they get none.
+     * any, or its latest sessions from any routine when Settings → Progression says so.
+     * Cardio, stretches and holds are logged as time, so they get none.
      */
     private suspend fun progressionSuggestionFor(
         exercise: Exercise?,
@@ -1804,7 +1805,11 @@ class ActiveWorkoutViewModel @Inject constructor(
             ?.let { name -> ProgressionMethod.entries.firstOrNull { it.name == name } }
             ?: ProgressionMethod.DOUBLE
         if (method == ProgressionMethod.OFF) return null
-        val track = selectProgressionTrack(repository.getProgressionSessions(exercise.id), routineId)
+        val track = selectProgressionTrack(
+            repository.getProgressionSessions(exercise.id),
+            routineId,
+            config.acrossRoutines
+        )
         if (track.isEmpty()) return null
         val target = resolveProgressionTarget(
             repMin, repMax, targetRpe, plannedReps ?: lastTopReps(track), config

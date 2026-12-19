@@ -735,6 +735,8 @@
     <string name="settings_progression_plateau">Plateaudetectie na</string>
     <string name="settings_progression_plateau_desc">Zelfde gewicht dit aantal sessies zonder vooruitgang → stel een deload voor</string>
     <string name="settings_progression_deload">Deloadhoeveelheid</string>
+    <string name="settings_progression_across_routines">Oefeningen volgen over routines</string>
+    <string name="settings_progression_across_routines_desc">Aan: bouw voort op de laatste sessie van een oefening uit elke routine. Uit: alleen op de sessies in dezelfde routine</string>
     <string name="settings_progression_auto_fill">Suggesties automatisch invullen</string>
     <string name="settings_progression_auto_fill_desc">Uit: toon alleen de suggestie en behoud de cijfers van de vorige sessie</string>
     <string name="settings_progression_reset">Standaardwaarden herstellen</string>

@@ -735,6 +735,8 @@
     <string name="settings_progression_plateau">Detecção de platô após</string>
     <string name="settings_progression_plateau_desc">Mesmo peso por este número de sessões sem progresso → sugerir deload</string>
     <string name="settings_progression_deload">Quantidade do deload</string>
+    <string name="settings_progression_across_routines">Acompanhar exercícios entre rotinas</string>
+    <string name="settings_progression_across_routines_desc">Ativado: parte da última sessão de um exercício em qualquer rotina. Desativado: apenas das sessões na mesma rotina</string>
     <string name="settings_progression_auto_fill">Preencher sugestões automaticamente</string>
     <string name="settings_progression_auto_fill_desc">Desativado: mostra apenas a sugestão e mantém os números da última sessão</string>
     <string name="settings_progression_reset">Restaurar padrões</string>

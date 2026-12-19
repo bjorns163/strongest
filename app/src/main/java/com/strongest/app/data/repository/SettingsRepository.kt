@@ -124,6 +124,7 @@ class SettingsRepository @Inject constructor(
     private val PROGRESSION_PLATEAU_KEY = intPreferencesKey("progression_plateau_sessions")
     private val PROGRESSION_DELOAD_KEY = intPreferencesKey("progression_deload_percent")
     private val PROGRESSION_AUTO_FILL_KEY = booleanPreferencesKey("progression_auto_fill")
+    private val PROGRESSION_ACROSS_ROUTINES_KEY = booleanPreferencesKey("progression_across_routines")
     private val WHATS_NEW_SEEN_KEY = intPreferencesKey("whats_new_seen_version")
 
     private fun parseProgression(p: Preferences): ProgressionConfig {
@@ -138,7 +139,8 @@ class SettingsRepository @Inject constructor(
             failDropPercent = p[PROGRESSION_FAIL_DROP_KEY] ?: d.failDropPercent,
             plateauSessions = p[PROGRESSION_PLATEAU_KEY] ?: d.plateauSessions,
             deloadPercent = p[PROGRESSION_DELOAD_KEY] ?: d.deloadPercent,
-            autoFill = p[PROGRESSION_AUTO_FILL_KEY] ?: d.autoFill
+            autoFill = p[PROGRESSION_AUTO_FILL_KEY] ?: d.autoFill,
+            acrossRoutines = p[PROGRESSION_ACROSS_ROUTINES_KEY] ?: d.acrossRoutines
         )
     }
 
@@ -153,6 +155,7 @@ class SettingsRepository @Inject constructor(
         p[PROGRESSION_PLATEAU_KEY] = c.plateauSessions
         p[PROGRESSION_DELOAD_KEY] = c.deloadPercent
         p[PROGRESSION_AUTO_FILL_KEY] = c.autoFill
+        p[PROGRESSION_ACROSS_ROUTINES_KEY] = c.acrossRoutines
     }
 
     private fun parsePlateMap(stored: Set<String>?, fallback: Map<Float, Int>): Map<Float, Int> {

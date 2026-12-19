@@ -735,6 +735,8 @@
     <string name="settings_progression_plateau">Detección de estancamiento tras</string>
     <string name="settings_progression_plateau_desc">Mismo peso estas sesiones sin progreso → sugerir descarga</string>
     <string name="settings_progression_deload">Porcentaje de descarga</string>
+    <string name="settings_progression_across_routines">Seguir ejercicios entre rutinas</string>
+    <string name="settings_progression_across_routines_desc">Activado: parte de la última sesión de un ejercicio en cualquier rutina. Desactivado: solo de sus sesiones en la misma rutina</string>
     <string name="settings_progression_auto_fill">Rellenar sugerencias automáticamente</string>
     <string name="settings_progression_auto_fill_desc">Desactivado: solo muestra la sugerencia y conserva los datos de la última sesión</string>
     <string name="settings_progression_reset">Restablecer valores predeterminados</string>

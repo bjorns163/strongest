@@ -742,6 +742,8 @@
     <string name="settings_progression_plateau">Plateau detection after</string>
     <string name="settings_progression_plateau_desc">Same weight this many sessions without progress → suggest a deload</string>
     <string name="settings_progression_deload">Deload amount</string>
+    <string name="settings_progression_across_routines">Follow exercises across routines</string>
+    <string name="settings_progression_across_routines_desc">On: build on the latest session of an exercise from any routine. Off: only on its sessions in the same routine</string>
     <string name="settings_progression_auto_fill">Fill in suggestions automatically</string>
     <string name="settings_progression_auto_fill_desc">Off: only show the suggestion and keep last session\'s numbers</string>
     <string name="settings_progression_reset">Reset to defaults</string>

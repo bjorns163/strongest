@@ -1104,6 +1104,12 @@ private fun ProgressionSettingsGroup(
                 )
             }
             SettingsSwitchRow(
+                title = stringResource(R.string.settings_progression_across_routines),
+                description = stringResource(R.string.settings_progression_across_routines_desc),
+                checked = config.acrossRoutines,
+                onCheckedChange = { on -> onChange { it.copy(acrossRoutines = on) } }
+            )
+            SettingsSwitchRow(
                 title = stringResource(R.string.settings_progression_auto_fill),
                 description = stringResource(R.string.settings_progression_auto_fill_desc),
                 checked = config.autoFill,

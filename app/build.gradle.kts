@@ -91,6 +91,13 @@ android {
             isIncludeAndroidResources = true
         }
     }
+
+    // The dependency list AGP embeds is encrypted for Google; F-Droid rejects an APK carrying it.
+    // Play reads it from the bundle, so it stays there.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = true
+    }
 }
 
 

@@ -289,6 +289,11 @@ class WorkoutRepository @Inject constructor(
         }
     }
 
+    suspend fun linkWorkoutToRoutine(workoutId: Long, routineId: Long, routineName: String) {
+        val workout = workoutDao.getWorkoutById(workoutId) ?: return
+        workoutDao.updateWorkout(workout.copy(routineId = routineId, routineName = routineName))
+    }
+
     suspend fun getOngoingWorkout(): Workout? =
         workoutDao.getOngoingWorkout()
 

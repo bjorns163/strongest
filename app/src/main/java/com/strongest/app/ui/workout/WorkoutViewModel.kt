@@ -1495,11 +1495,35 @@ class ActiveWorkoutViewModel @Inject constructor(
             val trimmed = name.trim()
             if (trimmed.isNotEmpty()) {
                 val (exercises, setsMap) = buildRoutineFromWorkout()
-                repository.saveRoutine(trimmed, "", exercises, setsMap)
+                val routineId = repository.saveRoutine(trimmed, "", exercises, setsMap)
+                linkToNewRoutine(routineId, trimmed)
             }
             _state.update { it.copy(showNewRoutineNameDialog = false) }
             doFinishWorkout()
         }
+    }
+
+    /**
+     * An empty workout saved as a new routine becomes that routine's first session, so it shows
+     * in history under the routine's name and the routine counts it as done. A name the user typed
+     * stays. A workout started from another routine keeps belonging to that one.
+     */
+    private suspend fun linkToNewRoutine(routineId: Long, routineName: String) {
+        val workoutId = _state.value.workoutId ?: return
+        if (_state.value.sourceRoutineId != null) return
+        val current = _state.value.workoutName
+        val workoutName = when (current) {
+            context.getString(R.string.workout_name_morning) ->
+                context.getString(R.string.routine_workout_name_morning, routineName)
+            context.getString(R.string.workout_name_afternoon) ->
+                context.getString(R.string.routine_workout_name_afternoon, routineName)
+            context.getString(R.string.workout_name_evening) ->
+                context.getString(R.string.routine_workout_name_evening, routineName)
+            null, "", context.getString(R.string.workout_default_name) -> routineName
+            else -> current
+        }
+        repository.linkWorkoutToRoutine(workoutId, routineId, routineName)
+        _state.update { it.copy(workoutName = workoutName) }
     }
 
     private fun buildRoutineFromWorkout(): Pair<List<RoutineExercise>, Map<Long, List<RoutineSet>>> {

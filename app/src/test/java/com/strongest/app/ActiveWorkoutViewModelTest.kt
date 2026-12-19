@@ -418,6 +418,43 @@ class ActiveWorkoutViewModelTest {
         assertEquals("", replaced.noteText)
     }
 
+    /**
+     * Regression: saving an empty workout as a new routine created the routine but left the
+     * workout unlinked, so history kept the generic name and the routine said it was never done.
+     */
+    @Test
+    fun `saving an empty workout as a new routine links the workout to it`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+        seedWorkoutWithThreeSets(vm)
+        advanceUntilIdle()
+        `when`(repository.saveRoutine(anyString(), anyString(), anyList(), anyMap(), eq(null)))
+            .thenReturn(42L)
+
+        vm.saveAsNewRoutineAndFinish("  Push Day ")
+        advanceUntilIdle()
+
+        verify(repository).linkWorkoutToRoutine(5L, 42L, "Push Day")
+        verify(repository).finishWorkout(5L, "Push Day")
+    }
+
+    @Test
+    fun `saving a routine workout as a new routine keeps it on its own routine`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+        seedWorkout(vm, routineId = 7L, pairs = listOf(1L to 10L))
+        advanceUntilIdle()
+        `when`(repository.saveRoutine(anyString(), anyString(), anyList(), anyMap(), eq(null)))
+            .thenReturn(42L)
+
+        vm.saveAsNewRoutineAndFinish("Push Day")
+        advanceUntilIdle()
+
+        verify(repository, never()).linkWorkoutToRoutine(anyLong(), anyLong(), anyString())
+    }
+
     @Test
     fun `update routine sets only when the workout still matches the routine order`() = runTest(dispatcher) {
         val context = ApplicationProvider.getApplicationContext<Context>()

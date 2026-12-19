@@ -20,6 +20,7 @@ import androidx.core.app.ServiceCompat
 import androidx.core.content.ContextCompat
 import com.strongest.app.MainActivity
 import com.strongest.app.R
+import com.strongest.app.data.repository.WeightUnit
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
@@ -198,32 +199,33 @@ class WorkoutForegroundService : Service() {
                     .setContentText(getString(R.string.notification_tap_to_add))
             }
             is WorkoutNotificationState.SetReady -> {
-                val weightText = formatWeightForDisplay(state.weightKg, state.weightUnit)
-                val unitLabel = weightUnitLabel(state.weightUnit)
+                val text: String
+                val bigText: String
+                if (state.isCardio) {
+                    val load = cardioLoad(state.weightKg, state.reps, state.weightUnit)
+                    text = getString(
+                        R.string.notification_set_ready_cardio,
+                        state.exerciseName, state.setNumber, state.totalSetsInExercise, load
+                    )
+                    bigText = getString(
+                        R.string.notification_set_ready_long_cardio,
+                        state.exerciseName, state.setNumber, state.totalSetsInExercise, load
+                    )
+                } else {
+                    val load = "${formatWeightForDisplay(state.weightKg, state.weightUnit)} ${weightUnitLabel(state.weightUnit)}"
+                    text = getString(
+                        R.string.notification_set_ready,
+                        state.exerciseName, state.setNumber, state.totalSetsInExercise, load, state.reps
+                    )
+                    bigText = resources.getQuantityString(
+                        R.plurals.notification_set_ready_long,
+                        state.reps,
+                        state.exerciseName, state.setNumber, state.totalSetsInExercise, load, state.reps
+                    )
+                }
                 builder.setContentTitle(state.workoutName)
-                    .setContentText(
-                        getString(
-                            R.string.notification_set_ready,
-                            state.exerciseName,
-                            state.setNumber,
-                            state.totalSetsInExercise,
-                            "$weightText $unitLabel",
-                            state.reps
-                        )
-                    )
-                    .setStyle(
-                        NotificationCompat.BigTextStyle().bigText(
-                            resources.getQuantityString(
-                                R.plurals.notification_set_ready_long,
-                                state.reps,
-                                state.exerciseName,
-                                state.setNumber,
-                                state.totalSetsInExercise,
-                                "$weightText $unitLabel",
-                                state.reps
-                            )
-                        )
-                    )
+                    .setContentText(text)
+                    .setStyle(NotificationCompat.BigTextStyle().bigText(bigText))
                 if (attached) {
                     builder.addAction(
                         0,
@@ -233,15 +235,22 @@ class WorkoutForegroundService : Service() {
                 }
             }
             is WorkoutNotificationState.Resting -> {
-                val nextWeightText = formatWeightForDisplay(state.nextWeightKg, state.weightUnit)
-                val unitLabel = weightUnitLabel(state.weightUnit)
-                val nextText = getString(
-                    R.string.notification_next,
-                    state.nextExerciseName,
-                    state.nextSetNumber,
-                    "$nextWeightText $unitLabel",
-                    state.nextReps
-                )
+                val nextText = if (state.nextIsCardio) {
+                    getString(
+                        R.string.notification_next_cardio,
+                        state.nextExerciseName,
+                        state.nextSetNumber,
+                        cardioLoad(state.nextWeightKg, state.nextReps, state.weightUnit)
+                    )
+                } else {
+                    getString(
+                        R.string.notification_next,
+                        state.nextExerciseName,
+                        state.nextSetNumber,
+                        "${formatWeightForDisplay(state.nextWeightKg, state.weightUnit)} ${weightUnitLabel(state.weightUnit)}",
+                        state.nextReps
+                    )
+                }
                 if (rest == null) {
                     // The rest ran out while the workout screen was closed, so nothing has
                     // published the next set yet: show what's next until the workout is reopened.
@@ -330,6 +339,10 @@ class WorkoutForegroundService : Service() {
                 )
             }
         }
+
+    /** "Level 5 - 20:00": cardio sets keep the level where weight goes and seconds in reps. */
+    private fun cardioLoad(level: Float, seconds: Int, unit: WeightUnit): String =
+        getString(R.string.cardio_level_duration, formatWeightForDisplay(level, unit), formatDuration(seconds))
 
     private fun broadcastPending(
         requestCode: Int,

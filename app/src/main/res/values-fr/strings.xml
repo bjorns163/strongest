@@ -654,6 +654,9 @@
         <item quantity="one">%1$s\nSérie %2$d sur %3$d • %4$s × %5$d rép.</item>
         <item quantity="other">%1$s\nSérie %2$d sur %3$d • %4$s × %5$d rép.</item>
     </plurals>
+    <string name="notification_set_ready_cardio">%1$s • Série %2$d/%3$d • %4$s</string>
+    <string name="notification_set_ready_long_cardio">%1$s\nSérie %2$d sur %3$d • %4$s</string>
+    <string name="notification_next_cardio">Suivant : %1$s • Série %2$d • %3$s</string>
     <string name="notification_complete_set">Terminer la série</string>
     <string name="notification_rest">Repos • %1$s</string>
     <string name="notification_next">Suivant : %1$s • Série %2$d • %3$s × %4$d</string>

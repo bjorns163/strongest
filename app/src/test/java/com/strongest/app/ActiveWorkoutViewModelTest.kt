@@ -26,6 +26,8 @@ import com.strongest.app.utils.ProgressionConfig
 import com.strongest.app.utils.ProgressionSession
 import com.strongest.app.utils.ProgressionSet
 import com.strongest.app.utils.SuggestionKind
+import com.strongest.app.utils.WorkoutNotificationBus
+import com.strongest.app.utils.WorkoutNotificationState
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.ExperimentalCoroutinesApi
 import kotlinx.coroutines.flow.MutableStateFlow
@@ -416,6 +418,41 @@ class ActiveWorkoutViewModelTest {
         val replaced = vm.state.value.workoutExercises.single()
         assertEquals(2L, replaced.exerciseId)
         assertEquals("", replaced.noteText)
+    }
+
+    /** Regression (#97): a cardio set showed in the notification as "5 kg × 1200". */
+    @Test
+    fun `a cardio set reaches the notification as cardio`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+        val workout = Workout(id = 5L, workoutName = "Workout", startTime = 1000L, isOngoing = true)
+        `when`(repository.getWorkoutById(5L)).thenReturn(workout)
+        `when`(repository.getWorkoutWithDetails(5L)).thenReturn(
+            WorkoutWithDetails(
+                workout = workout,
+                exercises = listOf(
+                    WorkoutExerciseWithSets(
+                        workoutExercise = WorkoutExercise(id = 10L, workoutId = 5L, exerciseId = 1L, orderIndex = 0),
+                        sets = listOf(SetLog(1000L, 10L, 1, 5f, 1200, null, SetType.NORMAL, 90, 0L))
+                    )
+                )
+            )
+        )
+        `when`(repository.getExerciseById(1L)).thenReturn(
+            exercise(1L, "Bike").copy(muscleGroup = MuscleGroup.CARDIO)
+        )
+        `when`(repository.getPreviousSessionSets(1L)).thenReturn(emptyList())
+        `when`(repository.getNote(1L)).thenReturn(null)
+
+        vm.loadWorkout(5L)
+        advanceUntilIdle()
+
+        val state = WorkoutNotificationBus.state.value as WorkoutNotificationState.SetReady
+        assertTrue(state.isCardio)
+        assertEquals(5f, state.weightKg)
+        assertEquals(1200, state.reps)
+        WorkoutNotificationBus.clear()
     }
 
     /**

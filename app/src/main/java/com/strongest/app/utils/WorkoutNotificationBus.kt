@@ -33,7 +33,9 @@ sealed interface WorkoutNotificationState {
         val totalSetsInExercise: Int,
         val weightKg: Float,
         val reps: Int,
-        override val weightUnit: WeightUnit = WeightUnit.KG
+        override val weightUnit: WeightUnit = WeightUnit.KG,
+        /** Cardio sets hold a level in [weightKg] and seconds in [reps]. */
+        val isCardio: Boolean = false
     ) : WorkoutNotificationState
 
     data class Resting(
@@ -45,7 +47,9 @@ sealed interface WorkoutNotificationState {
         val nextReps: Int,
         // The countdown itself comes from RestTimer, which keeps running without the screen.
         val adjustmentSeconds: Int,
-        override val weightUnit: WeightUnit = WeightUnit.KG
+        override val weightUnit: WeightUnit = WeightUnit.KG,
+        /** The next set is cardio: a level in [nextWeightKg] and seconds in [nextReps]. */
+        val nextIsCardio: Boolean = false
     ) : WorkoutNotificationState
 
     data class AllDone(

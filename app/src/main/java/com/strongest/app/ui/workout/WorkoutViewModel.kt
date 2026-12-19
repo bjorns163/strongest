@@ -425,7 +425,8 @@ class ActiveWorkoutViewModel @Inject constructor(
                     nextWeightKg = set.weight,
                     nextReps = set.reps,
                     adjustmentSeconds = s.timerAdjustmentSeconds,
-                    weightUnit = s.weightUnit
+                    weightUnit = s.weightUnit,
+                    nextIsCardio = ex.muscleGroup == MuscleGroup.CARDIO
                 )
             } else {
                 WorkoutNotificationState.AllDone(name, s.startTime, s.weightUnit)
@@ -445,7 +446,8 @@ class ActiveWorkoutViewModel @Inject constructor(
                     totalSetsInExercise = ex.sets.size,
                     weightKg = set.weight,
                     reps = set.reps,
-                    weightUnit = s.weightUnit
+                    weightUnit = s.weightUnit,
+                    isCardio = ex.muscleGroup == MuscleGroup.CARDIO
                 )
             }
             s.workoutExercises.isEmpty() -> WorkoutNotificationState.WaitingForExercises(name, s.startTime, s.weightUnit)

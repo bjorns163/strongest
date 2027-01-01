@@ -2,9 +2,6 @@ package com.strongest.app.ui.routines
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.gestures.Orientation
-import androidx.compose.foundation.gestures.draggable
-import androidx.compose.foundation.gestures.rememberDraggableState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -77,6 +74,7 @@ import com.strongest.app.ui.components.TopBarCancelAction
 import com.strongest.app.ui.components.TopBarConfirmAction
 import com.strongest.app.ui.components.DurationTextField
 import com.strongest.app.ui.components.NumberTextField
+import com.strongest.app.ui.components.horizontalRowSwipe
 import com.strongest.app.ui.exercise.ExercisePickerResultHolder
 import com.strongest.app.utils.displayToKg
 import com.strongest.app.utils.formatDuration
@@ -566,15 +564,6 @@ fun SwipeableRoutineSetRow(
     var offsetX by remember { mutableFloatStateOf(0f) }
     val deleteThreshold = 120f
 
-    val draggableState = rememberDraggableState { delta ->
-        if (delta < 0) {
-            offsetX += delta
-            if (offsetX < -deleteThreshold) {
-                offsetX = -deleteThreshold
-            }
-        }
-    }
-
     Box(
         modifier = Modifier.fillMaxWidth()
     ) {
@@ -582,9 +571,12 @@ fun SwipeableRoutineSetRow(
             modifier = Modifier
                 .fillMaxWidth()
                 .graphicsLayer { translationX = offsetX }
-                .draggable(
-                    state = draggableState,
-                    orientation = Orientation.Horizontal,
+                .horizontalRowSwipe(
+                    onDrag = { delta ->
+                        if (delta < 0) {
+                            offsetX = (offsetX + delta).coerceAtLeast(-deleteThreshold)
+                        }
+                    },
                     onDragStopped = {
                         if (offsetX <= -deleteThreshold) {
                             // Removed next frame; don't queue a re-placement for it now.

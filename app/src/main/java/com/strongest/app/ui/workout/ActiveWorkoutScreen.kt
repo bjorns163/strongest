@@ -15,9 +15,6 @@ import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
-import androidx.compose.foundation.gestures.Orientation
-import androidx.compose.foundation.gestures.draggable
-import androidx.compose.foundation.gestures.rememberDraggableState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -102,6 +99,7 @@ import com.strongest.app.ui.components.TopBarCancelAction
 import com.strongest.app.ui.components.TopBarConfirmAction
 import com.strongest.app.ui.components.DurationTextField
 import com.strongest.app.ui.components.NumberTextField
+import com.strongest.app.ui.components.horizontalRowSwipe
 import com.strongest.app.ui.exercise.ExercisePickerResultHolder
 import com.strongest.app.ui.theme.LocalSuccessColor
 import com.strongest.app.utils.displayToKg
@@ -1201,14 +1199,6 @@ fun SwipeableSetRow(
 
     val deleteThreshold = 120f
 
-    val draggableState = rememberDraggableState { delta ->
-        if (delta < 0 && !isViewMode) {
-            offsetX += delta
-            if (offsetX < -deleteThreshold) {
-                offsetX = -deleteThreshold
-            }
-        }
-    }
 
     val historyLabel = set.previousSetInfo?.let {
         val performed = if (isCardio) formatDuration(it.reps) else it.reps.toString()
@@ -1245,16 +1235,20 @@ fun SwipeableSetRow(
             modifier = Modifier
                 .fillMaxWidth()
                 .graphicsLayer { translationX = offsetX }
-                .draggable(
-                    state = draggableState,
-                    orientation = Orientation.Horizontal,
+                .horizontalRowSwipe(
+                    enabled = !isViewMode,
+                    onDrag = { delta ->
+                        if (delta < 0) {
+                            offsetX = (offsetX + delta).coerceAtLeast(-deleteThreshold)
+                        }
+                    },
                     onDragStopped = {
-                        if (offsetX <= -deleteThreshold && !isViewMode && !set.isCompleted) {
+                        if (offsetX <= -deleteThreshold && !set.isCompleted) {
                             // The row is about to be removed: moving it back now would queue a
                             // re-placement for a node that is being detached.
                             onDeleteSet(set.uiKey)
                         } else {
-                            if (offsetX <= -deleteThreshold && !isViewMode) showDeleteConfirm = true
+                            if (offsetX <= -deleteThreshold) showDeleteConfirm = true
                             offsetX = 0f
                         }
                     }

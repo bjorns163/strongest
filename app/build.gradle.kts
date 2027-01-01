@@ -86,6 +86,14 @@ android {
         }
     }
 
+    bundle {
+        language {
+            // The app switches language itself (Settings → Language), so every translation has to
+            // be installed: split by language, Play would only ship the device's own.
+            enableSplit = false
+        }
+    }
+
     testOptions {
         unitTests {
             isIncludeAndroidResources = true

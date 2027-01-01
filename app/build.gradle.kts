@@ -15,8 +15,8 @@ android {
         applicationId = "com.strongest.app"
         minSdk = 26
         targetSdk = 37
-        versionCode = 11
-        versionName = "1.0.11"
+        versionCode = 12
+        versionName = "1.0.12"
 
         // The languages the app is translated into; keeps library strings (e.g. Material's) from
         // showing in a language the rest of the app isn't in. Add a code here with each new values-xx.

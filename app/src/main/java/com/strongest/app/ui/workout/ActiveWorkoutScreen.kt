@@ -1,5 +1,7 @@
 package com.strongest.app.ui.workout
 
+import androidx.compose.foundation.text.TextAutoSize
+import androidx.compose.ui.unit.sp
 import com.strongest.app.utils.CardioTimerState
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.ui.text.style.TextOverflow
@@ -993,7 +995,15 @@ fun ExerciseBlock(
                         modifier = Modifier.size(12.dp)
                     )
                 }
-                Text(stringResource(R.string.col_set), style = MaterialTheme.typography.labelSmall, modifier = Modifier.weight(0.3f), textAlign = TextAlign.Center)
+                // A narrow column: "Satz", "Série" and "Serie" shrink to fit instead of wrapping.
+                Text(
+                    stringResource(R.string.col_set),
+                    style = MaterialTheme.typography.labelSmall,
+                    modifier = Modifier.weight(0.3f),
+                    textAlign = TextAlign.Center,
+                    maxLines = 1,
+                    autoSize = TextAutoSize.StepBased(minFontSize = 7.sp, maxFontSize = MaterialTheme.typography.labelSmall.fontSize)
+                )
                 Text(stringResource(R.string.col_last), style = MaterialTheme.typography.labelSmall, modifier = Modifier.weight(0.8f), textAlign = TextAlign.Center)
                 Text(
                     if (isCardio) stringResource(R.string.col_level) else weightUnitLabel(weightUnit),

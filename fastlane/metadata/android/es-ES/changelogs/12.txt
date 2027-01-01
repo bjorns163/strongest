@@ -1,0 +1,5 @@
+• Historial: corrige la hora de fin de un entrenamiento terminado, si olvidaste cerrarlo.
+• Nuevo ejercicio de cardio: Swimming.
+• Deslizar para eliminar una serie vuelve a funcionar desde cualquier parte de la fila.
+• Corregido un cierre inesperado al deslizar hacia atrás sobre un menú abierto.
+• Varias correcciones y mejoras.

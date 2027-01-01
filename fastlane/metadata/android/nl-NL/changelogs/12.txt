@@ -1,0 +1,5 @@
+• Geschiedenis: pas aan wanneer een afgeronde workout eindigde, voor een workout die je vergat af te sluiten.
+• Nieuwe cardio-oefening: Swimming.
+• Vegen om een set te verwijderen werkt weer vanaf elke plek op de rij.
+• Crash opgelost bij terugvegen over een geopend menu.
+• Diverse fixes en verbeteringen.

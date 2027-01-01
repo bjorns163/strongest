@@ -1,6 +1,6 @@
-• Strongest now speaks Dutch, German, French, Spanish and Portuguese. Pick a language in Settings → Language.
-• Progress tab: see which muscles are ready to train.
-• History tab: filter by date range.
-• Progression can now follow an exercise across routines (Settings → Progression).
-• Cardio sets have a timer: tap start, pause when needed, and the time you did is logged.
+• History: fix when a finished workout ended, for a workout you forgot to close.
+• New cardio exercise: Swimming.
+• Swipe to delete a set works from anywhere on the row again.
+• Fixed a crash when swiping back over an open menu.
+• Picking a language in Settings now always switches the whole app.
 • Some fixes and improvements.

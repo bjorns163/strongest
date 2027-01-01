@@ -1,0 +1,5 @@
+• Verlauf: das Ende eines abgeschlossenen Workouts korrigieren, falls du vergessen hast, es zu beenden.
+• Neue Cardio-Übung: Swimming.
+• Wischen zum Löschen eines Satzes funktioniert wieder überall in der Zeile.
+• Absturz beim Zurückwischen über ein geöffnetes Menü behoben.
+• Kleinere Korrekturen und Verbesserungen.

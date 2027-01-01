@@ -123,9 +123,9 @@ fun computeAllWorkoutPrs(rows: List<HistorySetRow>): Map<Long, List<WorkoutPrInf
     var maxVolume = 0f
     val result = mutableMapOf<Long, List<WorkoutPrInfo>>()
 
-    for ((workoutId, workoutRows) in workouts) {
+    for ([workoutId, workoutRows] in workouts) {
         val prs = mutableListOf<WorkoutPrInfo>()
-        for ((exId, exRows) in workoutRows.groupBy { it.exerciseId }) {
+        for ([exId, exRows] in workoutRows.groupBy { it.exerciseId }) {
             val first = exRows.first()
             val bests = bestsByExercise.getOrPut(exId) { ExerciseBests() }
             val sets = exRows.mapNotNull { r ->
@@ -160,7 +160,7 @@ private fun strengthPrs(sets: List<Pair<Float, Int>>, bests: ExerciseBests): Lis
     val loaded = sets.filter { it.first > 0f }
     val bodyweight = sets.filter { it.first <= 0f }
 
-    loaded.maxWithOrNull(compareBy({ it.first }, { it.second }))?.let { (w, reps) ->
+    loaded.maxWithOrNull(compareBy({ it.first }, { it.second }))?.let { [w, reps] ->
         if (w > bests.weight) {
             prs.add(WorkoutPrInfo(PrKind.WEIGHT, weightKg = w, reps = reps))
             bests.weight = w
@@ -179,12 +179,12 @@ private fun strengthPrs(sets: List<Pair<Float, Int>>, bests: ExerciseBests): Lis
     // A weight lifted for the first time sets a baseline, not a reps record: otherwise every new
     // weight would be a PR. Report the heaviest weight that improved.
     val repsByWeight = loaded.groupBy { weightKey(it.first) }
-        .mapValues { (_, s) -> s.maxBy { it.second } }
+        .mapValues { [_, s] -> s.maxBy { it.second } }
     repsByWeight.entries
-        .filter { (key, set) -> bests.repsAtWeight[key]?.let { set.second > it } == true }
+        .filter { [key, set] -> bests.repsAtWeight[key]?.let { set.second > it } == true }
         .maxByOrNull { it.value.first }
-        ?.let { (_, set) -> prs.add(WorkoutPrInfo(PrKind.REPS_AT_WEIGHT, weightKg = set.first, reps = set.second)) }
-    for ((key, set) in repsByWeight) {
+        ?.let { [_, set] -> prs.add(WorkoutPrInfo(PrKind.REPS_AT_WEIGHT, weightKg = set.first, reps = set.second)) }
+    for ([key, set] in repsByWeight) {
         bests.repsAtWeight[key] = maxOf(bests.repsAtWeight[key] ?: 0, set.second)
     }
 
@@ -195,7 +195,7 @@ private fun strengthPrs(sets: List<Pair<Float, Int>>, bests: ExerciseBests): Lis
         }
     }
 
-    loaded.maxByOrNull { it.first * it.second }?.let { (w, reps) ->
+    loaded.maxByOrNull { it.first * it.second }?.let { [w, reps] ->
         val volume = w * reps
         if (volume > bests.setVolume) {
             prs.add(WorkoutPrInfo(PrKind.SET_VOLUME, weightKg = w, reps = reps, volumeKg = volume))
@@ -214,13 +214,13 @@ private fun strengthPrs(sets: List<Pair<Float, Int>>, bests: ExerciseBests): Lis
 /** Cardio keeps the machine level in the weight column and the duration in seconds in reps. */
 private fun cardioPrs(sets: List<Pair<Float, Int>>, bests: ExerciseBests): List<WorkoutPrInfo> {
     val prs = mutableListOf<WorkoutPrInfo>()
-    sets.maxWithOrNull(compareBy({ it.second }, { it.first }))?.let { (level, seconds) ->
+    sets.maxWithOrNull(compareBy({ it.second }, { it.first }))?.let { [level, seconds] ->
         if (seconds > bests.cardioSeconds) {
             prs.add(WorkoutPrInfo(PrKind.CARDIO_DURATION, weightKg = level, reps = seconds))
             bests.cardioSeconds = seconds
         }
     }
-    sets.filter { it.first > 0f }.maxWithOrNull(compareBy({ it.first }, { it.second }))?.let { (level, seconds) ->
+    sets.filter { it.first > 0f }.maxWithOrNull(compareBy({ it.first }, { it.second }))?.let { [level, seconds] ->
         if (level > bests.cardioLevel) {
             prs.add(WorkoutPrInfo(PrKind.CARDIO_LEVEL, weightKg = level, reps = seconds))
             bests.cardioLevel = level

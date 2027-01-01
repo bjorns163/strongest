@@ -37,7 +37,7 @@ import kotlin.math.sqrt
 
 /**
  * Heat scale, cold to hot. The untrained end is theme-aware — it is the body's own
- * colour, so an untrained muscle reads as "part of the body" rather than as data.
+ * color, so an untrained muscle reads as "part of the body" rather than as data.
  */
 private val HEAT_STOPS = listOf(
     Color(0xFFFDC9B7),
@@ -154,7 +154,7 @@ private fun DrawScope.drawAnatomy(
 
         drawPath(anatomy.body, color = bodyColor)
         clipPath(anatomy.body) {
-            for ((group, path) in anatomy.muscles) {
+            for ([group, path] in anatomy.muscles) {
                 val focused = selected == group
                 val fill = colorFor(group)
                 // Muscles other than the focused one step back so the marked one reads.
@@ -164,7 +164,7 @@ private fun DrawScope.drawAnatomy(
             // Ring the focused muscle last, so nothing draws over the marker.
             if (selected != null) {
                 val marker = Stroke(width = stroke.width * 2.2f)
-                for ((group, path) in anatomy.muscles) {
+                for ([group, path] in anatomy.muscles) {
                     if (group == selected) drawPath(path, color = markerColor, style = marker)
                 }
             }
@@ -223,7 +223,7 @@ private fun hitTestMuscle(
     val anatomy = buildAnatomy(figure, view, drawW, drawH)
     var best: MuscleGroup? = null
     var bestArea = Float.MAX_VALUE
-    for ((group, path) in anatomy.muscles) {
+    for ([group, path] in anatomy.muscles) {
         val b = path.getBounds()
         if (!b.contains(local)) continue
         val area = b.width * b.height

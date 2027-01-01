@@ -41,10 +41,8 @@ import androidx.compose.ui.draw.clip
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
-import androidx.core.content.ContextCompat
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.strongest.app.R
-import com.strongest.app.data.model.Equipment
 import com.strongest.app.data.model.MuscleGroup
 import com.strongest.app.ui.components.label
 import com.strongest.app.ui.components.lastPerformedLabel

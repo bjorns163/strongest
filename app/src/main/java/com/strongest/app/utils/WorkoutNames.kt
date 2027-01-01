@@ -25,7 +25,7 @@ fun renamedWorkoutName(
 
 /**
  * The "Morning %1$s" style formats routine workouts are named with, in every language the app has,
- * so a workout started before a language switch is still recognised.
+ * so a workout started before a language switch is still recognized.
  */
 fun routineWorkoutNameFormats(context: Context): Set<String> {
     val ids = listOf(

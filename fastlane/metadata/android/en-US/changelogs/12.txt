@@ -1,0 +1,5 @@
+• History: fix when a finished workout ended, for a workout you forgot to close.
+• New cardio exercise: Swimming.
+• Swipe to delete a set works from anywhere on the row again.
+• Fixed a crash when swiping back over an open menu.
+• Some fixes and improvements.

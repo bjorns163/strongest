@@ -80,7 +80,7 @@ fun CaliperBodyFatDialog(
         mutableStateOf(if (profile.birthYear > 0) profile.birthYear.toString() else "")
     }
     val values = remember { mutableStateMapOf<SkinfoldSite, String>() }
-    // Normalised so "12,5" and "15.5" typed in one session read the same in the result and notes.
+    // Normalized so "12,5" and "15.5" typed in one session read the same in the result and notes.
     fun displayValue(site: SkinfoldSite): String =
         values[site]?.let(::parseDecimalInput)?.let { formatDecimal(it) } ?: "-"
     var step by remember { mutableIntStateOf(0) }

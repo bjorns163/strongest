@@ -91,7 +91,7 @@ class HistoryRangeFilterTest {
         backgroundScope.launch { vm.filteredWorkouts.collect {} }
         runCurrent()
 
-        // Passed the wrong way round on purpose: the range is normalised.
+        // Passed the wrong way round on purpose: the range is normalized.
         vm.setCustomRange(addDays(today, -2), addDays(today, -20))
         runCurrent()
 

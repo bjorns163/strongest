@@ -5,7 +5,6 @@ import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import androidx.core.content.ContextCompat
-import androidx.core.net.toUri
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.strongest.app.R
@@ -358,7 +357,7 @@ class ActiveWorkoutViewModel @Inject constructor(
 
     private fun completeCurrentSetFromNotification() {
         val next = findNextUncompletedSet() ?: return
-        val (ex, set) = next
+        val [ex, set] = next
         val setIndex = ex.sets.indexOf(set)
         if (setIndex >= 0) {
             // Same rule as the in-app prompt after ticking a set.
@@ -408,7 +407,7 @@ class ActiveWorkoutViewModel @Inject constructor(
         val rating = pendingRatingSet(s)
         WorkoutNotificationBus.publish(
             if (rating == null) base else {
-                val (ex, set) = rating
+                val [ex, set] = rating
                 WorkoutNotificationState.RateSet(
                     workoutName = name,
                     workoutStartTime = s.startTime,
@@ -440,7 +439,7 @@ class ActiveWorkoutViewModel @Inject constructor(
         if (s.isTimerRunning && s.timerRemainingSeconds > 0) {
             val next = findNextUncompletedSet()
             val notif = if (next != null) {
-                val (ex, set) = next
+                val [ex, set] = next
                 WorkoutNotificationState.Resting(
                     workoutName = name,
                     workoutStartTime = s.startTime,
@@ -461,7 +460,7 @@ class ActiveWorkoutViewModel @Inject constructor(
         val next = findNextUncompletedSet()
         return when {
             next != null -> {
-                val (ex, set) = next
+                val [ex, set] = next
                 WorkoutNotificationState.SetReady(
                     workoutName = name,
                     workoutStartTime = s.startTime,
@@ -549,7 +548,7 @@ class ActiveWorkoutViewModel @Inject constructor(
     }
 
     override fun onCleared() {
-        // Left the screen mid-edit without saving: undo it. viewModelScope is already cancelled.
+        // Left the screen mid-edit without saving: undo it. viewModelScope is already canceled.
         historyEditSnapshot?.let { snapshot ->
             historyEditSnapshot = null
             CoroutineScope(SupervisorJob() + Dispatchers.IO).launch { repository.restoreWorkout(snapshot) }
@@ -559,7 +558,6 @@ class ActiveWorkoutViewModel @Inject constructor(
         // timer keeps running and the notification stays up, minus the set/finish actions that
         // need this screen, until the workout is reopened.
         if (isServiceStarted) WorkoutNotificationBus.detach()
-        super.onCleared()
     }
 
     // The screen re-runs its load effect every time it re-enters composition (e.g. back from the
@@ -726,7 +724,7 @@ class ActiveWorkoutViewModel @Inject constructor(
                         workoutExerciseId = workoutExerciseId,
                         exerciseName = exercise?.name ?: context.getString(R.string.unknown_exercise),
                         muscleGroup = exercise?.muscleGroup ?: MuscleGroup.OTHER,
-                        equipment = exercise?.equipment ?: com.strongest.app.data.model.Equipment.NONE,
+                        equipment = exercise?.equipment ?: Equipment.NONE,
                         type = exercise?.type ?: ExerciseType.ISOLATION,
                         noteText = note?.noteText ?: "",
                         sets = prefillSuggestion(workoutExerciseId, uiSets, suggestion),
@@ -795,7 +793,7 @@ class ActiveWorkoutViewModel @Inject constructor(
                     workoutExerciseId = exerciseWithSets.workoutExercise.id,
                     exerciseName = exercise?.name ?: context.getString(R.string.unknown_exercise),
                     muscleGroup = exercise?.muscleGroup ?: MuscleGroup.OTHER,
-                    equipment = exercise?.equipment ?: com.strongest.app.data.model.Equipment.NONE,
+                    equipment = exercise?.equipment ?: Equipment.NONE,
                     type = exercise?.type ?: ExerciseType.ISOLATION,
                     noteText = note?.noteText ?: "",
                     sets = setsToShow.map { set ->
@@ -866,7 +864,7 @@ class ActiveWorkoutViewModel @Inject constructor(
                 workoutExerciseId = workoutExerciseId,
                 exerciseName = exercise?.name ?: context.getString(R.string.unknown_exercise),
                 muscleGroup = exercise?.muscleGroup ?: MuscleGroup.OTHER,
-                equipment = exercise?.equipment ?: com.strongest.app.data.model.Equipment.NONE,
+                equipment = exercise?.equipment ?: Equipment.NONE,
                 type = exercise?.type ?: ExerciseType.ISOLATION,
                 noteText = note?.noteText ?: "",
                 sets = prefillSuggestion(workoutExerciseId, uiSets, suggestion),
@@ -927,7 +925,7 @@ class ActiveWorkoutViewModel @Inject constructor(
                         workoutExerciseId = workoutExerciseId,
                         exerciseName = exercise?.name ?: context.getString(R.string.unknown_exercise),
                         muscleGroup = exercise?.muscleGroup ?: MuscleGroup.OTHER,
-                        equipment = exercise?.equipment ?: com.strongest.app.data.model.Equipment.NONE,
+                        equipment = exercise?.equipment ?: Equipment.NONE,
                         type = exercise?.type ?: ExerciseType.ISOLATION,
                         noteText = note?.noteText ?: "",
                         sets = prefillSuggestion(workoutExerciseId, uiSets, suggestion),
@@ -1025,7 +1023,7 @@ class ActiveWorkoutViewModel @Inject constructor(
             // Adding from the calculator replaces the warm-ups this exercise already has instead
             // of stacking a second batch on top of them. Completed warm-ups are work the user
             // actually did, so those stay; only the untouched ones are swapped out.
-            val (existingWarmUps, workingSets) = exercise.sets.partition { it.setType == SetType.WARM_UP }
+            val [existingWarmUps, workingSets] = exercise.sets.partition { it.setType == SetType.WARM_UP }
             val keptWarmUps = existingWarmUps.filter { it.isCompleted }
             for (stale in existingWarmUps.filter { !it.isCompleted }) {
                 val staleId = stale.setId ?: continue
@@ -1076,7 +1074,7 @@ class ActiveWorkoutViewModel @Inject constructor(
     private suspend fun persistSetNow(workoutExerciseId: Long, set: SetUi) {
         val id = set.setId ?: return
         repository.updateSet(
-            com.strongest.app.data.model.SetLog(
+            SetLog(
                 id = id,
                 workoutExerciseId = workoutExerciseId,
                 setNumber = set.setNumber,
@@ -1208,7 +1206,7 @@ class ActiveWorkoutViewModel @Inject constructor(
 
             val resolvedSetId = if (set.setId != null) {
                 repository.updateSet(
-                    com.strongest.app.data.model.SetLog(
+                    SetLog(
                         id = set.setId,
                         workoutExerciseId = workoutExerciseId,
                         setNumber = set.setNumber,
@@ -1267,7 +1265,7 @@ class ActiveWorkoutViewModel @Inject constructor(
     }
 
     private fun startNextCardioSetFromNotification() {
-        val (ex, set) = findNextUncompletedSet() ?: return
+        val [ex, set] = findNextUncompletedSet() ?: return
         if (ex.muscleGroup != MuscleGroup.CARDIO) return
         startCardioSet(ex.workoutExerciseId, ex.sets.indexOf(set))
     }
@@ -1349,7 +1347,7 @@ class ActiveWorkoutViewModel @Inject constructor(
 
         if (set.setId != null) {
             repository.deleteSet(
-                com.strongest.app.data.model.SetLog(
+                SetLog(
                     id = set.setId,
                     workoutExerciseId = workoutExerciseId,
                     setNumber = set.setNumber,
@@ -1520,14 +1518,14 @@ class ActiveWorkoutViewModel @Inject constructor(
                 val workoutExerciseIds = workoutExercises.map { it.exerciseId }
                 hasStructuralChanges = routineExerciseIds != workoutExerciseIds
                 if (!hasStructuralChanges) {
-                    outer@ for ((idx, we) in workoutExercises.withIndex()) {
+                    outer@ for ([idx, we] in workoutExercises.withIndex()) {
                         val re = routineFull.exercises[idx]
                         val routineSets = routineFull.sets[re.id] ?: emptyList()
                         if (routineSets.size != we.sets.size) {
                             hasValueChanges = true
                             break
                         }
-                        for ((sIdx, ws) in we.sets.withIndex()) {
+                        for ([sIdx, ws] in we.sets.withIndex()) {
                             val rs = routineSets[sIdx]
                             if (rs.weight != ws.weight || rs.reps != ws.reps || rs.setType != ws.setType) {
                                 hasValueChanges = true
@@ -1573,7 +1571,7 @@ class ActiveWorkoutViewModel @Inject constructor(
                 // exercises the routine has is what "Update full routine" is for.
                 val remaining = _state.value.workoutExercises
                     .groupBy { it.exerciseId }
-                    .mapValues { (_, list) -> ArrayDeque(list) }
+                    .mapValues { [_, list] -> ArrayDeque(list) }
                 val setsByPosition = routineExercises.map { re ->
                     remaining[re.exerciseId]?.removeFirstOrNull()?.sets
                         ?.takeIf { it.isNotEmpty() }
@@ -1600,7 +1598,7 @@ class ActiveWorkoutViewModel @Inject constructor(
             val routineId = _state.value.sourceRoutineId
             val routine = routineId?.let { repository.getRoutineById(it) }
             if (routineId != null && routine != null) {
-                val (exercises, setsMap) = buildRoutineFromWorkout()
+                val [exercises, setsMap] = buildRoutineFromWorkout()
                 repository.saveRoutineExercises(routineId, exercises, setsMap)
                 repository.updateRoutine(routine.copy(updatedAt = System.currentTimeMillis()))
             }
@@ -1622,7 +1620,7 @@ class ActiveWorkoutViewModel @Inject constructor(
         viewModelScope.launch {
             val trimmed = name.trim()
             if (trimmed.isNotEmpty()) {
-                val (exercises, setsMap) = buildRoutineFromWorkout()
+                val [exercises, setsMap] = buildRoutineFromWorkout()
                 val routineId = repository.saveRoutine(trimmed, "", exercises, setsMap)
                 linkToNewRoutine(routineId, trimmed)
             }
@@ -1911,6 +1909,20 @@ class ActiveWorkoutViewModel @Inject constructor(
         }
     }
 
+    /**
+     * Sets when a finished workout ended, e.g. one left running for hours by mistake. Unlike the
+     * start time this changes the duration. An end before the start is moved up to the start.
+     */
+    fun updateWorkoutEndTime(newEndMillis: Long) {
+        viewModelScope.launch {
+            val workoutId = _state.value.workoutId ?: return@launch
+            val workout = repository.getWorkoutById(workoutId) ?: return@launch
+            val newEnd = newEndMillis.coerceAtLeast(workout.startTime)
+            repository.updateWorkout(workout.copy(endTime = newEnd))
+            _state.update { it.copy(endTime = newEnd) }
+        }
+    }
+
     fun cancelWorkout(onCancelled: () -> Unit) {
         // Deleting below would otherwise also trip the deleted-elsewhere watcher.
         isCancelling = true
@@ -2004,7 +2016,7 @@ class ActiveWorkoutViewModel @Inject constructor(
         }
     }
 
-    /** Tapping the suggestion: fill it in now (e.g. after editing, or with auto-fill off). */
+    /** Tapping the suggestion: fill it in now (e.g. after editing, or with autofill off). */
     fun applySuggestion(workoutExerciseId: Long) {
         viewModelScope.launch {
             val exercise = _state.value.workoutExercises

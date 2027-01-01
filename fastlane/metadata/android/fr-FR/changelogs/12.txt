@@ -1,0 +1,5 @@
+• Historique : corrigez l'heure de fin d'une séance terminée, si vous avez oublié de la clôturer.
+• Nouvel exercice cardio : Swimming.
+• Balayer pour supprimer une série fonctionne à nouveau depuis n'importe où sur la ligne.
+• Correction d'un plantage lors d'un retour par balayage sur un menu ouvert.
+• Diverses corrections et améliorations.

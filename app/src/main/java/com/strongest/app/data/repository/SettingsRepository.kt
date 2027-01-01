@@ -281,7 +281,7 @@ class SettingsRepository @Inject constructor(
     suspend fun setAvailablePlates(unit: WeightUnit, plates: Map<Float, Int>) {
         context.dataStore.edit { preferences ->
             val key = if (unit == WeightUnit.KG) AVAILABLE_KG_PLATES_KEY else AVAILABLE_LBS_PLATES_KEY
-            preferences[key] = plates.map { (weight, qty) -> "${weight}:${qty}" }.toSet()
+            preferences[key] = plates.map { [weight, qty] -> "${weight}:${qty}" }.toSet()
         }
     }
 
@@ -367,8 +367,8 @@ class SettingsRepository @Inject constructor(
             preferences[KEEP_SCREEN_ON_KEY] = settings.keepScreenOn
             preferences[RPE_TRACKING_ENABLED_KEY] = settings.rpeTrackingEnabled
             preferences[WORKOUT_NOTIFICATION_ENABLED_KEY] = settings.workoutNotificationEnabled
-            preferences[AVAILABLE_KG_PLATES_KEY] = settings.availableKgPlates.map { (w, q) -> "${w}:${q}" }.toSet()
-            preferences[AVAILABLE_LBS_PLATES_KEY] = settings.availableLbsPlates.map { (w, q) -> "${w}:${q}" }.toSet()
+            preferences[AVAILABLE_KG_PLATES_KEY] = settings.availableKgPlates.map { [w, q] -> "${w}:${q}" }.toSet()
+            preferences[AVAILABLE_LBS_PLATES_KEY] = settings.availableLbsPlates.map { [w, q] -> "${w}:${q}" }.toSet()
             preferences[ONE_RM_FORMULA_KEY] = settings.oneRmFormula.name
             preferences[RECOVERY_BY_MUSCLE_KEY] =
                 settings.recoveryHoursByMuscle.entries.joinToString(";") { "${it.key.name}:${it.value}" }

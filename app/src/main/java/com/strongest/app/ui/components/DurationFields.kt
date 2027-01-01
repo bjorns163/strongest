@@ -152,7 +152,7 @@ fun DurationTextField(
 }
 
 /**
- * The same masked clock entry as [DurationTextField], laid out as a full-width labelled field for
+ * The same masked clock entry as [DurationTextField], laid out as a full-width labeled field for
  * the settings dialogs, and selecting its contents on focus for the same reason.
  *
  * It takes focus as soon as it appears. Opening one of these dialogs is already the decision to

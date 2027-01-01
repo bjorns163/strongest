@@ -4,12 +4,10 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.res.pluralStringResource
@@ -17,8 +15,6 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
 import com.strongest.app.utils.daySlotCount
-import com.strongest.app.utils.parseDecimalInput
-import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import com.strongest.app.R
@@ -80,53 +76,6 @@ fun ExercisePickerItem(
                 .padding(bottom = 16.dp)
         )
     }
-}
-
-@Composable
-fun WeightTextField(
-    value: Float,
-    onValueChange: (Float) -> Unit,
-    label: String = stringResource(R.string.weight),
-    modifier: Modifier = Modifier,
-    unit: String = "kg"
-) {
-    OutlinedTextField(
-        value = if (value == 0f) "" else value.toString(),
-        onValueChange = { input ->
-            if (input.isEmpty()) {
-                onValueChange(0f)
-            } else {
-                parseDecimalInput(input)?.let { onValueChange(it) }
-            }
-        },
-        label = { Text(label) },
-        suffix = { Text(unit) },
-        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Decimal),
-        singleLine = true,
-        modifier = modifier
-    )
-}
-
-@Composable
-fun RepsTextField(
-    value: Int,
-    onValueChange: (Int) -> Unit,
-    modifier: Modifier = Modifier
-) {
-    OutlinedTextField(
-        value = if (value == 0) "" else value.toString(),
-        onValueChange = { input ->
-            if (input.isEmpty()) {
-                onValueChange(0)
-            } else {
-                input.toIntOrNull()?.let { onValueChange(it) }
-            }
-        },
-        label = { Text(stringResource(R.string.reps)) },
-        keyboardOptions = KeyboardOptions(keyboardType = KeyboardType.Number),
-        singleLine = true,
-        modifier = modifier
-    )
 }
 
 @Composable

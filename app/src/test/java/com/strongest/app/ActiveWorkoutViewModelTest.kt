@@ -337,7 +337,7 @@ class ActiveWorkoutViewModelTest {
 
         val details = WorkoutWithDetails(
             workout = workout,
-            exercises = pairs.mapIndexed { idx, (exerciseId, workoutExerciseId) ->
+            exercises = pairs.mapIndexed { idx, [exerciseId, workoutExerciseId] ->
                 WorkoutExerciseWithSets(
                     workoutExercise = WorkoutExercise(
                         id = workoutExerciseId,
@@ -362,7 +362,7 @@ class ActiveWorkoutViewModelTest {
         )
         `when`(repository.getWorkoutWithDetails(workoutId)).thenReturn(details)
 
-        pairs.forEach { (exerciseId, _) ->
+        pairs.forEach { [exerciseId, _] ->
             `when`(repository.getExerciseById(exerciseId))
                 .thenReturn(exercise(exerciseId, "Exercise $exerciseId"))
             `when`(repository.getPreviousSessionSets(exerciseId)).thenReturn(emptyList())
@@ -423,6 +423,45 @@ class ActiveWorkoutViewModelTest {
         val replaced = vm.state.value.workoutExercises.single()
         assertEquals(2L, replaced.exerciseId)
         assertEquals("", replaced.noteText)
+    }
+
+    /** A finished workout that was left running: started at 1000, ended seven hours later. */
+    private suspend fun seedFinishedWorkout(vm: ActiveWorkoutViewModel): Workout {
+        val workout = Workout(id = 5L, workoutName = "Workout", startTime = 1000L, endTime = 1000L + 7 * HOUR, isOngoing = false)
+        `when`(repository.getWorkoutById(5L)).thenReturn(workout)
+        vm.loadCompletedWorkout(5L)
+        return workout
+    }
+
+    @Test
+    fun `editing a finished workout's end time shortens it`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+        val workout = seedFinishedWorkout(vm)
+        advanceUntilIdle()
+
+        vm.updateWorkoutEndTime(1000L + HOUR)
+        advanceUntilIdle()
+
+        verify(repository).updateWorkout(workout.copy(endTime = 1000L + HOUR))
+        assertEquals(1000L + HOUR, vm.state.value.endTime)
+        assertEquals(1000L, vm.state.value.startTime)
+    }
+
+    @Test
+    fun `an end time before the start is moved up to the start`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+        val workout = seedFinishedWorkout(vm)
+        advanceUntilIdle()
+
+        vm.updateWorkoutEndTime(500L)
+        advanceUntilIdle()
+
+        verify(repository).updateWorkout(workout.copy(endTime = 1000L))
+        assertEquals(1000L, vm.state.value.endTime)
     }
 
     /** Loads workout 5 with one cardio exercise (workoutExercise 10): one set, level 5 for 20:00. */
@@ -722,7 +761,7 @@ class ActiveWorkoutViewModelTest {
     }
 
     @Test
-    fun `with auto-fill off the suggestion is shown but the sets keep the routine numbers`() = runTest(dispatcher) {
+    fun `with autofill off the suggestion is shown but the sets keep the routine numbers`() = runTest(dispatcher) {
         `when`(settingsRepository.settingsFlow).thenReturn(
             flowOf(
                 AppSettings(
@@ -894,3 +933,5 @@ class ActiveWorkoutViewModelTest {
         verify(repository, never()).addExerciseToWorkout(anyLong(), eq(2L), org.mockito.ArgumentMatchers.anyInt())
     }
 }
+
+private const val HOUR = 60 * 60 * 1000L

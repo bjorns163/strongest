@@ -1,5 +1,7 @@
 package com.strongest.app.ui.workout
 
+import androidx.compose.foundation.text.TextAutoSize
+import androidx.compose.ui.unit.sp
 import com.strongest.app.utils.CardioTimerState
 import androidx.compose.material3.LocalContentColor
 import androidx.compose.ui.text.style.TextOverflow
@@ -15,9 +17,6 @@ import androidx.compose.animation.shrinkVertically
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.combinedClickable
-import androidx.compose.foundation.gestures.Orientation
-import androidx.compose.foundation.gestures.draggable
-import androidx.compose.foundation.gestures.rememberDraggableState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -102,6 +101,7 @@ import com.strongest.app.ui.components.TopBarCancelAction
 import com.strongest.app.ui.components.TopBarConfirmAction
 import com.strongest.app.ui.components.DurationTextField
 import com.strongest.app.ui.components.NumberTextField
+import com.strongest.app.ui.components.horizontalRowSwipe
 import com.strongest.app.ui.exercise.ExercisePickerResultHolder
 import com.strongest.app.ui.theme.LocalSuccessColor
 import com.strongest.app.utils.displayToKg
@@ -121,7 +121,6 @@ import android.os.Build
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.core.app.ActivityCompat
@@ -272,7 +271,9 @@ fun ActiveWorkoutScreen(
             confirmButton = {
                 TextButton(onClick = {
                     showNotificationRationale = false
-                    requestPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                        requestPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                    }
                     canStartWorkout = true
                 }) {
                     Text(stringResource(R.string.allow))
@@ -534,9 +535,18 @@ fun ActiveWorkoutScreen(
                     )
                 }
                 if (state.isEditingHistory) {
-                    StartTimeEditor(
-                        startTime = state.startTime,
+                    WorkoutTimeEditor(
+                        label = stringResource(R.string.started_label),
+                        pickerTitle = stringResource(R.string.pick_start_time),
+                        time = state.startTime,
                         onChange = { viewModel.updateWorkoutStartTime(it) }
+                    )
+                    // A workout left running by mistake can be cut back to when it actually ended.
+                    WorkoutTimeEditor(
+                        label = stringResource(R.string.ended_label),
+                        pickerTitle = stringResource(R.string.pick_end_time),
+                        time = state.endTime ?: System.currentTimeMillis(),
+                        onChange = { viewModel.updateWorkoutEndTime(it) }
                     )
                 } else if (!state.isViewMode && state.startTime > 0L) {
                     WorkoutTimer(startTime = state.startTime)
@@ -651,7 +661,7 @@ fun ActiveWorkoutScreen(
                     }
                     CardioTimerBar(
                         timer = timer,
-                        title = timed?.let { (ex, set) ->
+                        title = timed?.let { [ex, set] ->
                             stringResource(
                                 R.string.notification_cardio_detail,
                                 ex.exerciseName,
@@ -687,8 +697,8 @@ fun ActiveWorkoutScreen(
 fun SelectableTextField(
     value: String,
     onValueChange: (String) -> Unit,
-    placeholder: String = "",
     modifier: Modifier = Modifier,
+    placeholder: String = "",
     textStyle: androidx.compose.ui.text.TextStyle = MaterialTheme.typography.bodyMedium
 ) {
     var isFocused by remember { mutableStateOf(false) }
@@ -985,7 +995,15 @@ fun ExerciseBlock(
                         modifier = Modifier.size(12.dp)
                     )
                 }
-                Text(stringResource(R.string.col_set), style = MaterialTheme.typography.labelSmall, modifier = Modifier.weight(0.3f), textAlign = TextAlign.Center)
+                // A narrow column: "Satz", "Série" and "Serie" shrink to fit instead of wrapping.
+                Text(
+                    stringResource(R.string.col_set),
+                    style = MaterialTheme.typography.labelSmall,
+                    modifier = Modifier.weight(0.3f),
+                    textAlign = TextAlign.Center,
+                    maxLines = 1,
+                    autoSize = TextAutoSize.StepBased(minFontSize = 7.sp, maxFontSize = MaterialTheme.typography.labelSmall.fontSize)
+                )
                 Text(stringResource(R.string.col_last), style = MaterialTheme.typography.labelSmall, modifier = Modifier.weight(0.8f), textAlign = TextAlign.Center)
                 Text(
                     if (isCardio) stringResource(R.string.col_level) else weightUnitLabel(weightUnit),
@@ -1201,14 +1219,6 @@ fun SwipeableSetRow(
 
     val deleteThreshold = 120f
 
-    val draggableState = rememberDraggableState { delta ->
-        if (delta < 0 && !isViewMode) {
-            offsetX += delta
-            if (offsetX < -deleteThreshold) {
-                offsetX = -deleteThreshold
-            }
-        }
-    }
 
     val historyLabel = set.previousSetInfo?.let {
         val performed = if (isCardio) formatDuration(it.reps) else it.reps.toString()
@@ -1245,16 +1255,20 @@ fun SwipeableSetRow(
             modifier = Modifier
                 .fillMaxWidth()
                 .graphicsLayer { translationX = offsetX }
-                .draggable(
-                    state = draggableState,
-                    orientation = Orientation.Horizontal,
+                .horizontalRowSwipe(
+                    enabled = !isViewMode,
+                    onDrag = { delta ->
+                        if (delta < 0) {
+                            offsetX = (offsetX + delta).coerceAtLeast(-deleteThreshold)
+                        }
+                    },
                     onDragStopped = {
-                        if (offsetX <= -deleteThreshold && !isViewMode && !set.isCompleted) {
+                        if (offsetX <= -deleteThreshold && !set.isCompleted) {
                             // The row is about to be removed: moving it back now would queue a
                             // re-placement for a node that is being detached.
                             onDeleteSet(set.uiKey)
                         } else {
-                            if (offsetX <= -deleteThreshold && !isViewMode) showDeleteConfirm = true
+                            if (offsetX <= -deleteThreshold) showDeleteConfirm = true
                             offsetX = 0f
                         }
                     }
@@ -1455,15 +1469,7 @@ private fun WorkoutTimer(startTime: Long) {
     LaunchedEffect(startTime) {
         while (true) {
             val elapsed = System.currentTimeMillis() - startTime
-            val totalSeconds = (elapsed / 1000).toInt()
-            val minutes = totalSeconds / 60
-            val seconds = totalSeconds % 60
-            val hours = minutes / 60
-            elapsedText = if (hours > 0) {
-                String.format("%d:%02d:%02d", hours, minutes % 60, seconds)
-            } else {
-                String.format("%02d:%02d", minutes, seconds)
-            }
+            elapsedText = formatDuration((elapsed / 1000).toInt())
             delay(1000)
         }
     }
@@ -1478,8 +1484,10 @@ private fun WorkoutTimer(startTime: Long) {
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun StartTimeEditor(
-    startTime: Long,
+fun WorkoutTimeEditor(
+    label: String,
+    pickerTitle: String,
+    time: Long,
     onChange: (Long) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -1487,16 +1495,16 @@ fun StartTimeEditor(
     var showTime by remember { mutableStateOf(false) }
     val dateFormat = rememberLocalizedDateFormat("MMMdyyyy")
     val timeFormat = java.text.SimpleDateFormat("HH:mm", androidx.compose.ui.platform.LocalConfiguration.current.locales[0])
-    val date = java.util.Date(if (startTime > 0L) startTime else System.currentTimeMillis())
+    val date = java.util.Date(if (time > 0L) time else System.currentTimeMillis())
 
     if (showDate) {
-        val datePickerState = rememberDatePickerState(initialSelectedDateMillis = startTime)
+        val datePickerState = rememberDatePickerState(initialSelectedDateMillis = time)
         DatePickerDialog(
             onDismissRequest = { showDate = false },
             confirmButton = {
                 TextButton(onClick = {
                     datePickerState.selectedDateMillis?.let { picked ->
-                        val cal = java.util.Calendar.getInstance().apply { timeInMillis = startTime }
+                        val cal = java.util.Calendar.getInstance().apply { timeInMillis = time }
                         val pickedCal = java.util.Calendar.getInstance().apply { timeInMillis = picked }
                         cal.set(java.util.Calendar.YEAR, pickedCal.get(java.util.Calendar.YEAR))
                         cal.set(java.util.Calendar.MONTH, pickedCal.get(java.util.Calendar.MONTH))
@@ -1515,7 +1523,7 @@ fun StartTimeEditor(
     }
 
     if (showTime) {
-        val cal = java.util.Calendar.getInstance().apply { timeInMillis = startTime }
+        val cal = java.util.Calendar.getInstance().apply { timeInMillis = time }
         val timeState = rememberTimePickerState(
             initialHour = cal.get(java.util.Calendar.HOUR_OF_DAY),
             initialMinute = cal.get(java.util.Calendar.MINUTE),
@@ -1523,11 +1531,11 @@ fun StartTimeEditor(
         )
         AlertDialog(
             onDismissRequest = { showTime = false },
-            title = { Text(stringResource(R.string.pick_start_time)) },
+            title = { Text(pickerTitle) },
             text = { TimePicker(state = timeState) },
             confirmButton = {
                 TextButton(onClick = {
-                    val c = java.util.Calendar.getInstance().apply { timeInMillis = startTime }
+                    val c = java.util.Calendar.getInstance().apply { timeInMillis = time }
                     c.set(java.util.Calendar.HOUR_OF_DAY, timeState.hour)
                     c.set(java.util.Calendar.MINUTE, timeState.minute)
                     c.set(java.util.Calendar.SECOND, 0)
@@ -1549,7 +1557,7 @@ fun StartTimeEditor(
         horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
         Text(
-            text = stringResource(R.string.started_label),
+            text = label,
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant
         )
@@ -1565,10 +1573,10 @@ fun StartTimeEditor(
 @Composable
 fun PrSummaryCard(
     prs: List<com.strongest.app.utils.WorkoutPrInfo>,
-    weightUnit: com.strongest.app.data.repository.WeightUnit,
+    weightUnit: WeightUnit,
     modifier: Modifier = Modifier
 ) {
-    val unitLabel = com.strongest.app.utils.weightUnitLabel(weightUnit)
+    val unitLabel = weightUnitLabel(weightUnit)
     Card(
         modifier = modifier
             .fillMaxWidth()
@@ -1595,25 +1603,25 @@ fun PrSummaryCard(
             Spacer(modifier = Modifier.height(8.dp))
             for (pr in prs) {
                 val name = pr.exerciseName ?: "?"
-                val w = com.strongest.app.utils.formatWeightForDisplay(pr.weightKg ?: 0f, weightUnit)
+                val w = formatWeightForDisplay(pr.weightKg ?: 0f, weightUnit)
                 val r = pr.reps ?: 0
-                val vol = com.strongest.app.utils.formatWeightForDisplay(pr.volumeKg ?: 0f, weightUnit)
+                val vol = formatWeightForDisplay(pr.volumeKg ?: 0f, weightUnit)
                 val text = when (pr.kind) {
                     com.strongest.app.utils.PrKind.WEIGHT -> stringResource(R.string.pr_heaviest_set, name, "$w $unitLabel", r)
                     com.strongest.app.utils.PrKind.ONE_RM ->
                         stringResource(
                             R.string.pr_estimated_1rm,
                             name,
-                            "${com.strongest.app.utils.formatWeightForDisplay(pr.oneRmKg ?: 0f, weightUnit)} $unitLabel"
+                            "${formatWeightForDisplay(pr.oneRmKg ?: 0f, weightUnit)} $unitLabel"
                         )
                     com.strongest.app.utils.PrKind.REPS_AT_WEIGHT -> stringResource(R.string.pr_reps_at_weight, name, "$w $unitLabel", r)
                     com.strongest.app.utils.PrKind.MAX_REPS -> stringResource(R.string.pr_max_reps, name, r)
                     com.strongest.app.utils.PrKind.SET_VOLUME -> stringResource(R.string.pr_set_volume, name, "$w $unitLabel", r, "$vol $unitLabel")
                     com.strongest.app.utils.PrKind.EXERCISE_VOLUME -> stringResource(R.string.pr_exercise_volume, name, "$vol $unitLabel")
                     com.strongest.app.utils.PrKind.CARDIO_DURATION ->
-                        stringResource(R.string.pr_longest_session, name, com.strongest.app.utils.formatDuration(r))
+                        stringResource(R.string.pr_longest_session, name, formatDuration(r))
                     com.strongest.app.utils.PrKind.CARDIO_LEVEL ->
-                        stringResource(R.string.pr_highest_level, name, w, com.strongest.app.utils.formatDuration(r))
+                        stringResource(R.string.pr_highest_level, name, w, formatDuration(r))
                     com.strongest.app.utils.PrKind.VOLUME -> stringResource(R.string.pr_workout_volume, "$vol $unitLabel")
                 }
                 Text(

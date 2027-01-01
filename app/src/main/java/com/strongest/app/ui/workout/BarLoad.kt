@@ -14,7 +14,7 @@ data class BarLoad(
 ) {
     /** Plate weight on one side. */
     val plateWeight: Float
-        get() = perSide.entries.fold(0f) { acc, (plate, count) -> acc + plate * count }
+        get() = perSide.entries.fold(0f) { acc, [plate, count] -> acc + plate * count }
 
     /** What the bar weighs as loaded. */
     val total: Float
@@ -53,12 +53,12 @@ fun BarLoad.cleared(): BarLoad = copy(perSide = emptyMap())
  * longer fit. Used when the bar or the single-side mode changes underneath a load.
  */
 fun BarLoad.constrainedTo(availablePlates: Map<Float, Int>): BarLoad = copy(
-    perSide = perSide.mapValues { (plate, count) ->
+    perSide = perSide.mapValues { [plate, count] ->
         count.coerceAtMost(maxPerSide(availablePlates[plate] ?: 0, singleSide))
     }.filterValues { it > 0 }
 )
 
-/** The closest load to [target] that the available plates allow — the auto-fill. */
+/** The closest load to [target] that the available plates allow — the autofill. */
 fun barLoadForTarget(
     target: Float,
     bar: Float,

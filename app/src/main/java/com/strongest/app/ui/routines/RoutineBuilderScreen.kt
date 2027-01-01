@@ -2,9 +2,6 @@ package com.strongest.app.ui.routines
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
-import androidx.compose.foundation.gestures.Orientation
-import androidx.compose.foundation.gestures.draggable
-import androidx.compose.foundation.gestures.rememberDraggableState
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -18,6 +15,7 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.lazy.rememberLazyListState
+import androidx.compose.foundation.text.TextAutoSize
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
 import androidx.compose.material.icons.automirrored.filled.TrendingUp
@@ -63,6 +61,7 @@ import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import com.strongest.app.R
 import com.strongest.app.data.model.RoutineGroup
@@ -77,6 +76,7 @@ import com.strongest.app.ui.components.TopBarCancelAction
 import com.strongest.app.ui.components.TopBarConfirmAction
 import com.strongest.app.ui.components.DurationTextField
 import com.strongest.app.ui.components.NumberTextField
+import com.strongest.app.ui.components.horizontalRowSwipe
 import com.strongest.app.ui.exercise.ExercisePickerResultHolder
 import com.strongest.app.utils.displayToKg
 import com.strongest.app.utils.formatDuration
@@ -505,7 +505,15 @@ fun RoutineExerciseBlock(
                         modifier = Modifier.size(12.dp)
                     )
                 }
-                Text(stringResource(R.string.col_set), style = MaterialTheme.typography.labelSmall, modifier = Modifier.weight(0.3f), textAlign = TextAlign.Center)
+                // A narrow column: "Satz", "Série" and "Serie" shrink to fit instead of wrapping.
+                Text(
+                    stringResource(R.string.col_set),
+                    style = MaterialTheme.typography.labelSmall,
+                    modifier = Modifier.weight(0.3f),
+                    textAlign = TextAlign.Center,
+                    maxLines = 1,
+                    autoSize = TextAutoSize.StepBased(minFontSize = 7.sp, maxFontSize = MaterialTheme.typography.labelSmall.fontSize)
+                )
                 Text(stringResource(R.string.col_last), style = MaterialTheme.typography.labelSmall, modifier = Modifier.weight(0.8f), textAlign = TextAlign.Center)
                 Text(
                     if (isCardio) stringResource(R.string.col_level) else weightUnitLabel(weightUnit),
@@ -566,15 +574,6 @@ fun SwipeableRoutineSetRow(
     var offsetX by remember { mutableFloatStateOf(0f) }
     val deleteThreshold = 120f
 
-    val draggableState = rememberDraggableState { delta ->
-        if (delta < 0) {
-            offsetX += delta
-            if (offsetX < -deleteThreshold) {
-                offsetX = -deleteThreshold
-            }
-        }
-    }
-
     Box(
         modifier = Modifier.fillMaxWidth()
     ) {
@@ -582,9 +581,12 @@ fun SwipeableRoutineSetRow(
             modifier = Modifier
                 .fillMaxWidth()
                 .graphicsLayer { translationX = offsetX }
-                .draggable(
-                    state = draggableState,
-                    orientation = Orientation.Horizontal,
+                .horizontalRowSwipe(
+                    onDrag = { delta ->
+                        if (delta < 0) {
+                            offsetX = (offsetX + delta).coerceAtLeast(-deleteThreshold)
+                        }
+                    },
                     onDragStopped = {
                         if (offsetX <= -deleteThreshold) {
                             // Removed next frame; don't queue a re-placement for it now.

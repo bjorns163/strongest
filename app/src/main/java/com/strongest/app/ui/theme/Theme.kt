@@ -83,7 +83,7 @@ private val LightColorScheme = lightColorScheme(
 // and kept clearly distinct from the crimson-amber warm-up accent.
 val LocalSuccessColor = staticCompositionLocalOf { Color(0xFFA5D6A7) }
 
-// The same green as a foreground colour (icons, text). LocalSuccessColor is a fill and is too
+// The same green as a foreground color (icons, text). LocalSuccessColor is a fill and is too
 // pale to read as an icon on the light theme.
 val LocalOnSuccessColor = staticCompositionLocalOf { Color(0xFF2E7D32) }
 

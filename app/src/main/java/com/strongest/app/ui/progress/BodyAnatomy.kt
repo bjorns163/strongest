@@ -355,10 +355,10 @@ private fun backMuscles(f: Figure): List<Pair<MuscleGroup, Path>> {
 fun buildAnatomy(figure: BodyFigure, view: BodyView, width: Float, height: Float): Anatomy {
     val f = if (figure == BodyFigure.FEMALE) FEMALE_FIGURE else MALE_FIGURE
     val half = if (view == BodyView.FRONT) frontMuscles(f) else backMuscles(f)
-    val muscles = half.flatMap { (group, path) -> listOf(group to path, group to path.mirroredX()) }
+    val muscles = half.flatMap { [group, path] -> listOf(group to path, group to path.mirroredX()) }
 
     val scale = Matrix().apply { scale(width / VB_W, height / VB_H) }
     val body = bodyPath(f).also { it.transform(scale) }
-    muscles.forEach { (_, p) -> p.transform(scale) }
+    muscles.forEach { [_, p] -> p.transform(scale) }
     return Anatomy(body, muscles)
 }

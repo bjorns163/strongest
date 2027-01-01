@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.core.net.toUri
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.selection.selectable
@@ -93,13 +94,13 @@ fun progressionFeedbackUrl(exerciseName: String? = null, suggestion: String? = n
         add("version" to BuildConfig.VERSION_NAME)
     }
     return "$GITHUB_REPO_URL/issues/new?" +
-        params.joinToString("&") { (k, v) -> "$k=${Uri.encode(v)}" }
+        params.joinToString("&") { [k, v] -> "$k=${Uri.encode(v)}" }
 }
 
 /** Opens [url] in the browser; quietly does nothing on a device without one. */
 fun openUrl(context: Context, url: String) {
     try {
-        context.startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(url)))
+        context.startActivity(Intent(Intent.ACTION_VIEW, url.toUri()))
     } catch (_: ActivityNotFoundException) {
     }
 }

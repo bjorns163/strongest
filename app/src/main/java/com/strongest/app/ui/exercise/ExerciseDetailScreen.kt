@@ -78,7 +78,6 @@ import com.strongest.app.utils.kgToDisplay
 import com.strongest.app.utils.rememberExerciseTexts
 import com.strongest.app.utils.rememberWeightUnit
 import com.strongest.app.utils.weightUnitLabel
-import coil3.compose.SubcomposeAsyncImage
 import dagger.hilt.android.EntryPointAccessors
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.ui.platform.LocalContext
@@ -214,8 +213,8 @@ fun ExerciseDetailContent(
     totalWorkouts: Int,
     maxWeight: Float,
     noteText: String,
-    rpeTrackingEnabled: Boolean = false,
     modifier: Modifier = Modifier,
+    rpeTrackingEnabled: Boolean = false,
     onSaveNote: (String) -> Unit = {},
     warmUpSetCount: Int = 3,
     onWarmUpSetCountChange: (Int) -> Unit = {},
@@ -224,7 +223,7 @@ fun ExerciseDetailContent(
     onAddWarmUpSets: (AddWarmUpSetsRequest) -> Unit = {},
 ) {
     var selectedTab by remember { mutableIntStateOf(0) }
-    val isCardio = exercise.muscleGroup == com.strongest.app.data.model.MuscleGroup.CARDIO
+    val isCardio = exercise.muscleGroup == MuscleGroup.CARDIO
     val tabs = buildList {
         add(R.string.tab_details to Icons.Default.Info)
         add(R.string.history to Icons.AutoMirrored.Filled.ShowChart)
@@ -239,7 +238,7 @@ fun ExerciseDetailContent(
             selectedTabIndex = selectedTab,
             edgePadding = 16.dp
         ) {
-            tabs.forEachIndexed { index, (title, icon) ->
+            tabs.forEachIndexed { index, [title, icon] ->
                 Tab(
                     selected = selectedTab == index,
                     onClick = { selectedTab = index },
@@ -755,7 +754,7 @@ fun HistoryTab(
                 history.groupBy { it.workoutDate }
                     .toList()
                     .sortedByDescending { it.first }
-            ) { (date, entries) ->
+            ) { [date, entries] ->
                 Card(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -1162,7 +1161,7 @@ fun WarmupTab(
             colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainer)
         ) {
             Column(modifier = Modifier.padding(12.dp)) {
-                sets.forEachIndexed { idx, (w, r, isWorking) ->
+                sets.forEachIndexed { idx, [w, r, isWorking] ->
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()

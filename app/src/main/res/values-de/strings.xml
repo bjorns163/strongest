@@ -140,7 +140,6 @@
     <string name="exercise_type_field">Typ</string>
 
     <!-- Common -->
-    <string name="weight">Gewicht</string>
     <string name="reps">Wdh.</string>
     <string name="duration_mm_ss">Dauer (mm:ss)</string>
 
@@ -397,7 +396,7 @@
     <string name="import_data_title">Daten importieren</string>
     <string name="import_data_message">Dadurch werden ALLE vorhandenen Daten in der App durch die importierten Daten ERSETZT. Dies kann nicht rückgängig gemacht werden. Exportiere deine aktuellen Daten vorher, falls du sie behalten möchtest.\n\nFortfahren?</string>
     <string name="continue_label">Fortfahren</string>
-    <string name="selected">Ausgewählt</string>
+    <string name="option_selected">Ausgewählt</string>
     <string name="collapse">Einklappen</string>
     <string name="expand">Ausklappen</string>
     <string name="plates_unlimited_hint">999 bedeutet unbegrenzt. Bei einer Langhantel lädt der Rechner immer ein Paar gleichzeitig.</string>
@@ -589,6 +588,8 @@
     <string name="back_to_workouts">Zurück zu den Workouts</string>
     <string name="pick_start_time">Startzeit wählen</string>
     <string name="started_label">Gestartet:</string>
+    <string name="pick_end_time">Endzeit wählen</string>
+    <string name="ended_label">Beendet:</string>
     <plurals name="personal_record_count">
         <item quantity="one">%d Persönlicher Rekord</item>
         <item quantity="other">%d Persönliche Rekorde</item>
@@ -703,7 +704,6 @@
         <item quantity="one">%d Tag seit deinem letzten Mal</item>
         <item quantity="other">%d Tage seit deinem letzten Mal</item>
     </plurals>
-    <string name="progression_tap_to_apply">Tippen zum Übernehmen · gedrückt halten für Optionen</string>
     <string name="progression_apply">Vorschlag übernehmen</string>
     <string name="progression_feedback_wrong">Vorschlag wirkt falsch? Sag es uns</string>
     <string name="progression_menu">Progression</string>

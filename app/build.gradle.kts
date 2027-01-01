@@ -15,8 +15,8 @@ android {
         applicationId = "com.strongest.app"
         minSdk = 26
         targetSdk = 37
-        versionCode = 11
-        versionName = "1.0.11"
+        versionCode = 12
+        versionName = "1.0.12"
 
         // The languages the app is translated into; keeps library strings (e.g. Material's) from
         // showing in a language the rest of the app isn't in. Add a code here with each new values-xx.
@@ -86,6 +86,14 @@ android {
         }
     }
 
+    bundle {
+        language {
+            // The app switches language itself (Settings → Language), so every translation has to
+            // be installed: split by language, Play would only ship the device's own.
+            enableSplit = false
+        }
+    }
+
     testOptions {
         unitTests {
             isIncludeAndroidResources = true
@@ -106,6 +114,7 @@ dependencies {
     implementation(libs.core.ktx)
     implementation(libs.lifecycle.runtime.ktx)
     implementation(libs.activity.compose)
+    implementation(libs.navigationevent)
 
     // Compose
     implementation(platform(libs.compose.bom))
@@ -153,7 +162,7 @@ dependencies {
     testImplementation(libs.robolectric)
     testImplementation(libs.test.core)
     testImplementation(libs.kotlinx.coroutines.test)
-    testImplementation("org.json:json:20260814")
+    testImplementation(libs.org.json)
     androidTestImplementation(platform(libs.compose.bom))
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)

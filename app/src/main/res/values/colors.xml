@@ -1,12 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
-
-    <!-- Strongest brand colors (logo: orange / black / gray) -->
-    <color name="strongest_orange">#FFFF8C00</color>
-    <color name="strongest_crimson_amber">#FF8B2500</color>
+    <!-- Window and splash backgrounds, shown before Compose draws the app theme. -->
     <color name="strongest_background_dark">#FF121212</color>
     <color name="strongest_background_light">#FFF4F5F7</color>
-    <color name="strongest_on_primary">#FF000000</color>
 </resources>

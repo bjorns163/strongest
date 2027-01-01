@@ -140,7 +140,6 @@
     <string name="exercise_type_field">Type</string>
 
     <!-- Common -->
-    <string name="weight">Poids</string>
     <string name="reps">Rép.</string>
     <string name="duration_mm_ss">Durée (mm:ss)</string>
 
@@ -403,7 +402,7 @@
     <string name="import_data_title">Importer des données</string>
     <string name="import_data_message">Ceci REMPLACERA toutes les données existantes de l\'application par les données importées. Cette action est irréversible. Pense à exporter tes données actuelles avant si tu veux les conserver.\n\nContinuer ?</string>
     <string name="continue_label">Continuer</string>
-    <string name="selected">Sélectionné</string>
+    <string name="option_selected">Sélectionné</string>
     <string name="collapse">Réduire</string>
     <string name="expand">Développer</string>
     <string name="plates_unlimited_hint">999 signifie illimité. Pour une barre, le calculateur charge une paire à la fois.</string>
@@ -731,7 +730,6 @@
         <item quantity="many">%d jours depuis la dernière fois</item>
         <item quantity="other">%d jours depuis la dernière fois</item>
     </plurals>
-    <string name="progression_tap_to_apply">Appuie pour remplir · maintiens pour les options</string>
     <string name="progression_apply">Appliquer la suggestion</string>
     <string name="progression_feedback_wrong">La suggestion semble incorrecte ? Dis-le-nous</string>
     <string name="progression_menu">Progression</string>

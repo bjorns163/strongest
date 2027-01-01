@@ -17,6 +17,7 @@ junitVersion = "1.3.0"
 # reaches a popup's input after the popup closed, which crashed on a back swipe over a dropdown.
 navigationevent = "1.2.0"
 kotlinx = "1.11.0"
+orgJson = "20261213"
 lifecycle = "2.11.1"
 mockitoCore = "5.25.0"
 mpandroidchart = "v3.1.0"
@@ -50,6 +51,7 @@ navigationevent = { group = "androidx.navigationevent", name = "navigationevent"
 kotlin-metadata-jvm = { group = "org.jetbrains.kotlin", name = "kotlin-metadata-jvm", version.ref = "kotlinMetadataJvm" }
 hilt-navigation-compose = { group = "androidx.hilt", name = "hilt-navigation-compose", version.ref = "hiltNavigationCompose" }
 junit = { group = "junit", name = "junit", version.ref = "junit" }
+org-json = { group = "org.json", name = "json", version.ref = "orgJson" }
 kotlinx-coroutines-android = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "kotlinx" }
 kotlinx-coroutines-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "kotlinx" }
 lifecycle-runtime-compose = { group = "androidx.lifecycle", name = "lifecycle-runtime-compose", version.ref = "lifecycle" }

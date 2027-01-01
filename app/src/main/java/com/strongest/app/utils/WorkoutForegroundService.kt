@@ -305,9 +305,7 @@ class WorkoutForegroundService : Service() {
                     builder.setContentTitle(state.workoutName).setContentText(nextText)
                     return builder.build()
                 }
-                val mm = rest.remainingSeconds / 60
-                val ss = rest.remainingSeconds % 60
-                val timeText = String.format("%02d:%02d", mm, ss)
+                val timeText = formatDuration(rest.remainingSeconds)
                 val progress =
                     if (rest.totalSeconds > 0) rest.remainingSeconds * 100 / rest.totalSeconds else 0
                 builder.setContentTitle(getString(R.string.notification_rest, timeText))

@@ -1,5 +1,6 @@
 package com.strongest.app.ui.progress
 
+import android.annotation.SuppressLint
 import android.content.Context
 import android.graphics.drawable.GradientDrawable
 import android.widget.TextView
@@ -12,7 +13,10 @@ import com.strongest.app.R
 /**
  * The tooltip that appears above a selected chart point, so a value can be read exactly
  * instead of estimated off the axis. [labelFor] turns the selected entry into its text.
+ *
+ * Only ever built in code for a chart, never inflated from a layout, so it has no XML constructors.
  */
+@SuppressLint("ViewConstructor")
 class ChartMarkerView(
     context: Context,
     textColor: Int,

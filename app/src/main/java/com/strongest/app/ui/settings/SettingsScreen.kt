@@ -852,7 +852,7 @@ private fun <T> SettingsChoiceRow(
                                 if (option == selected) {
                                     Icon(
                                         Icons.Default.Check,
-                                        contentDescription = stringResource(R.string.selected),
+                                        contentDescription = stringResource(R.string.option_selected),
                                         tint = MaterialTheme.colorScheme.primary
                                     )
                                 }

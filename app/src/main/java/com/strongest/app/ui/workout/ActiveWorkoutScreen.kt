@@ -269,7 +269,9 @@ fun ActiveWorkoutScreen(
             confirmButton = {
                 TextButton(onClick = {
                     showNotificationRationale = false
-                    requestPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) {
+                        requestPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
+                    }
                     canStartWorkout = true
                 }) {
                     Text(stringResource(R.string.allow))
@@ -693,8 +695,8 @@ fun ActiveWorkoutScreen(
 fun SelectableTextField(
     value: String,
     onValueChange: (String) -> Unit,
-    placeholder: String = "",
     modifier: Modifier = Modifier,
+    placeholder: String = "",
     textStyle: androidx.compose.ui.text.TextStyle = MaterialTheme.typography.bodyMedium
 ) {
     var isFocused by remember { mutableStateOf(false) }
@@ -1457,15 +1459,7 @@ private fun WorkoutTimer(startTime: Long) {
     LaunchedEffect(startTime) {
         while (true) {
             val elapsed = System.currentTimeMillis() - startTime
-            val totalSeconds = (elapsed / 1000).toInt()
-            val minutes = totalSeconds / 60
-            val seconds = totalSeconds % 60
-            val hours = minutes / 60
-            elapsedText = if (hours > 0) {
-                String.format("%d:%02d:%02d", hours, minutes % 60, seconds)
-            } else {
-                String.format("%02d:%02d", minutes, seconds)
-            }
+            elapsedText = formatDuration((elapsed / 1000).toInt())
             delay(1000)
         }
     }

@@ -558,7 +558,6 @@ class ActiveWorkoutViewModel @Inject constructor(
         // timer keeps running and the notification stays up, minus the set/finish actions that
         // need this screen, until the workout is reopened.
         if (isServiceStarted) WorkoutNotificationBus.detach()
-        super.onCleared()
     }
 
     // The screen re-runs its load effect every time it re-enters composition (e.g. back from the

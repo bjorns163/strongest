@@ -140,7 +140,6 @@
     <string name="exercise_type_field">Type</string>
 
     <!-- Common -->
-    <string name="weight">Gewicht</string>
     <string name="reps">Herhalingen</string>
     <string name="duration_mm_ss">Duur (mm:ss)</string>
 
@@ -397,7 +396,7 @@
     <string name="import_data_title">Gegevens importeren</string>
     <string name="import_data_message">Dit VERVANGT alle bestaande gegevens in de app door de geïmporteerde gegevens. Dit kan niet ongedaan worden gemaakt. Zorg dat je je huidige gegevens eerst hebt geëxporteerd als je ze wilt bewaren.\n\nDoorgaan?</string>
     <string name="continue_label">Doorgaan</string>
-    <string name="selected">Geselecteerd</string>
+    <string name="option_selected">Geselecteerd</string>
     <string name="collapse">Inklappen</string>
     <string name="expand">Uitklappen</string>
     <string name="plates_unlimited_hint">999 betekent onbeperkt. Bij een barbell laadt de calculator steeds een paar tegelijk.</string>
@@ -705,7 +704,6 @@
         <item quantity="one">%d dag sinds je dit voor het laatst deed</item>
         <item quantity="other">%d dagen sinds je dit voor het laatst deed</item>
     </plurals>
-    <string name="progression_tap_to_apply">Tik om in te vullen · houd ingedrukt voor opties</string>
     <string name="progression_apply">Suggestie invullen</string>
     <string name="progression_feedback_wrong">Klopt de suggestie niet? Laat het weten</string>
     <string name="progression_menu">Progressie</string>

@@ -51,6 +51,7 @@ import com.strongest.app.data.model.Workout
 import com.strongest.app.data.repository.WeightUnit
 import com.strongest.app.ui.components.DateRangePicker
 import com.strongest.app.utils.formatDuration
+import java.util.Locale
 import com.strongest.app.utils.formatWeightForDisplay
 import com.strongest.app.utils.rememberLocalizedDateFormat
 import com.strongest.app.utils.rememberWeightUnit
@@ -390,7 +391,7 @@ private fun WorkoutStatsRow(
     val durationMin = if (workout.endTime != null) (workout.endTime - workout.startTime) / 60000 else 0L
     val hours = durationMin / 60
     val minutes = durationMin % 60
-    val durationText = if (hours > 0) String.format("%d:%02d", hours, minutes) else stringResource(R.string.minutes_short, minutes)
+    val durationText = if (hours > 0) String.format(Locale.US, "%d:%02d", hours, minutes) else stringResource(R.string.minutes_short, minutes)
 
     val totalVolume = summary?.totalVolumeKg ?: 0f
     val prCount = summary?.prs?.size ?: 0

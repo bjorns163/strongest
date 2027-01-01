@@ -531,9 +531,18 @@ fun ActiveWorkoutScreen(
                     )
                 }
                 if (state.isEditingHistory) {
-                    StartTimeEditor(
-                        startTime = state.startTime,
+                    WorkoutTimeEditor(
+                        label = stringResource(R.string.started_label),
+                        pickerTitle = stringResource(R.string.pick_start_time),
+                        time = state.startTime,
                         onChange = { viewModel.updateWorkoutStartTime(it) }
+                    )
+                    // A workout left running by mistake can be cut back to when it actually ended.
+                    WorkoutTimeEditor(
+                        label = stringResource(R.string.ended_label),
+                        pickerTitle = stringResource(R.string.pick_end_time),
+                        time = state.endTime ?: System.currentTimeMillis(),
+                        onChange = { viewModel.updateWorkoutEndTime(it) }
                     )
                 } else if (!state.isViewMode && state.startTime > 0L) {
                     WorkoutTimer(startTime = state.startTime)
@@ -1471,8 +1480,10 @@ private fun WorkoutTimer(startTime: Long) {
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-fun StartTimeEditor(
-    startTime: Long,
+fun WorkoutTimeEditor(
+    label: String,
+    pickerTitle: String,
+    time: Long,
     onChange: (Long) -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -1480,16 +1491,16 @@ fun StartTimeEditor(
     var showTime by remember { mutableStateOf(false) }
     val dateFormat = rememberLocalizedDateFormat("MMMdyyyy")
     val timeFormat = java.text.SimpleDateFormat("HH:mm", androidx.compose.ui.platform.LocalConfiguration.current.locales[0])
-    val date = java.util.Date(if (startTime > 0L) startTime else System.currentTimeMillis())
+    val date = java.util.Date(if (time > 0L) time else System.currentTimeMillis())
 
     if (showDate) {
-        val datePickerState = rememberDatePickerState(initialSelectedDateMillis = startTime)
+        val datePickerState = rememberDatePickerState(initialSelectedDateMillis = time)
         DatePickerDialog(
             onDismissRequest = { showDate = false },
             confirmButton = {
                 TextButton(onClick = {
                     datePickerState.selectedDateMillis?.let { picked ->
-                        val cal = java.util.Calendar.getInstance().apply { timeInMillis = startTime }
+                        val cal = java.util.Calendar.getInstance().apply { timeInMillis = time }
                         val pickedCal = java.util.Calendar.getInstance().apply { timeInMillis = picked }
                         cal.set(java.util.Calendar.YEAR, pickedCal.get(java.util.Calendar.YEAR))
                         cal.set(java.util.Calendar.MONTH, pickedCal.get(java.util.Calendar.MONTH))
@@ -1508,7 +1519,7 @@ fun StartTimeEditor(
     }
 
     if (showTime) {
-        val cal = java.util.Calendar.getInstance().apply { timeInMillis = startTime }
+        val cal = java.util.Calendar.getInstance().apply { timeInMillis = time }
         val timeState = rememberTimePickerState(
             initialHour = cal.get(java.util.Calendar.HOUR_OF_DAY),
             initialMinute = cal.get(java.util.Calendar.MINUTE),
@@ -1516,11 +1527,11 @@ fun StartTimeEditor(
         )
         AlertDialog(
             onDismissRequest = { showTime = false },
-            title = { Text(stringResource(R.string.pick_start_time)) },
+            title = { Text(pickerTitle) },
             text = { TimePicker(state = timeState) },
             confirmButton = {
                 TextButton(onClick = {
-                    val c = java.util.Calendar.getInstance().apply { timeInMillis = startTime }
+                    val c = java.util.Calendar.getInstance().apply { timeInMillis = time }
                     c.set(java.util.Calendar.HOUR_OF_DAY, timeState.hour)
                     c.set(java.util.Calendar.MINUTE, timeState.minute)
                     c.set(java.util.Calendar.SECOND, 0)
@@ -1542,7 +1553,7 @@ fun StartTimeEditor(
         horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
         Text(
-            text = stringResource(R.string.started_label),
+            text = label,
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.onSurfaceVariant
         )

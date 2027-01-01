@@ -1910,6 +1910,20 @@ class ActiveWorkoutViewModel @Inject constructor(
         }
     }
 
+    /**
+     * Sets when a finished workout ended, e.g. one left running for hours by mistake. Unlike the
+     * start time this changes the duration. An end before the start is moved up to the start.
+     */
+    fun updateWorkoutEndTime(newEndMillis: Long) {
+        viewModelScope.launch {
+            val workoutId = _state.value.workoutId ?: return@launch
+            val workout = repository.getWorkoutById(workoutId) ?: return@launch
+            val newEnd = newEndMillis.coerceAtLeast(workout.startTime)
+            repository.updateWorkout(workout.copy(endTime = newEnd))
+            _state.update { it.copy(endTime = newEnd) }
+        }
+    }
+
     fun cancelWorkout(onCancelled: () -> Unit) {
         // Deleting below would otherwise also trip the deleted-elsewhere watcher.
         isCancelling = true

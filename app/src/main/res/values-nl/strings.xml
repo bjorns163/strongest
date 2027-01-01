@@ -589,6 +589,8 @@
     <string name="back_to_workouts">Terug naar workouts</string>
     <string name="pick_start_time">Starttijd kiezen</string>
     <string name="started_label">Gestart:</string>
+    <string name="pick_end_time">Eindtijd kiezen</string>
+    <string name="ended_label">Geëindigd:</string>
     <plurals name="personal_record_count">
         <item quantity="one">%d persoonlijk record</item>
         <item quantity="other">%d persoonlijke records</item>

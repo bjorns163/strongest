@@ -589,6 +589,8 @@
     <string name="back_to_workouts">Retour aux séances</string>
     <string name="pick_start_time">Choisir l\'heure de début</string>
     <string name="started_label">Début :</string>
+    <string name="pick_end_time">Choisir l\'heure de fin</string>
+    <string name="ended_label">Fin :</string>
     <plurals name="personal_record_count">
         <item quantity="one">%d record personnel</item>
         <item quantity="other">%d records personnels</item>

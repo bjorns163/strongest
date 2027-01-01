@@ -425,6 +425,45 @@ class ActiveWorkoutViewModelTest {
         assertEquals("", replaced.noteText)
     }
 
+    /** A finished workout that was left running: started at 1000, ended seven hours later. */
+    private suspend fun seedFinishedWorkout(vm: ActiveWorkoutViewModel): Workout {
+        val workout = Workout(id = 5L, workoutName = "Workout", startTime = 1000L, endTime = 1000L + 7 * HOUR, isOngoing = false)
+        `when`(repository.getWorkoutById(5L)).thenReturn(workout)
+        vm.loadCompletedWorkout(5L)
+        return workout
+    }
+
+    @Test
+    fun `editing a finished workout's end time shortens it`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+        val workout = seedFinishedWorkout(vm)
+        advanceUntilIdle()
+
+        vm.updateWorkoutEndTime(1000L + HOUR)
+        advanceUntilIdle()
+
+        verify(repository).updateWorkout(workout.copy(endTime = 1000L + HOUR))
+        assertEquals(1000L + HOUR, vm.state.value.endTime)
+        assertEquals(1000L, vm.state.value.startTime)
+    }
+
+    @Test
+    fun `an end time before the start is moved up to the start`() = runTest(dispatcher) {
+        val context = ApplicationProvider.getApplicationContext<Context>()
+        val vm = ActiveWorkoutViewModel(repository, settingsRepository, context)
+        advanceUntilIdle()
+        val workout = seedFinishedWorkout(vm)
+        advanceUntilIdle()
+
+        vm.updateWorkoutEndTime(500L)
+        advanceUntilIdle()
+
+        verify(repository).updateWorkout(workout.copy(endTime = 1000L))
+        assertEquals(1000L, vm.state.value.endTime)
+    }
+
     /** Loads workout 5 with one cardio exercise (workoutExercise 10): one set, level 5 for 20:00. */
     private suspend fun seedCardioWorkout(vm: ActiveWorkoutViewModel, restSeconds: Int = 0) {
         val workout = Workout(id = 5L, workoutName = "Workout", startTime = 1000L, isOngoing = true)
@@ -894,3 +933,5 @@ class ActiveWorkoutViewModelTest {
         verify(repository, never()).addExerciseToWorkout(anyLong(), eq(2L), org.mockito.ArgumentMatchers.anyInt())
     }
 }
+
+private const val HOUR = 60 * 60 * 1000L

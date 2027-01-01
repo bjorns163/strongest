@@ -596,6 +596,8 @@
     <string name="back_to_workouts">Back to Workouts</string>
     <string name="pick_start_time">Pick start time</string>
     <string name="started_label">Started:</string>
+    <string name="pick_end_time">Pick end time</string>
+    <string name="ended_label">Ended:</string>
     <plurals name="personal_record_count">
         <item quantity="one">%d Personal Record</item>
         <item quantity="other">%d Personal Records</item>

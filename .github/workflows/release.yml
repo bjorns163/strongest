@@ -43,6 +43,16 @@ jobs:
             exit 1
           fi
 
+      - name: Check the F-Droid changelog exists
+        # F-Droid builds each tag itself and shows fastlane/…/changelogs/<versionCode>.txt as its notes.
+        run: |
+          code=$(grep -oP 'versionCode = \K[0-9]+' app/build.gradle.kts)
+          file="fastlane/metadata/android/en-US/changelogs/${code}.txt"
+          if [ ! -s "$file" ]; then
+            echo "::error::$file is missing; write this release's F-Droid notes first"
+            exit 1
+          fi
+
       - name: Set up JDK 25
         uses: actions/setup-java@v6
         with:

@@ -1,0 +1,6 @@
+• Strongest parle maintenant néerlandais, allemand, français, espagnol et portugais. Choisissez une langue dans Paramètres → Langue.
+• Progrès : voyez quels muscles sont prêts à être entraînés.
+• Historique : filtrez par période.
+• La progression peut suivre un exercice d'une routine à l'autre (Paramètres → Progression).
+• Les séries cardio ont un minuteur : démarrez, mettez en pause si besoin, le temps réel est enregistré.
+• Diverses corrections et améliorations.

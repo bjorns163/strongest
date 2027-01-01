@@ -1,0 +1,6 @@
+• Strongest is nu ook in het Nederlands, Duits, Frans, Spaans en Portugees. Kies een taal via Instellingen → Taal.
+• Voortgang: zie welke spieren klaar zijn om te trainen.
+• Geschiedenis: filter op datumbereik.
+• Progressie kan een oefening nu over routines heen volgen (Instellingen → Progressie).
+• Cardiosets hebben een timer: tik op start, pauzeer wanneer nodig, en de tijd die je deed wordt gelogd.
+• Diverse fixes en verbeteringen.

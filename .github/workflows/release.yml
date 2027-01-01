@@ -12,8 +12,9 @@ permissions:
 
 env:
   TAG: ${{ github.event.release.tag_name }}
-  # Play Console track the build goes to: internal, alpha (closed testing), beta (open testing)
-  # or production. Set the PLAY_TRACK repository variable to change it.
+  # Play Console track(s) the build goes to: internal, alpha (closed testing), beta (open testing)
+  # or production; comma-separate several, e.g. internal,alpha,beta. Set the PLAY_TRACK repository
+  # variable to change it.
   PLAY_TRACK: ${{ vars.PLAY_TRACK || 'internal' }}
 
 jobs:
@@ -121,7 +122,7 @@ jobs:
           packageName: com.strongest.app
           releaseFiles: dist/strongest-${{ env.TAG }}.aab
           releaseName: ${{ env.TAG }}
-          track: ${{ env.PLAY_TRACK }}
+          tracks: ${{ env.PLAY_TRACK }}
           status: completed
           whatsNewDirectory: distribution/whatsnew
           mappingFile: app/build/outputs/mapping/release/mapping.txt

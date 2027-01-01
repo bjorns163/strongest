@@ -60,7 +60,7 @@ fun durationDigitsToSeconds(digits: String): Int {
 }
 
 /**
- * Lays the raw typed [digits] out as a clock without normalising them, so the value under the
+ * Lays the raw typed [digits] out as a clock without normalizing them, so the value under the
  * cursor never jumps while a longer duration is still being typed.
  */
 fun formatDurationDigits(digits: String): String {

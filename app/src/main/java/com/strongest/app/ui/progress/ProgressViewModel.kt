@@ -77,7 +77,7 @@ data class ProgressUiState(
     val workoutsPerDay: List<WorkoutsPerDay> = emptyList(),
     val prsPerDay: List<PrsPerDay> = emptyList(),
     val muscleVolume: List<MuscleVolume> = emptyList(),
-    /** Cardio is kept out of every sets/volume/muscle chart and summarised here instead. */
+    /** Cardio is kept out of every sets/volume/muscle chart and summarized here instead. */
     val cardio: List<CardioSummary> = emptyList(),
     val recoveringMuscles: List<MuscleRecovery> = emptyList(),
     /** Unordered: the screen sorts them by their translated name. */
@@ -178,7 +178,7 @@ class ProgressViewModel @Inject constructor(
         val recovering = mutableListOf<MuscleRecovery>()
         val ready = mutableListOf<MuscleReady>()
         // Only muscle groups that have a configured recovery window are tracked.
-        for ((mg, hours) in recoveryByMuscle) {
+        for ([mg, hours] in recoveryByMuscle) {
             val lastTrained = lastTrainedByMuscle[mg]
             val windowMs = hours * 3600_000L
             val elapsed = lastTrained?.let { now - it }
@@ -217,7 +217,7 @@ class ProgressViewModel @Inject constructor(
             // day axis (multiple workouts on one day collapse into a single point).
             val volumeByDay = volume
                 .groupBy { localDayStart(it.date) }
-                .map { (day, rows) ->
+                .map { [day, rows] ->
                     VolumeByDate(
                         date = day,
                         totalVolumeKg = rows.sumOf { it.totalVolumeKg.toDouble() }.toFloat(),
@@ -233,7 +233,7 @@ class ProgressViewModel @Inject constructor(
                     workoutsPerDay = perDay,
                     prsPerDay = prs
                         .groupBy { localDayStart(it.first) }
-                        .map { (day, dayPrs) -> PrsPerDay(day, dayPrs.size) }
+                        .map { [day, dayPrs] -> PrsPerDay(day, dayPrs.size) }
                         .sortedBy { it.dayStart },
                     cardio = cardio
                 )
@@ -249,7 +249,7 @@ class ProgressViewModel @Inject constructor(
     private suspend fun prsInRange(startDate: Long, endDate: Long): List<Pair<Long, WorkoutPrInfo>> {
         val rows = repository.getAllCompletedHistoryRows().first()
         val startByWorkout = rows.associate { it.workoutId to it.workoutStartTime }
-        return computeAllWorkoutPrs(rows).flatMap { (workoutId, prs) ->
+        return computeAllWorkoutPrs(rows).flatMap { [workoutId, prs] ->
             val start = startByWorkout[workoutId] ?: return@flatMap emptyList()
             if (start < startDate || start >= endDate) return@flatMap emptyList()
             prs.filter { it.muscleGroup != MuscleGroup.CARDIO.name }.map { start to it }
@@ -264,7 +264,7 @@ class ProgressViewModel @Inject constructor(
         val counts = prs.mapNotNull { it.second.muscleGroup }.groupingBy { it }.eachCount()
         val withCounts = muscle.map { it.copy(prCount = counts[it.muscleGroup] ?: 0) }
         val missing = counts.filterKeys { name -> muscle.none { it.muscleGroup == name } }
-            .map { (name, count) -> MuscleVolume(name, 0f, 0f, 0, prCount = count) }
+            .map { [name, count] -> MuscleVolume(name, 0f, 0f, 0, prCount = count) }
         return withCounts + missing
     }
 }

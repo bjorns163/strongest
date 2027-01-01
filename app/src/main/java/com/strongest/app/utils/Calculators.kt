@@ -49,7 +49,7 @@ object WarmUpCalculator {
         if (working <= 0f || reps <= 0 || count <= 0 || increment <= 0f) return emptyList()
         val result = mutableListOf<WarmUpSuggestion>()
         var lastWeight = 0f
-        for ((pct, schemeReps) in SCHEME.take(count)) {
+        for ([pct, schemeReps] in SCHEME.take(count)) {
             val rounded = (working * pct / increment).roundToInt() * increment
             if (rounded > 0f && rounded < working && rounded > lastWeight + 0.01f) {
                 result.add(WarmUpSuggestion(rounded, minOf(schemeReps, reps)))

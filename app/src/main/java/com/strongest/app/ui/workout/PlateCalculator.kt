@@ -98,7 +98,7 @@ fun calculatePlates(target: Float, bar: Float, availablePlates: Map<Float, Int>,
 
 private fun formatWeight(value: Float): String = formatDecimal(value)
 
-/** Competition plate colours, so the loaded bar reads at a glance like a real one. */
+/** Competition plate colors, so the loaded bar reads at a glance like a real one. */
 private fun plateColor(plate: Float, unit: WeightUnit): Color = if (unit == WeightUnit.KG) {
     when {
         plate >= 25f -> Color(0xFFD32F2F)
@@ -141,7 +141,7 @@ private fun PlateChip(plate: Float, unit: WeightUnit, heaviest: Float, width: Dp
 @Composable
 private fun PlateStack(load: BarLoad, unit: WeightUnit, heaviest: Float, width: Dp, reversed: Boolean) {
     val stack = if (reversed) load.loaded.reversed() else load.loaded
-    for ((plate, count) in stack) {
+    for ([plate, count] in stack) {
         repeat(count) { PlateChip(plate, unit, heaviest, width) }
     }
 }

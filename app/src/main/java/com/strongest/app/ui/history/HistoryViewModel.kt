@@ -104,7 +104,7 @@ class HistoryViewModel @Inject constructor(
     val filteredWorkouts: StateFlow<List<Workout>> =
         combine(workouts, _range, _customDays) { list, range, custom ->
             val completed = list.filter { !it.isOngoing }
-            val (start, end) = rangeDays(range, custom) ?: return@combine completed
+            val [start, end] = rangeDays(range, custom) ?: return@combine completed
             val endExclusive = addDays(end, 1)
             completed.filter { it.startTime >= start && it.startTime < endExclusive }
         }.stateIn(viewModelScope, SharingStarted.Lazily, emptyList())
@@ -325,10 +325,10 @@ private fun buildSummaries(rows: List<HistorySetRow>): Map<Long, WorkoutSummary>
     val prsByWorkout = computeAllWorkoutPrs(workingRows)
     val result = mutableMapOf<Long, WorkoutSummary>()
 
-    for ((workoutId, wrows) in byWorkout) {
+    for ([workoutId, wrows] in byWorkout) {
         var volume = 0f
         val bestPerEx = mutableMapOf<Long, HistoryExerciseSummary>()
-        for ((exId, exRows) in wrows.groupBy { it.exerciseId }) {
+        for ([exId, exRows] in wrows.groupBy { it.exerciseId }) {
             val name = exRows.first().exerciseName
             val setCount = exRows.count { it.setId != null }
             // Skip exercises with no completed sets (e.g. all sets discarded on finish).

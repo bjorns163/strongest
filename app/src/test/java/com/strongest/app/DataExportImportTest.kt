@@ -114,7 +114,7 @@ class DataExportImportTest {
     )
 
     private val sampleSettings = AppSettings(
-        themeMode = com.strongest.app.ThemeMode.DARK,
+        themeMode = ThemeMode.DARK,
         weightUnit = WeightUnit.KG,
         defaultRestSeconds = 120,
         timerAdjustmentSeconds = 30,
@@ -283,7 +283,7 @@ class DataExportImportTest {
         }
 
         with(parsed.settings) {
-            assertEquals(com.strongest.app.ThemeMode.DARK, themeMode)
+            assertEquals(ThemeMode.DARK, themeMode)
             assertEquals(WeightUnit.KG, weightUnit)
             assertEquals(120, defaultRestSeconds)
             assertEquals(30, timerAdjustmentSeconds)

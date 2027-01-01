@@ -103,7 +103,7 @@ class ProgressRecoveryRefreshTest {
 
         // Recovery is range-independent by design, so the range selector must not be what
         // refreshes it — this is why the bug looked like "only the charts update".
-        vm.setRange(com.strongest.app.ui.progress.ProgressRange.DAYS_182)
+        vm.setRange(ProgressRange.DAYS_182)
         advanceUntilIdle()
         assertTrue(vm.state.value.recoveringMuscles.isEmpty())
 
@@ -123,7 +123,7 @@ class ProgressRecoveryRefreshTest {
         val end = localDayStart(java.util.GregorianCalendar(2026, java.util.Calendar.MARCH, 31).timeInMillis)
         val dayAfterEnd = localDayStart(java.util.GregorianCalendar(2026, java.util.Calendar.APRIL, 1).timeInMillis)
 
-        // Passed the wrong way round on purpose: the range is normalised.
+        // Passed the wrong way round on purpose: the range is normalized.
         vm.setCustomRange(end, start)
         advanceUntilIdle()
 

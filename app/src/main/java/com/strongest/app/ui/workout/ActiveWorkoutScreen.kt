@@ -119,7 +119,6 @@ import android.os.Build
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
-import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.core.app.ActivityCompat
@@ -649,7 +648,7 @@ fun ActiveWorkoutScreen(
                     }
                     CardioTimerBar(
                         timer = timer,
-                        title = timed?.let { (ex, set) ->
+                        title = timed?.let { [ex, set] ->
                             stringResource(
                                 R.string.notification_cardio_detail,
                                 ex.exerciseName,
@@ -1559,10 +1558,10 @@ fun StartTimeEditor(
 @Composable
 fun PrSummaryCard(
     prs: List<com.strongest.app.utils.WorkoutPrInfo>,
-    weightUnit: com.strongest.app.data.repository.WeightUnit,
+    weightUnit: WeightUnit,
     modifier: Modifier = Modifier
 ) {
-    val unitLabel = com.strongest.app.utils.weightUnitLabel(weightUnit)
+    val unitLabel = weightUnitLabel(weightUnit)
     Card(
         modifier = modifier
             .fillMaxWidth()
@@ -1589,25 +1588,25 @@ fun PrSummaryCard(
             Spacer(modifier = Modifier.height(8.dp))
             for (pr in prs) {
                 val name = pr.exerciseName ?: "?"
-                val w = com.strongest.app.utils.formatWeightForDisplay(pr.weightKg ?: 0f, weightUnit)
+                val w = formatWeightForDisplay(pr.weightKg ?: 0f, weightUnit)
                 val r = pr.reps ?: 0
-                val vol = com.strongest.app.utils.formatWeightForDisplay(pr.volumeKg ?: 0f, weightUnit)
+                val vol = formatWeightForDisplay(pr.volumeKg ?: 0f, weightUnit)
                 val text = when (pr.kind) {
                     com.strongest.app.utils.PrKind.WEIGHT -> stringResource(R.string.pr_heaviest_set, name, "$w $unitLabel", r)
                     com.strongest.app.utils.PrKind.ONE_RM ->
                         stringResource(
                             R.string.pr_estimated_1rm,
                             name,
-                            "${com.strongest.app.utils.formatWeightForDisplay(pr.oneRmKg ?: 0f, weightUnit)} $unitLabel"
+                            "${formatWeightForDisplay(pr.oneRmKg ?: 0f, weightUnit)} $unitLabel"
                         )
                     com.strongest.app.utils.PrKind.REPS_AT_WEIGHT -> stringResource(R.string.pr_reps_at_weight, name, "$w $unitLabel", r)
                     com.strongest.app.utils.PrKind.MAX_REPS -> stringResource(R.string.pr_max_reps, name, r)
                     com.strongest.app.utils.PrKind.SET_VOLUME -> stringResource(R.string.pr_set_volume, name, "$w $unitLabel", r, "$vol $unitLabel")
                     com.strongest.app.utils.PrKind.EXERCISE_VOLUME -> stringResource(R.string.pr_exercise_volume, name, "$vol $unitLabel")
                     com.strongest.app.utils.PrKind.CARDIO_DURATION ->
-                        stringResource(R.string.pr_longest_session, name, com.strongest.app.utils.formatDuration(r))
+                        stringResource(R.string.pr_longest_session, name, formatDuration(r))
                     com.strongest.app.utils.PrKind.CARDIO_LEVEL ->
-                        stringResource(R.string.pr_highest_level, name, w, com.strongest.app.utils.formatDuration(r))
+                        stringResource(R.string.pr_highest_level, name, w, formatDuration(r))
                     com.strongest.app.utils.PrKind.VOLUME -> stringResource(R.string.pr_workout_volume, "$vol $unitLabel")
                 }
                 Text(

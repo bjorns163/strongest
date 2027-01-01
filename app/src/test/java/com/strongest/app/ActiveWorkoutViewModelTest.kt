@@ -337,7 +337,7 @@ class ActiveWorkoutViewModelTest {
 
         val details = WorkoutWithDetails(
             workout = workout,
-            exercises = pairs.mapIndexed { idx, (exerciseId, workoutExerciseId) ->
+            exercises = pairs.mapIndexed { idx, [exerciseId, workoutExerciseId] ->
                 WorkoutExerciseWithSets(
                     workoutExercise = WorkoutExercise(
                         id = workoutExerciseId,
@@ -362,7 +362,7 @@ class ActiveWorkoutViewModelTest {
         )
         `when`(repository.getWorkoutWithDetails(workoutId)).thenReturn(details)
 
-        pairs.forEach { (exerciseId, _) ->
+        pairs.forEach { [exerciseId, _] ->
             `when`(repository.getExerciseById(exerciseId))
                 .thenReturn(exercise(exerciseId, "Exercise $exerciseId"))
             `when`(repository.getPreviousSessionSets(exerciseId)).thenReturn(emptyList())
@@ -722,7 +722,7 @@ class ActiveWorkoutViewModelTest {
     }
 
     @Test
-    fun `with auto-fill off the suggestion is shown but the sets keep the routine numbers`() = runTest(dispatcher) {
+    fun `with autofill off the suggestion is shown but the sets keep the routine numbers`() = runTest(dispatcher) {
         `when`(settingsRepository.settingsFlow).thenReturn(
             flowOf(
                 AppSettings(

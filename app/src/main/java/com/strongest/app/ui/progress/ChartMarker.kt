@@ -37,6 +37,6 @@ class ChartMarkerView(
         super.refreshContent(e, highlight)
     }
 
-    // Sit centred above the point rather than under the fingertip.
+    // Sit centered above the point rather than under the fingertip.
     override fun getOffset(): MPPointF = MPPointF(-(width / 2f), -height.toFloat() - 12f)
 }

@@ -101,7 +101,7 @@ class WorkoutRepository @Inject constructor(
         val routineId = routineDao.insertRoutine(routine)
         if (exercises.isNotEmpty()) {
             val insertedIds = mutableListOf<Long>()
-            for ((index, re) in exercises.withIndex()) {
+            for ([index, re] in exercises.withIndex()) {
                 val id = routineDao.insertRoutineExercise(
                     re.copy(routineId = routineId, id = 0)
                 )
@@ -109,7 +109,7 @@ class WorkoutRepository @Inject constructor(
             }
             // Insert individual sets for each exercise
             val allSets = mutableListOf<RoutineSet>()
-            for ((localIdx, insertedId) in insertedIds.withIndex()) {
+            for ([localIdx, insertedId] in insertedIds.withIndex()) {
                 val localExerciseId = exercises[localIdx].id // The temp ID from the ViewModel
                 val setsForExercise = routineSets[localExerciseId] ?: emptyList()
                 allSets.addAll(setsForExercise.map { it.copy(routineExerciseId = insertedId, id = 0) })
@@ -130,7 +130,7 @@ class WorkoutRepository @Inject constructor(
         routineDao.deleteRoutineSetsForRoutine(routineId)
         if (exercises.isNotEmpty()) {
             val insertedIds = mutableListOf<Long>()
-            for ((index, re) in exercises.withIndex()) {
+            for ([index, re] in exercises.withIndex()) {
                 val id = routineDao.insertRoutineExercise(
                     re.copy(routineId = routineId, id = 0)
                 )
@@ -138,7 +138,7 @@ class WorkoutRepository @Inject constructor(
             }
             // Insert individual sets for each exercise
             val allSets = mutableListOf<RoutineSet>()
-            for ((localIdx, insertedId) in insertedIds.withIndex()) {
+            for ([localIdx, insertedId] in insertedIds.withIndex()) {
                 val localExerciseId = exercises[localIdx].id
                 val setsForExercise = routineSets[localExerciseId] ?: emptyList()
                 allSets.addAll(setsForExercise.map { it.copy(routineExerciseId = insertedId, id = 0) })
@@ -165,7 +165,7 @@ class WorkoutRepository @Inject constructor(
         if (stale.isEmpty()) return
         val formats = routineWorkoutNameFormats(context)
         workoutDao.updateWorkouts(
-            stale.map { (workout, currentName) ->
+            stale.map { [workout, currentName] ->
                 val oldName = workout.routineName
                 workout.copy(
                     routineName = currentName,
@@ -217,7 +217,7 @@ class WorkoutRepository @Inject constructor(
     ) {
         val routine = routineDao.getRoutineById(routineId) ?: return
         val existing = routineDao.getRoutineExercises(routineId)
-        for ((idx, re) in existing.withIndex()) {
+        for ([idx, re] in existing.withIndex()) {
             val newSets = setsByPosition.getOrNull(idx) ?: continue
             routineDao.deleteRoutineSetsForExercise(re.id)
             val toInsert = newSets.mapIndexed { sIdx, s ->
@@ -242,7 +242,7 @@ class WorkoutRepository @Inject constructor(
     suspend fun getProgressionSessions(exerciseId: Long, sessionLimit: Int = 30): List<ProgressionSession> =
         workoutDao.getProgressionHistory(exerciseId, sessionLimit)
             .groupBy { it.workoutId }
-            .map { (workoutId, rows) ->
+            .map { [workoutId, rows] ->
                 ProgressionSession(
                     workoutId = workoutId,
                     routineId = rows.first().routineId,
@@ -261,7 +261,7 @@ class WorkoutRepository @Inject constructor(
 
     /**
      * Starts a workout, or returns the id of the existing ongoing workout if one is already in progress.
-     * Serialised via a mutex to prevent racing callers from creating duplicate "ongoing" rows.
+     * Serialized via a mutex to prevent racing callers from creating duplicate "ongoing" rows.
      */
     suspend fun startWorkout(routineId: Long? = null, routineName: String? = null, workoutName: String? = null): Long =
         startWorkoutMutex.withLock {
@@ -427,7 +427,7 @@ class WorkoutRepository @Inject constructor(
 
         for (row in rows) {
             val contributions = musclesByExerciseId[row.exerciseId] ?: continue
-            for ((muscle, weight) in contributions) {
+            for ([muscle, weight] in contributions) {
                 // Cardio has its own card; a CARDIO secondary on e.g. burpees isn't a muscle.
                 if (muscle == MuscleGroup.CARDIO) continue
                 val acc = byMuscle.getOrPut(muscle) { Acc() }
@@ -438,7 +438,7 @@ class WorkoutRepository @Inject constructor(
         }
 
         return byMuscle.entries
-            .map { (muscle, acc) ->
+            .map { [muscle, acc] ->
                 MuscleVolume(
                     muscleGroup = muscle.name,
                     totalSets = acc.sets,
@@ -456,7 +456,7 @@ class WorkoutRepository @Inject constructor(
         workoutDao.getWorkoutStartTimes(startDate, endDate)
             .groupingBy { localDayStart(it) }
             .eachCount()
-            .map { (day, count) -> WorkoutsPerDay(day, count) }
+            .map { [day, count] -> WorkoutsPerDay(day, count) }
             .sortedBy { it.dayStart }
 
     fun getAllCompletedHistoryRows(): Flow<List<HistorySetRow>> = workoutDao.getAllCompletedHistoryRows()
@@ -542,12 +542,12 @@ class WorkoutRepository @Inject constructor(
         workoutDao.restoreWorkout(snapshot.workout, snapshot.exercises, snapshot.sets)
         val before = snapshot.notes.associateBy { it.exerciseId }
         val now = exerciseDao.getAllNotes().associateBy { it.exerciseId }
-        for ((exerciseId, note) in now) {
+        for ([exerciseId, note] in now) {
             val original = before[exerciseId]
             if (original == null) exerciseDao.deleteNote(exerciseId)
             else if (original != note) exerciseDao.upsertNote(original)
         }
-        for ((exerciseId, original) in before) {
+        for ([exerciseId, original] in before) {
             if (exerciseId !in now) exerciseDao.upsertNote(original)
         }
     }

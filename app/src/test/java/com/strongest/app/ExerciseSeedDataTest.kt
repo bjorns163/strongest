@@ -7,7 +7,7 @@ import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Test
 
-/** Guards the type tagging of the built-in exercise catalogue. */
+/** Guards the type tagging of the built-in exercise catalog. */
 class ExerciseSeedDataTest {
 
     @Test

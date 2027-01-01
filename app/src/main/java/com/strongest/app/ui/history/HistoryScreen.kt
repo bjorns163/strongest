@@ -52,7 +52,6 @@ import com.strongest.app.data.repository.WeightUnit
 import com.strongest.app.ui.components.DateRangePicker
 import com.strongest.app.utils.formatDuration
 import com.strongest.app.utils.formatWeightForDisplay
-import com.strongest.app.utils.kgToDisplay
 import com.strongest.app.utils.rememberLocalizedDateFormat
 import com.strongest.app.utils.rememberWeightUnit
 import com.strongest.app.utils.weightUnitLabel

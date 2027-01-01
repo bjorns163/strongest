@@ -821,8 +821,8 @@ private fun MuscleChartCard(
                 chart.axisLeft.granularity = 1f
                 chart.xAxis.valueFormatter = IndexAxisValueFormatter(labels)
                 chart.xAxis.labelCount = labels.size
-                // One swatch, like the other charts: the per-bar colours are a
-                // highlight, and left alone the legend prints an entry per colour.
+                // One swatch, like the other charts: the per-bar colors are a
+                // highlight, and left alone the legend prints an entry per color.
                 chart.legend.setCustom(
                     listOf(
                         LegendEntry(dsLabel, Legend.LegendForm.SQUARE, Float.NaN, Float.NaN, null, primary)

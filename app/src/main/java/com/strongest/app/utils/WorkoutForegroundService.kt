@@ -39,7 +39,7 @@ class WorkoutForegroundService : Service() {
     override fun getResources(): Resources = AppLanguageManager.resources(this, super.getResources())
 
     // Main, not the default pool: notify() must not run concurrently with onDestroy()'s cancel().
-    // A finishing workout emits a last update (rest cancelled) right before the state clears, and
+    // A finishing workout emits a last update (rest canceled) right before the state clears, and
     // when that notify() landed after the cancel it re-posted an ongoing notification that nothing
     // owned anymore, leaving it stuck in the shade.
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main)
@@ -127,7 +127,7 @@ class WorkoutForegroundService : Service() {
                     RestTimer.state,
                     CardioTimer.state
                 ) { state, attached, rest, cardio -> Timers(state, attached, rest, cardio) }
-                    .collectLatest { (state, attached, rest, cardio) ->
+                    .collectLatest { [state, attached, rest, cardio] ->
                     if (state == null) {
                         ServiceCompat.stopForeground(this@WorkoutForegroundService, ServiceCompat.STOP_FOREGROUND_REMOVE)
                         notificationManager.cancel(NOTIFICATION_ID)

@@ -83,7 +83,7 @@ class DurationFormatTest {
     }
 
     @Test
-    fun `partly typed digits keep their place without normalising`() {
+    fun `partly typed digits keep their place without normalizing`() {
         assertEquals("", formatDurationDigits(""))
         assertEquals("00:05", formatDurationDigits("5"))
         assertEquals("01:30", formatDurationDigits("130"))

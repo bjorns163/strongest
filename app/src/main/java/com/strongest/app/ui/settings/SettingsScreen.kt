@@ -676,7 +676,7 @@ fun SettingsScreen(
 /**
  * A titled block of settings, drawn as one card.
  *
- * The screen had grown into a single flat run of rows under coloured headings, where the only
+ * The screen had grown into a single flat run of rows under colored headings, where the only
  * thing separating "Rest Timer" from "Workout" was a line of text. Giving each section its own
  * surface is what makes the list scannable again as it keeps growing.
  */
@@ -805,7 +805,7 @@ private fun SettingsSwitchRow(
  * A row that picks one of a few values. [valueLabel] shortens the collapsed row where the full
  * menu wording would crowd the supporting line.
  *
- * These were filled buttons opening a dropdown, which put five loud primary-coloured blocks down
+ * These were filled buttons opening a dropdown, which put five loud primary-colored blocks down
  * a screen whose other half showed its values as quiet text. Same interaction, same row shape as
  * everything else, so the eye has one thing to follow.
  */

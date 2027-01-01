@@ -101,7 +101,7 @@ object BodyFatCalculator {
 
     /** Durnin & Womersley (1974): BD = c − m·log10(sum), constants by sex and age bracket. */
     private fun durninWomersley4(sex: Sex, age: Int, s: Double): Double {
-        val (c, m) = if (sex == Sex.FEMALE) {
+        val [c, m] = if (sex == Sex.FEMALE) {
             when {
                 age < 20 -> 1.1549 to 0.0678
                 age < 30 -> 1.1599 to 0.0717

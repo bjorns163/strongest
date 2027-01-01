@@ -93,7 +93,7 @@ fun progressionFeedbackUrl(exerciseName: String? = null, suggestion: String? = n
         add("version" to BuildConfig.VERSION_NAME)
     }
     return "$GITHUB_REPO_URL/issues/new?" +
-        params.joinToString("&") { (k, v) -> "$k=${Uri.encode(v)}" }
+        params.joinToString("&") { [k, v] -> "$k=${Uri.encode(v)}" }
 }
 
 /** Opens [url] in the browser; quietly does nothing on a device without one. */

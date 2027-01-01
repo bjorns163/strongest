@@ -85,7 +85,7 @@ object AppLanguageManager {
     fun resources(context: Context, own: Resources): Resources {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.TIRAMISU) return own
         val tag = storedTag(context) ?: return own
-        cached?.let { (cachedTag, res) -> if (cachedTag == tag) return res }
+        cached?.let { [cachedTag, res] -> if (cachedTag == tag) return res }
         val res = context.createConfigurationContext(configFor(own.configuration, tag)).resources
         cached = tag to res
         return res

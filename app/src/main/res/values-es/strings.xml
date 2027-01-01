@@ -155,6 +155,7 @@
     <string name="body_measurements">Medidas corporales</string>
     <plurals name="entry_count">
         <item quantity="one">%d registro</item>
+        <item quantity="many">%d registros</item>
         <item quantity="other">%d registros</item>
     </plurals>
     <string name="no_entries_yet">Aún no hay registros</string>
@@ -233,6 +234,7 @@
     <string name="exit_selection">Salir de selección</string>
     <plurals name="selected_count">
         <item quantity="one">%1$d seleccionado</item>
+        <item quantity="many">%1$d seleccionados</item>
         <item quantity="other">%1$d seleccionados</item>
     </plurals>
     <string name="clear_all">Limpiar todo</string>
@@ -248,6 +250,7 @@
     <string name="minutes_short">%1$d min</string>
     <plurals name="pr_count">
         <item quantity="one">%d récord</item>
+        <item quantity="many">%d récords</item>
         <item quantity="other">%d récords</item>
     </plurals>
 
@@ -323,10 +326,12 @@
     <string name="data_imported">%1$s, %2$s importados</string>
     <plurals name="workout_count">
         <item quantity="one">%d entrenamiento</item>
+        <item quantity="many">%d entrenamientos</item>
         <item quantity="other">%d entrenamientos</item>
     </plurals>
     <plurals name="exercise_count">
         <item quantity="one">%d ejercicio</item>
+        <item quantity="many">%d ejercicios</item>
         <item quantity="other">%d ejercicios</item>
     </plurals>
     <string name="settings_general">General</string>
@@ -381,6 +386,7 @@
     <string name="settings_about">Acerca de</string>
     <plurals name="settings_about_desc">
         <item quantity="one">Registro de entrenamientos gratuito con %1$d ejercicio.</item>
+        <item quantity="many">Registro de entrenamientos gratuito con %1$d ejercicios.</item>
         <item quantity="other">Registro de entrenamientos gratuito con %1$d ejercicios.</item>
     </plurals>
     <string name="settings_support">Apoyar el desarrollo</string>
@@ -434,10 +440,12 @@
     <string name="no_history_yet_hint">Completa un entrenamiento para ver el historial aquí</string>
     <plurals name="set_count">
         <item quantity="one">%d serie</item>
+        <item quantity="many">%d series</item>
         <item quantity="other">%d series</item>
     </plurals>
     <plurals name="times_reps">
         <item quantity="one">× %d rep</item>
+        <item quantity="many">× %d reps</item>
         <item quantity="other">× %d reps</item>
     </plurals>
     <string name="rpe_value">RPE %1$s</string>
@@ -452,6 +460,7 @@
     <string name="rep_max_table_hint">Peso máximo estimado para cada cantidad de repeticiones, según tu 1RM.</string>
     <plurals name="rep_count">
         <item quantity="one">%d rep</item>
+        <item quantity="many">%d reps</item>
         <item quantity="other">%d reps</item>
     </plurals>
     <string name="warm_up_sets">Series de calentamiento</string>
@@ -462,6 +471,7 @@
     <string name="warm_up_only_one">Este peso solo admite 1 serie de calentamiento.</string>
     <plurals name="warm_up_set_count">
         <item quantity="one">%d serie de calentamiento</item>
+        <item quantity="many">%d series de calentamiento</item>
         <item quantity="other">%d series de calentamiento</item>
     </plurals>
     <string name="warm_up_lighter_hint">Los pesos efectivos más ligeros dejan menos margen para subir progresivamente.</string>
@@ -497,6 +507,7 @@
     <string name="none_ready">Aún no hay ningún músculo totalmente recuperado.</string>
     <plurals name="muscle_rested_days">
         <item quantity="one">%1$s · %2$d día</item>
+        <item quantity="many">%1$s · %2$d días</item>
         <item quantity="other">%1$s · %2$d días</item>
     </plurals>
     <string name="recovering_muscles">En recuperación</string>
@@ -506,6 +517,7 @@
     <string name="sessions">Sesiones</string>
     <plurals name="session_count">
         <item quantity="one">%d sesión</item>
+        <item quantity="many">%d sesiones</item>
         <item quantity="other">%d sesiones</item>
     </plurals>
     <string name="max_level_value">nivel máx. %1$s</string>
@@ -517,6 +529,7 @@
     <string name="all_workouts_today">Todos tus entrenamientos son de hoy.</string>
     <plurals name="day_count">
         <item quantity="one">%d día</item>
+        <item quantity="many">%d días</item>
         <item quantity="other">%d días</item>
     </plurals>
     <string name="apply">Aplicar</string>
@@ -525,19 +538,23 @@
     <string name="routine_last_done_yesterday">Hecha ayer</string>
     <plurals name="routine_last_done_days_ago">
         <item quantity="one">Hecha hace %d día</item>
+        <item quantity="many">Hecha hace %d días</item>
         <item quantity="other">Hecha hace %d días</item>
     </plurals>
     <string name="volume_with_unit">Volumen (%1$s)</string>
     <plurals name="set_count_value">
         <item quantity="one">%s serie</item>
+        <item quantity="many">%s series</item>
         <item quantity="other">%s series</item>
     </plurals>
     <plurals name="workout_count_value">
         <item quantity="one">%s entrenamiento</item>
+        <item quantity="many">%s entrenamientos</item>
         <item quantity="other">%s entrenamientos</item>
     </plurals>
     <plurals name="pr_count_value">
         <item quantity="one">%s récord</item>
+        <item quantity="many">%s récords</item>
         <item quantity="other">%s récords</item>
     </plurals>
     <string name="no_data_in_range">No hay datos en este rango</string>
@@ -553,6 +570,7 @@
     <string name="finish_workout">Finalizar entrenamiento</string>
     <plurals name="uncompleted_sets_message">
         <item quantity="one">Tienes %d serie sin completar. ¿Qué quieres hacer?</item>
+        <item quantity="many">Tienes %d series sin completar. ¿Qué quieres hacer?</item>
         <item quantity="other">Tienes %d series sin completar. ¿Qué quieres hacer?</item>
     </plurals>
     <string name="mark_all_completed">Marcar todas como completadas</string>
@@ -593,6 +611,7 @@
     <string name="ended_label">Fin:</string>
     <plurals name="personal_record_count">
         <item quantity="one">%d récord personal</item>
+        <item quantity="many">%d récords personales</item>
         <item quantity="other">%d récords personales</item>
     </plurals>
 
@@ -654,6 +673,7 @@
     <string name="notification_set_ready">%1$s • Serie %2$d/%3$d • %4$s × %5$d</string>
     <plurals name="notification_set_ready_long">
         <item quantity="one">%1$s\nSerie %2$d de %3$d • %4$s × %5$d rep</item>
+        <item quantity="many">%1$s\nSerie %2$d de %3$d • %4$s × %5$d reps</item>
         <item quantity="other">%1$s\nSerie %2$d de %3$d • %4$s × %5$d reps</item>
     </plurals>
     <string name="notification_set_ready_cardio">%1$s • Serie %2$d/%3$d • %4$s</string>
@@ -674,6 +694,7 @@
     <string name="notification_rate_set">Valorar serie %1$d (RPE)</string>
     <plurals name="notification_rate_set_detail">
         <item quantity="one">%1$s • %2$s × %3$d rep</item>
+        <item quantity="many">%1$s • %2$s × %3$d reps</item>
         <item quantity="other">%1$s • %2$s × %3$d reps</item>
     </plurals>
 
@@ -681,6 +702,7 @@
     <string name="progression_load">%1$s × %2$d</string>
     <plurals name="progression_reps_only">
         <item quantity="one">%d rep</item>
+        <item quantity="many">%d reps</item>
         <item quantity="other">%d reps</item>
     </plurals>
     <string name="progression_increase">Subir peso · %1$s</string>
@@ -691,18 +713,22 @@
     <string name="progression_long_break">Volver poco a poco · %1$s</string>
     <plurals name="progression_basis">
         <item quantity="one">Última: %1$s, %2$d serie</item>
+        <item quantity="many">Última: %1$s, %2$d series</item>
         <item quantity="other">Última: %1$s, %2$d series</item>
     </plurals>
     <plurals name="progression_basis_rpe">
         <item quantity="one">Última: %1$s, %2$d serie @ RPE %3$s</item>
+        <item quantity="many">Última: %1$s, %2$d series @ RPE %3$s</item>
         <item quantity="other">Última: %1$s, %2$d series @ RPE %3$s</item>
     </plurals>
     <plurals name="progression_basis_stalled">
         <item quantity="one">Mismo peso %d sesión sin progreso</item>
+        <item quantity="many">Mismo peso %d sesiones seguidas sin progreso</item>
         <item quantity="other">Mismo peso %d sesiones seguidas sin progreso</item>
     </plurals>
     <plurals name="progression_basis_break">
         <item quantity="one">%d día desde la última vez</item>
+        <item quantity="many">%d días desde la última vez</item>
         <item quantity="other">%d días desde la última vez</item>
     </plurals>
     <string name="progression_tap_to_apply">Toca para rellenar · mantén pulsado para opciones</string>
@@ -756,10 +782,12 @@
     <string name="settings_progression_feedback_desc">Abre un formulario de comentarios en GitHub</string>
     <plurals name="days_count">
         <item quantity="one">%d día</item>
+        <item quantity="many">%d días</item>
         <item quantity="other">%d días</item>
     </plurals>
     <plurals name="sessions_count">
         <item quantity="one">%d sesión</item>
+        <item quantity="many">%d sesiones</item>
         <item quantity="other">%d sesiones</item>
     </plurals>
     <string name="percent_value">%1$d%%</string>

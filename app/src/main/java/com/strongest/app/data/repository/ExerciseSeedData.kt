@@ -12,7 +12,7 @@ import com.strongest.app.data.model.MuscleGroup
  * On the next launch, non-custom exercises are re-synced from the seed data without touching the
  * user's workout history, notes, routines, or any exercises they created themselves.
  */
-const val EXERCISE_SEED_VERSION = 5
+const val EXERCISE_SEED_VERSION = 6
 
 @Suppress("MagicNumber", "MaxLineLength")
 val exerciseSeedData: List<Exercise> = listOf(
@@ -4993,6 +4993,16 @@ val exerciseSeedData: List<Exercise> = listOf(
         "Kettlebell hip-hinge variation for the hamstrings.",
         "Hold a Kettlebell in one hand in front of your thighs. Keep a slight bend in your knees and your back flat. Hinge at the hips lowering the kettlebell close to your legs. Drive your hips forward to stand back up.",
         secondaryMuscles = listOf(MuscleGroup.GLUTES, MuscleGroup.LOWER_BACK),
+        type = ExerciseType.COMPOUND
+    ),
+    Exercise(
+        523,
+        "Swimming",
+        MuscleGroup.CARDIO,
+        Equipment.BODYWEIGHT,
+        "Front-crawl swimming for full-body cardio conditioning.",
+        "Push off the wall and float face down with your body long and level. Reach forward with one arm and pull it back under your body to your hip while the other arm recovers over the water. Kick continuously from the hips with straight, relaxed legs. Roll your head to the side to breathe every few strokes and keep a steady pace.",
+        secondaryMuscles = listOf(MuscleGroup.BACK, MuscleGroup.SHOULDERS),
         type = ExerciseType.COMPOUND
     )
 )

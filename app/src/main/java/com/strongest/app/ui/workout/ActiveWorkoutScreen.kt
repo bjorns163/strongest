@@ -131,6 +131,7 @@ import com.strongest.app.utils.rememberLocalizedDateFormat
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import java.util.Locale
+import kotlin.time.Duration.Companion.seconds
 
 @EntryPoint
 @InstallIn(SingletonComponent::class)
@@ -1470,7 +1471,7 @@ private fun WorkoutTimer(startTime: Long) {
         while (true) {
             val elapsed = System.currentTimeMillis() - startTime
             elapsedText = formatDuration((elapsed / 1000).toInt())
-            delay(1000)
+            delay(1.seconds)
         }
     }
 

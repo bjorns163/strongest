@@ -23,6 +23,8 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
+import kotlin.time.Duration.Companion.milliseconds
+import kotlin.time.Duration.Companion.seconds
 
 /** The cardio set timer, run on virtual time. */
 @OptIn(ExperimentalCoroutinesApi::class)
@@ -53,10 +55,10 @@ class CardioTimerTest {
         CardioTimer.start(context, workoutId = 1L, setId = 7L, targetSeconds = 3, soundUri = SILENT_SOUND)
         assertEquals(3, CardioTimer.state.value!!.remainingSeconds)
 
-        advanceTimeBy(2_000); runCurrent()
+        advanceTimeBy(2.seconds); runCurrent()
         assertEquals(1, CardioTimer.state.value!!.remainingSeconds)
 
-        advanceTimeBy(3_000); runCurrent()
+        advanceTimeBy(3.seconds); runCurrent()
         assertEquals(-2, CardioTimer.state.value!!.remainingSeconds)
         assertEquals(5, CardioTimer.stop())
         assertNull(CardioTimer.state.value)
@@ -65,15 +67,15 @@ class CardioTimerTest {
     @Test
     fun `paused time doesn't count`() = runTest(dispatcher) {
         CardioTimer.start(context, workoutId = 1L, setId = 7L, targetSeconds = 60, soundUri = SILENT_SOUND)
-        advanceTimeBy(10_000); runCurrent()
+        advanceTimeBy(10.seconds); runCurrent()
         CardioTimer.pause()
         assertTrue(CardioTimer.state.value!!.isPaused)
 
-        advanceTimeBy(30_000); runCurrent()
+        advanceTimeBy(30.seconds); runCurrent()
         assertEquals(10, CardioTimer.state.value!!.elapsedSeconds)
 
         CardioTimer.resume(context)
-        advanceTimeBy(5_000); runCurrent()
+        advanceTimeBy(5.seconds); runCurrent()
         assertEquals(15, CardioTimer.state.value!!.elapsedSeconds)
         assertEquals(15, CardioTimer.stop())
     }
@@ -81,14 +83,14 @@ class CardioTimerTest {
     @Test
     fun `stopping early logs the time done so far`() = runTest(dispatcher) {
         CardioTimer.start(context, workoutId = 1L, setId = 7L, targetSeconds = 1200, soundUri = SILENT_SOUND)
-        advanceTimeBy(500_500); runCurrent()
+        advanceTimeBy(500_500.milliseconds); runCurrent()
         assertEquals(500, CardioTimer.stop())
     }
 
     @Test
     fun `without a target it just counts up`() = runTest(dispatcher) {
         CardioTimer.start(context, workoutId = 1L, setId = 7L, targetSeconds = 0, soundUri = SILENT_SOUND)
-        advanceTimeBy(4_000); runCurrent()
+        advanceTimeBy(4.seconds); runCurrent()
         assertEquals(4, CardioTimer.state.value!!.elapsedSeconds)
         // A running timer ticks forever, which runTest would wait on at the end.
         CardioTimer.cancel()

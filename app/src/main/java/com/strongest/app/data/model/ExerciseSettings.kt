@@ -1,5 +1,6 @@
 package com.strongest.app.data.model
 
+import androidx.room.ColumnInfo
 import androidx.room.Entity
 import androidx.room.PrimaryKey
 
@@ -20,5 +21,8 @@ data class ExerciseSettings(
     /** [com.strongest.app.utils.ProgressionMethod] name; null = double progression. */
     val progressionMethod: String? = null,
     /** One weight increase for progression suggestions; null = based on the equipment. */
-    val weightStepKg: Float? = null
+    val weightStepKg: Float? = null,
+    /** Progression uses the high-rep range from Settings instead of the default one. */
+    @ColumnInfo(defaultValue = "0")
+    val highRep: Boolean = false
 )

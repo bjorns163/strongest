@@ -31,7 +31,7 @@ import com.strongest.app.data.model.WorkoutExercise
         SetLog::class,
         MeasurementEntry::class
     ],
-    version = 6,
+    version = 7,
     exportSchema = false
 )
 @TypeConverters(Converters::class)
@@ -115,6 +115,13 @@ abstract class StrongestDatabase : RoomDatabase() {
                 db.execSQL("ALTER TABLE routine_exercises ADD COLUMN targetRpe INTEGER")
                 db.execSQL("ALTER TABLE exercise_settings ADD COLUMN progressionMethod TEXT")
                 db.execSQL("ALTER TABLE exercise_settings ADD COLUMN weightStepKg REAL")
+            }
+        }
+
+        /** High-rep exercises: progression uses Settings' high-rep range for them. */
+        val MIGRATION_6_7 = object : Migration(6, 7) {
+            override fun migrate(db: SupportSQLiteDatabase) {
+                db.execSQL("ALTER TABLE exercise_settings ADD COLUMN highRep INTEGER NOT NULL DEFAULT 0")
             }
         }
     }

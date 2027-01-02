@@ -749,6 +749,8 @@
     <string name="progression_method_off">Désactivé</string>
     <string name="progression_method_off_desc">Aucune suggestion pour cet exercice</string>
     <string name="progression_weight_step">Incrément de poids (%1$s)</string>
+    <string name="progression_high_rep">Répétitions élevées</string>
+    <string name="progression_high_rep_desc">Utiliser la plage pour répétitions élevées des Paramètres (%1$d–%2$d rép.)</string>
     <string name="progression_weight_step_auto">Laisse vide pour %1$s (selon l\'équipement)</string>
     <string name="progression_weight_step_reps_only">Laisse vide pour progresser uniquement sur les répétitions</string>
     <string name="progression_range_summary">%1$d–%2$d rép. · RPE %3$d</string>
@@ -763,6 +765,8 @@
     <string name="settings_progression_use_rpe_desc">Les séries légères ajoutent des répétitions plus vite ; les séries à bloc sont répétées avant d\'augmenter le poids</string>
     <string name="settings_progression_rep_range">Plage de répétitions par défaut</string>
     <string name="settings_progression_rep_range_desc">Pour les exercices dont le programme n\'en définit pas</string>
+    <string name="settings_progression_high_rep_range">Plage pour répétitions élevées</string>
+    <string name="settings_progression_high_rep_range_desc">Pour les exercices marqués à répétitions élevées, comme les mollets ou les élévations latérales</string>
     <string name="settings_progression_target_rpe">RPE cible par défaut</string>
     <string name="settings_progression_long_break">Longue pause après</string>
     <string name="settings_progression_long_break_desc">Pas d\'augmentation après une si longue absence sur un exercice ; repars un peu plus léger à la place</string>

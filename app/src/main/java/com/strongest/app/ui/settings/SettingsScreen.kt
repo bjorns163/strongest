@@ -1028,7 +1028,7 @@ private fun ProgressionSettingsGroup(
     onReset: () -> Unit
 ) {
     val context = LocalContext.current
-    var showRangeDialog by remember { mutableStateOf(false) }
+    var editingRange by remember { mutableStateOf<RepRange?>(null) }
 
     SettingsGroup(
         title = stringResource(R.string.settings_progression),
@@ -1053,9 +1053,17 @@ private fun ProgressionSettingsGroup(
             SettingsRow(
                 title = stringResource(R.string.settings_progression_rep_range),
                 description = stringResource(R.string.settings_progression_rep_range_desc),
-                onClick = { showRangeDialog = true },
+                onClick = { editingRange = RepRange.DEFAULT },
                 trailing = {
                     SettingsValue(stringResource(R.string.rep_range_value, config.defaultRepMin, config.defaultRepMax))
+                }
+            )
+            SettingsRow(
+                title = stringResource(R.string.settings_progression_high_rep_range),
+                description = stringResource(R.string.settings_progression_high_rep_range_desc),
+                onClick = { editingRange = RepRange.HIGH_REP },
+                trailing = {
+                    SettingsValue(stringResource(R.string.rep_range_value, config.highRepMin, config.highRepMax))
                 }
             )
             if (rpeTrackingEnabled && config.useRpe) {
@@ -1127,16 +1135,28 @@ private fun ProgressionSettingsGroup(
         )
     }
 
-    if (showRangeDialog) {
-        var minText by remember { mutableStateOf(config.defaultRepMin.toString()) }
-        var maxText by remember { mutableStateOf(config.defaultRepMax.toString()) }
+    editingRange?.let { range ->
+        val highRep = range == RepRange.HIGH_REP
+        var minText by remember(range) {
+            mutableStateOf((if (highRep) config.highRepMin else config.defaultRepMin).toString())
+        }
+        var maxText by remember(range) {
+            mutableStateOf((if (highRep) config.highRepMax else config.defaultRepMax).toString())
+        }
         val min = minText.toIntOrNull()
         val max = maxText.toIntOrNull()
         val valid = min != null && max != null && min in ProgressionConfig.REP_RANGE_LIMITS &&
             max in ProgressionConfig.REP_RANGE_LIMITS && min <= max
         AlertDialog(
-            onDismissRequest = { showRangeDialog = false },
-            title = { Text(stringResource(R.string.settings_progression_rep_range)) },
+            onDismissRequest = { editingRange = null },
+            title = {
+                Text(
+                    stringResource(
+                        if (highRep) R.string.settings_progression_high_rep_range
+                        else R.string.settings_progression_rep_range
+                    )
+                )
+            },
             text = {
                 Column {
                     Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
@@ -1172,18 +1192,24 @@ private fun ProgressionSettingsGroup(
                     enabled = valid,
                     onClick = {
                         if (min != null && max != null) {
-                            onChange { it.copy(defaultRepMin = min, defaultRepMax = max) }
+                            onChange {
+                                if (highRep) it.copy(highRepMin = min, highRepMax = max)
+                                else it.copy(defaultRepMin = min, defaultRepMax = max)
+                            }
                         }
-                        showRangeDialog = false
+                        editingRange = null
                     }
                 ) { Text(stringResource(R.string.save)) }
             },
             dismissButton = {
-                TextButton(onClick = { showRangeDialog = false }) { Text(stringResource(R.string.cancel)) }
+                TextButton(onClick = { editingRange = null }) { Text(stringResource(R.string.cancel)) }
             }
         )
     }
 }
+
+/** Which of Settings → Progression's two rep ranges the range dialog edits. */
+private enum class RepRange { DEFAULT, HIGH_REP }
 
 /** A value restored from a backup may not be one of the presets; keep it pickable. */
 private fun withCurrent(options: List<Int>, current: Int): List<Int> =

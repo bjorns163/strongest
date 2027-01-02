@@ -723,6 +723,8 @@
     <string name="progression_method_off">Uit</string>
     <string name="progression_method_off_desc">Geen suggesties voor deze oefening</string>
     <string name="progression_weight_step">Gewichtsstap (%1$s)</string>
+    <string name="progression_high_rep">Hoge herhalingen</string>
+    <string name="progression_high_rep_desc">Gebruik het bereik voor hoge herhalingen uit Instellingen (%1$d–%2$d herh.)</string>
     <string name="progression_weight_step_auto">Laat leeg voor %1$s (op basis van materiaal)</string>
     <string name="progression_weight_step_reps_only">Laat leeg om alleen op herhalingen vooruit te gaan</string>
     <string name="progression_range_summary">%1$d–%2$d herh. · RPE %3$d</string>
@@ -737,6 +739,8 @@
     <string name="settings_progression_use_rpe_desc">Lichte sets voegen sneller herhalingen toe; sets op maximale inspanning worden herhaald voor het gewicht stijgt</string>
     <string name="settings_progression_rep_range">Standaard herhalingsbereik</string>
     <string name="settings_progression_rep_range_desc">Voor oefeningen waarvoor het schema er geen heeft ingesteld</string>
+    <string name="settings_progression_high_rep_range">Bereik voor hoge herhalingen</string>
+    <string name="settings_progression_high_rep_range_desc">Voor oefeningen gemarkeerd als hoge herhalingen, zoals kuitheffingen of zijwaartse raises</string>
     <string name="settings_progression_target_rpe">Standaard doel-RPE</string>
     <string name="settings_progression_long_break">Lange pauze na</string>
     <string name="settings_progression_long_break_desc">Geen verhoging na zo lang niet trainen van een oefening; ga in plaats daarvan iets lichter</string>

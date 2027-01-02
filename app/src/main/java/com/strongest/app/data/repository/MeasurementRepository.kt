@@ -12,7 +12,6 @@ import javax.inject.Singleton
 class MeasurementRepository @Inject constructor(
     private val dao: MeasurementEntryDao
 ) {
-    fun getAllEntries(): Flow<List<MeasurementEntry>> = dao.getAllEntries()
 
     fun getEntriesForMetric(metric: BodyMetric): Flow<List<MeasurementEntry>> =
         dao.getEntriesForMetric(metric)
@@ -24,5 +23,4 @@ class MeasurementRepository @Inject constructor(
 
     suspend fun deleteEntry(entry: MeasurementEntry) = dao.deleteEntry(entry)
 
-    suspend fun updateEntry(entry: MeasurementEntry) = dao.updateEntry(entry)
 }

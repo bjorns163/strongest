@@ -11,6 +11,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import kotlin.time.Duration.Companion.seconds
 
 /**
  * A cardio set being timed. Times are on the [SystemClock.elapsedRealtime] timebase.
@@ -118,7 +119,7 @@ object CardioTimer {
         tickJob?.cancel()
         tickJob = scope.launch {
             while (true) {
-                delay(1000)
+                delay(1.seconds)
                 val s = _state.value ?: return@launch
                 if (s.isPaused) return@launch
                 val elapsed = (elapsedMs(s) / 1000).toInt()

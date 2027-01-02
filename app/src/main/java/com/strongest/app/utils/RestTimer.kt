@@ -11,6 +11,7 @@ import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.launch
+import kotlin.time.Duration.Companion.seconds
 
 /** A running rest countdown for one workout. [endsAt] is on the [SystemClock.elapsedRealtime] timebase. */
 data class RestTimerState(
@@ -51,7 +52,7 @@ object RestTimer {
         tickJob?.cancel()
         tickJob = scope.launch {
             while (true) {
-                delay(1000)
+                delay(1.seconds)
                 val current = _state.value ?: return@launch
                 val remaining = ((current.endsAt - now()) / 1000).toInt()
                 if (remaining <= 0) {

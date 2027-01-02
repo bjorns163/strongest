@@ -7,7 +7,6 @@ import coil3.ImageLoader
 import coil3.PlatformContext
 import coil3.SingletonImageLoader
 import coil3.gif.AnimatedImageDecoder
-import coil3.gif.GifDecoder
 import com.strongest.app.utils.AppLanguageManager
 import dagger.hilt.android.HiltAndroidApp
 
@@ -25,11 +24,9 @@ class StrongestApp : Application(), SingletonImageLoader.Factory {
     override fun newImageLoader(context: PlatformContext): ImageLoader {
         return ImageLoader.Builder(context)
             .components {
-                if (SDK_INT >= 28) {
-                    add(AnimatedImageDecoder.Factory())
-                } else {
-                    add(GifDecoder.Factory())
-                }
+                // The exercise animations are animated WebP, which Android decodes from 9 on;
+                // Android 8 shows their first frame.
+                if (SDK_INT >= 28) add(AnimatedImageDecoder.Factory())
             }
             .build()
     }

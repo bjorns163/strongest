@@ -62,10 +62,10 @@ enum class Sex {
     MALE, FEMALE, UNSET
 }
 
-enum class CaliperMode(val siteCount: Int, @StringRes val labelRes: Int) {
-    THREE_SITE(3, R.string.caliper_mode_3_site),
-    FOUR_SITE(4, R.string.caliper_mode_4_site),
-    SEVEN_SITE(7, R.string.caliper_mode_7_site)
+enum class CaliperMode(@StringRes val labelRes: Int) {
+    THREE_SITE(R.string.caliper_mode_3_site),
+    FOUR_SITE(R.string.caliper_mode_4_site),
+    SEVEN_SITE(R.string.caliper_mode_7_site)
 }
 
 /**
@@ -118,6 +118,8 @@ class SettingsRepository @Inject constructor(
     private val PROGRESSION_USE_RPE_KEY = booleanPreferencesKey("progression_use_rpe")
     private val PROGRESSION_REP_MIN_KEY = intPreferencesKey("progression_rep_min")
     private val PROGRESSION_REP_MAX_KEY = intPreferencesKey("progression_rep_max")
+    private val PROGRESSION_HIGH_REP_MIN_KEY = intPreferencesKey("progression_high_rep_min")
+    private val PROGRESSION_HIGH_REP_MAX_KEY = intPreferencesKey("progression_high_rep_max")
     private val PROGRESSION_TARGET_RPE_KEY = intPreferencesKey("progression_target_rpe")
     private val PROGRESSION_LONG_BREAK_KEY = intPreferencesKey("progression_long_break_days")
     private val PROGRESSION_FAIL_DROP_KEY = intPreferencesKey("progression_fail_drop_percent")
@@ -134,6 +136,8 @@ class SettingsRepository @Inject constructor(
             useRpe = p[PROGRESSION_USE_RPE_KEY] ?: d.useRpe,
             defaultRepMin = p[PROGRESSION_REP_MIN_KEY] ?: d.defaultRepMin,
             defaultRepMax = p[PROGRESSION_REP_MAX_KEY] ?: d.defaultRepMax,
+            highRepMin = p[PROGRESSION_HIGH_REP_MIN_KEY] ?: d.highRepMin,
+            highRepMax = p[PROGRESSION_HIGH_REP_MAX_KEY] ?: d.highRepMax,
             defaultTargetRpe = p[PROGRESSION_TARGET_RPE_KEY] ?: d.defaultTargetRpe,
             longBreakDays = p[PROGRESSION_LONG_BREAK_KEY] ?: d.longBreakDays,
             failDropPercent = p[PROGRESSION_FAIL_DROP_KEY] ?: d.failDropPercent,
@@ -149,6 +153,8 @@ class SettingsRepository @Inject constructor(
         p[PROGRESSION_USE_RPE_KEY] = c.useRpe
         p[PROGRESSION_REP_MIN_KEY] = c.defaultRepMin
         p[PROGRESSION_REP_MAX_KEY] = c.defaultRepMax
+        p[PROGRESSION_HIGH_REP_MIN_KEY] = c.highRepMin
+        p[PROGRESSION_HIGH_REP_MAX_KEY] = c.highRepMax
         p[PROGRESSION_TARGET_RPE_KEY] = c.defaultTargetRpe
         p[PROGRESSION_LONG_BREAK_KEY] = c.longBreakDays
         p[PROGRESSION_FAIL_DROP_KEY] = c.failDropPercent

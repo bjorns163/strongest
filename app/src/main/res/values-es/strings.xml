@@ -749,6 +749,8 @@
     <string name="progression_method_off">Desactivado</string>
     <string name="progression_method_off_desc">Sin sugerencias para este ejercicio</string>
     <string name="progression_weight_step">Incremento de peso (%1$s)</string>
+    <string name="progression_high_rep">Repeticiones altas</string>
+    <string name="progression_high_rep_desc">Usar el rango de repeticiones altas de Ajustes (%1$d–%2$d reps)</string>
     <string name="progression_weight_step_auto">Déjalo vacío para %1$s (según el equipo)</string>
     <string name="progression_weight_step_reps_only">Déjalo vacío para progresar solo en repeticiones</string>
     <string name="progression_range_summary">%1$d–%2$d reps · RPE %3$d</string>
@@ -763,6 +765,8 @@
     <string name="settings_progression_use_rpe_desc">Las series ligeras suman repeticiones más rápido; las series al límite se repiten antes de subir peso</string>
     <string name="settings_progression_rep_range">Rango de repeticiones predeterminado</string>
     <string name="settings_progression_rep_range_desc">Para ejercicios cuya rutina no tenga uno definido</string>
+    <string name="settings_progression_high_rep_range">Rango de repeticiones altas</string>
+    <string name="settings_progression_high_rep_range_desc">Para ejercicios marcados de repeticiones altas, como gemelos o elevaciones laterales</string>
     <string name="settings_progression_target_rpe">RPE objetivo predeterminado</string>
     <string name="settings_progression_long_break">Pausa larga tras</string>
     <string name="settings_progression_long_break_desc">Sin subida tras tanto tiempo sin hacer el ejercicio; mejor bajar un poco el peso</string>

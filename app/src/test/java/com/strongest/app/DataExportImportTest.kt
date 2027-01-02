@@ -312,11 +312,12 @@ class DataExportImportTest {
             ),
             exerciseSettings = listOf(
                 ExerciseSettings(exerciseId = 5, progressionMethod = "LINEAR", weightStepKg = 1.25f),
-                ExerciseSettings(exerciseId = 6)
+                ExerciseSettings(exerciseId = 6, highRep = true)
             ),
             settings = AppSettings(
                 progression = com.strongest.app.utils.ProgressionConfig(
                     enabled = false, useRpe = false, defaultRepMin = 6, defaultRepMax = 10,
+                    highRepMin = 15, highRepMax = 25,
                     defaultTargetRpe = 9, longBreakDays = 14, failDropPercent = 10,
                     plateauSessions = 0, deloadPercent = 15, autoFill = false,
                     acrossRoutines = true

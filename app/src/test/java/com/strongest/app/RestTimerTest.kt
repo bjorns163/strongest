@@ -23,6 +23,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
+import kotlin.time.Duration.Companion.seconds
 
 /**
  * The rest timer lives outside the workout screen so leaving that screen (back, or swiping the
@@ -57,10 +58,10 @@ class RestTimerTest {
         assertEquals(3, RestTimer.state.value!!.remainingSeconds)
         assertEquals(7L, RestTimer.state.value!!.setId)
 
-        advanceTimeBy(1_000); runCurrent()
+        advanceTimeBy(1.seconds); runCurrent()
         assertEquals(2, RestTimer.state.value!!.remainingSeconds)
 
-        advanceTimeBy(2_000); runCurrent()
+        advanceTimeBy(2.seconds); runCurrent()
         assertNull(RestTimer.state.value)
     }
 
@@ -75,7 +76,7 @@ class RestTimerTest {
         assertEquals(10, RestTimer.state.value!!.remainingSeconds)
         assertEquals(40, RestTimer.state.value!!.totalSeconds)
 
-        advanceTimeBy(10_000); runCurrent()
+        advanceTimeBy(10.seconds); runCurrent()
         assertNull(RestTimer.state.value)
     }
 
@@ -95,11 +96,11 @@ class RestTimerTest {
     @Test
     fun `a new rest replaces the running one`() = runTest(dispatcher) {
         RestTimer.start(context, workoutId = 1L, setId = 1L, seconds = 60, soundUri = SILENT_SOUND)
-        advanceTimeBy(30_000); runCurrent()
+        advanceTimeBy(30.seconds); runCurrent()
         RestTimer.start(context, workoutId = 1L, setId = 2L, seconds = 90, soundUri = SILENT_SOUND)
 
         assertEquals(2L, RestTimer.state.value!!.setId)
-        advanceTimeBy(60_000); runCurrent()
+        advanceTimeBy(60.seconds); runCurrent()
         assertEquals(30, RestTimer.state.value!!.remainingSeconds)
     }
 }

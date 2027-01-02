@@ -61,6 +61,7 @@ import org.mockito.Mockito.verify
 import org.mockito.Mockito.`when`
 import org.robolectric.RobolectricTestRunner
 import org.robolectric.annotation.Config
+import kotlin.time.Duration.Companion.seconds
 
 @OptIn(ExperimentalCoroutinesApi::class)
 @RunWith(RobolectricTestRunner::class)
@@ -515,7 +516,7 @@ class ActiveWorkoutViewModelTest {
 
             vm.startCardioSet(10L, 0)
             // The timer ticks forever, so step the clock rather than running until idle.
-            advanceTimeBy(600_000); runCurrent()
+            advanceTimeBy(600.seconds); runCurrent()
             assertEquals(1000L, vm.state.value.cardioTimer?.setId)
             assertTrue(WorkoutNotificationBus.state.value is WorkoutNotificationState.CardioRunning)
 

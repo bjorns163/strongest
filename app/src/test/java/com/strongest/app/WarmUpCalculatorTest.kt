@@ -41,10 +41,9 @@ class WarmUpCalculatorTest {
 
     @Test
     fun `asking for fewer sets takes the lightest steps`() {
-        val two = WarmUpCalculator.suggest(100f, 5, 2.5f, 2)
-        val four = WarmUpCalculator.suggest(100f, 5, 2.5f, 4)
-        assertEquals(2, two.size)
-        assertEquals(four.take(2), two)
+        val lightestTwo = WarmUpCalculator.suggest(100f, 5, 2.5f, 4).take(2)
+        assertEquals(2, lightestTwo.size)
+        assertEquals(lightestTwo, WarmUpCalculator.suggest(100f, 5, 2.5f, 2))
     }
 
     @Test

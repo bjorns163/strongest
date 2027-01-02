@@ -32,7 +32,8 @@ object AppModule {
                 StrongestDatabase.MIGRATION_2_3,
                 StrongestDatabase.MIGRATION_3_4,
                 StrongestDatabase.MIGRATION_4_5,
-                StrongestDatabase.MIGRATION_5_6
+                StrongestDatabase.MIGRATION_5_6,
+                StrongestDatabase.MIGRATION_6_7
             )
             .build()
     }

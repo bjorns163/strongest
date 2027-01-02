@@ -7,7 +7,6 @@ import com.strongest.app.data.model.Exercise
 import com.strongest.app.data.model.ExerciseNote
 import com.strongest.app.data.model.ExerciseType
 import com.strongest.app.data.model.MuscleGroup
-import com.strongest.app.data.model.Routine
 import com.strongest.app.data.model.RoutineExercise
 import com.strongest.app.data.model.RoutineGroup
 import com.strongest.app.data.model.RoutineSet

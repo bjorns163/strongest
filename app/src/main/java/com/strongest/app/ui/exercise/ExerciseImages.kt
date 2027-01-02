@@ -20,21 +20,11 @@ import androidx.compose.ui.unit.dp
 import coil3.compose.SubcomposeAsyncImage
 import com.strongest.app.StrongestApp
 
-@Composable
-fun rememberExerciseAssetUri(exerciseId: Long): String {
-    val context = LocalContext.current
-    return remember(exerciseId) {
-        val extensions = listOf("gif", "webp")
-        for (ext in extensions) {
-            val path = "exercises/$exerciseId.$ext"
-            try {
-                context.assets.open(path).use { }
-                return@remember "file:///android_asset/$path"
-            } catch (_: Exception) { }
-        }
-        "file:///android_asset/exercises/$exerciseId.gif"
-    }
-}
+/**
+ * A built-in exercise's animation (animated WebP). Custom exercises have none; loading fails and
+ * the image shows its fallback icon.
+ */
+fun exerciseAssetUri(exerciseId: Long): String = "file:///android_asset/exercises/$exerciseId.webp"
 
 @Composable
 fun ExerciseThumbnail(
@@ -48,7 +38,7 @@ fun ExerciseThumbnail(
         (context.applicationContext as StrongestApp).staticImageLoader
     }
     SubcomposeAsyncImage(
-        model = rememberExerciseAssetUri(exerciseId),
+        model = exerciseAssetUri(exerciseId),
         imageLoader = staticLoader,
         contentDescription = contentDescription,
         contentScale = ContentScale.Crop,
@@ -78,7 +68,7 @@ fun ExerciseMovementImage(
     fallbackIconSize: Dp = 64.dp,
 ) {
     SubcomposeAsyncImage(
-        model = rememberExerciseAssetUri(exerciseId),
+        model = exerciseAssetUri(exerciseId),
         contentDescription = contentDescription,
         contentScale = ContentScale.Fit,
         modifier = modifier.background(Color.White),

@@ -730,6 +730,8 @@
     <string name="progression_method_off">Off</string>
     <string name="progression_method_off_desc">No suggestions for this exercise</string>
     <string name="progression_weight_step">Weight step (%1$s)</string>
+    <string name="progression_high_rep">High-rep exercise</string>
+    <string name="progression_high_rep_desc" tools:ignore="PluralsCandidate">Use the high-rep range from Settings (%1$d–%2$d reps)</string>
     <string name="progression_weight_step_auto">Leave empty for %1$s (based on equipment)</string>
     <string name="progression_weight_step_reps_only">Leave empty to progress by reps only</string>
     <!-- A rep range, so the noun is always plural. -->
@@ -745,6 +747,8 @@
     <string name="settings_progression_use_rpe_desc">Easy sets add reps faster; max-effort sets are repeated before adding weight</string>
     <string name="settings_progression_rep_range">Default rep range</string>
     <string name="settings_progression_rep_range_desc">For exercises whose routine doesn\'t set one</string>
+    <string name="settings_progression_high_rep_range">High-rep range</string>
+    <string name="settings_progression_high_rep_range_desc">For exercises marked high-rep, like calf or lateral raises</string>
     <string name="settings_progression_target_rpe">Default target RPE</string>
     <string name="settings_progression_long_break">Long break after</string>
     <string name="settings_progression_long_break_desc">No increase after this long away from an exercise; go a bit lighter instead</string>

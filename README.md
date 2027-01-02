@@ -41,6 +41,7 @@ A completely free Android workout tracker with **500+ exercises** and no paywall
 - **Each exercise has its own track** — dumbbell and machine chest press never affect each other — and when the same exercise is in two routines (heavy day / light day) each routine follows its own history
 - **Weight steps follow the equipment** (2.5 kg barbell, 2 kg dumbbells, 5 kg machines/cables, reps only for bodyweight), or set your own per exercise
 - **Rep range and target RPE per routine exercise**, from the exercise's menu in the routine editor
+- **High-rep exercises**: flag an exercise (calf raises, lateral raises) from its Progression menu and it uses its own range from Settings (12–20 by default) instead of the normal one
 - **Plateau detection**: same weight several sessions without progress → suggests a deload
 - **Long-break rule**: no increase after a long time away from an exercise
 - **All rules adjustable** in Settings → Progression, with a feedback link to GitHub

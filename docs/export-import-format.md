@@ -170,6 +170,7 @@ loaded so the plate calculator opens ready to use.
 | `plateSingleSide` | bool | `false` | `true` when the exercise loads from one side only, so plates are not counted in pairs. |
 | `progressionMethod` | enum or `null` | `null` | How progression suggestions treat this exercise. |
 | `weightStepKg` | float (kg) or `null` | `null` | One weight increase. `null` means based on the equipment. |
+| `highRep` | bool | `false` | `true` uses the high-rep range (`highRepMin`/`highRepMax` in `progression`) instead of the default one. |
 
 ## workouts
 
@@ -249,6 +250,7 @@ Logged sets of a performed workout.
 | `enabled` | bool | `true` | |
 | `useRpe` | bool | `true` | Only has an effect while `rpeTrackingEnabled` is on. |
 | `defaultRepMin` / `defaultRepMax` | int | `8` / `12` | For routine exercises without their own range. |
+| `highRepMin` / `highRepMax` | int | `12` / `20` | The same, for exercises with `highRep` set. |
 | `defaultTargetRpe` | int | `8` | |
 | `longBreakDays` | int | `21` | |
 | `failDropPercent` | int | `5` | |

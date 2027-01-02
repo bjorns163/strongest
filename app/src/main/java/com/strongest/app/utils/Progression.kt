@@ -34,6 +34,9 @@ data class ProgressionConfig(
     val useRpe: Boolean = true,
     val defaultRepMin: Int = 8,
     val defaultRepMax: Int = 12,
+    /** The range for exercises flagged high-rep (calf raises, lateral raises, abs). */
+    val highRepMin: Int = 12,
+    val highRepMax: Int = 20,
     val defaultTargetRpe: Int = 8,
     /** After this many days since the exercise was last done, don't push; ease back in. */
     val longBreakDays: Int = 21,
@@ -149,11 +152,22 @@ fun selectProgressionTrack(
 }
 
 /**
- * The rep range to aim for when the routine doesn't set one. The default range is used when
- * [plannedReps] (what the routine or last session used) falls inside it; otherwise a narrow
- * range starting at [plannedReps], so a 5×5 lifter isn't told to work up to 8.
+ * The rep range to aim for when the routine doesn't set one. An exercise flagged [highRep]
+ * gets the high-rep range as is: the user chose it, like a routine's own range. Otherwise the
+ * default range is used when [plannedReps] (what the routine or last session used) falls
+ * inside it, and a narrow range starting at [plannedReps] when it doesn't, so a 5×5 lifter
+ * isn't told to work up to 8.
  */
-fun implicitProgressionTarget(plannedReps: Int?, config: ProgressionConfig): ProgressionTarget {
+fun implicitProgressionTarget(
+    plannedReps: Int?,
+    config: ProgressionConfig,
+    highRep: Boolean = false
+): ProgressionTarget {
+    if (highRep) {
+        return ProgressionTarget(
+            config.highRepMin, max(config.highRepMax, config.highRepMin), config.defaultTargetRpe
+        )
+    }
     val min = config.defaultRepMin
     val maxReps = max(config.defaultRepMax, min)
     if (plannedReps == null || plannedReps <= 0 || plannedReps in min..maxReps) {
@@ -316,20 +330,22 @@ internal fun stalledSessionCount(track: List<ProgressionSession>): Int {
 
 /**
  * The target for an exercise: the routine's own rep range when it sets one, otherwise one
- * derived from what is planned ([plannedReps]) and the Settings defaults.
+ * derived from what is planned ([plannedReps]) and the Settings range ([highRep] picks the
+ * high-rep one).
  */
 fun resolveProgressionTarget(
     repMin: Int?,
     repMax: Int?,
     targetRpe: Int?,
     plannedReps: Int?,
-    config: ProgressionConfig
+    config: ProgressionConfig,
+    highRep: Boolean = false
 ): ProgressionTarget {
     val rpe = targetRpe ?: config.defaultTargetRpe
     return if (repMin != null && repMax != null && repMin > 0) {
         ProgressionTarget(repMin, max(repMin, repMax), rpe)
     } else {
-        implicitProgressionTarget(plannedReps, config).copy(targetRpe = rpe)
+        implicitProgressionTarget(plannedReps, config, highRep).copy(targetRpe = rpe)
     }
 }
 

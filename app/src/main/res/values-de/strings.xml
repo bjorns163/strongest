@@ -723,6 +723,8 @@
     <string name="progression_method_off">Aus</string>
     <string name="progression_method_off_desc">Keine Vorschläge für diese Übung</string>
     <string name="progression_weight_step">Gewichtsschritt (%1$s)</string>
+    <string name="progression_high_rep">Hohe Wiederholungen</string>
+    <string name="progression_high_rep_desc">Den Bereich für hohe Wiederholungen aus den Einstellungen nutzen (%1$d–%2$d Wdh.)</string>
     <string name="progression_weight_step_auto">Leer lassen für %1$s (je nach Equipment)</string>
     <string name="progression_weight_step_reps_only">Leer lassen, um nur über Wiederholungen zu steigern</string>
     <string name="progression_range_summary">%1$d–%2$d Wdh. · RPE %3$d</string>
@@ -737,6 +739,8 @@
     <string name="settings_progression_use_rpe_desc">Leichte Sätze steigern Wiederholungen schneller; Sätze am Limit werden vor einer Gewichtserhöhung wiederholt</string>
     <string name="settings_progression_rep_range">Standard-Wiederholungsbereich</string>
     <string name="settings_progression_rep_range_desc">Für Übungen, für die im Trainingsplan kein Bereich festgelegt ist</string>
+    <string name="settings_progression_high_rep_range">Bereich für hohe Wiederholungen</string>
+    <string name="settings_progression_high_rep_range_desc">Für Übungen mit hohen Wiederholungen, z. B. Wadenheben oder Seitheben</string>
     <string name="settings_progression_target_rpe">Standard-Ziel-RPE</string>
     <string name="settings_progression_long_break">Lange Pause nach</string>
     <string name="settings_progression_long_break_desc">Keine Steigerung nach so langer Pause bei einer Übung; stattdessen etwas leichter starten</string>

@@ -569,10 +569,14 @@ class WorkoutRepository @Inject constructor(
         updateExerciseSettings(exerciseId) { it.copy(warmUpSetCount = count) }
 
     /** [method] null = double progression; [weightStepKg] null = based on the equipment. */
-    suspend fun saveProgressionPreferences(exerciseId: Long, method: ProgressionMethod?, weightStepKg: Float?) =
-        updateExerciseSettings(exerciseId) {
-            it.copy(progressionMethod = method?.name, weightStepKg = weightStepKg)
-        }
+    suspend fun saveProgressionPreferences(
+        exerciseId: Long,
+        method: ProgressionMethod?,
+        weightStepKg: Float?,
+        highRep: Boolean
+    ) = updateExerciseSettings(exerciseId) {
+        it.copy(progressionMethod = method?.name, weightStepKg = weightStepKg, highRep = highRep)
+    }
 
     /** Remembers how this exercise is loaded, so the plate calculator opens ready to use. */
     suspend fun savePlatePreferences(exerciseId: Long, barWeightKg: Float, singleSide: Boolean) =

@@ -1977,7 +1977,8 @@ class ActiveWorkoutViewModel @Inject constructor(
         )
         if (track.isEmpty()) return null
         val target = resolveProgressionTarget(
-            repMin, repMax, targetRpe, plannedReps ?: lastTopReps(track), config
+            repMin, repMax, targetRpe, plannedReps ?: lastTopReps(track), config,
+            highRep = prefs?.highRep == true
         )
         val lastWeight = track.first().sets
             .filter { it.setType.takesProgressionSuggestion() }

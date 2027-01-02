@@ -11,6 +11,7 @@ import com.strongest.app.utils.ProgressionTarget
 import com.strongest.app.utils.SuggestionKind
 import com.strongest.app.utils.defaultWeightStepKg
 import com.strongest.app.utils.implicitProgressionTarget
+import com.strongest.app.utils.resolveProgressionTarget
 import com.strongest.app.utils.selectProgressionTrack
 import com.strongest.app.utils.suggestProgression
 import org.junit.Assert.assertEquals
@@ -287,6 +288,49 @@ class ProgressionTest {
         assertEquals(7, target.repMax)
         assertEquals(ProgressionTarget(8, 12, 8), implicitProgressionTarget(10, config))
         assertEquals(ProgressionTarget(8, 12, 8), implicitProgressionTarget(null, config))
+    }
+
+    @Test
+    fun `high-rep exercises use the high-rep range`() {
+        assertEquals(ProgressionTarget(12, 20, 8), implicitProgressionTarget(15, config, highRep = true))
+        assertEquals(ProgressionTarget(12, 20, 8), implicitProgressionTarget(null, config, highRep = true))
+        // Unlike the default range, no narrow range from where the lifter is: the flag is a choice.
+        assertEquals(ProgressionTarget(12, 20, 8), implicitProgressionTarget(8, config, highRep = true))
+        val custom = config.copy(highRepMin = 15, highRepMax = 25)
+        assertEquals(ProgressionTarget(15, 25, 8), implicitProgressionTarget(20, custom, highRep = true))
+    }
+
+    @Test
+    fun `a routine's own range beats the high-rep range`() {
+        assertEquals(
+            ProgressionTarget(6, 10, 9),
+            resolveProgressionTarget(6, 10, 9, plannedReps = 15, config = config, highRep = true)
+        )
+        assertEquals(
+            ProgressionTarget(12, 20, 8),
+            resolveProgressionTarget(null, null, null, plannedReps = 15, config = config, highRep = true)
+        )
+    }
+
+    @Test
+    fun `a high-rep exercise at 12 reps adds reps instead of weight`() {
+        val s = session(3, set(20f, 12, 8f), set(20f, 12, 8f))
+        assertEquals(SuggestionKind.INCREASE_WEIGHT, suggest(s)!!.kind)
+        val highRep = resolveProgressionTarget(null, null, null, 12, config, highRep = true)
+        val result = suggest(s, target = highRep)!!
+        assertEquals(SuggestionKind.ADD_REPS, result.kind)
+        assertEquals(20f, result.weightKg, 0.001f)
+        assertEquals(13, result.reps)
+    }
+
+    @Test
+    fun `a high-rep exercise below its range works up to the bottom of it`() {
+        val s = session(3, set(42f, 8, 8f), set(42f, 8, 8f))
+        val highRep = resolveProgressionTarget(null, null, null, 8, config, highRep = true)
+        val result = suggest(s, target = highRep)!!
+        assertEquals(SuggestionKind.ADD_REPS, result.kind)
+        assertEquals(42f, result.weightKg, 0.001f)
+        assertEquals(12, result.reps)
     }
 
     @Test

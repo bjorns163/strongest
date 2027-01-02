@@ -276,6 +276,7 @@ fun ProgressionPreferencesDialog(
     var loaded by remember { mutableStateOf(false) }
     var method by remember { mutableStateOf(ProgressionMethod.DOUBLE) }
     var stepText by remember { mutableStateOf("") }
+    var highRep by remember { mutableStateOf(false) }
 
     var useDefaults by remember { mutableStateOf(routineTarget?.usesDefaults ?: true) }
     var minText by remember { mutableStateOf(routineTarget?.repMin?.toString() ?: "") }
@@ -288,6 +289,7 @@ fun ProgressionPreferencesDialog(
             ?.let { name -> ProgressionMethod.entries.firstOrNull { it.name == name } }
             ?: ProgressionMethod.DOUBLE
         stepText = prefs?.weightStepKg?.let { formatDecimal(kgToDisplay(it, weightUnit)) } ?: ""
+        highRep = prefs?.highRep == true
         loaded = true
     }
     // Opening with the defaults shown makes "turn defaults off" start from something sensible.
@@ -303,6 +305,9 @@ fun ProgressionPreferencesDialog(
             repMax in ProgressionConfig.REP_RANGE_LIMITS && repMin <= repMax)
     val stepValid = stepText.isBlank() || (parseDecimalInput(stepText)?.let { it >= 0f } == true)
     val autoStepKg = defaultWeightStepKg(equipment, weightUnit, lastWeightKg)
+    // The Settings range this exercise falls back to: the high-rep one when it is flagged.
+    val defaultMin = if (highRep) defaults.highRepMin else defaults.defaultRepMin
+    val defaultMax = if (highRep) defaults.highRepMax else defaults.defaultRepMax
     val unitLabel = weightUnitLabel(weightUnit)
 
     AlertDialog(
@@ -334,7 +339,7 @@ fun ProgressionPreferencesDialog(
                                 R.string.progression_use_defaults,
                                 stringResource(
                                     R.string.progression_range_summary,
-                                    defaults.defaultRepMin, defaults.defaultRepMax, defaults.defaultTargetRpe
+                                    defaultMin, defaultMax, defaults.defaultTargetRpe
                                 )
                             ),
                             style = MaterialTheme.typography.bodyMedium,
@@ -428,6 +433,29 @@ fun ProgressionPreferencesDialog(
                     }
                 }
                 if (method != ProgressionMethod.OFF) {
+                    Row(
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .selectable(
+                                selected = highRep,
+                                onClick = { highRep = !highRep },
+                                role = Role.Switch
+                            ),
+                        verticalAlignment = Alignment.CenterVertically
+                    ) {
+                        Column(modifier = Modifier.weight(1f)) {
+                            Text(stringResource(R.string.progression_high_rep), style = MaterialTheme.typography.bodyMedium)
+                            Text(
+                                stringResource(
+                                    R.string.progression_high_rep_desc,
+                                    defaults.highRepMin, defaults.highRepMax
+                                ),
+                                style = MaterialTheme.typography.bodySmall,
+                                color = MaterialTheme.colorScheme.onSurfaceVariant
+                            )
+                        }
+                        Switch(checked = highRep, onCheckedChange = { highRep = it })
+                    }
                     OutlinedTextField(
                         value = stepText,
                         onValueChange = { stepText = filterDecimalInput(it) },
@@ -469,7 +497,8 @@ fun ProgressionPreferencesDialog(
                         workoutRepository.saveProgressionPreferences(
                             exerciseId,
                             method.takeIf { it != ProgressionMethod.DOUBLE },
-                            stepKg
+                            stepKg,
+                            highRep
                         )
                         onSaved()
                         onDismiss()

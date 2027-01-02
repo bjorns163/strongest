@@ -225,6 +225,7 @@ private fun ExerciseSettings.toJson(): JSONObject = JSONObject().apply {
     put("plateSingleSide", plateSingleSide)
     put("progressionMethod", progressionMethod ?: JSONObject.NULL)
     put("weightStepKg", weightStepKg?.toDouble() ?: JSONObject.NULL)
+    put("highRep", highRep)
 }
 
 private fun JSONObject.toExerciseSettings(): ExerciseSettings = ExerciseSettings(
@@ -235,7 +236,8 @@ private fun JSONObject.toExerciseSettings(): ExerciseSettings = ExerciseSettings
     progressionMethod = if (!has("progressionMethod") || isNull("progressionMethod")) null
     else optString("progressionMethod"),
     weightStepKg = if (!has("weightStepKg") || isNull("weightStepKg")) null
-    else optDouble("weightStepKg").toFloat()
+    else optDouble("weightStepKg").toFloat(),
+    highRep = optBoolean("highRep", false)
 )
 
 private fun Workout.toJson(): JSONObject = JSONObject().apply {
@@ -345,6 +347,8 @@ private fun AppSettings.toJson(): JSONObject = JSONObject().apply {
         put("useRpe", progression.useRpe)
         put("defaultRepMin", progression.defaultRepMin)
         put("defaultRepMax", progression.defaultRepMax)
+        put("highRepMin", progression.highRepMin)
+        put("highRepMax", progression.highRepMax)
         put("defaultTargetRpe", progression.defaultTargetRpe)
         put("longBreakDays", progression.longBreakDays)
         put("failDropPercent", progression.failDropPercent)
@@ -363,6 +367,8 @@ private fun JSONObject?.toProgressionConfig(): ProgressionConfig {
         useRpe = optBoolean("useRpe", d.useRpe),
         defaultRepMin = optInt("defaultRepMin", d.defaultRepMin),
         defaultRepMax = optInt("defaultRepMax", d.defaultRepMax),
+        highRepMin = optInt("highRepMin", d.highRepMin),
+        highRepMax = optInt("highRepMax", d.highRepMax),
         defaultTargetRpe = optInt("defaultTargetRpe", d.defaultTargetRpe),
         longBreakDays = optInt("longBreakDays", d.longBreakDays),
         failDropPercent = optInt("failDropPercent", d.failDropPercent),

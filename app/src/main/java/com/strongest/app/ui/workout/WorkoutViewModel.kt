@@ -139,13 +139,6 @@ class WorkoutViewModel @Inject constructor(
         }
     }
 
-    fun resumeWorkout() {
-        viewModelScope.launch {
-            val ongoing = repository.getOngoingWorkout()
-            _uiState.update { it.copy(ongoingWorkoutId = ongoing?.id) }
-        }
-    }
-
     fun cancelWorkout() {
         viewModelScope.launch {
             repository.getOngoingWorkout()?.let { ongoing ->
@@ -819,64 +812,6 @@ class ActiveWorkoutViewModel @Inject constructor(
                 )
             }
             _state.update { it.copy(workoutExercises = exercisesUi) }
-        }
-    }
-
-    fun addExercise(exerciseId: Long) {
-        viewModelScope.launch {
-            val workoutId = _state.value.workoutId ?: return@launch
-            val orderIndex = _state.value.workoutExercises.size
-            val workoutExerciseId = repository.addExerciseToWorkout(workoutId, exerciseId, orderIndex)
-            val exercise = repository.getExerciseById(exerciseId)
-            val previousSets = repository.getPreviousSessionSets(exerciseId)
-                .map { PreviousSetInfo(it.weightKg, it.reps, it.setType) }
-            val defaultRest = defaultRestFor(exercise?.muscleGroup, isLastSet = false)
-            val lastSetRest = defaultRestFor(exercise?.muscleGroup, isLastSet = true)
-            val note = repository.getNote(exerciseId)
-
-            val setCount = if (previousSets.isNotEmpty()) previousSets.size else 1
-            val uiSets = mutableListOf<SetUi>()
-            for (setIdx in 0 until setCount) {
-                val rest = if (setIdx == setCount - 1) lastSetRest else defaultRest
-                val setType = previousSets.getOrNull(setIdx)?.setType ?: SetType.NORMAL
-                val setId = repository.logSet(
-                    workoutExerciseId, setIdx + 1,
-                    previousSets.getOrNull(setIdx)?.weight ?: 0f,
-                    previousSets.getOrNull(setIdx)?.reps ?: 0,
-                    null, setType, restSeconds = rest, completedAt = 0
-                )
-                uiSets.add(
-                    SetUi(
-                        setId = setId,
-                        setNumber = setIdx + 1,
-                        weight = previousSets.getOrNull(setIdx)?.weight ?: 0f,
-                        reps = previousSets.getOrNull(setIdx)?.reps ?: 0,
-                        setType = setType,
-                        restSeconds = rest,
-                        previousSetInfo = previousSets.getOrNull(setIdx)
-                    )
-                )
-            }
-
-            val suggestion = progressionSuggestionFor(exercise, _state.value.sourceRoutineId)
-            val newExercise = WorkoutExerciseUi(
-                exerciseId = exerciseId,
-                workoutExerciseId = workoutExerciseId,
-                exerciseName = exercise?.name ?: context.getString(R.string.unknown_exercise),
-                muscleGroup = exercise?.muscleGroup ?: MuscleGroup.OTHER,
-                equipment = exercise?.equipment ?: Equipment.NONE,
-                type = exercise?.type ?: ExerciseType.ISOLATION,
-                noteText = note?.noteText ?: "",
-                sets = prefillSuggestion(workoutExerciseId, uiSets, suggestion),
-                previousSets = previousSets,
-                suggestion = suggestion
-            )
-            _state.update {
-                it.copy(
-                    workoutExercises = (it.workoutExercises + newExercise).distinctBy { e -> e.workoutExerciseId }
-                )
-            }
-            persistExerciseOrderAndIds()
         }
     }
 
@@ -2060,13 +1995,6 @@ class ActiveWorkoutViewModel @Inject constructor(
                     }
                 )
             }
-        }
-    }
-
-    fun createCustomExercise(exercise: Exercise, onCreated: (Exercise) -> Unit = {}) {
-        viewModelScope.launch {
-            val id = repository.insertCustomExercise(exercise)
-            onCreated(exercise.copy(id = id))
         }
     }
 }

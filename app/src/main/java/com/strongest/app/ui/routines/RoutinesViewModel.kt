@@ -37,12 +37,6 @@ class RoutinesViewModel @Inject constructor(
     val routineLastPerformed: StateFlow<Map<Long, Long>> = repository.getRoutineLastPerformed()
         .stateIn(viewModelScope, SharingStarted.Lazily, emptyMap())
 
-    fun createRoutine(name: String, description: String) {
-        viewModelScope.launch {
-            repository.saveRoutine(name, description, emptyList(), emptyMap())
-        }
-    }
-
     fun deleteRoutine(routine: Routine) {
         viewModelScope.launch {
             repository.deleteRoutine(routine)

@@ -54,10 +54,6 @@ data class ProgressionConfig(
     companion object {
         val REP_RANGE_LIMITS = 1..50
         val TARGET_RPE_OPTIONS = listOf(7, 8, 9)
-        val LONG_BREAK_LIMITS = 7..60
-        val FAIL_DROP_LIMITS = 0..15
-        val PLATEAU_LIMITS = 0..6
-        val DELOAD_LIMITS = 5..20
     }
 }
 
@@ -120,9 +116,6 @@ data class ProgressionSuggestion(
     val kind: SuggestionKind,
     val weightKg: Float,
     val reps: Int,
-    /** The weight the suggestion moved from; equal to [weightKg] when it holds. */
-    val previousWeightKg: Float,
-    val previousReps: Int,
     val basis: SuggestionBasis,
     /** Which rep range / RPE the suggestion aimed for. */
     val target: ProgressionTarget
@@ -271,7 +264,7 @@ fun suggestProgression(
     val repsOnly = stepKg <= 0f
 
     fun make(kind: SuggestionKind, w: Float, r: Int, b: SuggestionBasis = basis) =
-        ProgressionSuggestion(kind, w, r, weight, reps, b, ProgressionTarget(repMin, repMax, target.targetRpe))
+        ProgressionSuggestion(kind, w, r, b, ProgressionTarget(repMin, repMax, target.targetRpe))
 
     if (daysAgo >= config.longBreakDays) {
         return if (repsOnly) make(SuggestionKind.LONG_BREAK, weight, reduceReps(reps, config.failDropPercent))

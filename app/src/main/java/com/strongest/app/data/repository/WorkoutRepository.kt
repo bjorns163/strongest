@@ -361,26 +361,6 @@ class WorkoutRepository @Inject constructor(
 
     suspend fun deleteSet(set: SetLog) = workoutDao.deleteSet(set)
 
-    suspend fun upsertSets(sets: List<SetLog>) {
-        sets.forEach { set ->
-            if (set.id != 0L) {
-                workoutDao.updateSet(set)
-            } else {
-                workoutDao.insertSet(set)
-            }
-        }
-    }
-
-    suspend fun deleteSetsForExercise(workoutExerciseId: Long) {
-        val existing = workoutDao.getSetsForExercise(workoutExerciseId)
-        existing.forEach { workoutDao.deleteSet(it) }
-    }
-
-    suspend fun deleteExercisesForWorkout(workoutId: Long) {
-        val exercises = workoutDao.getWorkoutExercises(workoutId)
-        exercises.forEach { workoutDao.deleteWorkoutExercise(it) }
-    }
-
     suspend fun getWorkoutWithDetails(workoutId: Long): WorkoutWithDetails? {
         val workout = workoutDao.getWorkoutById(workoutId) ?: return null
         val workoutExercises = workoutDao.getWorkoutExercises(workoutId)

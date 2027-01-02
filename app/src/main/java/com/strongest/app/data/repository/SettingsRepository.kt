@@ -62,10 +62,10 @@ enum class Sex {
     MALE, FEMALE, UNSET
 }
 
-enum class CaliperMode(val siteCount: Int, @StringRes val labelRes: Int) {
-    THREE_SITE(3, R.string.caliper_mode_3_site),
-    FOUR_SITE(4, R.string.caliper_mode_4_site),
-    SEVEN_SITE(7, R.string.caliper_mode_7_site)
+enum class CaliperMode(@StringRes val labelRes: Int) {
+    THREE_SITE(R.string.caliper_mode_3_site),
+    FOUR_SITE(R.string.caliper_mode_4_site),
+    SEVEN_SITE(R.string.caliper_mode_7_site)
 }
 
 /**
